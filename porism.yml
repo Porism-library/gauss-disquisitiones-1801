@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: gauss-disquisitiones-1801
+scan: {provider: internet-archive, provider_id: "disquisitionesa00gaus", sha256: 8d03214d3671dab98480a80191b9b2e5c6dfef1d0de4663bc81afb5dafdd600f}
