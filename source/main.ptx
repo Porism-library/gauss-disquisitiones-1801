@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Carl Friedrich Gauss, Disquisitiones Arithmeticae, Leipzig, Fleischer, 1801. -->
+<!-- Catalog record: books/gauss-disquisitiones-1801.yml.  Scan: internet-archive disquisitionesa00gaus. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="la" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-gauss-disquisitiones-1801">
+        <title>Disquisitiones Arithmeticae</title>
+
+        <frontmatter>
+            <bibinfo>
+                <author><personname>Carl Friedrich Gauss</personname></author>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <!-- Original: Serenissimo principi ac domino Carolo Guilielmo Ferdinando Brunovicensium ac Luneburgensium duci, printed pages [iii]-[vi] -->
+            <xi:include href="entries/dedicatio.ptx"/>
+            <!-- Original: Praefatio, printed pages vii-xii -->
+            <xi:include href="entries/praefatio.ptx"/>
+            <!-- Original: Contenta, printed pages xiii-xviii -->
+            <xi:include href="entries/contenta.ptx"/>
+        </frontmatter>
+
+        <!-- Original: Sectio Prima. De numerorum congruentia in genere, printed pages 1-4 -->
+        <xi:include href="entries/sectio1.ptx"/>
+        <!-- Original: Sectio secunda. De congruentiis primi gradus, printed pages 8-40 -->
+        <xi:include href="entries/sectio2.ptx"/>
+        <!-- Original: Sectio tertia. De residuis potestatum, printed pages 41-91 -->
+        <xi:include href="entries/sectio3.ptx"/>
+        <!-- Original: Sectio quarta. De congruentiis secundi gradus, printed pages 92-164 -->
+        <xi:include href="entries/sectio4.ptx"/>
+        <!-- Original: Sectio quinta. De formis aequationibusque indeterminatis secundi gradus, printed pages 165-539 -->
+        <xi:include href="entries/sectio5.ptx"/>
+        <!-- Original: Sectio sexta. Variae disquisitionum praecedentium applicationes, printed pages 540-591 -->
+        <xi:include href="entries/sectio6.ptx"/>
+        <!-- Original: Sectio septima. De aequationibus circuli sectiones definientibus, printed pages 592-665 -->
+        <xi:include href="entries/sectio7.ptx"/>
+
+        <backmatter>
+            <!-- Original: Additamenta, printed pages 666-668 -->
+            <xi:include href="entries/additamenta.ptx"/>
+            <!-- Original: Tabulae, printed pages [669]-[674] -->
+            <xi:include href="entries/tabulae.ptx"/>
+            <!-- Original: Errata typographica, printed pages [675]-[678] -->
+            <xi:include href="entries/errata.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
