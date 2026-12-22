@@ -1,0 +1,10 @@
+entry: sectio1
+decisions:
+  - pdf_page: 29
+    pdf_pages: [29, 30]
+    where: "footnotes to art. 1 (PDF 29) and art. 2 (PDF 30)"
+    reviewers: []
+    severity: minor
+    verdict: question
+    note: "The footnotes keep long s in some words (manifeſto, abſolutê, ſine, eſt, ſumendus, cauſsam) but print round s in others (semper, signo, signum, saepius, ipsum), and the body text uses round s throughout. At 150 dpi it is unclear whether the footnote type uses ſ in those other words too. Zoom was unavailable in this session (shell commands were denied). A person must decide the book-wide rule: either keep ſ as printed everywhere (and check every footnote word) or normalise ſ to s. Then add the rule to conventions.md. The text is left unchanged."
+summary: "The only reviewer (claude) reported no findings; findings-codex.yml and findings-checks.yml do not exist. A read-through of PDF 29–35 found no errors in the text or mathematics. One book-wide question is left open: how to handle long s (ſ), which is used inconsistently in the footnotes. The transcription is unchanged."
