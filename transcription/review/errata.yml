@@ -1,0 +1,10 @@
+entry: errata
+decisions:
+  - pdf_page: 703
+    where: "correction to P. 83 l. 20 ('l. mod. p^{μ+2}')"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The book's raised mu is tiny and its descender barely prints: on p. 83 itself (PDF 111) the exponents in hp^μ and p^{μ+ν} have the same u-like shape. Line 20 there reads '(mod. p^{μ+ })' with the figure missing, which this correction supplies. The exponent is μ, as transcribed. No misprint, so nothing was changed."
+summary: "There was one finding, a possible u for μ in the exponent at P. 83 l. 20. I rejected it: the book always sets a raised μ in this shape, and the corrected place (p. 83, PDF 111) uses μ. errata.ptx is unchanged."
