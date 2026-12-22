@@ -1,7 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="additamenta" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Additamenta</title>
+    <!-- page 666 (PDF 694) -->
+    <!-- The page prints the heading "ADDITAMENTA." in capitals, with a short rule below it. -->
+    <!-- Each note begins with an italic run-in head ("Ad art.", "Ad artt.", "Ad eundem"), the A a swash capital; the numbers after it are roman. -->
+
     <p>
-        Not yet transcribed (printed pages 666-668).
+        <em>Ad art.</em> 28.<!-- XREF: art. 28, sectio2 (presumably sectio2-art-28) --> Solutio aequationis indeterminatae <m>ax = by \pm 1</m> non primo ab ill. Eulero (vt illic dicitur)<!-- After ")" the page shows a faint speck at the baseline, perhaps a comma; read as nothing. --> sed iam a geometra <m>17^{\text{mi}}</m> saeculi Bachet de Meziriac, celebri Diophanti editore et commentatore, perfecta est, cui ill. La Grange hunc honorem vindicauit (<pubtitle>Add. à l'Algebre d'Euler</pubtitle> p. 525, vbi simul methodi indoles indicata est). Bachet inuentum suum in editione secunda libri <pubtitle>Problêmes plaisans et delectables qui se font par les nombres</pubtitle>, 1624, tradidit; in editione prima (à Lyon 1612), quam solam mihi videre licuit, nondum exstat, verumtamen iam annunciatur.
+    </p>
+
+    <p>
+        <em>Ad artt.</em> 151, 296, 297.<!-- XREF: art. 151, sectio4 (presumably sectio4-art-151); artt. 296, 297, sectio5 (presumably sectio5-art-296, sectio5-art-297) --> Ill. Le Gendre demonstrationem suam denuo exposuit in opere praeclaro <pubtitle>Essai d'une theorie des nombres</pubtitle> p. 214 sqq., attamen ita, vt nihil essentiale mutatum sit: quamobrem haec methodus etiamnum omnibus obiectionibus in art. 297<!-- XREF: art. 297, sectio5 (presumably sectio5-art-297) --> prolatis obnoxia manet. Theorema quidem (cui vna suppositio innititur), in quauis progressione arithmetica <m>l, l + k, l + 2k</m> etc., numeros primos reperiri, si <m>k</m> et <m>l</m> diuisorem
+        <!-- page 667 (PDF 695) -->
+        communem non habeant, fusius, in hoc opere consideratum est p. 12 sqq.: sed rigori geometrico nondum satisfactum esse videtur. Attamen tunc quoque, quando hoc theorema plene demonstratum erit: suppositio altera supererit (dari numeros primos formae <m>4n + 3</m>, quorum non residuum quadraticum sit, numerus primus datus formae <m>4n + 1</m> positiue sumtus); quae an <em>rigorose</em> demonstrari possit, nisi theorema fundamentale ipsum iam <em>supponatur</em>, nescio. Ceterum obseruare oportet, ill. Le Gendre hanc posteriorem suppositionem non tacite assumsisse, sed ipsum quoque eam non dissimulauisse, p. 221.
+    </p>
+
+    <p>
+        <!-- The range is printed with a sign like a double oblique hyphen (⸗), here and in "p. 321⸗400" below; written as an en dash. -->
+        <em>Ad artt.</em> 288<ndash/>293.<!-- XREF: artt. 288-293, sectio5 (presumably sectio5-art-288 to sectio5-art-293) --> De eodem argumento, quod hic tamquam applicatio specialis theoriae formarum ternariarum exhibetur, et respectu rigoris et generalitatis ita absolutum esse videtur, vt nihil amplius desiderari possit, ill. Le Gendre in parte III operis sui p. 321<ndash/>400 disquisitionem multo ampliorem instituit<!-- Original: footnote *) --><fn>Vel nobis non monentibus lectores cauebunt, ne nostras formas ternarias cum eo, quod ill. Le Gendre <em>forme trinaire d'un nombre</em> dixit, confundant. Scilicet per hanc expressionem indicauit decompositionem numeri in tria quadrata,<!-- As printed: the footnote ends with a comma. --></fn>. Principiis et methodis vsus est a nostris prorsus diuersis: attamen hac via compluribus difficultatibus implicatus est, quae effecerunt, vt theoremata palmaria demonstratione rigorosa munire non licuerit. Has difficultates ipse candide indicauit: sed ni fallimur hae quidem facilius forsan auferri poterunt, quam ea, quod in hac quoque disquisitione theorema modo memoratum (In quauis progressione
+        <!-- page 668 (PDF 696) -->
+        arithmetica etc.) suppositum est, p. 371 annot. in fine.
+    </p>
+
+    <p>
+        <em>Ad art.</em> 306 VIII.<!-- XREF: art. 306, part VIII, sectio5 (presumably sectio5-art-306) --> In chiliade tertia determinantium negatiuorum reperti sunt 37 irregulares, inter quos 18 habent indicem irregularitatis 2, et 19 reliqui indicem 3.
+    </p>
+
+    <p>
+        <em>Ad eundem</em> X.<!-- XREF: art. 306, part X, sectio5 (presumably sectio5-art-306) --> Quaestionem hic propositam plene soluere nuper successit, quam disquisitionem plures partes tum Arithmeticae sublimioris tum Analyseos mirifice illustrantem in continuatione huius operis trademus quam primum licebit. Eadem docuit, coëfficientem <m>m</m> in art. 304<!-- XREF: art. 304, sectio5 (presumably sectio5-art-304) --> p. 504<!-- XREF: page 504 (PDF 532), art. 304, where the coefficient m is given --> esse <m>= \gamma = 2,3458847616</m>, <!-- After γ the page shows two faint specks; read as nothing. -->designante <m>\gamma</m> eandem quantitatem vt in art. 302<!-- XREF: art. 302, sectio5 (presumably sectio5-art-302) -->, et <m>\pi</m> vt ibidem semicircumferentiam circuli cuius radius 1.
+    </p>
+
+    <!-- The page prints a row of three asterisks here. -->
+
+    <p>
+        In regulam art. 256 IV<!-- XREF: art. 256, part IV, sectio5 (presumably sectio5-art-256) --> error irrepsit, qui vt emendetur, in linea pen. p. 394<!-- XREF: page 394 (PDF 422), art. 256 IV, the formula "= A n a b c ..." -->, pro <m>A\mathfrak{n}\mathfrak{a}\mathfrak{b}\mathfrak{c}\ldots</m> legatur <m>\frac{A\mathfrak{n}\mathfrak{a}\mathfrak{b}\mathfrak{c}\ldots}{2\mathfrak{A}\mathfrak{B}\mathfrak{C}\ldots}</m>; et in linea vlt.<!-- XREF: page 394 (PDF 422), last line --> verba <em>tum si <m>\nu = 0</m>, tum</em>, in l. prima et secunda p. 395<!-- XREF: page 395 (PDF 423), first and second lines --> vero haec <m>\nu \gt 0</m> <em>simulque</em> deleantur.
     </p>
 </appendix>
