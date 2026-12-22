@@ -1,7 +1,244 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="errata" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Errata typographica</title>
+    <title>Errata Typographica</title>
+    <!-- page [675] (PDF 703) -->
+    <!-- The list of corrections is printed as one paragraph running over four pages. "l." is both "linea" and "lege"; "a. c." is "a calce". Each "P. N" is a page of the book; the comment after it gives the page, its PDF page and the entry it is in. -->
     <p>
-        Not yet transcribed (printed pages [675]-[678]).
+        <!-- The page shows "P. 2," with a comma after the page number. -->
+        P. 2<!-- XREF: page 2 (PDF 30), sectio1 -->, l. 9 a calce pro <m>\frac{A - a}{m}</m> l. <m>\frac{a - A}{m}</m>.
+        P. 4<!-- XREF: page 4 (PDF 32), sectio1 -->. l. 20 pro <m>Ab</m> l. <m>AB</m>.
+        P. 6<!-- XREF: page 6 (PDF 34), sectio1 -->. l. 19 factores 100 et <m>c</m> quos iungere oportuisset separati sunt. Similiter aliis passim locis.
+        P. 16<!-- XREF: page 16 (PDF 44), sectio2 -->. l. vlt pro <m>+</m> l. <m>\equiv</m>.
+        P. 16<!-- XREF: page 16 (PDF 44), sectio2 --> l. penult. literae <m>\alpha</m> et <m>B</m> commate separentur.
+        P. 19<!-- XREF: page 19 (PDF 47), sectio2 --> l. 3. a. c. l. <m>\frac{b - av}{m}</m>.
+        P. 20<!-- XREF: page 20 (PDF 48), sectio2 --> l. 3 pro <m>m</m> l. <m>n</m>.
+        Ibid l. 16 pro <m>30x'</m> l. <m>38x'</m>.
+        P. 22<!-- XREF: page 22 (PDF 50), sectio2 -->. l. 10, 12, 19 et 20 pro <m>Av</m> l. <m>a + Av</m>.
+        Ib. l. 19 pro <m>\frac{C}{\delta}</m> l. <m>\frac{C}{\varepsilon}</m>.
+        Ib. l. 21 pro <m>\frac{ABC}{\varepsilon}</m> l. <m>\frac{ABC}{\delta\varepsilon}</m>.
+        P. 31<!-- XREF: page 31 (PDF 59), sectio2 --> l. 20 l. <m>\varphi N, \varphi P</m>.
+        <!-- The small raised letter before M is worn in both places; read as nu, the letter printed before M at that place on p. 33 (PDF 61). -->
+        P. 33<!-- XREF: page 33 (PDF 61), sectio2 --> l. 18 pro <m>\nu M</m> l. <m>= \nu M</m>.
+        P. 38<!-- XREF: page 38 (PDF 66), sectio2 -->. l. pen. l. incongruas.
+        P. 39<!-- XREF: page 39 (PDF 67), sectio2 -->. l. 18 deleatur <em>deberi</em>.
+        P. 40<!-- XREF: page 40 (PDF 68), sectio2 --> l. 24 l. Comm. <em>nou.</em>
+        P. 43<!-- XREF: page 43 (PDF 71), sectio3 --> l. 10 incongruae.
+        Ib. l. 22 pro praec. l. 45.
+        P. 48<!-- XREF: page 48 (PDF 76), sectio3 -->. l. 3 pro <m>p - 1</m> factores l. factores numeri <m>p - 1</m>.
+        P. 52<!-- XREF: page 52 (PDF 80), sectio3 --> l. 14 pro <m>\equiv</m> l. <m>=</m>.
+        P. 55<!-- XREF: page 55 (PDF 83), sectio3 --> l. 9 pro <m>-</m> l. <m>+</m>.
+        P. 59<!-- XREF: page 59 (PDF 87), sectio3 --> l. 17 l. et <m>\sqrt[\delta]{A}</m>.
+        Ib. l. 25 l. <m>x^{\delta}</m>.
+        P. 60<!-- XREF: page 60 (PDF 88), sectio3 --> l. 5 l. posterioris.
+        P. 62<!-- XREF: page 62 (PDF 90), sectio3 --> l. 5 l. vnusque valor.
+        Ib. l. 7 l. <m>\sqrt[n]{1}</m> hi: <m>1, r, rr \ldots</m>
+        Ib. l. 13 pro vnitati l. ipsi <m>A</m>.
+        P. 65<!-- XREF: page 65 (PDF 93), sectio3 --> l. 3 l. etiam <m>kn - 1</m> per <m>\frac{t}{d}</m>.
+        P. 69<!-- XREF: page 69 (PDF 97), sectio3 --> l. 4 a. c. in fractionis numeratore pro <m>p</m> l. <m>p - 1</m>.
+        P. 70<!-- XREF: page 70 (PDF 98), sectio3 --> l. 16 l. elegimus.
+        P. 78<!-- XREF: page 78 (PDF 106), sectio3 --> l. 17 pro <m>p</m> l. <m>p - 1</m>.
+        P. 82<!-- XREF: page 82 (PDF 110), sectio3 --> l. 13 l. <m>x^t \equiv 1</m>.
+        Ib. l. 20 pro <m>p^{\nu - 1}</m> l. <m>p^{\nu} - 1</m>.
+        P. 83<!-- XREF: page 83 (PDF 111), sectio3 --> l. 20 l. mod. <m>p^{\mu + 2}</m>.
+        Ib. l. vlt. pro <m>t</m> l. <m>e</m>.
+        P. 84<!-- XREF: page 84 (PDF 112), sectio3 --> l. 6 pro indeterminatum l. integrum.
+        P. 85<!-- XREF: page 85 (PDF 113), sectio3 --> l. 4 et 7 a calce pro <m>\mu</m> l. <m>n</m>.
+        <!-- The second figure of the line number is broken on the page (only its upper part shows); read 13, the line of p. 88 (PDF 116) where "m" ends before "+ 2". -->
+        P. 88<!-- XREF: page 88 (PDF 116), sectio3 --> l. 13 pro <m>m + 1</m> l. <m>m + 2</m>.
+        P. 89<!-- XREF: page 89 (PDF 117), sectio3 --> l. 3 pro <m>+ 7</m> l. <m>+ 5</m> aut <m>8n + 7</m>.
+        P. 92<!-- XREF: page 92 (PDF 120), sectio4 --> l. 6 a. c. pro <m>\frac{1}{2}(m - 1)^2</m> l. <m>(\frac{1}{2}m - 1)^2</m>.
+        P. 93<!-- XREF: page 93 (PDF 121), sectio4 --> art. 95<!-- XREF: art. 95, sectio4 --> cum praecedente vniatur, numerusque 95 sequenti praeponatur.
+        P. 97<!-- XREF: page 97 (PDF 125), sectio4 --> l. 8 pro 95 l. 96.
+        P. 99<!-- XREF: page 99 (PDF 127), sectio4 --> l. 7 pro <m>\mu</m> l. <m>m</m>.
+        P. 100<!-- XREF: page 100 (PDF 128), sectio4 --> l. 8 a. c. l. ipsius <m>p^n</m>.
+        P. 101<!-- XREF: page 101 (PDF 129), sectio4 --> l. 3 pro <m>2n + 1</m> l. <m>n + 1</m>.
+        P. 105<!-- XREF: page 105 (PDF 133), sectio4 --> l. 8 a. c. l. Sect. praec.
+        P. 107<!-- XREF: page 107 (PDF 135), sectio4 --> l. 1 l. numerorum primorum.
+        P. 108<!-- XREF: page 108 (PDF 136), sectio4 --> inter l. penult. et vlt. exciderunt haec: <m>4n + 1</m>; impar quando <m>p</m> est formae.
+        P. 111<!-- XREF: page 111 (PDF 139), sectio4 --> l. 7. insere numerum 43.
+        P. 119<!-- XREF: page 119 (PDF 147), sectio4 --> l. 13 l. nonresiduum impar.
+        P. 120<!-- XREF: page 120 (PDF 148), sectio4 --> l. 17 l. numerorum imparium.
+        <!-- page [676] (PDF 704) -->
+        P. 123<!-- XREF: page 123 (PDF 151), sectio4 --> l. 6 l. numeri qui ipsius 7.
+        Ib. l. 7, 6 et 5 a. c. pro <m>(a^2 - a)^2</m> l. <m>(a^2 + a)^2</m>.
+        Ib. l. vlt. pro <m>1</m> l. <m>-1</m>.
+        P. 124<!-- XREF: page 124 (PDF 152), sectio4 --> l. 1 et 2 pro <m>-</m> l. <m>+</m>.
+        P. 126<!-- XREF: page 126 (PDF 154), sectio4 --> l. 10 l. Praemittimus.
+        Ib. l. 13 pro <em>idem</em> l. <em>eadem</em>.
+        P. 127<!-- XREF: page 127 (PDF 155), sectio4 --> l. 3 a. c. l. <m>n \equiv he + f</m>.
+        P. 128<!-- XREF: page 128 (PDF 156), sectio4 --> l. vlt. dele (I) <em>et</em>.
+        P. 130<!-- XREF: page 130 (PDF 158), sectio4 --> l. 7 et 8 pro <m>a - rr</m> l. <m>b - rr</m>.
+        P. 131<!-- XREF: page 131 (PDF 159), sectio4 --> l. 11 factor primus debet esse <m>\frac{1}{m + 1}</m>.
+        P. 133<!-- XREF: page 133 (PDF 161), sectio4 --> l. vlt. pro <m>a</m> l. <m>b</m>.
+        P 134<!-- XREF: page 134 (PDF 162), sectio4 --> in theor. 14 signum superius debet esse <m>+</m>, inf. <m>-</m>.
+        P. 140<!-- XREF: page 140 (PDF 168), sectio4 --> l. 8 pro <m>+ A</m> l. <m>- A</m> et pro <m>- A</m> l. <m>+ A</m>.
+        P. 146<!-- XREF: page 146 (PDF 174), sectio4 --> l. 17 pro <m>a'</m> l. <m>p</m> et pro <m>p</m> l. <m>a'</m>.
+        P. 148<!-- XREF: page 148 (PDF 176), sectio4 --> l. 3 a. c. l. <m>- pRh</m>.
+        Ib. l. pen. l. sequitur.
+        P. 155<!-- XREF: page 155 (PDF 183), sectio4 --> l. 22 pro primorum l. priorum.
+        P. 161<!-- XREF: page 161 (PDF 189), sectio4 --> l. 1 l. <m>xx - A</m> contentorum impar est, <m>B</m> quoque in forma non diuisorum contentus erit.
+        P. 166<!-- XREF: page 166 (PDF 194), sectio5 --> l. 4 pro comperti l. experti.
+        <!-- The first sign is a small raised nu-shaped mark (the radical printed wrongly on p. 168), the second a bare radical sign. -->
+        P. 168<!-- XREF: page 168 (PDF 196), sectio5 --> l. 9 pro <m>\nu</m> l. <m>\surd</m>.
+        Ib. l. vlt. pro <m>\mu m''</m> l. <m>\mu' m'</m>.
+        P. 170<!-- XREF: page 170 (PDF 198), sectio5 --> l. 4 pro <m>x =</m> l. <m>y =</m>.
+        P. 174<!-- XREF: page 174 (PDF 202), sectio5 --> l. 14 pro <m>+ y'</m> l. <m>- y'</m>.
+        P. 177<!-- XREF: page 177 (PDF 205), sectio5 --> in aequ. 9 ante parenth. excidit factor <m>D</m>.
+        P. 183<!-- XREF: page 183 (PDF 211), sectio5 --> fin. in valoribus 2 et 4 ipsarum <m>x</m> et <m>y</m> signa <m>+</m> mutentur in <m>-</m>.
+        P. 186<!-- XREF: page 186 (PDF 214), sectio5 --> l. 4 pro <m>+ bc</m> l. <m>- bc</m>.
+        P. 187<!-- XREF: page 187 (PDF 215), sectio5 --> l. 6 pro <m>Cm\mu</m> l. <m>Cn\mu</m>.
+        P. 188<!-- XREF: page 188 (PDF 216), sectio5 --> l. pen. pro 8 l. 7.
+        <!-- The Greek letter is the old curled beta (as on PDF 570, "beta = beta'"). -->
+        P. 189<!-- XREF: page 189 (PDF 217), sectio5 --> l. 10 pro <m>\beta e'</m> l. <m>- \beta' e</m>.
+        P. 192<!-- XREF: page 192 (PDF 220), sectio5 --> l. 11 pro <m>\mu m'</m> l. <m>\mu' m'</m>.
+        Ib. l. 15 l. <m>\mu', \nu', m', n'</m>.
+        P. 194<!-- XREF: page 194 (PDF 222), sectio5 --> l. 13 pro <m>n'b</m> l. <m>m'b</m>, linea sq. vero pro <m>m'b</m> l. <m>n'b</m>.
+        P. 195<!-- XREF: page 195 (PDF 223), sectio5 --> l. 3 a. c. pro <m>mb</m> l. <m>nb</m>.
+        Ib. l. pen. pro <m>nc</m> l. <m>nb</m>.
+        P. 204<!-- XREF: page 204 (PDF 232), sectio5 --> l. 10 pro <m>\gt</m> l. <m>\lt</m>.
+        P. 205<!-- XREF: page 205 (PDF 233), sectio5 --> l. 19 et 20 l. externi.
+        P. 207<!-- XREF: page 207 (PDF 235), sectio5 --> l. 1 pro <m>a, a', a''</m> l. <m>a', a'', a'''</m>.
+        P. 210<!-- XREF: page 210 (PDF 238), sectio5 --> l. 9 pro <m>q</m> l. <m>u</m>.
+        <!-- As printed: "adevque" (the fourth letter is an italic v, open at the top). -->
+        P. 213<!-- XREF: page 213 (PDF 241), sectio5 --> l. 6 post <em>adevque</em> insere <em>haec forma</em>.
+        Ib. l. 7 l. <m>(\pm 2, \pm 1, \pm 2)</m>.
+        Ib. l. 12 pro 1 l. 2.
+        <!-- After "48" the page shows a raised mark like an apostrophe; read as the full stop. -->
+        P. 221<!-- XREF: page 221 (PDF 249), sectio5 --> l. 6 l. <m>73 = 25 + 48</m>.
+        P. 222<!-- XREF: page 222 (PDF 250), sectio5 --> l. 2 pro <m>\sqrt{D}</m> l. <m>\sqrt{D} + B</m>.
+        Ib. l. 11 pro <m>a</m> l. <m>a'</m>.
+        P. 223<!-- XREF: page 223 (PDF 251), sectio5 --> l. 21 pro <m>\lt C</m> l. <m>\gt C</m>.
+        P. 225<!-- XREF: page 225 (PDF 253), sectio5 --> l. 9 pro <m>B</m> l. <m>b</m>.
+        P. 227<!-- XREF: page 227 (PDF 255), sectio5 --> l. 18 pro <m>a</m> l. <m>-a</m>.
+        P. 228<!-- XREF: page 228 (PDF 256), sectio5 --> l. 3 et 2 a. c. pro <m>\pm 5, \mp 15, \pm 5</m> l. <m>\mp 5, \pm 15, \mp 5</m>.
+        P. 232<!-- XREF: page 232 (PDF 260), sectio5 --> l. 5 pro <m>b</m> l. <m>b'</m>.
+        Ib. l. 6 pro <m>b + b''</m> l. <m>b'' + b'''</m>.
+        P. 233<!-- XREF: page 233 (PDF 261), sectio5 --> l. 4 forma prima debet esse <m>(1, 8, -15)</m>.
+        <!-- The accents stand between the minus sign and alpha, as printed. -->
+        P. 237<!-- XREF: page 237 (PDF 265), sectio5 --> l. 12 pro <m>-{}''\alpha</m> l. <m>-{}'\alpha</m> Ib. l. 13 pro <m>-{}'''\alpha</m> l. <m>-{}''\alpha</m>.
+        P. 240<!-- XREF: page 240 (PDF 268), sectio5 --> l. 11 verbum contra ponatur <em>post</em> semicolon.
+        P. 241<!-- XREF: page 241 (PDF 269), sectio5 --> l. 3 pro <m>\nu nm</m> l. <m>\nu nm'</m>.
+        P. 242<!-- XREF: page 242 (PDF 270), sectio5 --> in aequ. 5 pro <m>aA'</m> l. <m>a'A</m>, in aequ. 6 pro <m>a'A</m> l. <m>a'A'</m>.
+        P. 253<!-- XREF: page 253 (PDF 281), sectio5 --> l. 4 pro <m>\mp</m> l. <m>\pm</m>.
+        P 260<!-- XREF: page 260 (PDF 288), sectio5 --> l. pen. pro <m>m</m> l. <m>n</m>.
+        P. 261<!-- XREF: page 261 (PDF 289), sectio5 --> l. 8 pro <m>a'uu</m> l. <m>aa'uu</m>.
+        P. 262<!-- XREF: page 262 (PDF 290), sectio5 --> l. 12 et 13 pro hac, illa l. his, illis.
+        Ib. l. 4. a. c. pro <m>a'</m> l. <m>a</m>.
+        Ib. l. vlt. pro <m>a</m> l.
+        <!-- page [677] (PDF 705) -->
+        <m>a'</m>.
+        P. 263<!-- XREF: page 263 (PDF 291), sectio5 --> l. 9 l. <m>U</m> vero fit <m>= [2, 2, 7, 2, 2] = \frac{1}{3}[2, 7, 2, 2, 7]</m>.
+        P. 272<!-- XREF: page 272 (PDF 300), sectio5 --> l. 17 pro <m>u^{\lambda} +</m> l. <m>u' +</m>.
+        P. 278<!-- XREF: page 278 (PDF 306), sectio5 --> l. 11 l. non primus.
+        Ib. l. 14 pro <m>+ 12</m> l. <m>- 12</m> Ib. l. 22 pro <m>- 12</m> l. <m>+ 12</m>.
+        Ib. l. vlt. pro <m>+</m> l. <m>-</m>.
+        P. 279<!-- XREF: page 279 (PDF 307), sectio5 --> l. 5 pro <m>-</m> l. <m>+</m>.
+        P. 280<!-- XREF: page 280 (PDF 308), sectio5 --> l. 22 pro <m>r</m> l. 3.
+        P. 282<!-- XREF: page 282 (PDF 310), sectio5 --> l. 16 l. <m>(a, b, c)</m>.
+        <!-- The third letter of the first expression is the old curled beta, printed in place of gamma. -->
+        Ib. l. 3 a. c. pro <m>2b\alpha\beta\delta</m> l. <m>2b\alpha\gamma\delta</m> et pro <m>2\alpha\delta</m> l. <m>2\gamma\delta</m>.
+        P. 284<!-- XREF: page 284 (PDF 312), sectio5 --> l. 3 pro <m>= 4</m> l. <m>+ 4</m>.
+        P. 297<!-- XREF: page 297 (PDF 325), sectio5 --> l. 7 pro <m>\mathfrak{h} =</m> l. <m>\gamma =</m> Ib. l 12 l. quos.
+        P. 299<!-- XREF: page 299 (PDF 327), sectio5 --> l. 13 et 15 pro <m>\mathfrak{h}z</m> l. <m>hz</m>; ib. l. 14 et 15 pro <m>\mathfrak{g}z</m> l. <m>gz</m>.
+        P. 300<!-- XREF: page 300 (PDF 328), sectio5 --> post lineam 5, iterumque l. 7. post verbum <em>numero</em> insere <m>f(bb - ac)^2 -</m>.
+        P. 307<!-- XREF: page 307 (PDF 335), sectio5 --> l. 3 et bis in l. 5 pro <m>f</m> l. <m>mf</m>.
+        P. 319<!-- XREF: page 319 (PDF 347), sectio5 --> l. 11 a. c. pro <em>tum</em> si l. si <em>tum</em>.
+        P. 328<!-- XREF: page 328 (PDF 356), sectio5 --> l. 17 pro 27 l. 23.
+        P. 335<!-- XREF: page 335 (PDF 363), sectio5 --> l. 8 pro <m>9</m> l. <m>-9</m>.
+        P. 347<!-- XREF: page 347 (PDF 375), sectio5 --> l. 5 pro <m>q''</m> l. <m>q'''</m>.
+        P. 348<!-- XREF: page 348 (PDF 376), sectio5 --> l. 5 pro <m>q'q'</m> l. <m>p'q'</m> et l. 6 pro <m>q''q''</m> l. <m>p''q''</m>.
+        Ib. l. 20 l. <m>k = 1</m>.
+        <!-- In the first pair the small n is Fraktur, in the second italic. -->
+        P. 360<!-- XREF: page 360 (PDF 388), sectio5 --> l. 11, 12 pro <m>\mathfrak{n}\mathfrak{N}, \mathfrak{n}'\mathfrak{N}</m> l. <m>n\mathfrak{N}, n'\mathfrak{N}</m>.
+        <!-- The page prints "(5. 8)", with a point between the numbers. -->
+        Ibid. in valore ipsius <m>(5. 8)</m> muta <m>-</m> in <m>+</m>.
+        <!-- The first expression is set in Fraktur letters, the second in italic. -->
+        P. 361<!-- XREF: page 361 (PDF 389), sectio5 --> l. 20 pro <m>\mathfrak{p}\mathfrak{q}' - \mathfrak{q}\mathfrak{p}'</m> l. <m>pq' - qp'</m>.
+        P. 363<!-- XREF: page 363 (PDF 391), sectio5 --> l. 3 pro <m>\mathfrak{F}</m> l. <m>\mathfrak{F}'</m>.
+        P. 366<!-- XREF: page 366 (PDF 394), sectio5 --> l. 1 pro <m>p'''</m> l. <m>\mathfrak{P}'''</m>.
+        P. 371<!-- XREF: page 371 (PDF 399), sectio5 --> l. 7 a c. pro <m>+ \mathfrak{P}'</m> l. <m>- \mathfrak{P}'</m>.
+        <!-- The first mm' is italic, the second Fraktur. -->
+        P. 380<!-- XREF: page 380 (PDF 408), sectio5 --> l. 7. a c. pro <m>mm'</m> l. <m>\mathfrak{m}\mathfrak{m}'</m>.
+        P. 381<!-- XREF: page 381 (PDF 409), sectio5 --> l. 1 post verbum formam insere <em>ex <m>f'</m>, <m>g'</m> compositam</em>.
+        P. 387<!-- XREF: page 387 (PDF 415), sectio5 --> l. 20 pro quatuor l. tres.
+        P. 388<!-- XREF: page 388 (PDF 416), sectio5 --> l. 12 pro <m>W</m> l. <m>W'</m>.
+        P. 389<!-- XREF: page 389 (PDF 417), sectio5 --> l. 7 a c. pro <m>A</m> l. <m>AA</m>.
+        P. 390<!-- XREF: page 390 (PDF 418), sectio5 --> l. 5 l. <m>B</m> est vel 0 vel <m>\frac{1}{2}A</m>.
+        Ibid. l. 9, 11 et 12 pro <m>a</m> l. <m>a - \frac{qqC}{A}</m>, et l. 10, 11 et 13 pro <m>c</m> l. <m>c - \frac{q''q''C}{A}</m>.
+        P. 394<!-- XREF: page 394 (PDF 422), sectio5 --> l. 16 pro <m>2,</m> l. <m>2'</m>.
+        P. 399<!-- XREF: page 399 (PDF 427), sectio5 --> l. 2 pro 869 l. 867.
+        Ib. l. 12 post classium insere proprie primitiuarum.
+        P. 406<!-- XREF: page 406 (PDF 434), sectio5 --> l. 11 a c. pro expressos l. expressio.
+        P. 408<!-- XREF: page 408 (PDF 436), sectio5 --> l. 9 pro omnium characterem l. multitudinis omnium characterum.
+        P. 410<!-- XREF: page 410 (PDF 438), sectio5 --> l. 4 pro <m>H'</m> l. <m>+ H'</m>.
+        P. 415<!-- XREF: page 415 (PDF 443), sectio5 --> l. 5 a c. pro <m>+ 2Rp</m> l. <m>- 2Rp</m>.
+        P. 416<!-- XREF: page 416 (PDF 444), sectio5 --> l. 13 pro <m>p</m> l. <m>-p</m>.
+        Ibid post l. vlt. omissa sunt haec: <m>4n + 1</m>, hoc statim sequitur ex VIII; si vero <m>q</m> est formae.
+        P. 419<!-- XREF: page 419 (PDF 447), sectio5 --> l. 8 a c. pro determinantes l. characteres.
+        P. 420<!-- XREF: page 420 (PDF 448), sectio5 --> l. 9 a c. l. vel 3, 4, vel 3, 8, vel 7, 8.
+        P. 430<!-- XREF: page 430 (PDF 458), sectio5 --> l. 13 pro substitutionis; <em>Si</em> l. substitutionis <m>S</m>;
+        P. 437<!-- XREF: page 437 (PDF 465), sectio5 --> l. 21 post <em>certe</em> insere <em>vel infra</em>.
+        P. 442<!-- XREF: page 442 (PDF 470), sectio5 --> in forma <m>f'</m> pro <m>4</m> l. <m>-4</m>.
+        P. 444<!-- XREF: page 444 (PDF 472), sectio5 --> l. 11 et 10 a c. deleantur signa negatiua.
+        P. 453<!-- XREF: page 453 (PDF 481), sectio5 --> l. 6 pro <m>\alpha h</m> l. <m>h</m>.
+        P. 458<!-- XREF: page 458 (PDF 486), sectio5 --> l. 17 l. quae forma adiuncta erit ei, quae oritur etc.
+        P. 463<!-- XREF: page 463 (PDF 491), sectio5 --> l. 17 et 18 pro 44 l. 39.
+        P 471<!-- XREF: page 471 (PDF 499), sectio5 --> l. 21 pro semicolo scribe comma.
+        P. 477<!-- XREF: page 477 (PDF 505), sectio5 --> l. 3 a c. pro <m>-1</m> l. <m>1</m>.
+        P. 478<!-- XREF: page 478 (PDF 506), sectio5 --> l. 9 pro <m>-17</m> l. <m>+17</m>.
+        Ib. l.
+        <!-- page [678] (PDF 706) -->
+        11 pro <m>9</m> l. <m>-18</m> et pro <m>1</m> l. <m>2</m>.
+        Ib. l. vlt. pro <m>p</m> l. <m>p'</m>.
+        P. 479<!-- XREF: page 479 (PDF 507), sectio5 --> l. 13, 22 et 23 pro <m>5</m> l. <m>-5</m>.
+        Ib. l. 14 pro <m>-17</m> l. <m>17</m>.
+        P. 491<!-- XREF: page 491 (PDF 519), sectio5 --> l. 10 a c. l. 6, <em>aut</em> 12, <em>aut</em> 8.
+        P. 495<!-- XREF: page 495 (PDF 523), sectio5 --> l. 3 pro <m>-61</m> l. <m>61</m>.
+        P. 496<!-- XREF: page 496 (PDF 524), sectio5 --> l. 13 l. resolubile.
+        Ib. l. 5 a c. l. theoremata quae praecedentium.
+        P. 505<!-- XREF: page 505 (PDF 533), sectio5 --> l. 11 post verbum formae omissa sunt haec: <m>4n + 1</m>, <m>q</m> numerus primus formae.
+        P. 511<!-- XREF: page 511 (PDF 539), sectio5 --> l. 15 adde: <em>puta pro</em> <m>x'' = 0</m> Ib. l. vlt. et p. sq.<!-- XREF: page 512 (PDF 540), sectio5 --> l. 5, 8 et 11 pro <m>A'</m> l. <m>A''</m>.
+        P. 513<!-- XREF: page 513 (PDF 541), sectio5 --> l. 9 pro <m>d''dq</m> l. <m>d''pq</m>.
+        P. 516<!-- XREF: page 516 (PDF 544), sectio5 --> l. 14 pro 4, 01 l. 4, 03.
+        <!-- The Greek letter is the old curled beta; the g is printed upright. -->
+        Ib. l. 7 a c. l. <m>\beta = 2\alpha g +</m>.
+        P. 517<!-- XREF: page 517 (PDF 545), sectio5 --> l. 23 pro 7108 l. 7112.
+        P. 519<!-- XREF: page 519 (PDF 547), sectio5 --> l. 18 l. 37092 <em>classes</em>, <em>formula dat</em> 37074,3.
+        <!-- The relation signs are worn; read as congruence signs, as at the place corrected (p. 542, PDF 570: "m ≡ αbcd etc."). -->
+        P. 542<!-- XREF: page 542 (PDF 570), sectio6 --> l. pen. pro <m>m \equiv</m> l. <m>n \equiv</m>.
+        P. 545<!-- XREF: page 545 (PDF 573), sectio6 --> l. 8 et 9 pro 59 l. 69, et pro 1557 l. 1587.
+        P. 550<!-- XREF: page 550 (PDF 578), sectio6 --> l. potestatibus.
+        P. 551<!-- XREF: page 551 (PDF 579), sectio6 --> l. 20 l. <m>\frac{11}{16} = 0{,}6875</m>.
+        <!-- A faint comma-like speck follows "554". -->
+        P. 554<!-- XREF: page 554 (PDF 582), sectio6 --> l. 3 a c. pro sit l. fit.
+        P. 556<!-- XREF: page 556 (PDF 584), sectio6 --> deleatur comma post sint.
+        P. 563<!-- XREF: page 563 (PDF 591), sectio6 --> l. 9 a c. pro si l. is.
+        P. 568<!-- XREF: page 568 (PDF 596), sectio6 --> l. 13 pro <m>2erap</m> l. <m>2erap'</m>.
+        Ib. l. 16 pro <m>eap^{\mu}</m> l. <m>eap^{\nu}</m>.
+        Ib. l. 18 l. <m>uep^{\mu + \nu - 1}</m>.
+        P. 579<!-- XREF: page 579 (PDF 607), sectio6 --> l. 24 pro omnes l. scilicet omnes.
+        P. 584<!-- XREF: page 584 (PDF 612), sectio6 --> l. 10 l. <m>-2.3.5.11.29</m>.
+        P. 586<!-- XREF: page 586 (PDF 614), sectio6 --> l. 16 l. priora sunt eadem.
+        P. 590<!-- XREF: page 590 (PDF 618), sectio6 --> l. 2 pro 102 l. 408.
+        P. 591<!-- XREF: page 591 (PDF 619), sectio6 --> l. vlt. l. alii.
+        <!-- P and Q after "l." are printed upright. -->
+        P. 599<!-- XREF: page 599 (PDF 627), sectio7 --> l. 6 a c. pro <m>\mathfrak{P}</m> l. <m>\mathrm{P}</m>; ibid. l. 5 a c. pro <m>\mathfrak{Q}</m> l. <m>\mathrm{Q}</m>.
+        P. 607<!-- XREF: page 607 (PDF 635), sectio7 --> l. 6 pro <m>\lambda g</m> l. <m>\lambda h</m>.
+        P. 608<!-- XREF: page 608 (PDF 636), sectio7 --> l. 8. del. <m>b(f, k)</m>.
+        Ib. l. 17 pro <m>d(f, g)</m> l. <m>d(f, 1)</m>.
+        P. 616<!-- XREF: page 616 (PDF 644), sectio7 --> l. 1 et 4 pro praec. l. 347.
+        P. 619<!-- XREF: page 619 (PDF 647), sectio7 --> l. 6 a c. pro <m>a^{\mathrm{ti}}</m> l. <m>\alpha^{\mathrm{ti}}</m>.
+        P. 630<!-- XREF: page 630 (PDF 658), sectio7 --> l. 13 l. <m>\frac{1}{2}\sqrt{(4 + (4, 13) - 2(4, 3))}</m>.
+        P. 632<!-- XREF: page 632 (PDF 660), sectio7 --> l. <m>\pm 0{,}3612416662i</m>.
+        P. 638<!-- XREF: page 638 (PDF 666), sectio7 --> in valore ipsius <m>Y</m> pro <m>n = 13</m> terminis <m>4x^4</m> et <m>4xx</m> signum <m>+</m> praefigi debet.
+        P. 646<!-- XREF: page 646 (PDF 674), sectio7 --> l. 7 a c. post <em>positiuis</em> insere <m>\alpha, \beta, \gamma</m>.
+        P. 647<!-- XREF: page 647 (PDF 675), sectio7 --> l. 5 a c. pro <m>R''</m> l. <m>R^2</m>.
+        <!-- As printed: comma and full stop after "[λ]". -->
+        P. 653<!-- XREF: page 653 (PDF 681), sectio7 --> l. 4 pro <m>=, [1]</m> l. <m>= [\lambda]</m>,.
+        P. 654<!-- XREF: page 654 (PDF 682), sectio7 --> l. 2 numerator pro cot. <m>\omega</m> esse debet <m>i(RR + 1)</m>.
     </p>
+    <p>
+        Erratorum multitudinem lector beneuolus, qui quam difficile in huiusmodi scriptis a typothetis tali labori minus adsuetis auctore absente euitentur nouerit, benigne ignoscet, et si quae alia vel minoris momenti vel sensum non turbantia offenderit, facile corriget.
+    </p>
+    <!-- A rule closes the page. -->
 </appendix>
