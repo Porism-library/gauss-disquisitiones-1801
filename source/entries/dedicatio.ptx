@@ -1,7 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="dedicatio" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page [iii] (PDF 13) -->
+    <!-- The dedication leaf prints only these words, in capitals on five lines:
+         SERENISSIMO / PRINCIPI AC DOMINO / CAROLO GVILIELMO FERDINANDO /
+         BRVNOVICENSIVM AC LVNEBVRGENSIVM / DVCI.
+         They are the title, in ordinary case (capital V read as u where the
+         letter is a vowel), as the survey gives it. The pencilled shelf mark
+         in the top left margin is the library's, not the book's. -->
     <title>Serenissimo principi ac domino Carolo Guilielmo Ferdinando Brunovicensium ac Luneburgensium duci</title>
+
+    <!-- page [iv] (PDF 14): blank -->
+
+    <!-- page [v] (PDF 15) -->
+    <!-- The salutation is set in capitals at the head of the page. -->
     <p>
-        Not yet transcribed (printed pages [iii]-[vi]).
+        PRINCEPS SERENISSIME
+    </p>
+
+    <!-- The first letter, S, is a two-line initial in the original. -->
+    <p>
+        Summae equidem felicitati mihi duco, quod Celsissimo nomini <em>Tuo</em>
+        hoc opus inscribere mihi permittis, quod vt <em>Tibi</em> offeram sancto
+        pietatis officio obstringor. Nisi enim <em>Tua</em> gratia, Serenissime
+        Princeps, introitum mihi ad scientias primum aperuisset, nisi perpetua
+        <em>Tua</em> beneficia studia mea vsque sustentauissent, scientiae
+        mathematicae, ad quam vehementi semper amore delatus sum, totum me
+        deuouere non potuissem. Quin adeo eas ipsas meditationes, quarum partem
+        hoc volumen exhibet, vt suscipere, per plures annos continuare literisque
+        consignare liceret, <em>Tua</em> sola benignitas effecit, quae vt,
+        ceterarum curarum expers, huic imprimis<!-- the second m is worn and reads like "ni" --> incumbere possem praestitit.
+        Quas quum tandem in lucem emittere cuperem, <em>Tua</em> munificentia
+        cuncta, quae editionem remorabantur, obstacula remouit. Haec <em>Tua</em>
+        tanta de me meisque conatibus merita gratissima potius mente tacitaque
+        admiratione reuoluere, quam iustis dignisque laudibus celebrare
+        <!-- page [vi] (PDF 16) -->
+        possum. Namque non solum tali me muneri haud parem sentio, sed et neminem
+        ignorare puto, solennem <em>Tibi</em> esse tam insignem liberalitatem in
+        omnes qui ad optimas disciplinas excolendas conferre videntur, neque eas
+        scientias, quae vulgo abstrusiores<!-- a hairline speck at the baseline here, not a comma --> et a vitae communis vtilitate
+        remotiores creduntur, a patrocinio <em>Tuo</em> exclusas esse, quum
+        <em>Tu</em> ipse intimum scientiarum omnium inter se et necessarium
+        vinculum mente illa sapientissima omniumque quae ad humanae societatis
+        prosperitatem augendam pertinent peritissima, penitus perspexeris. Quodsi
+        <em>Tu</em>, Princeps Serenissime, hunc librum, et gratissimi in
+        <em>Te</em> animi et laborum nobilissimae scientiae dicatorum testem,
+        insigni illo fauore, quo me tamdiu amplexus es, haud indignum
+        iudicaueris, operam meam me non inutiliter collocasse, eiusque honoris,
+        quem prae omnibus in votis habui, compotem me factum esse, mihi<!-- a hairline speck at the baseline here, not a comma --> gratulabor
+    </p>
+
+    <!-- The closing vocative is set in capitals on a line of its own, indented. -->
+    <p>
+        PRINCEPS SERENISSIME
+    </p>
+
+    <p>
+        Brunouici mense Julio 1801.
+    </p>
+
+    <!-- The subscription is set flush right on three lines; "Gauss" is letterspaced.
+         The stamp below it is the library's, not the book's. -->
+    <p>
+        Celsitudinis Tuae
+    </p>
+    <p>
+        seruus addictissimus
+    </p>
+    <p>
+        C. F. Gauss.
     </p>
 </preface>
