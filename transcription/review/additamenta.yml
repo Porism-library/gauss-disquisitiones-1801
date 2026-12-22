@@ -1,0 +1,10 @@
+entry: additamenta
+decisions:
+  - pdf_page: 695
+    where: "Ad artt. 151, 296, 297, first line of p. 667: 'fusius in hoc opere'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The page shows only a faint baseline speck after 'fusius', not a comma; the comma after 'habeant' just before it is clearly printed. Comma removed, with a comment recording the speck."
+summary: "The single finding was right: an added comma after 'fusius' (PDF 695) is removed. A spot check of the γ line on PDF 696 found it matches the page."
