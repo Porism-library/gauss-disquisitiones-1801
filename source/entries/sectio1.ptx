@@ -2,7 +2,219 @@
 <!-- Original: Sectio Prima. De numerorum congruentia in genere -->
 <chapter xml:id="sectio1" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>De numerorum congruentia in genere</title>
-    <p>
-        Not yet transcribed (printed pages 1-4).
-    </p>
+    <!-- page 1 (PDF 29) -->
+    <!-- The page prints, between rules: "DISQVISITIONES ARITHMETICAE" (the general heading of the work), then "SECTIO PRIMA", "DE", "NVMERORVM CONGRVENTIA IN GENERE." -->
+
+    <!-- Original: art. 1 -->
+    <section xml:id="sectio1-art-1">
+        <title/>
+        <p>
+            <!-- After "metitur" and "valent" the page shows a comma with a faint dot above it; read as commas. -->
+            Si numerus <m>a</m> numerorum <m>b</m>, <m>c</m> differentiam metitur, <m>b</m> et <m>c</m> <em>secundum <m>a</m> congrui</em> dicuntur, sin minus, <em>incongrui</em>: ipsum <m>a</m> <em>modulum</em> appellamus. Vterque numerorum <m>b</m>, <m>c</m>, <!-- The page shows "b. c,": a point, probably a broken comma, after b. -->priori in casu alterius <em>residuum</em>, in posteriori vero <em>nonresiduum</em> vocatur.
+        </p>
+        <p>
+            Hae notiones de omnibus numeris integris tam positiuis quam negatiuis<!-- Original: footnote *) --><fn>Modulus manifeſto semper <em>abſolutê</em> i. e. ſine omni signo eſt ſumendus.</fn> valent, neque
+            <!-- page 2 (PDF 30) -->
+            vero ad fractos sunt extendendae. <em>E. g.</em> <m>-9</m> et <m>+16</m> secundum modulum 5 sunt congrui; <m>-7</m> ipsius <m>+15</m> secundum modulum 11 residuum, secundum modulum 3 vero nonresiduum. Ceterum quoniam cifram numerus quisque metitur, omnis numerus tamquam sibi ipsi congruus secundum modulum quemcunque est spectandus.
+        </p>
+    </section>
+
+    <!-- Original: art. 2 -->
+    <section xml:id="sectio1-art-2">
+        <title/>
+        <p>
+            Omnia numeri dati <m>a</m> residua secundum modulum <m>m</m> sub formula <m>a + km</m> comprehenduntur, designante <m>k</m> numerum integrum indeterminatum. Propositionum quas post trademus faciliores nullo negotio hinc demonstrari possunt: sed istarum quidem veritatem aeque facile quiuis intuendo poterit perspicere.
+        </p>
+        <p>
+            Numerorum congruentiam hoc signo, <m>\equiv</m>, in posterum denotabimus, modulum vbi opus erit in clausulis adiungentes, <m>-16 \equiv 9</m> (mod. 5), <m>-7 \equiv 15</m> (mod. 11)<!-- Original: footnote *) --><fn>Hoc signum propter magnam analogiam quae inter aequalitatem atque congruentiam inuenitur adoptauimus. Ob eandem cauſsam ill. Le Gendre in comment. infra saepius laudanda ipsum aequalitatis signum pro congruentia retinuit, quod nos ne ambiguitas oriatur <!-- The first letter of "imitari" is blotted on the page. -->imitari dubitauimus.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: art. 3 -->
+    <section xml:id="sectio1-art-3">
+        <title/>
+        <!-- Original: Theor., art. 3 -->
+        <theorem xml:id="sectio1-theorem-congruus-unicus">
+            <statement>
+                <p>
+                    Propositis <m>m</m> numeris integris successiuis, <m>a, a + 1, a + 2 \ldots a + m - 1</m>, alioque <m>A</m>, illorum aliquis huic secundum modulum <m>m</m> congruus erit, et quidem vnicus tantum.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- As printed: (A - a)/m; the Errata (p. 2, l. 9 from the foot) correct it to (a - A)/m. -->
+            Si enim <m>\frac{A - a}{m}</m> integer, erit <m>a \equiv A</m>, sin fractus, sit integer proxime maior, (aut quando est negatiuus, proxime <em>minor</em>, si ad signum non respiciatur) <m>= k</m>, cadetque <m>A + km</m> inter <m>a</m> et
+            <!-- page 3 (PDF 31) -->
+            <m>a + m</m>, quare erit numerus quaesitus. Et manifestum est omnes quotientes <m>\frac{a - A}{m}</m>, <m>\frac{a + 1 - A}{m}</m>, <m>\frac{a + 2 - A}{m}</m> etc. inter <m>k - 1</m> et <m>k + 1</m> sitos esse; quare plures quam vnus integri esse nequeunt.
+        </p>
+    </section>
+
+    <!-- Original: art. 4 -->
+    <section xml:id="sectio1-art-4">
+        <title/>
+        <p>
+            Quisque igitur numerus residuum habebit tum in hac serie, <m>0, 1, 2, \ldots m - 1</m>, tum in hac, <m>0, -1, -2, \ldots -(m - 1)</m>, quae <em>residua minima</em> dicemus, patetque, nisi 0 fuerit residuum, bina semper dari, <em>positiuum</em> alterum, alterum <em>negatiuum</em>. Quae si magnitudine sunt inaequalia, alterum erit <m>\lt \frac{m}{2}</m>, sin secus vtrumque <m>= \frac{m}{2}</m>, signi repectu non habito. Vnde patet, quemuis numerum residuum habere moduli semissem non superans quod <em>absolute minimum</em> vocabitur.
+        </p>
+        <p>
+            <em>E. g.</em> <m>-13</m> secundum modulum 5, habet residuum minimum positiuum 2, quod simul est absolute minimum, <m>-3</m> vero residuum minimum negatiuum; <m>+5</m> secundum modulum 7 sui ipsius est residuum minimum positiuum, <m>-2</m> negatiuum, simulque absolute minimum.
+        </p>
+    </section>
+
+    <!-- Original: art. 5 -->
+    <section xml:id="sectio1-art-5">
+        <title/>
+        <p>
+            His notionibus stabilitis eas numerorum congruorum proprietates quae prima fronte se offerunt colligamus.
+        </p>
+        <!-- Original: unnumbered italic statement, art. 5, page 3 (PDF 31) -->
+        <proposition xml:id="sectio1-prop-modulus-divisor">
+            <statement>
+                <p>
+                    Qui numeri secundum modulum compositum sunt congrui, etiam secundum quemuis eius diuisorem congrui.
+                </p>
+            </statement>
+        </proposition>
+        <!-- Original: unnumbered italic statement, art. 5, page 3 (PDF 31); the closing parenthesis is set upright. -->
+        <proposition xml:id="sectio1-prop-transitive">
+            <statement>
+                <p>
+                    Si plures numeri eidem numero secundum eundem modulum sunt congrui, inter se erunt congrui (secundum eundem modulum).
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Haec modulorum identitas etiam in sequentibus est subintelligenda.
+        </p>
+        <!-- page 4 (PDF 32) -->
+        <!-- Original: unnumbered italic statement, art. 5, page 4 (PDF 32) -->
+        <proposition xml:id="sectio1-prop-residua-minima">
+            <statement>
+                <p>
+                    Numeri congrui residua minima habent eadem, incongrui diuersa.
+                </p>
+            </statement>
+        </proposition>
+    </section>
+
+    <!-- Original: art. 6 -->
+    <section xml:id="sectio1-art-6">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 6; "etc." before "erit" is set upright. -->
+        <proposition xml:id="sectio1-prop-summa">
+            <statement>
+                <p>
+                    Si habentur quotcunque numeri <m>A</m>, <m>B</m>, <m>C</m>, etc. totidemque alii <m>a</m>, <m>b</m>, <m>c</m>, etc. illis secundum modulum quemcunque congrui, <m>A \equiv a</m>, <m>B \equiv b</m>, etc. erit <m>A + B + C + \text{ etc.} \equiv a + b + c + \text{ etc.}</m>
+                </p>
+            </statement>
+        </proposition>
+        <!-- Original: unnumbered italic statement, art. 6 -->
+        <proposition xml:id="sectio1-prop-differentia">
+            <statement>
+                <p>
+                    Si <m>A \equiv a</m>, <m>B \equiv b</m> erit <m>A - B \equiv a - b</m>.
+                </p>
+            </statement>
+        </proposition>
+    </section>
+
+    <!-- Original: art. 7 -->
+    <section xml:id="sectio1-art-7">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 7 -->
+        <proposition xml:id="sectio1-prop-multiplum">
+            <statement>
+                <p>
+                    Si <m>A \equiv a</m>, erit quoque <m>kA \equiv ka</m>.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            <!-- "A = B = C", "a = b = c": two bars on the zoom; equalities, as the sense requires. -->
+            Si <m>k</m> numerus positiuus, hoc est tantummodo casus particularis propos. <xref ref="sectio1-art-6" text="custom">art. praec.</xref>, ponendo ibi <m>A = B = C</m> etc., <m>a = b = c</m> etc. Si <m>k</m> negatiuus, erit <m>-k</m> positiuus, adeoque <m>-kA \equiv -ka</m>, vnde <m>kA \equiv ka</m>.
+        </p>
+        <!-- Original: unnumbered italic statement, art. 7; the proof "Namque ..." follows on the same line in the original. -->
+        <proposition xml:id="sectio1-prop-productum">
+            <statement>
+                <p>
+                    Si <m>A \equiv a</m>, <m>B \equiv b</m>, erit <m>AB \equiv ab</m>.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Namque <m>AB \equiv Ab \equiv ba</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 8 -->
+    <section xml:id="sectio1-art-8">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 8 -->
+        <proposition xml:id="sectio1-prop-producta">
+            <statement>
+                <p>
+                    Si habentur quotcunque numeri <m>A</m>, <m>B</m>, <m>C</m>, etc. totidemque alii <m>a</m>, <m>b</m>, <m>c</m> etc. his congrui, <m>A \equiv a</m>, <m>B \equiv b</m> etc. producta ex vtrisque erunt congrua, <m>ABC \text{ etc.} \equiv abc \text{ etc.}</m>
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            <!-- As printed: "Ab"; the Errata (p. 4, l. 20) correct it to "AB". -->
+            Ex <xref ref="sectio1-art-7" text="custom">artic. praec.</xref> <m>Ab \equiv ab</m>, et ob eandem rationem <m>ABC \equiv abc</m>; eodemque modo quotcunque alii factores accedere possunt.
+        </p>
+        <p>
+            Si omnes numeri <m>A</m>, <m>B</m>, <m>C</m>, etc. aequales assumuntur, nec non respondentes <m>a</m>, <m>b</m>, <m>c</m>, etc. habetur hoc theorema: <em>Si <m>A \equiv a</m> et <m>k</m> integer positiuus, erit <m>A^{k} \equiv a^{k}</m>.</em>
+        </p>
+    </section>
+
+    <!-- Original: art. 9 -->
+    <section xml:id="sectio1-art-9">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 9 (the exponents a, b, c are printed as small upright letters) -->
+        <proposition xml:id="sectio1-prop-functio">
+            <statement>
+                <p>
+                    Sit <m>X</m> functio algebraica indeterminatae <m>x</m>, huius formae, <m>Ax^{a} + Bx^{b} + Cx^{c} + \text{ etc.}</m> designantibus <m>A</m>, <m>B</m>, <m>C</m>, etc. numeros integros quoscunque; <m>a</m>, <m>b</m>, <m>c</m>, etc. vero integros non negatiuos. Tum si indeterminatae <m>x</m> valores secundum modulum quemcunque
+                    <!-- page 5 (PDF 33) -->
+                    congrui tribuuntur, valores functionis <m>X</m> inde prodeuntes congrui erunt.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Sint <m>f</m>, <m>g</m>, valores congrui ipsius <m>x</m>. Tum ex <xref ref="sectio1-art-8" text="custom">art. praec.</xref> <m>f^{a} \equiv g^{a}</m> et <m>Af^{a} \equiv Ag^{a}</m>, eodemque modo <m>Bf^{b} \equiv Bg^{b}</m> etc. Hinc <m>Af^{a} + Bf^{b} + Cf^{c} + \text{ etc.} \equiv Ag^{a} + Bg^{b} + Cg^{c} + \text{ etc.}</m> <em>Q. E. D.</em>
+        </p>
+        <p>
+            Ceterum facile intelligitur, quomodo hoc theorema ad functiones plurium indeterminatarum extendi possit.
+        </p>
+    </section>
+
+    <!-- Original: art. 10 -->
+    <section xml:id="sectio1-art-10">
+        <title/>
+        <p>
+            Quodsi igitur pro <m>x</m> omnes numeri integri consecutiui substituuntur, valoresque functionis <m>X</m> ad residua minima reducuntur, haec seriem constituent, in qua post interuallum <m>m</m> terminorum (designante <m>m</m> modulum) iidem termini iterum recurrunt; siue haec series ex <em>periodo <m>m</m></em> terminorum infinities repetita, erit formata. Sit e. g. <m>X = x^3 - 8x + 6</m> et <m>m = 5</m>; tum pro <m>x = 0, 1, 2, 3</m> etc., valores ipsius <m>X</m> haec residua minima positiua suppeditant, 1, 4, 3, 4, 3, 1, 4, etc., vbi quina priora 1, 4, 3, 4, 3 in infinitum repetuntur; atque si series retro continuatur, i. e. ipsi <m>x</m> valores negatiui tribuuntur, eadem periodus ordine terminorum inuerso prodit; vnde manifestum est, terminos alios quam qui hanc periodum constituant in tota serie locum habere non posse.
+        </p>
+    </section>
+
+    <!-- Original: art. 11 -->
+    <section xml:id="sectio1-art-11">
+        <title/>
+        <p>
+            In hoc igitur exemplo <m>X</m> neque <m>\equiv 0</m>, neque <m>\equiv 2</m> (mod. 5) fieri potest, multoque minus <m>= 0</m>, aut <m>= 2</m>. Vnde sequitur, aequationes <m>x^3 - 8x + 6 = 0</m>, et <m>x^3 - 8x + 4 = 0</m> per numeros integros et proin, vti notum est, per numeros rationales solui non posse. Generaliter
+            <!-- page 6 (PDF 34) -->
+            perspicuum est, aequationem <m>X = 0</m>, quando <m>X</m> functio incognitae <m>x</m>, huius formae, <m>x^{n} + Ax^{n-1} + Bx^{n-2} + \text{ etc.} + N</m>; <m>A</m>, <m>B</m>, <m>C</m>, etc. integri, atque <m>n</m> integer positiuus, (ad quam formam omnes aequationes algebraicas reduci posse constat) radicem rationalem nullam habere, si congruentiae <m>X \equiv 0</m> secundum vllum modulum satisfieri nequeat. Sed hoc criterium, quod hic sponte se nobis obtulit, in <em>sect. VIII</em><!-- XREF: "sect. VIII" as printed; the book has only seven sections, and no Sectio VIII is in this volume. --> fusius pertractabitur. Poterit certe ex hoc specimine notiuncula qualiscunque de harum inuestigationum vtilitate efformari.
+        </p>
+    </section>
+
+    <!-- Original: art. 12 -->
+    <section xml:id="sectio1-art-12">
+        <title/>
+        <p>
+            Theorematibus in hoc capite traditis complura quae in arithmeticis doceri solent innituntur, e. g. regulae ad explorandam diuisibilitatem numeri propositi per 9, 11 aut alios numeros. <em>Secundum modulum</em> 9 omnes numeri 10 potestates vnitati sunt congruae: quare si numerus propositus habet formam <m>a + 10b + 100c + \text{ etc.}</m>, idem residuum minimum secundum modulum 9 dabit, quod <m>a + b + c + \text{ etc.}</m> Hinc manifestum est, si figurae singulae numeri decadice expressi sine respectu loci quem occupant addantur, summam hanc numerumque propositum eadem residua minima praebere, adeoque hunc per 9 diuidi posse, si illa per 9 sit diuisibilis, et contra. Idem etiam de diuisore 3 tenendum. Quoniam <em>secundum modulum</em> 11, <m>100 \equiv 1</m> erit generaliter <m>10^{2k} \equiv 1</m>, <m>10^{2k+1} \equiv 10 \equiv -1</m>, et numerus formae <m>a + 10b + 100c + \text{ etc.}</m> secundum modulum 11 idem residuum minimum dabit quod <m>a - b + c</m> etc.; vnde regula nota protinus deriuatur. Ex eo<!-- page 7 (PDF 35) -->dem principio omnia similia praecepta facile deducuntur.
+        </p>
+        <p>
+            Nec minus ex praecedentibus petenda est ratio regularum, quae ad verificationem operationum arithmeticarum vulgo commendantur. Scilicet si ex numeris datis alii per additionem, subtractionem, multiplicationem aut eleuationem ad potestates sunt deducendi: substiuuntur datorum loco residua ipsorum minima secundum modulum arbitrarium (vulgo 9 aut 11, quoniam in nostro systemate decadico secundum hos, vti modo ostendimus, residua tam facile possunt inueniri). Numeri hinc oriundi illis, qui ex numeris propositis deducti fuerunt, congrui esse debent; quod nisi eueniat, vitium in calculum irrepsisse concluditur.
+        </p>
+        <p>
+            Sed quum haec hisque similia abunde sint nota, diutius iis immorari superfluum foret.
+        </p>
+    </section>
 </chapter>
