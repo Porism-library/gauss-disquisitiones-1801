@@ -1,7 +1,257 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="contenta" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page xiii (PDF 23) -->
+    <!-- The heading is printed in spaced capitals, CONTENTA, with a short rule beneath. -->
     <title>Contenta</title>
+
+    <!-- Original: Sectio prima (large initial S), printed p. 1 -->
+    <p xml:id="contenta-sectio1">
+        <xref ref="sectio1" text="custom">Sectio prima. De numerorum congruentia in genere</xref>
+        <xref ref="sectio1" text="custom">p. 1</xref>.
+    </p>
     <p>
-        Not yet transcribed (printed pages xiii-xviii).
+        Numeri congrui, moduli, residua et non residua,
+        art. 1 sq.<!-- XREF: sectio1, art. 1 and following -->
+        Residua minima, 4.<!-- XREF: sectio1, art. 4 -->
+        Propositiones elementares de congruis, 5.<!-- XREF: sectio1, art. 5 -->
+        Quaedam applicationes, 12.<!-- XREF: sectio1, art. 12 -->
+    </p>
+
+    <!-- Original: Sectio secunda, printed p. 8 -->
+    <p xml:id="contenta-sectio2">
+        <xref ref="sectio2" text="custom">Sectio secunda. De congruentiis primi gradus</xref>
+        <xref ref="sectio2" text="custom">p. 8</xref>.
+    </p>
+    <p>
+        Theoremata praeliminaria de numeris primis, factoribus
+        etc. 13.<!-- XREF: sectio2, art. 13 -->
+        Solutio congruentiarum primi gradus, 26.<!-- XREF: sectio2, art. 26 -->
+        De inueniendo numero secundum modulos datos residuis datis
+        congruo 32.<!-- XREF: sectio2, art. 32 -->
+        Congruentiae lineares quae plures incognitas implicant 37.<!-- XREF: sectio2, art. 37 -->
+        Theoremata varia 38.<!-- XREF: sectio2, art. 38 -->
+    </p>
+
+    <!-- Original: Sectio tertia, printed p. 41 -->
+    <p xml:id="contenta-sectio3">
+        <xref ref="sectio3" text="custom">Sectio tertia. De residuis potestatum</xref>
+        <xref ref="sectio3" text="custom">p. 41</xref>.
+    </p>
+    <p>
+        Residua terminorum progressionis geometricae ab vnitate incipientis constituunt
+        seriem periodicam, 45.<!-- XREF: sectio3, art. 45 -->
+        <em>Considerantur primo moduli qui sunt numeri
+        <!-- page xiv (PDF 24) -->
+        primi.</em>
+        Ponendo modulum <m>= p</m>, multitudo terminorum in periodo metitur
+        numerum <m>p - 1</m> art. 49.<!-- XREF: sectio3, art. 49 -->
+        <!-- PDF 24: a hairline after "p - 1" is a scratch, not a comma. -->
+        Fermatii theorema, 50.<!-- XREF: sectio3, art. 50 -->
+        Quot numeris respondeant periodi, in quibus terminorum multitudo est diuisor datus
+        numeri <m>p - 1</m> art. 52.<!-- XREF: sectio3, art. 52 -->
+        Radices primitiuae, bases, indices, 57.<!-- XREF: sectio3, art. 57 -->
+        Algorithmus indicum, 58.<!-- XREF: sectio3, art. 58 -->
+        De radicibus congruentiae <m>x^n \equiv A</m>, art. 60.<!-- XREF: sectio3, art. 60 -->
+        Nexus indicum in systematibus diuersis, 69.<!-- XREF: sectio3, art. 69 -->
+        Bases vsibus peculiaribus accommodatae, 72.<!-- XREF: sectio3, art. 72 -->
+        Methodus radices primitiuas assignandi, 73.<!-- XREF: sectio3, art. 73 -->
+        Theoremata varia de periodis et radicibus primitiuis, 75.<!-- XREF: sectio3, art. 75 -->
+        (Theorema Wilsonianum, 76).<!-- XREF: sectio3, art. 76 -->
+        <em>De modulis qui sunt numerorum primorum potestates</em>, 82.<!-- XREF: sectio3, art. 82 -->
+        <em>Moduli qui sunt potestates binarii</em>, 90.<!-- XREF: sectio3, art. 90 -->
+        <em>Moduli e pluribus primis compositi</em>, 92.<!-- XREF: sectio3, art. 92 -->
+    </p>
+
+    <!-- Original: Sectio quarta, printed p. 92 -->
+    <p xml:id="contenta-sectio4">
+        <xref ref="sectio4" text="custom">Sectio quarta. De congruentiis secundi gradus</xref>
+        <xref ref="sectio4" text="custom">p. 92</xref>.
+    </p>
+    <p>
+        Residua et non-residua quadratica art. 94.<!-- XREF: sectio4, art. 94 -->
+        Quoties modulus est numerus primus, multitudo residuorum ipso minorum multitudini
+        nonresiduorum aequalis, 96.<!-- XREF: sectio4, art. 96 -->
+        Quaestio, vtrum numerus compositus residuum numeri primi dati sit an nonresiduum,
+        ab indole factorum pendet, 98.<!-- XREF: sectio4, art. 98 -->
+        De modulis, qui sunt numeri compositi, 100.<!-- XREF: sectio4, art. 100 -->
+        Criterium generale, vtrum numerus datus numeri primi dati residuum sit an
+        nonresiduum, 106.<!-- XREF: sectio4, art. 106 -->
+        <em>Disquisitiones de numeris primis quorum residua aut non residua sint numeri
+        dati</em> 107 sqq.<!-- XREF: sectio4, art. 107 and following -->
+        Residuum <m>-1</m> art. 108.<!-- XREF: sectio4, art. 108 -->
+        Residua <m>+2</m> et <m>-2</m>, art. 112.<!-- XREF: sectio4, art. 112 -->
+        Residua <m>+3</m> et <m>-3</m>, art. 117.<!-- XREF: sectio4, art. 117 -->
+        Residua <m>+5</m> et <m>-5</m> art. 121.<!-- XREF: sectio4, art. 121 -->
+        De <m>\pm 7</m> art. 124.<!-- XREF: sectio4, art. 124 -->
+        Praeparatio ad disquisitionem generalem, 125.<!-- XREF: sectio4, art. 125 -->
+        Per inductionem theorema generale (<em>fundamentale</em>) stabilitur,
+        conclusionesque inde deducuntur 130.<!-- XREF: sectio4, art. 130 -->
+        Demonstratio rigorosa huius theorematis, 135.<!-- XREF: sectio4, art. 135 -->
+        Methodus analoga, theorema art. 114<!-- XREF: sectio4, art. 114 -->
+        demonstrandi, 145.<!-- XREF: sectio4, art. 145 -->
+        Solutio problematis generalis 146.<!-- XREF: sectio4, art. 146 -->
+        De formis linearibus omnes numeros primos continentibus, quorum vel residuum vel
+        non residuum est numerus quicunque datus 147.<!-- XREF: sectio4, art. 147 -->
+        De aliorum laboribus circa has inuesti<!-- page xv (PDF 25) -->gationes
+        151.<!-- XREF: sectio4, art. 151 -->
+        De congruentiis secundi gradus non puris 152.<!-- XREF: sectio4, art. 152 -->
+    </p>
+
+    <!-- Original: Sectio quinta, printed p. 165 -->
+    <p xml:id="contenta-sectio5">
+        <xref ref="sectio5" text="custom">Sectio quinta. De formis aequationibusque indeterminatis secundi gradus</xref>
+        <xref ref="sectio5" text="custom">p. 165</xref>.
+    </p>
+    <p>
+        Disquisitionis propositum; formarum definitio et signum 153.<!-- XREF: sectio5, art. 153 -->
+        <!-- PDF 25: a faint short mark after "propositum;" is read as a speck, not a dash. -->
+        Numerorum repraesentatio; determinans 154.<!-- XREF: sectio5, art. 154 -->
+        Valores expr. <m>\sqrt{(bb - ac)}</m> (mod. <m>M</m>) ad quos repraesentatio
+        numeri <m>M</m> per formam <m>(a, b, c)</m> pertinet, 155.<!-- XREF: sectio5, art. 155 -->
+        Forma aliam implicans, siue sub alia contenta; transformatio, propria et
+        impropria, 157.<!-- XREF: sectio5, art. 157 -->
+        Aequiualentia, propria et impropria 158.<!-- XREF: sectio5, art. 158 -->
+        Formae oppositae 159,<!-- XREF: sectio5, art. 159 -->
+        contiguae 160.<!-- XREF: sectio5, art. 160 -->
+        Diuisores communes coëfficientium formarum 161.<!-- XREF: sectio5, art. 161 -->
+        Nexus omnium transformationum similium formae datae in formam
+        datam 162.<!-- XREF: sectio5, art. 162 -->
+        Formae ancipites 163.<!-- XREF: sectio5, art. 163 -->
+        Theorema circa casum vbi forma sub alia simul proprie et improprie contenta
+        est 164.<!-- XREF: sectio5, art. 164 -->
+        Generalia de repraesentationibus numerorum per formas, earumque nexu cum
+        transformationibus 166.<!-- XREF: sectio5, art. 166 -->
+        <em>De formis determinantis negatiui</em> 171.<!-- XREF: sectio5, art. 171 -->
+        Applicationes speciales ad discerptionem numerorum in quadrata duo, in quadratum
+        simplex et duplex, in simplex et triplex 182.<!-- XREF: sectio5, art. 182 -->
+        <em>De formis determinantis positiui non-quadrati</em> 183.<!-- XREF: sectio5, art. 183 -->
+        <em>De formis determinantis quadrati</em> 206.<!-- XREF: sectio5, art. 206 -->
+        Formae sub aliis contentae quibus tamen non aequiualent 213.<!-- XREF: sectio5, art. 213 -->
+        <em>Formae determinantis</em> <m>0</m> art. 215.<!-- XREF: sectio5, art. 215 -->
+        Solutio generalis omnium aequationum indeterminatarum secundi gradus duas
+        incognitas implicantium per numeros integros 216.<!-- XREF: sectio5, art. 216 -->
+        Annotationes historicae 222.<!-- XREF: sectio5, art. 222 -->
+    </p>
+    <p>
+        <!-- Small capitals in the original: DISQVISITIONES VLTERIORES DE FORMIS. -->
+        Disquisitiones vlteriores de formis.<!-- XREF: sectio5, inner part "Disquisitiones ulteriores de formis", which begins at art. 223 -->
+        Distributio formarum determinantis dati in classes 223;<!-- XREF: sectio5, art. 223 -->
+        classium in ordines 226.<!-- XREF: sectio5, art. 226 -->
+        Ordinum partitio in genera 228.<!-- XREF: sectio5, art. 228 -->
+        <em>De compositione formarum</em> 238.<!-- XREF: sectio5, art. 238 -->
+        Compositio ordinum 245,<!-- XREF: sectio5, art. 245 -->
+        generum 246,<!-- XREF: sectio5, art. 246 -->
+        classium 249.<!-- XREF: sectio5, art. 249 -->
+        Pro determinante dato in singulis generibus eiusdem ordinis classes aeque multae
+        continentur 252,<!-- XREF: sectio5, art. 252 -->
+        <!-- page xvi (PDF 26) -->
+        Comparantur multitudines classium in singulis generibus ordinum diuersorum
+        contentarum 253.<!-- XREF: sectio5, art. 253 -->
+        De multitudine classium ancipitum 257.<!-- XREF: sectio5, art. 257 -->
+        Certe semissi omnium characterum pro determinante dato assignabilium genera
+        proprie primitiua (positiua pro det. neg.) respondere nequeunt 261.<!-- XREF: sectio5, art. 261 -->
+        Theorematis fundamentalis et reliquorum theorematum ad residua <m>-1</m>,
+        <m>+2</m>, <m>-2</m> pertinentium demonstratio secunda 262.<!-- XREF: sectio5, art. 262 -->
+        Ea characterum semissis, quibus genera respondere nequeunt, propius
+        determinantur 263.<!-- XREF: sectio5, art. 263 -->
+        Methodus peculiaris, numeros primos in duo quadrata decomponendi 265.<!-- XREF: sectio5, art. 265 -->
+        <!-- Small capitals in the original: DIGRESSIO CONTINENS TRACTATVM DE FORMIS TERNARIIS. -->
+        Digressio continens tractatum de formis ternariis 266 sqq.<!-- XREF: sectio5, inner part "Digressio continens tractatum de formis ternariis", art. 266 and following -->
+        <em>Quaedam applicationes ad theoriam formarum binariarum.</em>
+        De inuenienda forma e cuius duplicatione forma binaria data generis principalis
+        oriatur 286.<!-- XREF: sectio5, art. 286 -->
+        Omnibus characteribus, praeter eos, qui in artt. 262, 263<!-- XREF: sectio5, artt. 262, 263 -->
+        impossibiles inuenti sunt, genera reuera respondent 287, III.<!-- XREF: sectio5, art. 287, part III -->
+        Theoria decompositionis tum numerorum tum formarum binariarum in tria
+        quadrata 288.<!-- XREF: sectio5, art. 288 -->
+        Demonstratio theorematum Fermatianorum, quemuis integrum in tres numeros
+        trigonales vel quatuor quadrata discerpi posse 293.<!-- XREF: sectio5, art. 293 -->
+        Solutio aequationis <m>axx + byy + czz = 0</m> art. 294.<!-- XREF: sectio5, art. 294 -->
+        De methodo per quam ill. Le Gendre theorema fundamentale tractauit 296.<!-- XREF: sectio5, art. 296 -->
+        Repraesentatio cifrae per formas ternarias quascunque 299.<!-- XREF: sectio5, art. 299 -->
+        Solutio generalis aequationum indeterminatarum secundi gradus duas incognitas
+        implicantium per quantitates rationales 300.<!-- XREF: sectio5, art. 300 -->
+        De multitudine mediocri generum 301,<!-- XREF: sectio5, art. 301 -->
+        classium 302.<!-- XREF: sectio5, art. 302 -->
+        Algorithmus singularis classium proprie primitiuarum; determinantes regulares et
+        irregulares etc. art. 305.<!-- XREF: sectio5, art. 305 -->
+    </p>
+
+    <!-- Original: Sectio sexta, printed p. 540 -->
+    <p xml:id="contenta-sectio6">
+        <xref ref="sectio6" text="custom">Sectio sexta. Variae applicationes disquisitionum praecedentium</xref>
+        <xref ref="sectio6" text="custom">p. 540</xref>.
+    </p>
+    <p>
+        Resolutio fractionum in simpliciores 309.<!-- XREF: sectio6, art. 309 -->
+        Conuersio fractionum communium in decimales 312.<!-- XREF: sectio6, art. 312 -->
+        Solutio congruentiae <m>xx \equiv A</m> per methodum exclu<!-- page xvii (PDF 27) -->sionis
+        319.<!-- XREF: sectio6, art. 319 -->
+        Solutio aequationis indeterminatae <m>mxx + nyy = A</m> per
+        exclusiones 323.<!-- XREF: sectio6, art. 323 -->
+        Alia methodus congruentiam <m>xx \equiv A</m> soluendi pro eo casu vbi <m>A</m>
+        est negatiuus 327.<!-- XREF: sectio6, art. 327 -->
+        Duae methodi, numeros compositos a primis dignoscendi, illorumque factores
+        inuestigandi, 329.<!-- XREF: sectio6, art. 329 -->
+    </p>
+
+    <!-- Original: Sectio septima, printed p. 592 -->
+    <p xml:id="contenta-sectio7">
+        <xref ref="sectio7" text="custom">Sectio septima. De aequationibus, circuli sectiones definientibus.</xref>
+        <xref ref="sectio7" text="custom">p. 592</xref>.
+    </p>
+    <p>
+        Disquisitio reducitur ad casum simplicissimum, vbi multitudo partium, in quas
+        circulum secare oportet, est numerus primus 336.<!-- XREF: sectio7, art. 336 -->
+        Aequationes pro functionibus trigonometricis arcuum qui sunt pars aut partes
+        totius peripheriae; reductio functionum trigonometricarum ad radices
+        aequationis <m>x^n - 1 = 0</m> art. 337.<!-- XREF: sectio7, art. 337 -->
+        <em>Theoria radicum huius aequationis</em> (vbi supponitur, <m>n</m> esse numerum
+        primum). Omittendo radicem <m>1</m>, reliquae (<m>\Omega</m>) continentur in
+        aequatione <m>X = x^{n-1} + x^{n-2} + \text{etc.} + x + 1 = 0</m>.
+        Functio <m>X</m> resolui nequit in factores inferiores, in quibus omnes
+        coëfficientes sint rationales 341.<!-- XREF: sectio7, art. 341 -->
+        Propositum disquisitionum sequentium declaratur 342.<!-- XREF: sectio7, art. 342 -->
+        Omnes radices <m>\Omega</m> in certas classes (periodos)
+        distribuuntur 343.<!-- XREF: sectio7, art. 343 -->
+        Varia theoremata de his periodis 344 sqq.<!-- XREF: sectio7, art. 344 and following -->
+        His disquisitionibus superstruitur solutio aequationis <m>X = 0</m>
+        art. 352.<!-- XREF: sectio7, art. 352 -->
+        Exempla pro <m>n = 19</m>, vbi negotium ad duas aequationes cubicas vnamque
+        quadraticam, et pro <m>n = 17</m>, vbi ad quatuor quadraticas reducitur
+        artt. 353, 354.<!-- XREF: sectio7, artt. 353, 354 -->
+        <em>Disquisitiones vlteriores de hoc argumento.</em>
+        Aggregata, in quibus terminorum multitudo par, sunt quantitates
+        reales 355.<!-- XREF: sectio7, art. 355 -->
+        De aequatione, per quam distributio radicum <m>\Omega</m> in <em>duas</em> periodos
+        definitur 356.<!-- XREF: sectio7, art. 356 -->
+        Demonstratio theorematis in <xref ref="sectio4" text="custom">sect. IV</xref>
+        commemorati 357.<!-- XREF: sectio7, art. 357 -->
+        De aequatione pro distributione radicum <m>\Omega</m> in <em>tres</em>
+        periodos 338.<!-- As printed: 338 (zoomed, PDF 27), where the order of the list (357, 359) and the text give art. 358. XREF: sectio7, art. 358 -->
+        Aequationum, per quas radices <m>\Omega</m> inueniuntur reductio ad
+        puras 359.<!-- XREF: sectio7, art. 359 -->
+        <em>Applicatio disquisitionum praecedentium ad functiones trigonometricas.</em>
+        Methodus, angulos
+        <!-- page xviii (PDF 28) -->
+        quibus singulae radices <m>\Omega</m> respondeant
+        dignoscendi 361.<!-- XREF: sectio7, art. 361 -->
+        Tangentes, cotangentes, secantes et cosecantes e sinubus et cosinubus absque
+        diuisione deriuantur 362.<!-- XREF: sectio7, art. 362 -->
+        <!-- PDF 28: the n of "cosinubus" is broken in the print ("cosit.ubus"). -->
+        Methodus, aequationes pro functionibus trigonometricis successiue
+        deprimendi 363.<!-- XREF: sectio7, art. 363 -->
+        Sectiones circuli, quas per aequationes quadraticas siue per constructiones
+        geometricas perficere licet 365.<!-- XREF: sectio7, art. 365 -->
+    </p>
+
+    <!-- Original: Additamenta, printed p. 666 -->
+    <p xml:id="contenta-additamenta">
+        <xref ref="additamenta" text="custom">Additamenta.</xref>
+        <xref ref="additamenta" text="custom">p. 666</xref>.
+    </p>
+    <!-- Original: Tabulae, no page given -->
+    <p xml:id="contenta-tabulae">
+        <xref ref="tabulae" text="custom">Tabulae.</xref>
     </p>
 </preface>
