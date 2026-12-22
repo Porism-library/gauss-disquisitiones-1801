@@ -11,10 +11,10 @@
     </p>
     <p>
         Numeri congrui, moduli, residua et non residua,
-        art. 1 sq.<!-- XREF: sectio1, art. 1 and following -->
-        Residua minima, 4.<!-- XREF: sectio1, art. 4 -->
-        Propositiones elementares de congruis, 5.<!-- XREF: sectio1, art. 5 -->
-        Quaedam applicationes, 12.<!-- XREF: sectio1, art. 12 -->
+        <xref ref="sectio1-art-1" text="custom">art. 1 sq.</xref>
+        Residua minima, <xref ref="sectio1-art-4" text="custom">4</xref>.
+        Propositiones elementares de congruis, <xref ref="sectio1-art-5" text="custom">5</xref>.
+        Quaedam applicationes, <xref ref="sectio1-art-12" text="custom">12</xref>.
     </p>
 
     <!-- Original: Sectio secunda, printed p. 8 -->
