@@ -13,7 +13,7 @@
             Si numerus <m>a</m> numerorum <m>b</m>, <m>c</m> differentiam metitur, <m>b</m> et <m>c</m> <em>secundum <m>a</m> congrui</em> dicuntur, sin minus, <em>incongrui</em>: ipsum <m>a</m> <em>modulum</em> appellamus. Vterque numerorum <m>b</m>, <m>c</m>, <!-- The page shows "b. c,": a point, probably a broken comma, after b. -->priori in casu alterius <em>residuum</em>, in posteriori vero <em>nonresiduum</em> vocatur.
         </p>
         <p>
-            Hae notiones de omnibus numeris integris tam positiuis quam negatiuis<!-- Original: footnote *) --><fn>Modulus manifeſto semper <em>abſolutê</em> i. e. ſine omni signo eſt ſumendus.</fn> valent, neque
+            Hae notiones de omnibus numeris integris tam positiuis quam negatiuis<!-- Original: footnote *) --><fn>Modulus manifesto semper <em>absolutê</em> i. e. sine omni signo est sumendus.</fn> valent, neque
             <!-- page 2 (PDF 30) -->
             vero ad fractos sunt extendendae. <em>E. g.</em> <m>-9</m> et <m>+16</m> secundum modulum 5 sunt congrui; <m>-7</m> ipsius <m>+15</m> secundum modulum 11 residuum, secundum modulum 3 vero nonresiduum. Ceterum quoniam cifram numerus quisque metitur, omnis numerus tamquam sibi ipsi congruus secundum modulum quemcunque est spectandus.
         </p>
@@ -26,7 +26,7 @@
             Omnia numeri dati <m>a</m> residua secundum modulum <m>m</m> sub formula <m>a + km</m> comprehenduntur, designante <m>k</m> numerum integrum indeterminatum. Propositionum quas post trademus faciliores nullo negotio hinc demonstrari possunt: sed istarum quidem veritatem aeque facile quiuis intuendo poterit perspicere.
         </p>
         <p>
-            Numerorum congruentiam hoc signo, <m>\equiv</m>, in posterum denotabimus, modulum vbi opus erit in clausulis adiungentes, <m>-16 \equiv 9</m> (mod. 5), <m>-7 \equiv 15</m> (mod. 11)<!-- Original: footnote *) --><fn>Hoc signum propter magnam analogiam quae inter aequalitatem atque congruentiam inuenitur adoptauimus. Ob eandem cauſsam ill. Le Gendre in comment. infra saepius laudanda ipsum aequalitatis signum pro congruentia retinuit, quod nos ne ambiguitas oriatur <!-- The first letter of "imitari" is blotted on the page. -->imitari dubitauimus.</fn>.
+            Numerorum congruentiam hoc signo, <m>\equiv</m>, in posterum denotabimus, modulum vbi opus erit in clausulis adiungentes, <m>-16 \equiv 9</m> (mod. 5), <m>-7 \equiv 15</m> (mod. 11)<!-- Original: footnote *) --><fn>Hoc signum propter magnam analogiam quae inter aequalitatem atque congruentiam inuenitur adoptauimus. Ob eandem caussam ill. Le Gendre in comment. infra saepius laudanda ipsum aequalitatis signum pro congruentia retinuit, quod nos ne ambiguitas oriatur <!-- The first letter of "imitari" is blotted on the page. -->imitari dubitauimus.</fn>.
         </p>
     </section>
 
