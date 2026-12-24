@@ -15,12 +15,14 @@
         <title>Disquisitiones Arithmeticae</title>
 
         <frontmatter>
-            <bibinfo>
-                <author><personname>Carl Friedrich Gauss</personname></author>
-            </bibinfo>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
             <titlepage>
                 <titlepage-items/>
             </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
             <!-- Original: Serenissimo principi ac domino Carolo Guilielmo Ferdinando Brunovicensium ac Luneburgensium duci, printed pages [iii]-[vi] -->
             <xi:include href="entries/dedicatio.ptx"/>
             <!-- Original: Praefatio, printed pages vii-xii -->
