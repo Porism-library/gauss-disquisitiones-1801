@@ -1,0 +1,52 @@
+entry: sectio7
+decisions:
+  - pdf_page: 627
+    where: "art. 340, end: \"qnando omnes coëfficientes\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints \"qnando\" (turned u); the transcription keeps it with an As-printed comment"
+  - pdf_page: 636
+    where: "art. 345 I: \"productnm ex (f, kλ)\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints \"productnm\" (turned u); kept as printed with a comment"
+  - pdf_page: 637
+    where: "art. 346, Dem., equation (I)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints \"I);\" with no opening bracket; the transcription had supplied it. Now kept as printed with a comment, as the file does at PDF 634 and 689"
+  - pdf_page: 642
+    where: "art. 348, Ex.: \"summa productorum e quinis\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the page prints \"quinis\" (by fives, after binis, ternis, quaternis), which is correct Latin; \"quiuis\" would be wrong"
+  - pdf_page: 645
+    where: "art. 351: \"substituatur (βγ, kμ\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints \"(βγ, kμ\" with no closing bracket; the transcription had supplied it. Now kept as printed with a comment"
+  - pdf_page: 660
+    where: "end of art. 354, before \"Possent quidem\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "PreTeXt has no element for a centred row of asterisks; the book keeps these as a comment in every entry (sectio2, sectio6, additamenta), and this file does the same"
+  - pdf_page: 661
+    where: "art. 355: \"vnde [λg^{½(n−1)}] ≡ [−λ]\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints a clean three-bar ≡, the same as in the congruences just before it; the transcription had silently written =. Now ≡ as printed, with a comment that = is meant"
+summary: "Of seven findings, three were real: two missing brackets (PDF 637, 645) and a ≡ (PDF 661) that the transcription had silently corrected. All three are now kept as printed with comments. The three suspect words from the checks really are on the page (two turned-u misprints already marked, and the correct \"quinis\"), and the asterisk row stays a comment, as in the rest of the book."

@@ -2,7 +2,1006 @@
 <!-- Original: Sectio septima. De aequationibus circuli sectiones definientibus -->
 <chapter xml:id="sectio7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>De aequationibus circuli sectiones definientibus</title>
-    <p>
-        Not yet transcribed (printed pages 592-665).
-    </p>
+    <!-- page 592 (PDF 620) -->
+    <!-- The page prints, below a rule: "SECTIO SEPTIMA", "DE AEQVATIONIBVS CIRCVLI SECTIONES DEFINIENTIBVS.", and a short rule. -->
+
+    <!-- Original: art. 335 -->
+    <section xml:id="sectio7-art-335">
+        <title/>
+        <p>
+            Inter incrementa splendidissima, mathesi per recentiorum labores adiecta, theoria functionum a circulo pendentium procul dubio locum imprimis insignem tenet. Cui mirabili quantitatum generi, ad quod in disquisitionibus maxime heterogeneis saepissime deferimur, cuiusque subsidio nulla vniuersae matheseos pars carere potest, summi geometrae recentiores industriam sagacitatemque suam tam assidue impenderunt, disciplinamque tam vastam inde efformauerunt, vt parum exspectari potuisset, vllam huius theoriae partem, nedum elementarem atque in limine quasi positam, grauium adhuc incrementorum capacem esse. Loquor de theoria functionum trigonometricarum, arcubus cum peripheria commensurabilibus respondentium, siue de theoria polygonorum regularium, cuius quam parua pars hucusque enucleata sit, sectio praesens patefaciet. Mirari possent lectores, talem disquisitionem in hocce potissimum opere, disciplinae primo aspectu maxime heterogeneae imprimis dicato, institui; sed tractatio ipsa abun<!-- page 593 (PDF 621) -->de declarabit, quam intimo nexu hoc argumentum cum arithmetica sublimiori coniunctum sit.
+        </p>
+        <p>
+            Ceterum principia theoriae, quam exponere aggredimur, multo latius patent, quam hic extenduntur. Namque non solum ad functiones circulares, sed pari successu ad multas alias functiones transscendentes applicari possunt, e. g. ad eas quae ab integrali <m>\int \frac{\mathrm{d}x}{\sqrt{(1 - x^4)}}</m> pendent, praetereaque etiam ad varia congruentiarum genera: sed quoniam de illis functionibus transscendentibus amplum opus peculiare paramus, de congruentiis autem in continuatione disquisitionum arithmeticarum copiose tractabitur, hoc loco solas functiones circulares considerare visum est. Imo has quoque, quas summa generalitate amplecti liceret, per subsidia in <xref ref="sectio7-art-336" text="custom">art. sq.</xref> exponenda ad casum simplicissimum reducemus, tum breuitati consulentes, tum vt principia plane noua huius theoriae eo facilius intelligantur.
+        </p>
+    </section>
+
+    <!-- Original: art. 336 -->
+    <section xml:id="sectio7-art-336">
+        <title/>
+        <p>
+            Designando circuli peripheriam siue quatuor angulos rectos per <m>P</m>, supponendoque <m>m</m>, <m>n</m> esse integros, atque <m>n</m> productum e factoribus inter se primis <m>a</m>, <m>b</m>, <m>c</m> etc.: angulus <m>A = \frac{mP}{n}</m> per art. 310<!-- XREF: sectio6, art. 310 --> sub hanc formam reduci potest <m>A = (\frac{\alpha}{a} + \frac{\beta}{b} + \frac{\gamma}{c} + \text{etc.})\, P</m>, functionesque trigonometricae ipsi respondentes e functionibus ad partes <m>\frac{\alpha P}{a}</m>, <m>\frac{\beta P}{b}</m> etc. pertinentibus per methodos notas deducentur. Quoniam itaque pro <m>a</m>, <m>b</m>, <m>c</m> etc. numeros primos aut numerorum primo<!-- page 594 (PDF 622) -->rum potestates accipere licet: manifesto sufficit, sectionem circuli in partes, quarum multitudo est numerus primus aut primi potestas, considerare, polygonumque <m>n</m> laterum e polygonis <m>a</m>, <m>b</m>, <m>c</m> etc. laterum protinus habebitur. Attamen hoc loco disquisitionem ad eum casum restringemus, vbi circulus in partes diuidendus est, quarum multitudo est numerus primus (impar), sequenti praesertim ratione inducti. Constat, functiones circulares angulo <m>\frac{mP}{pp}</m> respondentes e functionibus ad <m>\frac{mP}{p}</m> pertinentibus per solutionem aequationis <m>p^{\mathrm{ti}}</m> gradus deriuari, et perinde ex illis per aequationem aeque altam functiones ad <m>\frac{mP}{p^3}</m> pertinentes etc., ita vt, si polygonum <m>p</m> laterum iam habeatur, ad determinationem polygoni <m>p^{\lambda}</m> laterum necessario solutio <m>\lambda - 1</m> aequationum <m>p^{\mathrm{ti}}</m> gradus requiratur. Etiamsi vero theoriam sequentem ad hunc quoque casum extendere liceret, tamen hac via non minus ad totidem aequationes <m>p^{\mathrm{ti}}</m> gradus delaberemur, quae, siquidem <m>p</m> est numerus primus, ad inferiores deprimi nullo modo possunt. Ita e. g. infra ostendetur, polygonum 17 laterum geometrice construi posse: sed ad determinationem polygoni 289 laterum aequationem <m>17^{\mathrm{mi}}</m> gradus nullo modo euitare licet.
+        </p>
+    </section>
+
+    <!-- Original: art. 337 -->
+    <section xml:id="sectio7-art-337">
+        <title/>
+        <p>
+            Satis constat, functiones trigonometricas omnium angulorum <m>\frac{kP}{n}</m>, denotando per <m>k</m> indefinite omnes numeros <m>0, 1, 2 \ldots n - 1</m>, per
+            <!-- page 595 (PDF 623) -->
+            radices aequationum <m>n^{\mathrm{ti}}</m> gradus exprimi, puta <em>sinus</em> per radices huius (I)
+            <!-- The last sign of (I) shows a single bar on the zoom (worn); read as =. -->
+            <md>
+            <mrow xml:id="sectio7-eq-I">x^n - \frac{1}{4}nx^{n-2} + \frac{1}{16} \frac{n \cdot n-3}{1 \cdot 2} x^{n-4} - \frac{1}{64} \frac{n \cdot n-4 \cdot n-5}{1 \cdot 2 \cdot 3} x^{n-6}</mrow>
+            <mrow>+ \text{etc.} \pm \frac{1}{2^{n-1}} nx = 0</mrow>
+            </md>
+            <em>cosinus</em> per radices huius (II)
+            <md>
+            <mrow xml:id="sectio7-eq-II">x^n - \frac{1}{4}nx^{n-2} + \frac{1}{16} \frac{n \cdot n-3}{1 \cdot 2} x^{n-4} - \frac{1}{64} \frac{n \cdot n-4 \cdot n-5}{1 \cdot 2 \cdot 3} x^{n-6}</mrow>
+            <mrow>+ \text{etc.} \pm \frac{1}{2^{n-1}} nx - 1 = 0</mrow>
+            </md>
+            denique <em>tangentes</em> per radices huius (III)
+            <md>
+            <mrow xml:id="sectio7-eq-III">x^n - \frac{n \cdot n-1}{1 \cdot 2} x^{n-2} + \frac{n \cdot n-1 \cdot n-2 \cdot n-3}{1 \cdot 2 \cdot 3 \cdot 4} x^{n-4} - \text{etc.} \pm</mrow>
+            <mrow>nx = 0</mrow>
+            </md>
+        </p>
+        <p>
+            Hae aequationes (quae generaliter pro quouis valore impari ipsius <m>n</m> valent, <xref ref="sectio7-eq-II" text="custom">II</xref> vero pro pari quoque), ponendo <m>n = 2m + 1</m>, facile ad gradum <m>m^{\mathrm{tum}}</m> deprimuntur; scilicet <xref ref="sectio7-eq-I" text="custom">I</xref> et <xref ref="sectio7-eq-III" text="custom">III</xref>, diuidendo partem a laeua per <m>x</m> et substituendo <m>y</m> pro <m>xx</m>. Aequatio <xref ref="sectio7-eq-II" text="custom">II</xref> autem manifesto radicem <m>x = 1\ (= \cos 0)</m> implicat, et e reliquis binae semper aequales sunt (<m>\cos \frac{P}{n} = \cos \frac{(n - 1)P}{n}</m>, <m>\cos \frac{2P}{n} = \cos \frac{(n - 2)P}{n}</m> etc.); quare ipsius pars a laeua per <m>x - 1</m> diuisibilis, quotiensque quadratum erit, cuius radicem quadratam extrahendo, aequatio <xref ref="sectio7-eq-II" text="custom">II</xref> reducitur ad hanc
+            <md>
+            <mrow>x^m + \frac{1}{2}x^{m-1} - \frac{1}{4}(m - 1)x^{m-2} - \frac{1}{8}(m - 2)x^{m-3}</mrow>
+            <mrow>+ \frac{1}{16} \frac{m-2 \cdot m-3}{1 \cdot 2} x^{m-4} + \frac{1}{32} \frac{m-3 \cdot m-4}{1 \cdot 2} x^{m-5} - \text{etc.}</mrow>
+            <mrow>= 0</mrow>
+            </md>
+            cuius radices erunt cosinus angulorum <m>\frac{P}{n}</m>, <m>\frac{2P}{n}</m>,
+            <!-- page 596 (PDF 624) -->
+            <m>\frac{3P}{n} \ldots \frac{mP}{n}</m>. Vlteriores reductiones harum aequationum, pro eo quidem casu vbi <m>n</m> est numerus primus, hactenus non habebantur.
+        </p>
+        <p>
+            Attamen nulla harum aequationum tam tractabilis et ad institutum nostrum tam idonea est, quam haec <m>x^n - 1 = 0</m>, cuius radices cum radicibus illarum arctissime connexas esse constat. Scilicet, scribendo breuitatis caussa <m>i</m> pro quantitate imaginaria <m>\sqrt{-1}</m>, radices aequationis <m>x^n - 1 = 0</m> exhibentur per <m>\cos \frac{kP}{n} + i \sin \frac{kP}{n} = r</m>, vbi pro <m>k</m> accipiendi sunt omnes numeri <m>0, 1, 2 \ldots n - 1</m>. Quocirca quum sit <m>\frac{1}{r} = \cos \frac{kP}{n} - i \sin \frac{kP}{n}</m>, radices aequationis <xref ref="sectio7-eq-I" text="custom">I</xref> exhibebuntur per <m>\frac{1}{2i}(r - \frac{1}{r})</m> siue per <!-- The opening bracket after i is worn to a mark like an apostrophe. --><m>\frac{i(1 - rr)}{2r}</m>; radices aequationis <xref ref="sectio7-eq-II" text="custom">II</xref> per <m>\frac{1}{2}(r + \frac{1}{r}) = \frac{1 + rr}{2r}</m>; denique radices aequationis <xref ref="sectio7-eq-III" text="custom">III</xref> per <m>\frac{i(1 - rr)}{1 + rr}</m>. Hanc ob caussam disquisitionem considerationi aequationis <m>x^n - 1 = 0</m> superstruemus, ipsum <m>n</m> esse numerum primum imparem supponendo. Ne vero inuestigationum ordinem interrumpere oporteat, sequens lemma hic praemittimus.
+        </p>
+    </section>
+
+    <!-- Original: art. 338 -->
+    <section xml:id="sectio7-art-338">
+        <title/>
+        <!-- Original: "Problema." run-in, art. 338 -->
+        <problem xml:id="sectio7-problem-338">
+            <statement>
+                <p>
+                    Data aequatione <m>(W) \ldots z^m + Az^{m-1} \text{ etc.} = 0</m>, inuenire aequationem <m>(W')</m>, cuius radices sint potestates <m>\lambda^{\mathrm{tae}}</m> radicum aequationis <m>(W)</m>, designante <m>\lambda</m> exponentem integrum positiuum datum.
+                </p>
+            </statement>
+            <!-- page 597 (PDF 625) -->
+            <!-- Original: "Sol." -->
+            <solution>
+                <p>
+                    Designatis radicibus aequationis <m>W</m> per <m>a</m>, <m>b</m>, <m>c</m> etc., radices aequ. <m>W'</m> esse debebunt <m>a^{\lambda}</m>, <m>b^{\lambda}</m>, <m>c^{\lambda}</m> etc. Per theorema notum Newtonianum e coëfficientibus aequ. <m>W</m> inuenire licet aggregata quarumlibet potestatum radicum <m>a</m>, <m>b</m>, <m>c</m> etc. Quaerantur itaque summae <m>a^{\lambda} + b^{\lambda} + c^{\lambda} + \text{etc.}</m>, <m>a^{2\lambda} + b^{2\lambda} + c^{2\lambda}</m> etc. etc. vsque ad <m>a^{m\lambda} + b^{m\lambda} + c^{m\lambda} + \text{etc.}</m>, vnde via inuersa per idem theorema coëfficientes aequ. <m>W'</m> deduci poterunt. <em>Q. E. F.</em> <mdash/> Simul hinc liquet, si omnes coëfficientes in <m>W</m> sint rationales, omnes quoque in <m>W'</m> rationales euadere. Alia quidem via probari potest, si illi omnes integri sint, etiam hos omnes integros fieri; huic autem theoremati, ad institutum nostrum non adeo necessario, hic non immoramur.
+                </p>
+            </solution>
+        </problem>
+    </section>
+
+    <!-- Original: art. 339 -->
+    <section xml:id="sectio7-art-339">
+        <title/>
+        <p>
+            Aequatio <m>x^n - 1 = 0</m> (in suppositione semper abhinc subintelligenda, <m>n</m> esse numerum primum imparem) vnicam radicem realem implicat, <m>x = 1</m>; <m>n - 1</m> reliquae, quas aequatio <m>x^{n-1} + x^{n-2} + \text{etc.} + x + 1 = 0</m> complectitur, omnes sunt imaginariae; harum complexum per <m>\Omega</m>, functionemque <m>x^{n-1} + x^{n-2} + \text{etc.} + x + 1</m> per <m>X</m> denotabimus. Si itaque <m>r</m> est radix quaecunque ex <m>\Omega</m>, erit <m>1 = r^n = r^{2n}</m> etc., et generaliter <m>r^{en} = 1</m> pro quouis valore integro ipsius <m>e</m>, positiuo seu negatiuo; hinc perspicuum est, si <m>\lambda</m>, <m>\mu</m> sint integri secundum <m>n</m> congrui, fore <m>r^{\lambda} = r^{\mu}</m>. Si vero <m>\lambda</m>, <m>\mu</m> sec. mod. <m>n</m> incongrui sunt, <m>r^{\lambda}</m> et <m>r^{\mu}</m> inaequales erunt; in hoc enim casu integer <m>\nu</m> ita accipi potest vt fiat <m>(\lambda - \mu)\nu \equiv 1</m> (mod. <m>n</m>), vnde <m>r^{(\lambda - \mu)\nu} = r</m>, adeoque <m>r^{\lambda - \mu}</m> certo non <m>= 1</m>. Porro patet, quamuis
+            <!-- page 598 (PDF 626) -->
+            potestatem ipsius <m>r</m> etiam radicem aequ. <m>x^n - 1 = 0</m> esse; quocirca quum quantitates <m>1\ (= r^0)</m>, <m>r, rr \ldots r^{n-1}</m> omnes sint diuersae, hae exhibebunt omnes radices aequ. <m>x^n - 1 = 0</m>, et proin hae <m>r, rr, r^3 \ldots r^{n-1}</m> cum <m>\Omega</m> coincident. Facile hinc generalius colligitur, <m>\Omega</m> conuenire cum <m>r^e</m>, <m>r^{2e}</m>, <m>r^{3e} \ldots r^{(n-1)e}</m>, si <m>e</m> sit integer quicunque per <m>n</m> non diuisibilis, positiuus seu negatiuus. Erit itaque <m>X = (x - r^e)(x - r^{2e})(x - r^{3e}) \ldots (x - r^{(n-1)e})</m>, vnde <!-- The exponent of the second term looks like "2c" (the bar of the e worn); read as 2e. --><m>r^e + r^{2e} + r^{3e} \ldots + r^{(n-1)e} = -1</m>, et <m>1 + r^e + r^{2e} \ldots + r^{(n-1)e} = 0</m>. Duas radices tales vt <m>r</m> et <m>\frac{1}{r}\ (= r^{n-1})</m>, aut generaliter <m>r^e</m> et <m>r^{-e}</m> <em>reciprocas</em> vocabimus; manifestum est, productum ex duobus factoribus simplicibus <m>x - r</m> et <m>x - \frac{1}{r}</m> fieri reale <m>= xx - 2x \cos \omega + 1</m>, ita vt angulus <m>\omega</m> vel angulo <m>\frac{P}{n}</m> vel alicui multiplo eius sit aequalis.
+        </p>
+    </section>
+
+    <!-- Original: art. 340 -->
+    <section xml:id="sectio7-art-340">
+        <title/>
+        <p>
+            Quoniam itaque, vna radice ex <m>\Omega</m> per <m>r</m> expressa, omnes radices aequ. <m>x^n - 1 = 0</m> per potestates ipsius <m>r</m> exprimuntur, productum e pluribus radicibus huius aequ. quomodocunque conflatum, per <m>r^{\lambda}</m> exhiberi poterit, ita vt <m>\lambda</m> sit vel 0, vel positiuus et <m>\lt n</m>. Designando itaque per <m>\varphi(t, u, v \ldots)</m> functionem algebraicam rationalem integram indeterminatarum <m>t</m>, <m>u</m>, <m>v</m> etc., qualem per summam talium partium <m>ht^{\alpha}u^{\beta}v^{\gamma} \ldots</m> exprimere licet: manifestum est, si pro <m>t</m>, <m>u</m>, <m>v</m> etc. quaedam e radicibus aequ. <m>x^n - 1 = 0</m> substituantur, puta <m>t = a</m>, <m>u = b</m>, <m>v = c</m> etc., <m>\varphi(a, b, c \ldots)</m> sub formam <!-- The index of the last coefficient is a small raised letter like nu. --><m>A + A'r + A''rr + A'''r^3 \ldots + A^{\nu}r^{n-1}</m> reduci posse, ita vt coëfficientes <m>A</m>, <m>A'</m> etc. (e quibus etiam aliqui deesse adeo<!-- page 599 (PDF 627) -->que <m>= 0</m> fieri possunt) sint quantitates determinatae, insuperque omnes hos coëfficientes integros fieri, si omnes coëfficientes determinati in <m>\varphi(t, u, v \ldots)</m>, i. e. omnes <m>h</m> sint integri. Quodsi vero postea pro <m>t</m>, <m>u</m>, <m>v \ldots</m> substituuntur <m>aa</m>, <m>bb</m>, <m>cc \ldots</m> resp., quaeuis pars vt <m>ht^{\alpha}u^{\beta}v^{\gamma} \ldots</m>, quae antea reducebatur ad <m>r^{\sigma}</m>, nunc fiet <m>r^{2\sigma}</m>, vnde facile concluditur, fieri <m>\varphi(aa, bb, cc \ldots) = A + A'rr + A''r^4 + A'''r^6 \ldots + A^{\nu}r^{2n-2}</m>. Perinde erit generaliter, pro valore quocunque integro ipsius <m>\lambda</m>, <m>\varphi(a^{\lambda}, b^{\lambda}, c^{\lambda} \ldots) = A + A'r^{\lambda} + A''r^{2\lambda} \ldots + A^{\nu}r^{(n-1)\lambda}</m>, quae propositio maximi est momenti, fundamentumque disquisitionum sequentium constituit. <mdash/> Hinc sequitur etiam <m>\varphi(1, 1, 1 \ldots) = \varphi(a^n, b^n, c^n \ldots) = A + A' + A'' \ldots + A^{\nu}</m>; nec non <m>\varphi(a, b, c \ldots) + \varphi(aa, bb, cc \ldots) + \varphi(a^3, b^3, c^3 \ldots) \ldots + \varphi(a^n, b^n, c^n \ldots) = nA</m>, quae itaque summa semper fit integer per <m>n</m> diuisibilis, <!-- As printed: "qnando" (turned u). -->qnando omnes coëfficientes determinati in <m>\varphi(t, u, v \ldots)</m> sunt integri.
+        </p>
+    </section>
+
+    <!-- Original: art. 341 -->
+    <section xml:id="sectio7-art-341">
+        <title/>
+        <!-- Original: "Theorema." run-in, art. 341 -->
+        <theorem xml:id="sectio7-theorem-341">
+            <statement>
+                <p>
+                    Si functio <m>X</m> per functionem inferioris gradus <m>P = x^{\lambda} + Ax^{\lambda - 1} + Bx^{\lambda - 2} \ldots + Kx + L</m> est diuisibilis, coëfficientes <m>A</m>, <m>B \ldots L</m> omnes integri esse nequeunt.
+                </p>
+            </statement>
+            <!-- Original: "Dem." -->
+            <proof>
+                <p>
+                    <!-- As printed: Fraktur P and Q in "𝔓 = 0" and "𝔔 = 0"; the Errata (p. 599, l. 6 and 5 a calce) read P and Q there. -->
+                    Sit <m>X = PQ</m>, atque <m>\mathfrak{P}</m> complexus radicum aequationis <m>\mathfrak{P} = 0</m>, <m>\mathfrak{Q}</m> complexus radicum aequationis <m>\mathfrak{Q} = 0</m>, ita vt <m>\Omega</m> constet ex <m>\mathfrak{P}</m> et <m>\mathfrak{Q}</m> simul sumtis. Porro sit <m>\mathfrak{R}</m> complexus radicum ipsis <m>\mathfrak{P}</m> reciprocarum, <m>\mathfrak{S}</m> complexus radicum ipsis <m>\mathfrak{Q}</m> reciprocarum, sintque radices quae continentur in <m>\mathfrak{R}</m> radices aequationis <m>R = 0</m>
+                    <!-- page 600 (PDF 628) -->
+                    (quam fieri <m>x^{\lambda} + \frac{K}{L} x^{\lambda - 1} + \text{etc.} + \frac{A}{L} x + 1 = 0</m> facile perspicitur), eaeque quae continentur in <m>\mathfrak{S}</m> radices aequationis <m>S = 0</m>. Manifesto etiam radices <m>\mathfrak{R}</m> et <m>\mathfrak{S}</m> iunctae complexum <m>\Omega</m> efficient, ac erit <m>RS = X</m>. Iam quatuor casus distinguimus.
+                </p>
+                <p>
+                    I. Quando <m>\mathfrak{P}</m> conuenit cum <m>\mathfrak{R}</m> adeoque <m>P = R</m>. In hoc casu manifesto binae semper radices in <m>\mathfrak{P}</m> reciprocae erunt, adeoque <m>P</m> productum ex <m>\frac{1}{2}\lambda</m> factoribus talibus duplicibus <m>xx - 2x \cos \omega + 1</m>; quum talis factor sit <m>= (x - \cos \omega)^2 + \sin \omega^2</m>, facile perspicietur, <m>P</m> pro valore quocunque reali ipsius <m>x</m> necessario valorem realem obtinere. Sint aequationes, quarum radices sunt quadrata, cubi, biquadrata <m>\ldots</m> potestates <m>n - 1^{\mathrm{tae}}</m> radicum in <m>\mathfrak{P}</m> resp. hae <m>P' = 0</m>, <m>P'' = 0</m>, <m>P''' = 0</m>, <m>\ldots P^{\nu} = 0</m>, sintque valores functionum <m>P</m>, <m>P'</m>, <m>P'' \ldots P^{\nu}</m>, quos obtinent statuendo <m>x = 1</m>, resp. <m>p</m>, <m>p'</m>, <m>p'' \ldots p^{\nu}</m>, tunc per ante dicta <m>p</m> erit quantitas positiua et prorsus simili ratione etiam <m>p'</m>, <m>p''</m> etc. positiuae erunt. Quum itaque <m>p</m> sit valor functionis <m>(1 - t)(1 - u)(1 - v)</m> etc., quem obtinet ponendo pro <m>t</m>, <m>u</m>, <m>v</m> etc. radices in <m>\mathfrak{P}</m>; <m>p'</m> valor eiusdem, statuendo pro <m>t</m>, <m>u</m>, <m>v</m> etc. quadrata illarum radicum, etc., insuperque valor pro <m>t = 1</m>, <m>u = 1</m>, <m>v = 1</m> etc. manifesto fiat <m>= 0</m>: summa <m>p + p' + p'' \ldots + p^{\nu}</m> erit integer per <m>n</m> diuisibilis. Praeterea facile perspicietur, productum <m>PP'P'' \ldots</m> fieri <m>= X^{\lambda}</m>, adeoque <m>pp'p'' \ldots = n^{\lambda}</m>.
+                </p>
+                <p>
+                    Iam si omnes coëfficientes in <m>P</m> rationales essent, omnes quoque in <m>P'</m>, <m>P''</m> etc. per <xref ref="sectio7-art-338" text="custom">art. 338</xref>
+                    <!-- page 601 (PDF 629) -->
+                    rationales euaderent; per art. 42<!-- XREF: sectio2, art. 42 --> autem cuncti hi coëfficientes necessario forent integri. Hinc etiam <m>p</m>, <m>p'</m>, <m>p''</m> etc. omnes integri forent, quorum productum quum sit <m>n^{\lambda}</m>, multitudo vero <m>n - 1 \gt \lambda</m>, necessario quidam ex ipsis (saltem <m>n - 1 - \lambda</m>) esse debebunt <m>= 1</m>, reliqui vero ipsi <m>n</m> vel potestati ipsius <m>n</m> aequales. Quodsi itaque <m>g</m> ex ipsis sunt <m>= 1</m>, summa <m>p + p' + \text{etc.}</m> manifesto erit <m>\equiv g</m> (mod. <m>n</m>) adeoque certo per <m>n</m> non diuisibilis. Quare suppositio consistere nequit.
+                </p>
+                <p>
+                    II. Quando <m>\mathfrak{P}</m> et <m>\mathfrak{R}</m> non quidem coincidunt, attamen quasdem radices communes continent, sit <m>\mathfrak{T}</m> harum complexus atque <m>T = 0</m> aequatio cuius radices sunt. Tunc <m>T</m> erit diuisor communis maximus functionum <m>P</m>, <m>R</m> (vt e theoria aequationum constat). Manifesto autem binae semper radices in <m>\mathfrak{T}</m> reciprocae erunt, vnde per ante demonstrata omnes coëfficientes in <m>T</m> rationales esse nequeunt. Hoc vero certo eueniret, si omnes in <m>P</m> adeoque etiam omnes in <m>R</m> rationales essent, vt e natura operationis, diuisorem comm. max. inuestigandi sponte sequitur. Quare suppositio est absurda.
+                </p>
+                <p>
+                    III. Quando <m>\mathfrak{Q}</m> et <m>\mathfrak{S}</m> vel coincidunt, vel saltem radices communes implicant, prorsus eodem modo omnes coëfficientes in <m>Q</m> rationales esse nequeunt; fierent vero rationales, si omnes in <m>P</m> rationales essent; hoc itaque est impossibile.
+                </p>
+                <p>
+                    IV. Si vero neque <m>\mathfrak{P}</m> cum <m>\mathfrak{R}</m>, neque <m>\mathfrak{Q}</m> cum <m>\mathfrak{S}</m> vllam radicem communem habet, omnes
+                    <!-- page 602 (PDF 630) -->
+                    radices <m>\mathfrak{P}</m> necessario reperientur in <m>\mathfrak{S}</m>, omnesque <m>\mathfrak{Q}</m> in <m>\mathfrak{R}</m>, vnde erit <m>P = S</m> et <m>Q = R</m>. Quamobrem <m>X = PQ</m> erit productum ex <m>P</m> in <m>R</m>, i. e. ex <m>x^{\lambda} + Ax^{\lambda - 1} \ldots + Kx + L</m> in <m>x^{\lambda} + \frac{K}{L}x^{\lambda - 1} \ldots + \frac{A}{L}x + \frac{1}{L}</m>, vnde statuendo <m>x = 1</m>, fit <m>nL = (1 + A \ldots + K + L)^2</m>. Iam si omnes coëfficientes in <m>P</m> rationales, adeoque per art. 42<!-- XREF: sectio2, art. 42 --> etiam integri essent, <m>L</m> qui coëfficientem vltimum in <m>X</m> <!-- The point after "e" is a faint speck on the page. -->i. e. vnitatem metiri deberet necessario foret <m>= \pm 1</m>, vnde <m>\pm n</m> esset numerus quadratus. Quod quum hypothesi repugnet, suppositio consistere nequit.
+                </p>
+            </proof>
+        </theorem>
+        <p>
+            Ex hoc itaque theoremate liquet, quomodocunque <m>X</m> in factores resoluatur, horum coëfficientes partim saltem irrationales fieri, adeoque aliter, quam per aequationem eleuatam, determinari non posse.
+        </p>
+    </section>
+
+    <!-- Original: art. 342 -->
+    <section xml:id="sectio7-art-342">
+        <title/>
+        <p>
+            <!-- "gradatim" is set in small capitals. -->
+            Propositum disquisitionum sequentium, quod paucis declarauisse haud inutile erit, eo tendit, vt <m>X</m> in factores continuo plures gradatim resoluatur, et quidem ita, vt horum coëfficientes per aequationes ordinis quam infimi determinentur, vsque dum hoc modo ad factores simplices siue ad radices <m>\Omega</m> ipsas perueniatur. Scilicet ostendemus, si numerus <m>n - 1</m> quomodocunque in factores integros <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. resoluatur (pro quibus singulis numeros primos accipere licet), <m>X</m> in <m>\alpha</m> factores <m>\frac{n - 1}{\alpha}</m> dimensionum resolui posse, quorum coëfficientes per ae<!-- page 603 (PDF 631) -->quationem <m>\alpha^{\mathrm{ti}}</m> gradus determinentur; singulos hos factores iterum in <m>\beta</m> alios <m>\frac{n - 1}{\alpha\beta}</m> dimensionum adiumento aequationis <m>\beta^{\mathrm{ti}}</m> gradus etc., ita vt designante <m>\nu</m> multitudinem factorum <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. inuentio radicum <m>\Omega</m> ad resolutionem <m>\nu</m> aequationum <m>\alpha^{\mathrm{ti}}</m>, <m>\beta^{\mathrm{ti}}</m>, <m>\gamma^{\mathrm{ti}}</m> etc. gradus reducatur. E. g. pro <m>n = 17</m>, vbi <m>n - 1 = 2 \cdot 2 \cdot 2 \cdot 2</m>, quatuor aequationes quadraticas soluere oportebit; pro <m>n = 73</m> tres quadraticas duasque cubicas.
+        </p>
+        <p>
+            Quum in sequentibus persaepe tales potestates radicis <m>r</m> considerandae sint, quarum exponentes rursus sunt dignitates, huiusmodi expressiones autem non sine molestia typis describantur: ad facilitandam impressionem sequenti in posterum abbreuiatione vtemur. Pro <m>r</m>, <m>rr</m>, <m>r^3</m> etc. scribemus <m>[1]</m>, <m>[2]</m>, <m>[3]</m> etc., generaliterque pro <m>r^{\lambda}</m>, denotante <m>\lambda</m> integrum quemcunque, <m>[\lambda]</m>. Tales itaque expressiones penitus determinatae nondum sunt, sed fiunt, simulac pro <m>r</m> siue <m>[1]</m> radix determinata ex <m>\Omega</m> accipitur. Erunt itaque generaliter <m>[\lambda]</m>, <m>[\mu]</m> aequales vel inaequales, prout <m>\lambda</m>, <m>\mu</m> secundum modulum <m>n</m> congrui sunt vel incongrui; porro <m>[0] = 1</m>; <m>[\lambda] \cdot [\mu] = [\lambda + \mu]</m>; <m>[\lambda]^{\nu} = [\lambda\nu]</m>; summa <m>[0] + [\lambda] + [2\lambda] \ldots + [(n - 1)\lambda]</m> vel 0 vel <m>n</m>, prout <m>\lambda</m> per <m>n</m> non diuisibilis est vel diuisibilis.
+        </p>
+    </section>
+
+    <!-- Original: art. 343 -->
+    <section xml:id="sectio7-art-343">
+        <title/>
+        <p>
+            Si, pro modulo <m>n</m>, <m>g</m> est numerus talis, qualem in <xref ref="sectio3" text="custom">sect. III</xref> radicem primitiuam diximus, <m>n - 1</m> numeri <m>1, g, gg \ldots g^{n-2}</m> his <m>1, 2, 3 \ldots n - 1</m> secundum mod. <m>n</m> congrui erunt, etsi alio ordine, puta quiuis numerus vnius seriei
+            <!-- page 604 (PDF 632) -->
+            congruum habebit in altera. Hinc sponte sequitur, radices <m>[1]</m>, <m>[g]</m>, <m>[gg] \ldots [g^{n-2}]</m> cum <m>\Omega</m> coincidere; et prorsus simili modo generalius <m>[\lambda]</m>, <m>[\lambda g]</m>, <m>[\lambda gg] \ldots [\lambda g^{n-2}]</m> cum <m>\Omega</m> coincident, designante <m>\lambda</m> integrum quemcunque per <m>n</m> non diuisibilem. Porro quum sit <m>g^{n-1} \equiv 1</m> (mod. <m>n</m>), nullo negotio perspicietur, duas radices <m>[\lambda g^{\mu}]</m>, <m>[\lambda g^{\nu}]</m> identicas vel diuersas esse, prout <m>\mu</m>, <m>\nu</m> secundum <m>n - 1</m> congrui sint vel incongrui.
+        </p>
+        <p>
+            Si itaque <m>G</m> est alia radix primitiua, radices <m>[1]</m>, <m>[g] \ldots [g^{n-2}]</m> etiam cum his <m>[1]</m>, <m>[G] \ldots [G^{n-2}]</m> conuenient, si ad ordinem non respicitur. Sed praeterea facile probatur, si <m>e</m> sit diuisor ipsius <m>n - 1</m>, atque ponatur <m>n - 1 = ef</m>, <m>g^e = h</m>, <m>G^e = H</m>, etiam <m>f</m> numeros <m>1, h, hh \ldots h^{f-1}</m> his <m>1, H, H^2 \ldots H^{f-1}</m> secundum <m>n</m> congruos esse (sine respectu ordinis). Supponamus enim <m>G \equiv g^{\omega}</m> (mod. <m>n</m>) sitque <m>\mu</m> numerus arbitrarius positiuus et <m>\lt f</m> atque <m>\nu</m> residuum minimum ipsius <m>\mu\omega</m> (mod. <m>f</m>). Tunc erit <m>\nu e \equiv \mu\omega e</m> (mod. <m>n - 1</m>), hinc <m>g^{\nu e} \equiv g^{\mu\omega e} \equiv G^{\mu e}</m> (mod. <m>n</m>), siue <m>H^{\mu} \equiv h^{\nu}</m>, i. e. quiuis numerus posterioris seriei <m>1, H, H^2</m> etc. congruum habebit in serie <m>1, h, hh \ldots</m>, et perinde vice versa. <mdash/> Hinc manifestum est, <m>f</m> radices <m>[1]</m>, <m>[h]</m>, <m>[hh] \ldots [h^{f-1}]</m> identicas esse cum his <m>[1]</m>, <m>[H]</m>, <m>[H^2] \ldots [H^{f-1}]</m>, generaliusque eodem modo facile perspicietur, <m>[\lambda]</m>, <m>[\lambda h]</m>, <m>[\lambda hh] \ldots [\lambda h^{f-1}]</m> cum <m>[\lambda]</m>, <m>[\lambda H]</m>, <m>[\lambda H^2] \ldots [\lambda H^{f-1}]</m> conuenire. <em>Aggregatum</em> talium <m>f</m> radicum <m>[\lambda] + [\lambda h] + \text{etc.} + [\lambda h^{f-1}]</m>, quod, quum non mutetur accipiendo pro <m>g</m> aliam radicem primitiuam, tamquam independens a <m>g</m> considerandum est, per <m>(f, \lambda)</m> designabimus; earun<!-- page 605 (PDF 633) -->dem radicum <em>complexum</em> vocabimus <em>periodum</em> <m>(f, \lambda)</m>, vbi ad radicum ordinem non respicitur<!-- Original: footnote *) --><fn>Aggregatum in sequentibus etiam periodi valorem numericum vocare liceat, aut simpliciter periodum, vbi ambiguitas non metuenda.</fn>. <mdash/> In exhibenda tali periodo e re erit, singulas radices e quibus constat ad expressionem simplicissimam reducere, puta pro numeris <m>\lambda</m>, <m>\lambda h</m>, <m>\lambda hh</m> etc. residua minima sec. mod. <m>n</m> substituere, secundum quorum magnitudinem, si placet, etiam periodi partes ordinari poterunt.
+        </p>
+        <p>
+            E. g. Pro <m>n = 19</m>, vbi 2 est radix primitiua, periodus <m>(6, 1)</m> constat e radicibus <m>[1]</m>, <m>[8]</m>, <m>[64]</m>, <m>[512]</m>, <m>[4096]</m>, <m>[32768]</m>, siue <m>[1]</m>, <m>[7]</m>, <m>[8]</m>, <m>[11]</m>, <m>[12]</m>, <m>[18]</m>. Similiter periodus <m>(6, 2)</m> constat ex <m>[2]</m>, <m>[3]</m>, <m>[5]</m>, <m>[14]</m>, <m>[16]</m>, <m>[17]</m>. Periodus <m>(6, 3)</m> cum praec. identica inuenitur. Periodus <m>(6, 4)</m> continet <m>[4]</m>, <m>[6]</m>, <m>[9]</m>, <m>[10]</m>, <m>[13]</m>, <m>[15]</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 344 -->
+    <section xml:id="sectio7-art-344">
+        <title/>
+        <p>
+            Circa huiusmodi periodos statim se offerunt obseruationes sequentes:
+        </p>
+        <p>
+            I. Quum sit <m>\lambda h^f \equiv \lambda</m>, <m>\lambda h^{f+1} \equiv \lambda h</m> etc. (mod. <m>n</m>), manifestum est, ex iisdem radicibus, e quibus constet <m>(f, \lambda)</m>, etiam constare <m>(f, \lambda h)</m>, <m>(f, \lambda hh)</m> etc.; generaliter itaque designante <m>[\lambda']</m> radicem quamcunque ex <m>(f, \lambda)</m>, haec periodus cum <m>(f, \lambda')</m> omnino identica erit. Si itaque duae periodi ex aeque multis radicibus constantes (quales <em>similes</em> dicemus) vllam radicem communem habent, manifesto identicae erunt. Quare fieri nequit, vt duae radices in aliqua periodo simul contineantur, in alia simili vero vna earum tantum reperiatur; porro patet, si duae radices
+            <!-- page 606 (PDF 634) -->
+            <m>[\lambda]</m>, <m>[\lambda']</m> ad eandem periodum <m>f</m> terminorum pertineant, valorem expr. <m>\frac{\lambda'}{\lambda}</m> (mod. <m>n</m>) alicui potestati ipsius <m>h</m> congruum esse, siue supponi posse <m>\lambda' \equiv \lambda g^{\nu e}</m> (mod. <m>n</m>).
+        </p>
+        <p>
+            II. Si <m>f = n - 1</m>, <m>e = 1</m>, periodus <m>(f, 1)</m> manifesto cum <m>\Omega</m> coincidit; in reliquis vero casibus <m>\Omega</m> ex <m>e</m> periodis <m>(f, 1)</m>, <m>(f, g)</m>, <m>(f, gg) \ldots (f, g^{e-1})</m> compositus erit. Hae periodi itaque omnino inter se diuersae erunt, patetque quamuis aliam similem periodum <m>(f, \lambda)</m> cum harum aliqua coincidere, siquidem <m>[\lambda]</m> ad <m>\Omega</m> pertineat, i. e. si <m>\lambda</m> per <m>n</m> non diuisibilis sit. Periodus <m>(f, 0)</m> autem aut <m>(f, kn)</m> manifesto ex <m>f</m> vnitatibus est composita. Aeque facile perspicitur, si <m>\lambda</m> sit numerus quicunque per <m>n</m> non diuisibilis, etiam complexum <m>e</m> periodorum <m>(f, \lambda)</m>, <m>(f, \lambda g)</m>, <m>(f, \lambda gg) \ldots (f, \lambda g^{e-1})</m> cum <m>\Omega</m> conuenire. <mdash/> Ita e. g. pro <m>n = 19</m>, <m>f = 6</m>, <m>\Omega</m> constat e tribus periodis <m>(6, 1)</m>, <m>(6, 2)</m>, <m>(6, 4)</m>, ad quarum aliquam quaeuis alia similis, praeter <m>(6, 0)</m>, reducitur.
+        </p>
+        <p>
+            III. Si <m>n - 1</m> est productum e tribus numeris positiuis <m>a</m>, <m>b</m>, <m>c</m>, manifestum est, quamuis periodum <m>bc</m> terminorum ex <m>b</m> periodis <m>c</m> terminorum compositam esse, puta <m>(bc, \lambda)</m> ex <m>(c, \lambda)</m>, <m>(c, \lambda g^a)</m>, <m>(c, \lambda g^{2a})</m>, <m>\ldots (c, \lambda g^{ab - a})</m>, vnde hae sub illa <em>contentae</em> dicentur. Ita pro <m>n = 19</m> periodus <m>(6, 1)</m> constat e tribus <m>(2, 1)</m>, <m>(2, 8)</m>, <m>(2, 7)</m>, quarum prima continet radices <m>r</m>, <m>r^{18}</m>; secunda <m>r^8</m>, <m>r^{11}</m>; tertia <m>r^7</m>, <m>r^{12}</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 345 -->
+    <section xml:id="sectio7-art-345">
+        <title/>
+        <!-- Original: "Theorema." run-in, art. 345 -->
+        <theorem xml:id="sectio7-theorem-345">
+            <statement>
+                <p>
+                    Sint <m>(f, \lambda)</m>, <m>(f, \mu)</m> duae periodi similes, identicae aut diuersae, constetque <m>(f, \lambda)</m> e radicibus <m>[\lambda]</m>, <m>[\lambda']</m>, <m>[\lambda'']</m> etc.
+                    <!-- page 607 (PDF 635) -->
+                    Tunc productum ex <m>(f, \lambda)</m> in <m>(f, \mu)</m> erit aggregatum <m>f</m> periodorum similium puta <m>= (f, \lambda + \mu) + (f, \lambda' + \mu) + (f, \lambda'' + \mu) + \text{etc.} = W</m>.
+                </p>
+            </statement>
+            <!-- Original: "Dem." -->
+            <proof>
+                <p>
+                    <!-- As printed: "(f, λg)"; the Errata (p. 607, l. 6) read λh. -->
+                    Sit vt supra <m>n - 1 = ef</m>; <m>g</m> radix primitiua pro modulo <m>n</m>, atque <m>h = g^e</m>, vnde per praecedentia erit <m>(f, \lambda) = (f, \lambda g) = (f, \lambda hh)</m> etc. Hinc productum quaesitum erit <m>= [\mu] \cdot (f, \lambda) + [\mu h] \cdot (f, \lambda h) + [\mu hh] \cdot (f, \lambda hh) + \text{etc.}</m> adeoque <m>=</m>
+                <md>
+                    <mrow>\amp [\lambda + \mu] \amp\amp + [\lambda h + \mu] \ldots \amp\amp + [\lambda h^{f-1} + \mu]</mrow>
+                    <mrow>+ \amp [\lambda h + \mu h] \amp\amp + [\lambda hh + \mu h] \ldots \amp\amp + [\lambda h^f + \mu h]</mrow>
+                    <mrow>+ \amp [\lambda hh + \mu hh] \amp\amp + [\lambda h^3 + \mu hh] \ldots \amp\amp + [\lambda h^{f+1} + \mu hh]</mrow>
+                    <mrow>\amp \quad \text{etc.}</mrow>
+                </md>
+                    quae expressio omnino <m>ff</m> radices continet. Quodsi hic singulae columnae verticales seorsim in summam colliguntur, manifesto prodit <m>(f, \lambda + \mu) + (f, \lambda h + \mu) \ldots + (f, \lambda h^{f-1} + \mu)</m>, quam expressionem cum <m>W</m> conuenire nullo negotio perspicitur, quum numeri <m>\lambda</m>, <m>\lambda'</m>, <m>\lambda''</m> etc. per hyp. ipsis <m>\lambda</m>, <m>\lambda h</m>, <m>\lambda hh \ldots \lambda h^{f-1}</m> secundum modulum <m>n</m> congrui esse debeant (quonam ordine hic nihil interest), adeoque etiam <m>\lambda + \mu</m>, <m>\lambda' + \mu</m>, <m>\lambda'' + \mu</m> etc. ipsis <m>\lambda + \mu</m>, <m>\lambda h + \mu</m>, <m>\lambda hh + \mu \ldots \lambda h^{f-1} + \mu</m>. <em>Q. E. D.</em>
+                </p>
+            </proof>
+        </theorem>
+        <p>
+            Huic theoremati adiungimus corollaria sequentia:
+        </p>
+        <p>
+            I. Designante <m>k</m> integrum quemcunque, productum ex <m>(f, k\lambda)</m> in <m>(f, k\mu)</m> erit <!-- As printed: the bracket after the third term is not closed. --><m>= (f, k(\lambda + \mu)) + (f, k(\lambda' + \mu)) + (f, k(\lambda'' + \mu) + \text{etc.}</m>
+        </p>
+        <p>
+            II. Quum singulae partes, e quibus <m>W</m> constat, vel cum aggregato <m>(f, 0)</m>, quod est <m>=</m>
+            <!-- page 608 (PDF 636) -->
+            <m>f</m>, vel cum aliquo ex his <m>(f, 1)</m>, <m>(f, g)</m>, <m>(f, gg) \ldots (f, g^{e-1})</m> conueniant, <m>W</m> ad formam sequentem reduci poterit <m>W = af + b(f, 1) + b'(f, g) + b''(f, gg) \ldots + b^{\varepsilon}(f, g^{e-1})</m>, vbi coëfficientes <m>a</m>, <m>b</m>, <m>b'</m> etc. erunt integri positiui (siue etiam quidam <m>= 0</m>): porro patet, <!-- As printed: "productnm" (turned u). -->productnm ex <m>(f, k\lambda)</m> in <m>(f, k\mu)</m> tunc fieri <!-- As printed: "b(f, k)" twice; the Errata (p. 608, l. 8) delete the second. --><m>= af + b(f, k) + b(f, k) + b'(f, kg) \ldots + b^{\varepsilon}(f, kg^{e-1})</m>. <mdash/> Ita e. g. pro <m>n = 19</m> productum ex aggregato <m>(6, 1)</m> in se ipsum, siue quadratum huius aggregati fit <m>= (6, 2) + (6, 8) + (6, 9) + (6, 12) + (6, 13) + (6, 19) = 6 + 2(6, 1) + (6, 2) + 2(6, 4)</m>.
+        </p>
+        <p>
+            III. Quum productum ex singulis partibus ipsius <m>W</m> in periodum similem <m>(f, \nu)</m> ad formam analogam reduci possit, manifestum est, etiam productum e tribus periodis <m>(f, \lambda) \cdot (f, \mu) \cdot (f, \nu)</m> per <!-- As printed: "d(f, g)"; the Errata (p. 608, l. 17) read d(f, 1). --><m>cf + d(f, g) \ldots + d^{\varepsilon}(f, g^{e-1})</m> exhiberi posse, et coëfficientes <m>c</m>, <m>d</m> etc. integros ac positiuos (siue <m>= 0</m>) euadere, insuperque pro valore quocunque integro ipsius <m>k</m> fieri <m>(f, k\lambda) \cdot (f, k\mu) \cdot (f, k\nu) = cf + d(f, k) + d'(f, kg) + \text{etc.}</m> Perinde hoc theorema ad producta e periodis similibus quotcunque extenditur, nihilque interest, siue hae periodi omnes diuersae sint, siue partim aut cunctae identicae.
+        </p>
+        <p>
+            IV. Hinc colligitur, si in functione quacunque algebraica rationali integra <m>F = \varphi(t, u, v \ldots)</m> pro indeterminatis <m>t</m>, <m>u</m>, <m>v</m> etc. resp. substituantur periodi similes <m>(f, \lambda)</m>, <m>(f, \mu)</m>, <m>(f, \nu)</m> etc., eius valorem ad formam <m>A + B(f, 1) + B'(f, g) + B''(f, gg) \ldots + B^{\varepsilon}(f, g^{e-1})</m> reducibilem esse, coëfficientesque <m>A</m>, <m>B</m>, <m>B'</m> etc. omnes
+            <!-- page 609 (PDF 637) -->
+            integros fieri, si omnes coëfficientes determinati in <m>F</m> sint integri; si vero postea pro <m>t</m>, <m>u</m>, <m>v</m> etc. resp. substituantur <m>(f, k\lambda)</m>, <m>(f, k\mu)</m>, <m>(f, k\nu)</m> etc., valorem ipsius <m>F</m> reduci ad <m>A + B(f, k) + B'(f, kg) + \text{etc.}</m>
+        </p>
+    </section>
+
+    <!-- Original: art. 346 -->
+    <section xml:id="sectio7-art-346">
+        <title/>
+        <!-- Original: "Theorema." run-in, art. 346 -->
+        <theorem xml:id="sectio7-theorem-346">
+            <statement>
+                <p>
+                    Supponendo, <m>\lambda</m> esse numerum per <m>n</m> non diuisibilem, et scribendo breuitatis ergo <m>p</m> pro <m>(f, \lambda)</m>, quaeuis alia similis periodus <m>(f, \mu)</m>, vbi etiam <m>\mu</m> per <m>n</m> non diuisibilis supponitur, reduci poterit sub formam talem <m>\alpha + \beta p + \gamma pp \ldots + \theta p^{e-1}</m>, ita vt coëfficientes <m>\alpha</m>, <m>\beta</m> etc. sint quantitates determinatae rationales.
+                </p>
+            </statement>
+            <!-- Original: "Dem." -->
+            <proof>
+                <p>
+                    <!-- The exponent of the third period, "λg³", is faint on the page. As printed: "I);" without the opening bracket of (I). -->
+                    Designentur ad abbreuiandum periodi <m>(f, \lambda g)</m>, <m>(f, \lambda gg)</m>, <m>(f, \lambda g^3)</m> etc. vsque ad <m>(f, \lambda g^{e-1})</m>, quarum multitudo est <m>e - 1</m>, et cum quarum aliqua <m>(f, \mu)</m> necessario conueniet, per <m>p'</m>, <m>p''</m>, <m>p'''</m> etc. Habetur itaque statim aequatio <m>0 = 1 + p + p' + p'' + p''' \text{ etc.} \ldots</m> I); euoluendo autem secundum praecepta <xref ref="sectio7-art-345" text="custom">art. praec.</xref> valores potestatum ipsius <m>p</m> vsque ad <m>e - 1^{\mathrm{tam}}</m>, <m>e - 2</m> aliae tales promanabunt:
+                <md>
+                    <mrow xml:id="sectio7-eq-346-II">0 = pp + A + ap + a'p' + a''p'' + a'''p''' + \text{etc.} \tag{II}</mrow>
+                    <mrow xml:id="sectio7-eq-346-III">0 = p^3 + B + bp + b'p' + b''p'' + b'''p''' + \text{etc.} \tag{III}</mrow>
+                    <mrow>0 = p^4 + C + cp + c'p' + c''p'' + c'''p''' + \text{etc.} \tag{IV}</mrow>
+                    <mrow>\quad \text{etc.}</mrow>
+                </md>
+                    vbi omnes coëfficientes <m>A</m>, <m>a</m>, <m>a'</m> etc. <m>B</m>, <m>b</m>, <m>b'</m> etc. etc. erunt integri, atque, quod probe notandum est et ex <xref ref="sectio7-art-345" text="custom">art. praec.</xref> sponte sequitur, a <m>\lambda</m> omnino independentes; i. e. eaedem aequationes etiamnum valebunt, quicunque alius valor ipsi <m>\lambda</m> tribuatur; haec annotatio manifesto etiam ad aequ. I extenditur, si modo <m>\lambda</m> per <m>n</m> non diuisibilis accipiatur. <mdash/> Supponamus <m>(f, \mu) = p'</m>; facillime
+                    <!-- page 610 (PDF 638) -->
+                    enim perspicietur, si <m>(f, \mu)</m> cum alia periodo ex <m>p''</m>, <m>p'''</m> etc. conueniat, ratiocinia sequentibus prorsus analoga adhiberi posse. Quum multitudo aequationum I, <xref ref="sectio7-eq-346-II" text="custom">II</xref>, <xref ref="sectio7-eq-346-III" text="custom">III</xref> etc. sit <m>e - 1</m>, quantitates <m>p''</m>, <m>p'''</m> etc., quarum multitudo <m>= e - 2</m>, per methodos notas inde eliminari possunt, ita vt prodeat aequatio talis <m>(Z)</m> ab ipsis libera <m>0 = \mathfrak{A} + \mathfrak{B}p + \mathfrak{C}pp \text{ etc.} + \mathfrak{M}p^{e-1} + \mathfrak{N}p'</m>, quod ita fieri poterit, vt omnes coëfficientes <m>\mathfrak{A}</m>, <m>\mathfrak{B} \ldots \mathfrak{N}</m> sint integri atque certe non omnes <m>= 0</m>. Iam si hic non est <m>\mathfrak{N} = 0</m>, protinus liquet, <m>p'</m> inde ita vt in theoremate enunciatum est determinari. Superest itaque, vt demonstremus, <m>\mathfrak{N} = 0</m> fieri non posse.
+                </p>
+                <p>
+                    Supponendo esse <m>\mathfrak{N} = 0</m>, aequatio <m>Z</m> fit <m>\mathfrak{M}p^{e-1} + \text{etc.} + \mathfrak{B}p + \mathfrak{A} = 0</m>, cui, quum vltra gradum <m>e - 1^{\mathrm{tum}}</m> certo non ascendat, plures quam <m>e - 1</m> valores diuersi ipsius <m>p</m> satisfacere nequeunt. At quum aequationes, e quibus <m>Z</m> deducta fuit, a <m>\lambda</m> sint independentes, liquet, etiam <m>Z</m> a <m>\lambda</m> non pendere, siue locum habere, quicunque integer per <m>n</m> non diuisibilis pro <m>\lambda</m> accipiatur. Quare aequ. <m>Z</m> satisfiet, cuicunque ex <m>e</m> aggregatis <m>(f, 1)</m>, <m>(f, g)</m>, <m>(f, gg) \ldots (f, g^{e-1})</m> aequalis statuatur <m>p</m>, vnde sponte sequitur, haec aggregata omnia inaequalia esse non posse, sed ad minimum duo inter se aequalia esse debere. Contineat vnum e duobus talibus aggregatis aequalibus radices <m>[\zeta]</m>, <m>[\zeta']</m>, <m>[\zeta'']</m> etc., alterum has <m>[\eta]</m>, <m>[\eta']</m>, <m>[\eta'']</m> etc., supponamusque (quod licet), omnes numeros <m>\zeta</m>, <m>\zeta'</m>, <m>\zeta''</m> etc., <m>\eta</m>, <m>\eta'</m>, <m>\eta''</m> etc. esse positiuos et <m>\lt n</m>; manifesto omnes etiam diuersi erunt, nullusque <m>= 0</m>. Designetur functio <m>x^{\zeta} +</m>
+                    <!-- page 611 (PDF 639) -->
+                    <m>x^{\zeta'} + x^{\zeta''} + \text{etc.} - x^{\eta} - x^{\eta'} - x^{\eta''} - \text{etc.}</m>, cuius terminus summus non vltra <m>x^{n-1}</m> ascendet, per <m>Y</m>, patetque fieri <m>Y = 0</m> si statuatur <m>x = [1]</m>; hinc <m>Y</m> implicabit factorem <m>x - [1]</m>, quem cum functione in praec. per <m>X</m> denotata <em>communem</em> habebit; hoc vero absurdum esse facile monstrari poterit. Si enim <m>Y</m> cum <m>X</m> vllum factorem communem haberet, diuisor communis <em>maximus</em> functionum <m>X</m>, <m>Y</m> (quem certo vsque ad <m>n - 1</m> dimensiones ascendere non posse iam inde patet, quod <m>Y</m> per <m>x</m> est diuisibilis), omnes coëfficientes suos rationales haberet, vt e natura operationum, diuisorem communem maximum duarum talium functionum inuestigandi quarum coëfficientes omnes sunt rationales, sponte sequitur. Sed in <xref ref="sectio7-art-341" text="custom">art. 341</xref> ostendimus, <m>X</m> implicare non posse factorem pauciorum quam <m>n - 1</m> dimensionum, cuius coëfficientes omnes sint rationales: quamobrem suppositio, esse <m>\mathfrak{N} = 0</m>, consistere nequit.
+                </p>
+            </proof>
+        </theorem>
+        <!-- Original: "Ex." run-in, art. 346 -->
+        <example xml:id="sectio7-example-346">
+            <p>
+                Pro <m>n = 19</m>, <m>f = 6</m>, fit <m>pp = 6 + 2p + p' + 2p''</m>, vnde et ex <m>0 = 1 + p + p' + p''</m> deducitur <m>p' = 4 - pp</m>, <m>p'' = -5 - p + pp</m>. Quare <m>(6, 2) = 4 - (6, 1)^2</m>, <m>(6, 4) = -5 - (6, 1) + (6, 1)^2</m>; <m>(6, 4) = 4 - (6, 2)^2</m>, <m>(6, 1) = -5 - (6, 2) + (6, 2)^2</m>; <m>(6, 1) = 4 - (6, 4)^2</m>, <m>(6, 2) = -5 - (6, 4) + (6, 4)^2</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 347 -->
+    <section xml:id="sectio7-art-347">
+        <title/>
+        <!-- Original: "Theorema." run-in, art. 347 -->
+        <theorem xml:id="sectio7-theorem-347">
+            <statement>
+                <p>
+                    <!-- "inuariabilis" is letterspaced in the italic statement. -->
+                    Si <m>F = \varphi(t, u, v \ldots)</m> est functio <em>inuariabilis</em><!-- Original: footnote *) --><fn>Functiones inuariabiles eas vocari constat, quibus omnes indeterminatae eodem modo insunt, siue clarius, quae non <!-- The footnote continues at the foot of page 612 (PDF 640). --> mutantur, quomodocunque indeterminatae inter se permutentur; cuiusmodi sunt e. g. summa omnium, productum ex omnibus, summa productorum e binis etc.</fn> algebraica rationalis integra
+                    <!-- page 612 (PDF 640) -->
+                    <m>f</m> indeterminatarum <m>t</m>, <m>u</m>, <m>v</m> etc., atque substituendo pro his <m>f</m> radices in periodo <m>(f, \lambda)</m> contentas valor ipsius <m>F</m> per praecepta <xref ref="sectio7-art-340" text="custom">art. 340</xref> ad formam <m>A + A'[1] + A''[2] + \text{etc.} = W</m> reducitur: radices quae in hac expressione ad eandem periodum quamcunque <m>f</m> terminorum pertinent coëfficientes aequales habebunt.
+                </p>
+            </statement>
+            <!-- Original: "Dem." -->
+            <proof>
+                <p>
+                    Sint <m>[p]</m>, <m>[q]</m> duae radices ad vnam eandemque periodum pertinentes, supponanturque <m>p</m>, <m>q</m> positiui et minores quam <m>n</m>, ita vt demonstrare oporteat, <m>[p]</m> et <m>[q]</m> in <m>W</m> eundem coëfficientem habere. Sit <m>q \equiv pg^{\nu e}</m> (mod. <m>n</m>); sint porro radices in <m>(f, \lambda)</m> contentae <m>[\lambda]</m>, <m>[\lambda']</m>, <m>[\lambda'']</m> etc., vbi numeros <m>\lambda</m>, <m>\lambda'</m>, <m>\lambda''</m> etc. positiuos et minores quam <m>n</m> supponimus; denique sint residua minima positiua numerorum <m>\lambda g^{\nu e}</m>, <m>\lambda' g^{\nu e}</m>, <m>\lambda'' g^{\nu e}</m> etc., secundum modulum <m>n</m>, haec <m>\mu</m>, <m>\mu'</m>, <m>\mu''</m> etc., quae manifesto cum numeris <m>\lambda</m>, <m>\lambda'</m>, <m>\lambda''</m> etc. identici erunt, etsi ordine transposito. Iam ex <xref ref="sectio7-art-340" text="custom">art. 340</xref> patet, <m>\varphi(\lambda g^{\nu e}, \lambda' g^{\nu e}, \lambda'' g^{\nu e} \ldots) = </m> (I) reduci ad <m>A + A'[g^{\nu e}] + A''[2g^{\nu e}] + \text{etc.}</m> aut ad <m>A + A'[\theta] + A''[\theta'] + \text{etc.} = (W')</m>, designando per <m>\theta</m>, <m>\theta'</m> etc. residua minima numerorum <m>g^{\nu e}</m>, <m>2g^{\nu e}</m> etc. secundum modulum <m>n</m>, vnde manifestum est, <m>[q]</m> habere eundem coëfficientem in <m>(W')</m>, quem <m>[p]</m> habeat in <m>(W)</m>. Sed nullo negotio perspicitur, ex euolutione expressionis (I) idem prouenire atque ex euolutione huius <m>\varphi(\mu, \mu', \mu'' \text{ etc.})</m> quoniam <m>\mu \equiv \lambda g^{\nu e}</m>, <m>\mu' \equiv \lambda' g^{\nu e}</m> etc. (mod. <m>n</m>); haec vero expressio idem producit ac haec <m>\varphi(\lambda, \lambda', \lambda''</m>
+                    <!-- page 613 (PDF 641) -->
+                    etc.), quoniam numeri <m>\mu</m>, <m>\mu'</m>, <m>\mu''</m> etc. ordine tantum ab his <m>\lambda</m>, <m>\lambda'</m>, <m>\lambda''</m> etc. discrepant, cuius in functione inuariabili nihil interest. Hinc colligitur, <m>W'</m> omnino identicam fore cum <m>W</m>; quamobrem radix <m>[q]</m> eundem coëfficientem in <m>W</m> habebit vt <m>[p]</m>. <em>Q. E. D.</em>
+                </p>
+            </proof>
+        </theorem>
+        <p>
+            Hinc manifestum est, <m>W</m> reduci posse sub formam <m>A + a(f, 1) + a'(f, g) + a''(f, gg) \ldots + a^{\varepsilon}(f, g^{e-1})</m>, ita vt coëfficientes <m>A</m>, <m>a \ldots a^{\varepsilon}</m> sint quantitates determinatae, quae insuper integri erunt, si omnes coëfficientes rationales in <m>F</m> sunt integri. <mdash/> Ita e. g. si <m>n = 19</m>, <m>f = 6</m>, <m>\lambda = 1</m>, atque functio <m>\varphi</m> designat aggregatum productorum e binis indeterminatis, eius valor reducitur ad <m>3 + (6, 1) + (6, 4)</m>.
+        </p>
+        <p>
+            Porro facile perspicietur, si postea pro <m>t</m>, <m>u</m>, <m>v</m> etc. radices ex alia periodo <m>(f, k\lambda)</m> substituantur, valorem ipsius <m>F</m> fieri <m>A + a(f, k) + a'(f, kg) + a''(f, kgg) + \text{etc.}</m>
+        </p>
+    </section>
+
+    <!-- Original: art. 348 -->
+    <section xml:id="sectio7-art-348">
+        <title/>
+        <p>
+            Quum in aequatione quacunque <m>x^f - \alpha x^{f-1} + \beta x^{f-2} - \gamma x^{f-3} \ldots = 0</m> coëfficientes <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. sint functiones inuariabiles radicum, puta <m>\alpha</m> summa omnium, <m>\beta</m> summa productorum e binis, <m>\gamma</m> summa productorum e ternis etc.: in aequatione cuius radices sunt radices in periodo <m>(f, \lambda)</m> contentae coëfficiens primus erit <m>= (f, \lambda)</m>, singuli reliqui vero sub formam talem <m>A + a(f, 1) + a'(f, g) \ldots + a^{\varepsilon}(f, g^{e-1})</m> reduci poterunt, vbi omnes <m>A</m>, <m>a</m>, <m>a'</m> etc. erunt integri; praetereaque patet, aequationem cuius radices sint radices in quacunque alia periodo <m>(f, k\lambda)</m> contentae ex illa
+            <!-- page 614 (PDF 642) -->
+            deriuari, si in singulis coëfficientibus pro <m>(f, 1)</m> substituatur <m>(f, k)</m>; pro <m>(f, g)</m>, <m>(f, kg)</m> et generaliter pro <m>(f, p)</m>, <m>(f, kp)</m>. Hoc itaque modo assignari poterunt <m>e</m> aequationes <m>z = 0</m>, <m>z' = 0</m>, <m>z'' = 0</m> etc., quarum radices sint radices contentae in <m>(f, 1)</m>, in <m>(f, g)</m>, <m>(f, gg)</m> etc., quamprimum <m>e</m> aggregata <m>(f, 1)</m>, <m>(f, g)</m>, <m>(f, gg)</m> etc. innotuerunt, aut potius quamprimum <em>vnum</em> quodcunque eorum inuentum est, quoniam per <xref ref="sectio7-art-347" text="custom">art. praec.</xref> ex vno omnia reliqua rationaliter deducere licet. Quo pacto simul functio <m>X</m> in <m>e</m> factores <m>f</m> dimensionum resoluta habetur: productum enim e functionibus <m>z</m>, <m>z'</m>, <m>z''</m> etc. manifesto erit <m>= X</m>.
+        </p>
+        <!-- Original: "Ex." run-in, art. 348 -->
+        <example xml:id="sectio7-example-348">
+            <p>
+                Pro <m>n = 19</m> summa omnium radicum in periodo <m>(6, 1)</m> est <m>= (6, 1) = \alpha</m>; summa productorum e binis fit <m>= 3 + (6, 1) + (6, 4) = \beta</m>; similiter summa productorum e ternis inuenitur <m>= 2 + 2(6, 1) + (6, 2) = \gamma</m>; summa productorum e quaternis <m>= 3 + (6, 1) + (6, 4) = \delta</m>; summa productorum e quinis <m>= (6, 1) = \varepsilon</m>; productum ex omnibus <m>= 1</m>; quare aequatio <m>z = x^6 - \alpha x^5 + \beta x^4 - \gamma x^3 + \delta xx - \varepsilon x + 1 = 0</m> omnes radices in <m>(6, 1)</m> contentas complectitur. Quodsi in coëfficientibus <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. pro <m>(6, 1)</m>, <m>(6, 2)</m>, <m>(6, 4)</m> resp. substituantur <m>(6, 2)</m>, <m>(6, 4)</m>, <m>(6, 1)</m>, prodibit aequatio <m>z' = 0</m>, quae radices in <m>(6, 2)</m> complectetur; et si eadem commutatio hic denuo applicatur, habebitur aequatio <m>z'' = 0</m>, radices in <m>(6, 4)</m> complectens, productumque <m>zz'z''</m> erit <m>= X</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 349 -->
+    <section xml:id="sectio7-art-349">
+        <title/>
+        <p>
+            Plerumque commodius est, praesertim quoties <m>f</m> est numerus magnus, coëfficientes
+            <!-- page 615 (PDF 643) -->
+            <m>\beta</m>, <m>\gamma</m> etc. secundum theorema Newtonianum e summis potestatum radicum deducere. Scilicet sponte patet, summam quadratorum radicum in <m>(f, \lambda)</m> contentarum esse <m>= (f, 2\lambda)</m>, summam cuborum <m>= (f, 3\lambda)</m> etc. Scribendo itaque breuitatis caussa pro <m>(f, \lambda)</m>, <m>(f, 2\lambda)</m>, <m>(f, 3\lambda)</m>, etc. <m>q</m>, <m>q'</m>, <m>q''</m> etc. erit <m>\alpha = q</m>, <m>2\beta = \alpha q - q'</m>, <m>3\gamma = \beta q - \alpha q' + q''</m> etc., vbi producta e duabus periodis per <xref ref="sectio7-art-345" text="custom">art. 345</xref> statim in summas periodorum sunt conuertenda. Ita in exemplo nostro, scribendo pro <m>(6, 1)</m>, <m>(6, 2)</m>, <m>(6, 4)</m> resp. <m>p</m>, <m>p'</m>, <m>p''</m> fiunt <m>q</m>, <m>q'</m>, <m>q''</m>, <m>q'''</m>, <m>q^{\mathrm{IV}}</m>, <m>q^{\mathrm{V}}</m> resp. <m>= p, p', p', p'', p', p''</m>; hinc <m>\alpha = p</m>, <m>2\beta = pp - p' = 6 + 2p + 2p''</m>; <m>3\gamma = (3 + p + p'')p - pp' + p' = 6 + 6p + 3p'</m>; <m>4\delta = (2 + 2p + p')p - (3 + p + p'')p' + pp' - p'' = 12 + 4p + 4p''</m> etc. Ceterum sufficit semissem coëfficientium tantum hoc modo computare; etenim non difficile probatur, vltimos ordine inuerso primis vel aequales esse puta vltimum <m>= 1</m>, penultimum <m>= \alpha</m>, antepenultimum <m>= \beta</m> etc., vel ex iisdem resp. deduci, si pro <m>(f, 1)</m>, <m>(f, g)</m> etc. substituantur <m>(f, -1)</m>, <m>(f, -g)</m> etc. siue <m>(f, n - g)</m>, <m>(f, n - 1)</m> etc. Casus prior locum habet quando <m>f</m> est par; posterior quando <m>f</m> impar; coëfficiens vltimus autem semper fit <m>= 1</m>. Fundamentum huius rei innititur theoremati art. 79<!-- XREF: sectio3, art. 79 -->; sed breuitatis caussa huic argumento non immoramur.
+        </p>
+    </section>
+
+    <!-- Original: art. 350 -->
+    <section xml:id="sectio7-art-350">
+        <title/>
+        <!-- Original: "Theorema." run-in, art. 350 -->
+        <theorem xml:id="sectio7-theorem-350">
+            <statement>
+                <p>
+                    Sit <m>n - 1</m> productum e tribus integris positiuis <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>; constet periodus <m>(\beta\gamma, \lambda)</m>, quae est <m>\beta\gamma</m> terminorum, ex <m>\beta</m> periodis minoribus <m>\gamma</m> terminorum his <m>(\gamma, \lambda)</m>, <m>(\gamma, \lambda')</m>, <m>(\gamma, \lambda'')</m> etc.; supponamusque, si in functione <m>\beta</m> indeterminatarum, si<!-- page 616 (PDF 644) -->militer affecta vt in <!-- As printed: "art. praec."; the Errata (p. 616, l. 1 and 4) read "347". The link goes to the preceding article, as printed. --><xref ref="sectio7-art-349" text="custom">art. praec.</xref>, puta in <m>F = \varphi(t, u, v \ldots)</m> pro indeterminatis <m>t</m>, <m>u</m>, <m>v</m> etc. substituantur aggregata <m>(\gamma, \lambda)</m>, <m>(\gamma, \lambda')</m>, <m>(\gamma, \lambda'')</m> etc. resp., eius valorem per praecepta <xref ref="sectio7-art-349" text="custom">art. praec.</xref> reduci ad <!-- As printed: "(λ, g^{αβ−1})" in the last term, λ where γ is meant (a clear λ on the zoom). The exponent β is the curled form. --><m>A + a(\gamma, 1) + a'(\gamma, g) \ldots + a^{\zeta}(\gamma, g^{\alpha\beta - \alpha}) \ldots + a^{\theta}(\lambda, g^{\alpha\beta - 1}) = W</m>. Tum dico, si <m>F</m> sit functio inuariabilis, eas periodos in <m>W</m>, quae sub eadem periodo <m>\beta\gamma</m> terminorum contentae sint, i. e. generaliter tales <m>(\gamma, g^{\mu})</m> et <m>(\gamma, g^{\alpha\nu + \mu})</m> designante <m>\nu</m> integrum quemcunque, coëfficientes eosdem habituras esse.
+                </p>
+            </statement>
+            <!-- Original: "Dem." -->
+            <proof>
+                <p>
+                    Quum periodus <m>(\beta\gamma, \lambda g^{\alpha})</m> identica sit cum hac <m>(\beta\gamma, \lambda)</m>, minores hae <m>(\gamma, \lambda g^{\alpha})</m>, <m>(\gamma, \lambda' g^{\alpha})</m>, <m>(\gamma, \lambda'' g^{\alpha})</m> etc., e quibus manifesto prior constat, necessario cum iis conuenient e quibus posterior constat, etsi alio ordine. Quodsi itaque, illis pro <m>t</m>, <m>u</m>, <m>v</m> etc. resp. substitutis, <m>F</m> in <m>W'</m> transire supponitur, <m>W'</m> coincidet cum <m>W</m>. At per <xref ref="sectio7-art-347" text="custom">art. 347</xref> erit <m>W' = A + a(\gamma, g^{\alpha}) + a'(\gamma, g^{\alpha + 1}) \ldots + a^{\zeta}(\gamma, g^{\alpha\beta}) \ldots + a^{\theta}(\gamma, g^{\alpha\beta + \alpha - 1}) = A + a(\gamma, g^{\alpha}) + a'(\gamma, g^{\alpha + 1}) \ldots + a^{\zeta}(\gamma, 1) \ldots + a^{\theta}(\gamma, g^{\alpha - 1})</m>; quare quum haec expressio cum <m>W</m> conuenire debeat, coëfficiens primus, secundus, tertius etc. in <m>W</m> (incipiendo ab <m>a</m>) necessario conueniet cum <m>\alpha + 1^{\mathrm{to}}</m>, <m>\alpha + 2^{\mathrm{to}}</m>, <m>\alpha + 3^{\mathrm{to}}</m> etc., vnde nullo negotio concluditur, generaliter coëfficientes periodorum <m>(\gamma, g^{\mu})</m>, <m>(\gamma, g^{\alpha + \mu})</m>, <m>(\gamma, g^{2\alpha + \mu}) \ldots (\gamma, g^{\nu\alpha + \mu})</m>, qui sunt <m>\mu + 1^{\mathrm{tus}}</m>, <m>\alpha + \mu + 1^{\mathrm{tus}}</m>, <m>2\alpha + \mu + 1^{\mathrm{tus}} \ldots \nu\alpha + \mu + 1^{\mathrm{tus}}</m>, inter se conuenire debere. <em>Q. E. D.</em>
+                </p>
+            </proof>
+        </theorem>
+        <p>
+            Hinc manifestum est, <m>W</m> reduci posse ad formam <m>A + a(\beta\gamma, 1) + a'(\beta\gamma, g) \ldots + a^{\varepsilon}(\beta\gamma, g^{\alpha - 1})</m>, vbi omnes coëfficientes <m>A</m>, <m>a</m> etc. integri
+            <!-- page 617 (PDF 645) -->
+            erunt, si omnes coëfficientes determinati in <m>F</m> sunt integri. Porro facile perspicietur, si postea pro indeterminatis in <m>F</m> substituantur <m>\beta</m> periodi <m>\gamma</m> terminorum in alia periodo <m>\beta\gamma</m> terminorum puta in <m>(\beta\gamma, \lambda k)</m> contentae, quae manifesto erunt <m>(\gamma, \lambda k)</m>, <m>(\gamma, \lambda' k)</m>, <m>(\gamma, \lambda'' k)</m> etc., valorem inde prodeuntem fore <m>A + a(\beta\gamma, k) + a'(\beta\gamma, gk) \ldots + a^{\varepsilon}(\beta\gamma, g^{\alpha - 1}k)</m>.
+        </p>
+        <p>
+            Ceterum patet, theorema ad eum quoque casum extendi posse, vbi <m>\alpha = 1</m>, siue <m>\beta\gamma = n - 1</m>; scilicet hic <em>omnes</em> coëfficientes in <m>W</m> aequales erunt, vnde <m>W</m> reducetur sub formam <m>A + a(\beta\gamma, 1)</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 351 -->
+    <section xml:id="sectio7-art-351">
+        <title/>
+        <p>
+            Retentis itaque omnibus signis <xref ref="sectio7-art-350" text="custom">art. praec.</xref>, manifestum est, singulos coëfficientes aequationis, cuius radices sunt <m>\beta</m> aggregata <m>(\gamma, \lambda)</m>, <m>(\gamma, \lambda')</m>, <m>(\gamma, \lambda'')</m> etc., sub formam talem <m>A + a(\beta\gamma, 1) + a'(\beta\gamma, g) \ldots + a^{\varepsilon}(\beta\gamma, g^{\alpha - 1})</m> reduci posse, atque numeros <m>A</m>, <m>a</m> etc. omnes fieri integros; aequationem autem, cuius radices sint <m>\beta</m> periodi <m>\gamma</m> terminorum in alia periodo <m>(\beta\gamma, k\lambda)</m> contentae, ex illa deriuari, si vbique in coëfficientibus pro qualibet periodo <m>(\beta\gamma, \mu)</m> substituatur <!-- As printed: "(βγ, kμ" without the closing bracket. --><m>(\beta\gamma, k\mu</m>. Si igitur <m>\alpha = 1</m>, omnes <m>\beta</m> periodi <m>\gamma</m> terminorum <!-- The i of "determinabuntur" is a small raised letter on the page (a displaced sort). -->determinabuntur per aequationem <m>\beta^{\mathrm{ti}}</m> gradus, cuius singuli coëfficientes sub formam <m>A + a(\beta\gamma, 1)</m> rediguntur, <em>adeoque sunt quantitates cognitae</em>, quoniam <m>(\beta\gamma, 1) = (n - 1, 1) = -1</m>. Si vero <m>\alpha \gt 1</m>, coëfficientes aequationis, cuius radices sunt omnes periodi <m>\gamma</m> terminorum in aliqua periodo data <m>\beta\gamma</m> terminorum contentae, quantitates cognitae erunt,
+            <!-- page 618 (PDF 646) -->
+            simulac valores numerici omnium <m>\alpha</m> periodorum <m>\beta\gamma</m> terminorum innotuerunt. <mdash/> Ceterum calculus coëfficientium harum aequationum saepe commodius instituitur, praesertim quando <m>\beta</m> non est valde paruus, si primo summae potestatum radicum eruuntur, ac dein ex his per theorema Newtonianum coëfficientes deducuntur, simili modo vt supra <xref ref="sectio7-art-349" text="custom">art. 349</xref>.
+        </p>
+        <!-- Original: "Ex. I." and "II." run-in, art. 351 -->
+        <example xml:id="sectio7-example-351">
+            <p>
+                I. Quaeritur pro <m>n = 19</m> aequatio cuius radices sint aggregata <m>(6, 1)</m>, <m>(6, 2)</m>, <m>(6, 4)</m>. Designando has radices per <m>p</m>, <m>p'</m>, <m>p''</m> resp., et aequationem quaesitam per <m>x^3 - Axx + Bx - C = 0</m>, fit <m>A = p + p' + p''</m>, <m>B = pp' + pp'' + p'p''</m>, <m>C = pp'p''</m>. Hinc <m>A = (18, 1) = -1</m>; porro habetur <m>pp' = p + 2p' + 3p''</m>, <m>pp'' = 2p + 3p' + p''</m>, <m>p'p'' = 3p + p' + 2p''</m>, vnde <m>B = 6(p + p' + p'') = 6(18, 1) = -6</m>; denique fit <m>C = (p + 2p' + 3p'')p'' = 3(6, 0) + 11(p + p' + p'') = 18 - 11 = 7</m>; quare aequatio quaesita <m>x^3 + xx - 6x - 7 = 0</m>. <mdash/> Vtendo methodo altera habemus <m>p + p' + p'' = -1</m>; <m>pp = 6 + 2p + p' + 2p''</m>, <m>p'p' = 6 + 2p' + p'' + 2p</m>, <m>p''p'' = 6 + 2p'' + p + 2p'</m>, vnde <m>pp + p'p' + p''p'' = 18 + 5(p + p' + p'') = 13</m>; similiterque <m>p^3 + p'^3 + p''^3 = 36 + 34(p + p' + p'') = 2</m>; hinc per theorema Newtonianum eadem aequatio deriuatur vt ante.
+            </p>
+            <p>
+                II. Quaeritur pro <m>n = 19</m> aequatio cuius radices sint aggregata <m>(2, 1)</m>, <m>(2, 7)</m>, <m>(2, 8)</m>. Quibus resp. per <m>q</m>, <m>q'</m>, <m>q''</m> designatis, inuenitur <m>q + q' + q'' = (6, 1)</m>, <m>qq' + qq'' + q'q'' = (6, 1) + (6, 4)</m>, <m>qq'q'' = 2 + (6, 2)</m>, vnde,
+                <!-- page 619 (PDF 647) -->
+                retentis signis ex. praec., aequatio quaesita erit <m>x^3 - pxx + (p + p'')x - 2 - p' = 0</m>. <mdash/> Aequatio cuius radices sunt aggregata <m>(2, 2)</m>, <m>(2, 3)</m>, <m>(2, 5)</m>, sub <m>(6, 2)</m> contenta, e praecedente deducitur, substituendo pro <m>p</m>, <m>p'</m>, <m>p''</m> resp. <m>p'</m>, <m>p''</m>, <m>p</m>, eademque substitutione iterum facta, prodit aequatio, cuius radices sunt aggregata <m>(2, 4)</m>, <m>(2, 6)</m>, <m>(2, 9)</m> sub <m>(6, 4)</m> contenta.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 352 -->
+    <section xml:id="sectio7-art-352">
+        <title/>
+        <p>
+            Theoremata praecedentia cum consectariis annexis praecipua totius theoriae momenta continent, modusque valores radicum <m>\Omega</m> inueniendi paucis iam tradi poterit.
+        </p>
+        <p>
+            Ante omnia accipiendus est numerus <m>g</m>, qui pro modulo <m>n</m> sit radix primitiua, residuaque minima potestatum ipsius <m>g</m> vsque ad <m>g^{n-2}</m> secundum modulum <m>n</m> eruenda. Resoluatur <m>n - 1</m> in factores, et quidem, si problema ad aequationes gradus quam infimi reducere lubet, in factores primos; sint hi (ordine prorsus arbitrario) <m>\alpha</m>, <m>\beta</m>, <m>\gamma \ldots \zeta</m>, ponaturque <m>\frac{n - 1}{\alpha} = \beta\gamma \ldots \zeta = a</m>, <m>\frac{n - 1}{\alpha\beta} = \gamma \ldots \zeta = b</m> etc. Distribuantur omnes radices <m>\Omega</m> in <m>\alpha</m> periodos <m>a</m> terminorum; hae singulae rursus in <m>\beta</m> periodos <m>b</m> terminorum; hae singulae denuo in <m>\gamma</m> periodos etc. Quaeratur per <xref ref="sectio7-art-350" text="custom">art. 350</xref> aequatio <!-- As printed: "a^{ti}"; the Errata (p. 619, l. 6 a calce) read α^{ti}. --><m>a^{\mathrm{ti}}</m> gradus <m>(A)</m>, cuius radices sint illa <m>\alpha</m> aggregata <m>a</m> terminorum, quorum itaque valores per resolutionem huius aequationis innotescent.
+        </p>
+        <p>
+            At hic difficultas oritur, quum incertum videatur, cuinam radici aequationis <m>(A)</m> quoduis aggregatum aequale statuendum sit, puta quae<!-- page 620 (PDF 648) -->nam radix per <m>(a, 1)</m>, quaenam per <m>(a, g)</m> etc. denotari debeat: huic rei sequenti modo remedium afferri poterit. Per <m>(a, 1)</m> designari potest radix quaecunque aequationis <m>(A)</m>; quum enim quaeuis radix huius aequ. sit aggregatum <m>a</m> radicum ex <m>\Omega</m>, omninoque arbitrarium sit, quaenam radix ex <m>\Omega</m> per <m>[1]</m> denotetur, manifesto supponere licebit, aliquam ex iis radicibus, e quibus radix quaecunque data aequ. <m>(A)</m> constat, per <m>[1]</m> exprimi, vnde illa radix aequ. <m>(A)</m> fiet <m>(a, 1)</m>; radix <m>[1]</m> vero hinc nondum penitus determinatur, sed etiamnum prorsus arbitrarium seu indefinitum manet, quamnam radicem ex iis quae <m>(a, 1)</m> constituunt pro <m>[1]</m> adoptare velimus. Simulac vero <m>(a, 1)</m> determinatum est, etiam omnia reliqua aggregata <m>a</m> terminorum rationaliter inde deduci poterunt (<xref ref="sectio7-art-346" text="custom">art. 346</xref>). Hinc simul patet, vnicam tantummodo radicem per huius resolutionem eruere oportere. <mdash/> Potest etiam methodus sequens, minus directa, ad hunc finem adhiberi. Accipiatur pro <m>[1]</m> radix determinata, i. e. ponatur <m>[1] = \cos \frac{kP}{n} + i \sin \frac{kP}{n}</m>, integro <m>k</m> ad lubitum electo, ita tamen vt per <m>n</m> non sit diuisibilis; quo facto etiam <m>[2]</m>, <m>[3]</m> etc. radices determinatas indicabunt, vnde etiam aggregata <m>(a, 1)</m>, <m>(a, g)</m> etc. <!-- As printed: "quemtitates". -->quemtitates determinatas designabunt. Quibus e tabulis sinuum leui tantum calamo computatis, puta ea praecisione, vt quae maiore quaeue minora sint decidi possit, nullum dubium superesse poterit, quibusnam signis singulae radices aequ. <m>(A)</m> sint distinguendae.
+        </p>
+        <p>
+            <!-- As printed: "innenta" (turned u). -->
+            Quando hoc modo omnia <m>\alpha</m> aggregata <m>a</m> terminorum innenta sunt, inuestigetur per <xref ref="sectio7-art-350" text="custom">art. 350</xref>
+            <!-- page 621 (PDF 649) -->
+            aequatio <m>(B)</m> <m>\beta^{\mathrm{ti}}</m> gradus, cuius radices sint <m>\beta</m> aggregata <m>b</m> terminorum sub <m>(a, 1)</m> contenta; coëfficientes huius aequationis omnes erunt quantitates cognitae. Quum adhuc arbitrarium sit, quaenam ex <m>a = \beta b</m> radicibus sub <m>(a, 1)</m> contentis per <m>[1]</m> denotetur, quaelibet radix data aequ. <m>(B)</m> per <m>(b, 1)</m> exprimi poterit, quia manifesto supponere licet, aliquam <m>b</m> radicum e quibus composita est per <m>[1]</m> denotari. Inuestigetur itaque vna radix quaecunque aequationis <m>(B)</m> per eius resolutionem, statuatur <m>= (b, 1)</m>, deriuenturque inde per <xref ref="sectio7-art-346" text="custom">art. 346</xref> omnia reliqua aggregata <m>b</m> terminorum. Hoc modo simul calculi confirmationem nanciscimur, quum semper ea aggregata <m>b</m> terminorum, quae ad easdem periodos <m>a</m> terminorum pertinent, summas notas conficere debeant. <mdash/> In quibusdam casibus aeque expeditum esse potest, <m>\alpha - 1</m> alias aequationes <m>\beta^{\mathrm{ti}}</m> gradus eruere, quarum radices sint resp. singula <m>\beta</m> aggregata <m>b</m> terminorum in reliquis periodis <m>a</m> terminorum, <m>(a, g)</m>, <m>(a, gg)</m> etc. contenta, atque <em>omnes</em> radices tum harum aequationum tum aequationis <m>B</m> per resolutionem inuestigare: tunc vero simili modo vt supra adiumento tabulae sinuum decidere oportebit, quibusnam periodis <m>b</m> terminorum singulae radices hoc modo prodeuntes aequales statui debeant. Ceterum ad hocce iudicium varia alia artificia adhiberi possunt, quae hoc loco complete explicare non licet; vnum tamen, pro eo casu vbi <m>\beta = 2</m>, quod imprimis vtile est, ac per exempla breuius quam per praecepta declarari poterit, in exemplis sequentibus cognoscere licebit.
+        </p>
+        <!-- page 622 (PDF 650) -->
+        <p>
+            Postquam hoc modo valores omnium <m>\alpha\beta</m> aggregatorum <m>b</m> terminorum inuenti sunt, prorsus simili modo hinc per aequationum <m>\gamma^{\mathrm{ti}}</m> gradus omnia <m>\alpha\beta\gamma</m> aggregata <m>c</m> terminorum determinari poterunt. Scilicet <em>vel vnam</em> aequationem <m>\gamma^{\mathrm{ti}}</m> gradus cuius radices sint <m>\gamma</m> aggregata <m>c</m> terminorum sub <m>(b, 1)</m> contenta, per <xref ref="sectio7-art-350" text="custom">art. 350</xref> eruere; per eius resolutionem vnam radicem quamcunque elicere, et <m>= (c, 1)</m> statuere, tandemque hinc per <xref ref="sectio7-art-346" text="custom">art. 346</xref> omnia reliqua similia aggregata deducere oportebit; <em>vel</em> simili modo omnino <m>\alpha\beta</m> aequationes <m>\gamma^{\mathrm{ti}}</m> gradus euoluere, quarum radices sint resp. <m>\gamma</m> aggregata <m>c</m> terminorum in singulis periodis <m>b</m> terminorum contenta, valores omnium radicum omnium harum aequationum per resolutionem extrahere, tandemque ordinem harum radicum perinde vt supra adiumento tabulae sinuum, vel, pro <m>\gamma = 2</m>, per artificium infra in exemplis ostendendum determinare.
+        </p>
+        <p>
+            Hoc modo pergendo, manifesto tandem omnia <m>\frac{n - 1}{\zeta}</m> aggregata <m>\zeta</m> terminorum habebuntur; euoluendo itaque per <xref ref="sectio7-art-348" text="custom">art. 348</xref> aequationem <m>\zeta^{\mathrm{ti}}</m> gradus, cuius radices sint <m>\zeta</m> radices ex <m>\Omega</m> in <m>(\zeta, 1)</m> contentae, huius coëfficientes omnes erunt quantitates cognitae; quodsi per resolutionem vna eius radix quaecunque elicitur, hanc <m>= [1]</m> statuere licebit, omnesque reliquae radices <m>\Omega</m> per huius potestates habebuntur. Si magnis placet, etiam <em>omnes</em> radices illius aequationis per resolutionem erui, <!-- As printed: "praetereaquae". -->praetereaquae per solutionem <m>\frac{n - 1}{\zeta} - 1</m> aliarum aequationum <m>\zeta^{\mathrm{ti}}</m> gradus, quae resp. omnes <m>\zeta</m> radices in singulis reliquis perio<!-- page 623 (PDF 651) -->dis <m>\zeta</m> terminorum contentas exhibent, omnes reliquae radices <m>\Omega</m> inueniri poterunt.
+        </p>
+        <p>
+            <!-- "functionis": the letters "ni" are worn on the page ("functior's"); "singulos": the l is a displaced raised sort. -->
+            Ceterum patet, simulac prima aequatio <m>(A)</m> soluta sit, siue simulac valores omnium <m>\alpha</m> aggregatorum <m>a</m> terminorum habeantur, etiam resolutionem functionis <m>X</m> in <m>\alpha</m> factores <m>a</m> dimensionum per <xref ref="sectio7-art-348" text="custom">art. 348</xref> sponte haberi; porroque post solutionem aequ. <m>(B)</m>, siue postquam valores omnium <m>\alpha\beta</m> aggregatorum <m>b</m> terminorum inuenti sint, singulos illos factores iterum in <m>\beta</m>, siue <m>X</m> in <m>\alpha\beta</m> factores <m>b</m> dimensionum resolui etc.
+        </p>
+    </section>
+
+    <!-- Original: art. 353 -->
+    <section xml:id="sectio7-art-353">
+        <title/>
+        <!-- Original: "Exemplum primum pro n = 19." italic run-in, art. 353 -->
+        <example xml:id="sectio7-example-353">
+            <title>Exemplum primum pro <m>n = 19</m></title>
+            <p>
+                Quum hic fiat <m>n - 1 = 3 \cdot 3 \cdot 2</m>, inuentio radicum <m>\Omega</m> ad solutionem duarum aequationum cubicarum vniusque quadraticae est reducenda. Hoc exemplum eo facilius intelligetur, quod operationes necessariae ad maximam partem in praecedentibus iam sunt contentae. Accipiendo pro radice primitiua <m>g</m> numerum 2, residua minima eius potestatum haec prodeunt (exponentes potestatum in serie prima residuis sunt suprascripti).
+            </p>
+            <!-- The two rows are printed as runs of numbers separated by points: "0.1.2.3. 4. 5.6. ..." over "1.2.4.8.16.13. ...". -->
+            <tabular halign="center">
+                <row>
+                    <cell>0</cell><cell>1</cell><cell>2</cell><cell>3</cell><cell>4</cell><cell>5</cell><cell>6</cell><cell>7</cell><cell>8</cell><cell>9</cell><cell>10</cell><cell>11</cell><cell>12</cell><cell>13</cell><cell>14</cell><cell>15</cell><cell>16</cell><cell>17</cell>
+                </row>
+                <row>
+                    <cell>1</cell><cell>2</cell><cell>4</cell><cell>8</cell><cell>16</cell><cell>13</cell><cell>7</cell><cell>14</cell><cell>9</cell><cell>18</cell><cell>17</cell><cell>15</cell><cell>11</cell><cell>3</cell><cell>6</cell><cell>12</cell><cell>5</cell><cell>10</cell>
+                </row>
+            </tabular>
+            <p>
+                Hinc per artt. <xref ref="sectio7-art-344" text="custom">344</xref>, <xref ref="sectio7-art-345" text="custom">345</xref> facile deducitur distributio sequens omnium radicum <m>\Omega</m> in tres periodos senorum, harumque singularum in ternas binorum terminorum:
+            <!-- page 624 (PDF 652) -->
+            <md>
+                <mrow>\Omega = (18, 1) \left\{ \begin{array}{l}
+                (6, 1) \left\{ \begin{array}{l} (2, 1) \ldots [1], [18] \\ (2, 8) \ldots [8], [11] \\ (2, 7) \ldots [7], [12] \end{array} \right. \\
+                (6, 2) \left\{ \begin{array}{l} (2, 2) \ldots [2], [17] \\ (2, 16) \ldots [3], [16] \\ (2, 14) \ldots [5], [14] \end{array} \right. \\
+                (6, 4) \left\{ \begin{array}{l} (2, 4) \ldots [4], [15] \\ (2, 13) \ldots [6], [13] \\ (2, 9) \ldots [9], [10] \end{array} \right.
+                \end{array} \right.</mrow>
+            </md>
+            </p>
+            <p>
+                <!-- As printed: the root "1,2218761623" has no minus sign (zoomed at 600 dpi), though the values that follow and the coefficient +1,2218761623 in the equation below are those of (6, 1) = −1,2218761623. -->
+                Aequatio <m>(A)</m>, cuius radices sunt aggregata <m>(6, 1)</m>, <m>(6, 2)</m>, <m>(6, 4)</m>, inuenitur <m>x^3 + xx - 6x - 7 = 0</m>, cuius vna radix eruitur <m>= 1{,}2218761623</m>. Hanc per <m>(6, 1)</m> exprimendo fit <m>(6, 2) = 4 - (6, 1)^2 = 2{,}5070186441</m>, <m>(6, 4) = -5 - (6, 1) + (6, 1)^2 = -2{,}2851424818</m>. Hinc <m>X</m> in tres factores 6 dimensionum resoluta erit, si hi valores in <xref ref="sectio7-art-348" text="custom">art. 348</xref> substituuntur.
+            </p>
+            <p>
+                Aequatio <m>(B)</m>, cuius radices sunt aggregata <m>(2, 1)</m>, <m>(2, 7)</m>, <m>(2, 8)</m>, prodit haec <m>x^3 - (6, 1)xx + ((6, 1) + (6, 4))x - 2 - (6, 2) = 0</m> siue
+            <md>
+                <mrow>x^3 + 1{,}2218761623xx - 3{,}5070186441x -</mrow>
+                <mrow>4{,}5070186441 = 0</mrow>
+            </md>
+                cuius vna radix elicitur <m>-1{,}3545631433</m>, quam per <m>(2, 1)</m> exprimemus. Per methodum <xref ref="sectio7-art-346" text="custom">art. 346</xref> autem inueniuntur aequationes sequentes, vbi breuitatis caussa <m>q</m> pro <m>(2, 1)</m> scribitur: <m>(2, 2) = qq - 2</m>, <m>(2, 3) = q^3 - 3q</m>, <m>(2, 4) = q^4 - 4qq + 2</m>, <m>(2, 5) = q^5 - 5q^3 + 5q</m>, <m>(2, 6) =</m>
+                <!-- page 625 (PDF 653) -->
+                <!-- As printed: no sign between "7q⁵" (line end) and "14q³" (next line). -->
+                <!-- UNREADABLE: PDF page 653, the exponents of the first two terms of (2, 8) and of the first term of (2, 9) are broken in the print; supplied as 8, 6 and 9, which the sequence of formulas forces. -->
+                <m>q^6 - 6q^4 + 9qq - 2</m>, <m>(2, 7) = q^7 - 7q^5\ 14q^3 - 7q</m>, <m>(2, 8) = q^8 - 8q^6 + 20q^4 - 16qq + 2</m>, <m>(2, 9) = q^9 - 9q^7 + 27q^5 - 30q^3 + 9q</m>. Commodius quam per praecepta <xref ref="sectio7-art-346" text="custom">art. 346</xref> hae aequationes in casu praesenti per reflexiones sequentes euolui possunt. Supponendo <m>[1] = \cos \frac{kP}{19} + i \sin \frac{kP}{19}</m>, fit <m>[18] = \cos \frac{18kP}{19} + i \sin \frac{18kP}{19} = \cos \frac{kP}{19} - i \sin \frac{kP}{19}</m>, adeoque <m>(2, 1) = 2\cos \frac{kP}{19}</m>; nec non generaliter <m>[\lambda] = \cos \frac{\lambda kP}{19} + i \sin \frac{\lambda kP}{19}</m>, adeoque <m>(2, \lambda) = [\lambda] + [18\lambda] = [\lambda] + [-\lambda] = 2\cos \frac{\lambda kP}{19}</m>. Quare si <m>\frac{1}{2}q = \cos \omega</m>, erit <m>(2, 2) = 2\cos 2\omega</m>, <m>(2, 3) = 2\cos 3\omega</m> etc., vnde per aequationes notas pro cosinubus angulorum multiplicium eaedem formulae vt supra deriuantur. <mdash/> Iam ex his formulis valores numerici sequentes eliciuntur:
+            </p>
+            <!-- A vertical rule separates the two columns. -->
+            <tabular halign="left">
+                <col halign="left"/>
+                <col halign="right" right="minor"/>
+                <col halign="left"/>
+                <col halign="right"/>
+                <row>
+                    <cell><m>(2, 2) =</m></cell><cell><m>-0{,}1651586909</m></cell>
+                    <cell><m>(2, 6) =</m></cell><cell><m>0{,}4909709743</m></cell>
+                </row>
+                <row>
+                    <cell><m>(2, 3) =</m></cell><cell><m>1{,}5782810188</m></cell>
+                    <cell><m>(2, 7) =</m></cell><cell><m>-1{,}7589475024</m></cell>
+                </row>
+                <row>
+                    <cell><m>(2, 4) =</m></cell><cell><m>-1{,}9727226068</m></cell>
+                    <cell><m>(2, 8) =</m></cell><cell><m>1{,}8916344834</m></cell>
+                </row>
+                <row>
+                    <cell><m>(2, 5) =</m></cell><cell><m>1{,}0938963162</m></cell>
+                    <cell><m>(2, 9) =</m></cell><cell><m>-0{,}8033908493</m></cell>
+                </row>
+            </tabular>
+            <p>
+                Valores ipsorum <m>(2, 7)</m>, <m>(2, 8)</m> etiam ex aequatione <m>(B)</m>, cuius duae reliquae radices sunt, elici possunt, dubiumque, <em>vtra</em> harum radicum fiat <m>(2, 7)</m> et vtra <m>(2, 8)</m>, vel per calculum approximatum secundum formulas praecc., vel per tabulas sinuum tolletur, quae obiter tantum consultae ostendunt, fieri <m>(2, 1) = 2\cos \omega</m> po<!-- page 626 (PDF 654) -->nendo <m>\omega = \frac{7}{19}P</m>, vnde fieri oportet <m>(2, 7) = 2\cos \frac{49}{19}P = 2\cos \frac{8}{19}P</m>, et <m>(2, 8) = 2\cos \frac{56}{19}P = 2\cos \frac{1}{19}P</m>. <mdash/> Similiter aggregata <m>(2, 2)</m>, <m>(2, 3)</m>, <m>(2, 5)</m> etiam per aequationem <m>x^3 - (6, 2)xx + ((6, 1) + (6, 2))x - 2 - (6, 4) = 0</m>, cuius radices sunt, inuenire licet, incertitudoque, quaenam radices illis aggregatis <em>resp.</em> aequales statuendae sint, prorsus eodem modo remouebitur, vt ante; et perinde etiam aggregata <m>(2, 4)</m>, <m>(2, 6)</m>, <m>(2, 9)</m> per aequationem <m>x^3 - (6, 4)xx + ((6, 2) + (6, 4))x - 2 - (6, 1) = 0</m> elici poterunt.
+            </p>
+            <p>
+                Denique <m>[1]</m> et <m>[18]</m> sunt radices aequationis <m>xx - (2, 1)x + 1 = 0</m>, quarum altera fit <m>= \frac{1}{2}(2, 1) + i\sqrt{(1 - \frac{1}{4}(2, 1)^2)} = \frac{1}{2}(2, 1) + i\sqrt{(\frac{1}{2} - \frac{1}{4}(2, 2))}</m>, altera <m>= \frac{1}{2}(2, 1) - i\sqrt{(\frac{1}{2} - \frac{1}{4}(2, 2))}</m>, hinc valores numerici <m>= -0{,}6772815716 \pm 0{,}7357239107i</m>. Sedecim radices reliquae vel ex euolutione potestatum vtriusuis harum radicum, vel e solutione octo aliarum similium aequationum deduci possunt, vbi in methodo posteriori vel per tabulas sinuum vel per artificium in <xref ref="sectio7-art-354" text="custom">ex. sq.</xref> explicandum decidi debebit, pro vtra radice parti imaginariae signum positiuum et pro vtra negatiuum praefigendum sit. Hoc modo inuenti sunt valores sequentes, vbi signum superius radici priori, inferius posteriori respondere supponitur.
+            </p>
+            <!-- page 627 (PDF 655) -->
+            <tabular halign="left">
+                <col halign="left"/>
+                <col halign="right"/>
+                <col halign="left"/>
+                <row>
+                    <cell><m>[1]</m> et <m>[18] =</m></cell><cell><m>-0{,}6772815716</m></cell><cell><m>\pm 0{,}7357239107i</m></cell>
+                </row>
+                <row>
+                    <cell><m>[2]</m> et <m>[17] =</m></cell><cell><m>-0{,}0825793455</m></cell><cell><m>\mp 0{,}9965844930i</m></cell>
+                </row>
+                <row>
+                    <cell><m>[3]</m> et <m>[16] =</m></cell><cell><m>0{,}7891405094</m></cell><cell><m>\pm 0{,}6142127127i</m></cell>
+                </row>
+                <row>
+                    <cell><m>[4]</m> et <m>[15] =</m></cell><cell><m>-0{,}9863613034</m></cell><cell><m>\pm 0{,}1645945903i</m></cell>
+                </row>
+                <row>
+                    <cell><m>[5]</m> et <m>[14] =</m></cell><cell><m>0{,}5469481581</m></cell><cell><m>\mp 0{,}8371664783i</m></cell>
+                </row>
+                <row>
+                    <cell><m>[6]</m> et <m>[13] =</m></cell><cell><m>0{,}2454854871</m></cell><cell><m>\pm 0{,}9694002659i</m></cell>
+                </row>
+                <row>
+                    <cell><m>[7]</m> et <m>[12] =</m></cell><cell><m>-0{,}8794737512</m></cell><cell><m>\mp 0{,}4759473930i</m></cell>
+                </row>
+                <row>
+                    <cell><m>[8]</m> et <m>[11] =</m></cell><cell><m>0{,}9458172417</m></cell><cell><m>\mp 0{,}3246994692i</m></cell>
+                </row>
+                <row>
+                    <cell><m>[9]</m> et <m>[10] =</m></cell><cell><m>-0{,}4016954247</m></cell><cell><m>\pm 0{,}9157733267i</m></cell>
+                </row>
+            </tabular>
+        </example>
+    </section>
+
+    <!-- Original: art. 354 -->
+    <section xml:id="sectio7-art-354">
+        <title/>
+        <!-- Original: "Exemplum secundum pro n = 17." italic run-in, art. 354 -->
+        <example xml:id="sectio7-example-354">
+            <title>Exemplum secundum pro <m>n = 17</m></title>
+            <p>
+                Hic habetur <m>n - 1 = 2 \cdot 2 \cdot 2 \cdot 2</m>, quamobrem calculus radicum <m>\Omega</m> ad quatuor aequationes quadraticas reducendus erit. Pro radice primitiua hic accipiemus numerum 3, cuius potestates residua minima sequentia secundum modulum 17 suppeditant:
+            </p>
+            <!-- The two rows are printed as runs of numbers separated by points. -->
+            <tabular halign="center">
+                <row>
+                    <cell>0</cell><cell>1</cell><cell>2</cell><cell>3</cell><cell>4</cell><cell>5</cell><cell>6</cell><cell>7</cell><cell>8</cell><cell>9</cell><cell>10</cell><cell>11</cell><cell>12</cell><cell>13</cell><cell>14</cell><cell>15</cell>
+                </row>
+                <row>
+                    <cell>1</cell><cell>3</cell><cell>9</cell><cell>10</cell><cell>13</cell><cell>5</cell><cell>15</cell><cell>11</cell><cell>16</cell><cell>14</cell><cell>8</cell><cell>7</cell><cell>4</cell><cell>12</cell><cell>2</cell><cell>6</cell>
+                </row>
+            </tabular>
+            <p>
+                Hinc emergunt distributiones sequentes complexus <m>\Omega</m> in periodos duas octonorum, quatuor quaternorum, octo binorum terminorum:
+            <!-- The innermost brackets are printed as round brackets opening to the right. -->
+            <md>
+                <mrow>\Omega = (16, 1) \left\{ \begin{array}{l}
+                (8, 1) \left\{ \begin{array}{l}
+                (4, 1) \left( \begin{array}{l} (2, 1) \ldots [1], [16] \\ (2, 13) \ldots [4], [13] \end{array} \right. \\
+                (4, 9) \left( \begin{array}{l} (2, 9) \ldots [8], [9] \\ (2, 15) \ldots [2], [15] \end{array} \right.
+                \end{array} \right. \\
+                (8, 3) \left\{ \begin{array}{l}
+                (4, 3) \left( \begin{array}{l} (2, 3) \ldots [3], [14] \\ (2, 5) \ldots [5], [12] \end{array} \right. \\
+                (4, 10) \left( \begin{array}{l} (2, 10) \ldots [7], [10] \\ (2, 11) \ldots [6], [11] \end{array} \right.
+                \end{array} \right.
+                \end{array} \right.</mrow>
+            </md>
+            </p>
+            <!-- page 628 (PDF 656) -->
+            <p>
+                Aequatio <m>(A)</m>, cuius radices sunt aggregata <m>(8, 1)</m>, <m>(8, 3)</m>, per praecepta <xref ref="sectio7-art-351" text="custom">art. 351</xref> inuenitur haec <m>xx + x - 4 = 0</m>; huius radices computantur <m>-\frac{1}{2} + \frac{1}{2}\sqrt{17} = 1{,}5615528128</m>, et <m>-\frac{1}{2} - \frac{1}{2}\sqrt{17} = -2{,}5615528128</m>; priorem statuemus <m>= (8, 1)</m>, vnde necessario posterior ponenda erit <m>= (8, 3)</m>.
+            </p>
+            <p>
+                Porro aequatio, cuius radices sunt aggregata <m>(4, 1)</m> et <m>(4, 9)</m>, eruitur haec <m>(B)</m>: <m>xx - (8, 1)x - 1 = 0</m>; huius radices sunt <m>\frac{1}{2}(8, 1) \pm \frac{1}{2}\sqrt{(4 + (8, 1)^2)} = \frac{1}{2}(8, 1) \pm \frac{1}{2}\sqrt{(12 + 3(8, 1) + 4(8, 3))}</m>; eam in qua quantitati radicali signum positiuum tribuitur, et cuius valor numericus est <m>2{,}0494811777</m>, statuemus <m>= (4, 1)</m>, vnde sponte altera, vbi quantitas radicalis negatiue sumitur et cuius valor est <m>-0{,}4879283649</m>, per <m>(4, 9)</m> exprimi debebit. Aggregata autem reliqua quatuor terminorum, puta <m>(4, 3)</m> et <m>(4, 10)</m> duplici modo indagari possunt. Scilicet <em>primo</em> per methodum <xref ref="sectio7-art-346" text="custom">art. 346</xref>, quae formulas sequentes suppeditat, vbi ad abbreuiandum pro <m>(4, 1)</m> scribitur <m>p</m>:
+            <md>
+                <mrow>(4, 3) = -\frac{3}{2} + 3p - \frac{1}{2}p^3 = 0{,}3441507314</mrow>
+                <mrow>(4, 10) = \frac{3}{2} + 2p - pp - \frac{1}{2}p^3 = -2{,}9057035442</mrow>
+            </md>
+            </p>
+            <p>
+                Eadem methodus etiam hanc formulam largitur <m>(4, 9) = -1 - 6p + pp + p^3</m>, vnde valor idem elicitur quem ante tradidimus. <em>Secundo</em> vero aggregata <m>(4, 3)</m>, <m>(4, 10)</m> etiam per resolutionem aequationis cuius radices sunt determinare licet, quae aequatio fit <m>xx - (8, 3)x - 1 = 0</m>, vnde eius radices sunt <m>\frac{1}{2}(8, 3)</m>
+                <!-- page 629 (PDF 657) -->
+                <!-- As printed: "½√(8, 3) − ½√(12 + …)" for the second root, with a radical sign before (8, 3) (clear on the zoom). -->
+                <m>\pm \frac{1}{2}\sqrt{(4 + (8, 3)^2)}</m>, siue <m>\frac{1}{2}(8, 3) + \frac{1}{2}\sqrt{(12 + 4(8, 1) + 3(8, 3))}</m> et <m>\frac{1}{2}\sqrt{(8, 3)} - \frac{1}{2}\sqrt{(12 + 4(8, 1) + 3(8, 3))}</m>; dubium vero, <em>vtram</em> radicem per <m>(4, 3)</m> et vtram per <m>(4, 10)</m> exprimere oporteat, per artificium sequens, cuius mentionem in <xref ref="sectio7-art-352" text="custom">art. 352</xref> iniecimus tolletur. Euoluatur productum ex <m>(4, 1) - (4, 9)</m> in <m>(4, 3) - (4, 10)</m>, vnde emergere inuenietur <m>2(8, 1) - 2(8, 3)</m><!-- Original: footnote *) --><fn>Vera indoles huius artificii in eo consistit, quod a priori praeuideri poterat, hocce productum euolutum aggregata quatuor terminorum non continere sed per sola aggregata octo terminorum exhiberi posse, cuius rei rationem hic breuitatis caussa praetereundam periti facillime deprehendent.</fn>; iam huius expressionis valor manifesto est positiuus puta <m>= +2\sqrt{17}</m>, praetereaque etiam producti factor primus <m>(4, 1) - (4, 9)</m> positiuus est puta <m>= +\sqrt{(12 + 3(8, 1) + 4(8, 3))}</m>, quare necessario etiam alter factor <m>(4, 3) - (4, 10)</m> positiuus esse debebit, et proin <m>(4, 3)</m> radici <em>priori</em> in qua signum positiuum radicali praefigitur, et <m>(4, 10)</m> posteriori aequale statui. Ceterum hinc iidem valores numerici deriuantur vt supra.
+            </p>
+            <p>
+                <!-- As printed: "aggragatis". -->
+                Cunctis aggragatis quatuor terminorum inuentis progredimur ad aggregata duorum terminorum. Aequatio <m>(C)</m>, cuius radices sunt haec <m>(2, 1)</m>, <m>(2, 13)</m>, sub <m>(4, 1)</m> contenta, eruitur haec <m>xx - (4, 1)x + (4, 3) = 0</m>; huius radices sunt <m>\frac{1}{2}(4, 1) \pm \frac{1}{2}\sqrt{(-4(4, 3) + (4, 1)^2)}</m> siue <m>\frac{1}{2}(4, 1) \pm \frac{1}{2}\sqrt{(4 + (4, 9) - 2(4, 3))}</m>; eam vbi quantitas radicalis positiue sumitur et cuius valor reperitur <m>= 1{,}8649444588</m>, statuimus <m>= (2, 1)</m>,
+                <!-- page 630 (PDF 658) -->
+                vnde <m>(2, 13)</m> aequale fiet alteri, cuius valor <m>= 0{,}1845367189</m>. <mdash/> Si aggregata reliqua duorum terminorum per methodum <xref ref="sectio7-art-346" text="custom">art. 346</xref> inuestigare placet, pro <m>(2, 2)</m>, <m>(2, 3)</m>, <m>(2, 4)</m>, <m>(2, 5)</m>, <m>(2, 6)</m>, <m>(2, 7)</m>, <m>(2, 8)</m> eaedem formulae adhiberi poterunt, quae in <xref ref="sectio7-example-353" text="custom">ex. praec.</xref> pro quantitatibus similiter <!-- As printed: "disignatis". -->disignatis tradidimus, puta <m>(2, 2)</m>, (siue <m>(2, 15)</m>), <m>= (2, 1)^2 - 2</m> etc. Si vero magis arridet, binas per resolutionem aequationis quadraticae computare, pro his <m>(2, 9)</m>, <m>(2, 15)</m> inuenitur aequatio <m>xx - (4, 9)x + (4, 10) = 0</m>, cuius radices euoluuntur <!-- As printed: "½√(4 + (4, 13))"; the Errata (p. 630, l. 13) read "½√(4 + (4, 13) − 2(4, 3))". --><m>\frac{1}{2}(4, 9) \pm \frac{1}{2}\sqrt{(4 + (4, 13))}</m>; quo pacto vero signum ambiguum hic definire oporteat, simili modo decidetur vt supra. Scilicet per euolutionem producti <m>(2, 1) - (2, 13)</m> in <m>(2, 9) - (2, 15)</m> producitur <m>-(4, 1) + (4, 9) - (4, 3) + (4, 10)</m>; quod quum manifesto sit negatiuum, factor <m>(2, 1) - (2, 13)</m> vero positiuus, necessario <m>(2, 9) - (2, 15)</m> negatiuus esse debebit, quocirca in expressione ante data signum superius positiuum pro <m>(2, 15)</m>, pro <m>(2, 9)</m> inferius negatiuum adoptandum erit. Hinc computatur <m>(2, 9) = -1{,}9659461994</m>, <m>(2, 15) = 1{,}4780178344</m>. <mdash/> Perinde quum ex euolutione producti ex <m>(2, 1) - (2, 13)</m> in <m>(2, 3) - (2, 5)</m> prodeat <m>(4, 9) - (4, 10)</m>, adeoque quantitas positiua, factorem <m>(2, 3) - (2, 5)</m> positiuum esse concludimus; hinc simili calculo vt ante instituto inuenitur
+            <md>
+                <mrow>(2, 3) = \frac{1}{2}(4, 3) + \frac{1}{2}\sqrt{(4 + (4, 10) - 2(4, 9))} =</mrow>
+                <mrow>\quad 0{,}8914767116</mrow>
+                <mrow>(2, 5) = \frac{1}{2}(4, 3) - \frac{1}{2}\sqrt{(4 + (4, 10) - 2(4, 9))} =</mrow>
+                <mrow>\quad -0{,}5473259801</mrow>
+            </md>
+            </p>
+            <!-- page 631 (PDF 659) -->
+            <p>
+                Denique per operationes omnino analogas eruitur
+            <md>
+                <mrow>(2, 10) = \frac{1}{2}(4, 10) - \frac{1}{2}\sqrt{(4 + (4, 3) - 2(4, 1))}</mrow>
+                <mrow>\quad = -1{,}7004342715</mrow>
+                <mrow>(2, 11) = \frac{1}{2}(4, 10) + \frac{1}{2}\sqrt{(4 + (4, 3) - 2(4, 1))}</mrow>
+                <mrow>\quad = -1{,}2052692728</mrow>
+            </md>
+            </p>
+            <p>
+                <!-- As printed: "aut potius ½√(2, 1) ± i√(4 − (2, 1)²)", with a radical sign before (2, 1) (clear on the zoom). -->
+                Superest vt ad radices <m>\Omega</m> ipsas descendamus. Aequatio <m>(D)</m> cuius radices sunt <m>[1]</m> et <m>[16]</m> prodit <m>xx - (2, 1)x + 1 = 0</m>, vnde radices <m>\frac{1}{2}(2, 1) \pm \frac{1}{2}\sqrt{((2, 1)^2 - 4)}</m> aut potius <m>\frac{1}{2}\sqrt{(2, 1)} \pm i\sqrt{(4 - (2, 1)^2)}</m> siue <m>\frac{1}{2}(2, 1) \pm \frac{1}{2}i\sqrt{(2 - (2, 15))}</m>; signum superius pro <m>[1]</m>, inferius pro <m>[16]</m> adoptamus. Quatuordecim reliquae radices vel per potestates ipsius <m>[1]</m> habebuntur; vel per resolutionem septem aequationum quadraticarum, quae singulae binas exhibent, vbi incertitudo de signis quantitatum radicalium per idem artificium tolli poterit vt in praecedentibus. Ita <m>[4]</m> et <m>[13]</m> sunt radices aequationis <m>xx - (2, 13)x + 1 = 0</m>, adeoque <m>\frac{1}{2}(2, 13) \pm \frac{1}{2}i\sqrt{(2 - (2, 9))}</m>; per euolutionem producti ex <m>[1] - [16]</m> in <m>[4] - [13]</m> autem prodit <m>(2, 5) - (2, 3)</m>, adeoque quantitas realis negatiua, quare quum <m>[1] - [16]</m> sit <m>+i\sqrt{(2 - (2, 15))}</m>, i. e. productum ex imaginaria <m>i</m> in realem <em>positiuam</em>, etiam <m>[4] - [13]</m> esse debet productum ex <m>i</m> in realem <em>positiuam</em> propter <m>ii = -1</m>; hinc colligitur, pro <m>[4]</m> signum superius, pro <m>[13]</m> inferius accipiendum esse. Simili modo pro radicibus <m>[8]</m> et <m>[9]</m> inuenitur <m>\frac{1}{2}(2, 9) \pm \frac{1}{2}i\sqrt{(2 - (2, 1))}</m>, vbi, quoniam productum ex <m>[1] - [16]</m> in <m>[8] - [9]</m> fit <m>(2, 9) - (2, 10)</m> adeoque negatiuum,
+                <!-- page 632 (PDF 660) -->
+                pro <m>[8]</m> signum superius, pro <m>[9]</m> inferius accipere oportet. Computando perinde radices reliquas, sequentes valores numericos obtinemus, vbi radicibus prioribus signa superiora, posterioribus inferiora respondere subintelligendum est:
+            </p>
+            <!-- As printed: "0,3612516662" in the first row (zoomed at 600 dpi); the Errata (p. 632) read 0,3612416662. -->
+            <tabular halign="left">
+                <col halign="left"/>
+                <col halign="right"/>
+                <col halign="left"/>
+                <row>
+                    <cell><m>[1], [16] \ldots</m></cell><cell><m>0{,}9324722294</m></cell><cell><m>\pm 0{,}3612516662i</m></cell>
+                </row>
+                <row>
+                    <cell><m>[2], [15] \ldots</m></cell><cell><m>0{,}7390089172</m></cell><cell><m>\pm 0{,}6736956436i</m></cell>
+                </row>
+                <row>
+                    <cell><m>[3], [14] \ldots</m></cell><cell><m>0{,}4457383558</m></cell><cell><m>\pm 0{,}8951632914i</m></cell>
+                </row>
+                <row>
+                    <cell><m>[4], [13] \ldots</m></cell><cell><m>0{,}0922683595</m></cell><cell><m>\pm 0{,}9957341763i</m></cell>
+                </row>
+                <row>
+                    <cell><m>[5], [12] \ldots</m></cell><cell><m>-0{,}2736629901</m></cell><cell><m>\pm 0{,}9618256432i</m></cell>
+                </row>
+                <row>
+                    <cell><m>[6], [11] \ldots</m></cell><cell><m>-0{,}6026346364</m></cell><cell><m>\pm 0{,}7980172273i</m></cell>
+                </row>
+                <row>
+                    <cell><m>[7], [10] \ldots</m></cell><cell><m>-0{,}8502171357</m></cell><cell><m>\pm 0{,}5264321629i</m></cell>
+                </row>
+                <row>
+                    <cell><m>[8], [9] \ldots</m></cell><cell><m>-0{,}9829730997</m></cell><cell><m>\pm 0{,}1837495178i</m></cell>
+                </row>
+            </tabular>
+        </example>
+        <!-- Three asterisks are printed here, centred, before the following paragraph. -->
+        <p>
+            Possent quidem ea quae in praecc. sunt tradita ad solutionem aequationis <m>x^n - 1 = 0</m> adeoque etiam ad inuentionem functionum trigonometricarum arcubus cum peripheria commensurabilibus respondentium sufficere: attamen, propter rei grauitatem, finem huic disquisitioni imponere non possumus, quin antea ex magna copia quum obseruationum hoc argumentum illustrantium tum positionum ei affinium vel inde pendentium quaedam hic annectamus. Inter quae talia potissimum eligemus, quae sine magno aliarum disquisitionum apparatu absolui licet, aliterque ea considerari nolimus quam vt <em>specimina</em> huius amplissimae doctrinae, in posterum copiose pertractandae.
+        </p>
+    </section>
+
+    <!-- page 633 (PDF 661) -->
+    <!-- Original: art. 355 -->
+    <section xml:id="sectio7-art-355">
+        <title/>
+        <p>
+            Quum <m>n</m> semper supponatur impar, erit 2 inter factores ipsius <m>n - 1</m>, complexusque <m>\Omega</m> ex <m>\frac{1}{2}(n - 1)</m> periodis duorum terminorum formatus. Talis periodus, vt <m>(2, \lambda)</m>, e radicibus <m>[\lambda]</m> et <m>[\lambda g^{\frac{1}{2}(n - 1)}]</m> constabit, denotante <m>g</m> vt supra radicem primitiuam quamcunque pro modulo <m>n</m>. Sed fit <m>g^{\frac{1}{2}(n - 1)} \equiv -1</m> (mod. <m>n</m>) adeoque <m>\lambda g^{\frac{1}{2}(n - 1)} \equiv -\lambda</m> (V. art. 62<!-- XREF: sectio3, art. 62 -->), vnde <!-- As printed: "≡" with three clean bars (clear on the zoom), though the roots are equal and = is meant. --><m>[\lambda g^{\frac{1}{2}(n - 1)}] \equiv [-\lambda]</m>. Quare supponendo <m>[\lambda] = \cos \frac{kP}{n} + i \sin \frac{kP}{n}</m>, et proin <m>[-\lambda] = \cos \frac{kP}{n} - i \sin \frac{kP}{n}</m>, fit aggregatum <m>(2, \lambda) = 2\cos \frac{kP}{n}</m>. Vnde hoc loco hanc tantummodo conclusionem deducimus, valorem cuiusuis aggregati duorum terminorum esse quantitatem realem. Quum quaeuis periodus, cuius terminorum multitudo par <m>= 2a</m>, in <m>a</m> periodos binorum terminorum discerpi possit, patet generalius, valorem cuiusuis aggregati cuius terminorum multitudo par semper esse quantitatem realem. Quodsi itaque in <xref ref="sectio7-art-352" text="custom">art. 352</xref> inter factores <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. binarius ad vltimum locum reseruatur, omnes operationes vsquedum ad aggregata duorum terminorum perueniatur per quantitates reales absoluentur, imaginariaeque tunc demum introducentur, quando ab his aggregatis ad radices ipsas progredieris.
+        </p>
+    </section>
+
+    <!-- Original: art. 356 -->
+    <section xml:id="sectio7-art-356">
+        <title/>
+        <p>
+            Summam attentionem merentur aequationes auxiliares, per quas pro quolibet valore ipsius <m>n</m> aggregata complexum <m>\Omega</m> constituentia determinantur, quae mirum in modum cum proprietatibus maxime reconditis numeri <m>n</m>
+            <!-- page 634 (PDF 662) -->
+            connexae sunt. Hoc vero loco disquisitionem ad duos casus sequentes restringemus: <em>primo</em> de aequatione quadratica cuius radices sunt aggregata <m>\frac{1}{2}(n - 1)</m> terminorum, <em>secundo</em>, pro eo casu vbi <m>n - 1</m> factorem 3 implicat, de cubica cuius radices sunt aggregata <m>\frac{1}{3}(n - 1)</m> terminorum agemus.
+        </p>
+        <p>
+            Scribendo breuitatis caussa <m>m</m> pro <m>\frac{1}{2}(n - 1)</m> et designando per <m>g</m> radicem primitiuam quamcunque pro modulo <m>n</m>, complexus <m>\Omega</m> e duabus periodis <m>(m, 1)</m> et <m>(m, g)</m> constabit, continebitque prior radices <m>[1]</m>, <m>[gg]</m>, <m>[g^4] \ldots [g^{n-3}]</m>, posterior has <m>[g]</m>, <m>[g^3]</m>, <m>[g^5] \ldots [g^{n-2}]</m>. Supponendo residua minima positiua numerorum <m>gg</m>, <m>g^4 \ldots g^{n-3}</m> secundum modulum <m>n</m> esse, ordine arbitrario, <m>R</m>, <m>R'</m>, <m>R''</m> etc.; nec non residua horum <m>g</m>, <m>g^3</m>, <m>g^5 \ldots g^{n-2}</m> haec <m>N</m>, <m>N'</m>, <m>N''</m> etc., radices e quibus <m>(m, 1)</m> constat conuenient cum his <m>[1]</m>, <m>[R]</m>, <m>[R']</m>, <m>[R'']</m> etc., radicesque periodi <m>(m, g)</m> cum his <m>[N]</m>, <m>[N']</m>, <m>[N'']</m> etc. Iam patet, omnes numeros <m>1</m>, <m>R</m>, <m>R'</m>, <m>R''</m> etc. esse <em>residua quadratica</em> numeri <m>n</m>, et quum omnes diuersi ipsoque <m>n</m> minores sint ipsorumque multitudo <m>= \frac{1}{2}(n - 1)</m> adeoque multitudini cunctorum residuorum positiuorum ipsius <m>n</m> infra <m>n</m> aequalis, haec residua cum illis numeris omnino conuenient. Hinc sponte sequitur, omnes numeros <m>N</m>, <m>N'</m>, <m>N''</m> etc., qui tum inter se tum ab ipsis <m>1</m>, <m>R</m>, <m>R'</m> etc. diuersi sunt, et cum his simul sumti omnes numeros <m>1, 2, 3 \ldots n - 1</m> exhauriunt, cum omnibus non residuis quadraticis positiuis ipsius <m>n</m> infra <m>n</m> conuenire debere. Quodsi iam supponitur, aequationem cuius ra<!-- page 635 (PDF 663) -->dices sunt aggregata <m>(m, 1)</m>, <m>(m, g)</m> esse <m>xx - Ax + B = 0</m>, fit <!-- As printed: "(m + 1)" for (m, 1) (clear on the zoom). --><m>A = (m + 1) + (m, g) = -1</m>, <m>B = (m, 1) \times (m, g)</m>. Productum ex <m>(m, 1)</m>, in <m>(m, g)</m> per <xref ref="sectio7-art-345" text="custom">art. 345</xref> fit <m>= (m, N + 1) + (m, N' + 1) + (m, N'' + 1) + \text{etc.} = W</m>, atque hinc reducetur sub formam talem <m>\alpha(m, 0) + \beta(m, 1) + \gamma(m, g)</m>. Ad determinationem coëfficientium <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> obseruamus, <em>primo</em>, fieri <m>\alpha + \beta + \gamma = m</m> (scilicet quoniam multitudo aggregatorum in <m>W</m> est <m>= m</m>); <em>secundo</em>, esse <m>\beta = \gamma</m> (hoc sequitur ex <xref ref="sectio7-art-350" text="custom">art. 350</xref> quum productum <m>(m, 1) \times (m, g)</m> sit functio inuariabilis aggregatorum <m>(m, 1)</m>, <m>(m, g)</m>, e quibus aggregatum maius <m>(n - 1, 1)</m> compositum est); <em>tertio</em>, quum omnes numeri <m>N + 1</m>, <m>N' + 1</m>, <m>N'' + 1</m> etc. infra limites 2 et <m>n + 1</m> excl. contineantur, manifestum est, <em>vel</em> nullum aggregatum in <m>W</m> ad <m>(n, 0)</m> reduci adeoque esse <m>\alpha = 0</m>, quando inter numeros <m>N</m>, <m>N'</m>, <m>N''</m> etc. non occurrat <m>n - 1</m>, <em>vel</em> vnum puta <m>(m, n)</m>, et proin haberi <m>\alpha = 1</m>, quando <m>n - 1</m> inter numeros <m>N</m>, <m>N'</m>, <m>N''</m> etc. reperiatur. Hinc colligitur, in casu priori fieri <m>\alpha = 0</m>, <m>\beta = \gamma = \frac{1}{2}m</m>, in posteriori <m>\alpha = 1</m>, <m>\beta = \gamma = \frac{1}{2}(m - 1)</m>, simul hinc sequitur, quum numeri <m>\beta</m> et <m>\gamma</m> necessario fiant integri, casum priorem locum habere, siue <m>n - 1</m> (aut quod idem est <m>-1</m>) inter non residua ipsius <m>n</m> non reperiri, quando <m>m</m> sit par siue <m>n</m> formae <m>4k + 1</m>; casum posteriorem vero adesse, siue <m>n - 1</m> aut <m>-1</m> inter non residua ipsius <m>n</m> reperiri, quoties <m>m</m> sit impar siue <m>n</m> formae <m>4k + 3</m><!-- Original: footnote *) --><fn>Hoc modo nacti sumus demonstrationem nouam theorematis, <m>-1</m> esse residuum omnium numerorum primorum <!-- The footnote continues at the foot of page 636 (PDF 664). --> formae <m>4k + 1</m>, non residuum omnium formae <m>4k + 3</m>, quod supra (art. 108<!-- XREF: sectio4, art. 108 -->, 109<!-- XREF: sectio4, art. 109 -->, 262<!-- XREF: sectio5, art. 262 -->) iam pluribus modis diuersis comprobatum fuit. Si magis arridet, hoc theorema supponere, non necessarium erit ad distinctionem duorum casuum diuersorum eius conditionis rationem habere, quod <m>\beta</m>, <m>\gamma</m> iam per se fiunt integri.</fn>. Hinc productum
+            <!-- page 636 (PDF 664) -->
+            quaesitum fit, propter <m>(m, 0) = m</m>, <m>(m, 1) + (m, g) = -1</m>, in casu priori <m>= -\frac{1}{2}m</m>, in posteriori <m>= \frac{1}{2}(m + 1)</m>, adeoque aequatio quaesita in illo casu <m>xx + x - \frac{1}{4}(n - 1) = 0</m>, cuius radices sunt <m>-\frac{1}{2} \pm \frac{1}{2}\sqrt{n}</m>, in hoc vero <m>xx + x + \frac{1}{4}(n + 1) = 0</m>, cuius radices <m>-\frac{1}{2} \pm \frac{1}{2}i\sqrt{n}</m>.
+        </p>
+        <p>
+            Quaecunque itaque radix ex <m>\Omega</m> pro <m>[1]</m> adoptata est, differentia inter summas <m>\Sigma[\mathfrak{R}]</m> et <m>\Sigma[\mathfrak{N}]</m>, vbi pro <m>\mathfrak{R}</m> omnia residua pro <m>\mathfrak{N}</m> omnia non residua quadratica positiua ipsius <m>n</m> infra <m>n</m> substituenda sunt, erit <m>= \pm\sqrt{n}</m>, pro <m>n \equiv 1</m>, et <m>= \pm i\sqrt{n}</m>, pro <m>n \equiv 3</m> (mod. 4). Nec non hinc facile sequitur, denotante <m>k</m> integrum quemcunque per <m>n</m> non diuisibilem, fieri <m>\Sigma \cos \frac{k\mathfrak{R}P}{n} - \Sigma \cos \frac{k\mathfrak{N}P}{n} = \pm\sqrt{n}</m> et <m>\Sigma \sin \frac{k\mathfrak{R}P}{n} - \Sigma \sin \frac{k\mathfrak{N}P}{n} = 0</m> pro <m>n \equiv 1</m> (mod. 4); contra pro <m>n \equiv 3</m> (mod. 4) differentiam illam <m>= 0</m>, hanc <m>= \pm\sqrt{n}</m>, quae theoremata propter elegantiam suam valde sunt memorabilia. Ceterum obseruamus, signa superiora semper valere quando pro <m>k</m> accipiatur vnitas aut generalius residuum quadraticum ipsius <m>n</m>, inferiora quando pro <m>k</m> non residuum assumatur, nec non haecce theoremata salua vel potius aucta elegantia sua
+            <!-- page 637 (PDF 665) -->
+            etiam ad valores quosuis compositos ipsius <m>n</m> extendi posse: sed de his rebus quae altioris sunt indaginis hoc loco tacere earumque considerationem ad aliam occasionem nobis reseruare oportet.
+        </p>
+    </section>
+
+    <!-- Original: art. 357 -->
+    <section xml:id="sectio7-art-357">
+        <title/>
+        <p>
+            Sit aequatio <m>m^{\mathrm{ti}}</m> gradus, cuius radices sunt <m>m</m> radices in periodo <m>(m, 1)</m> contentae haec <m>x^m - ax^{m-1} + bx^{m-2} - \text{etc.} = 0</m> siue <m>z = 0</m>, eritque <m>a = (m, 1)</m>, singulique reliqui coëfficientes <m>b</m> etc. sub forma tali <m>\mathfrak{A} + \mathfrak{B}(m, 1) + \mathfrak{C}(m, g)</m> comprehensi, ita vt <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{C}</m> sint integri (<xref ref="sectio7-art-348" text="custom">art. 348</xref>); denotandoque per <m>z'</m> functionem, in quam <m>z</m> transit, si pro <m>(m, 1)</m> vbique substituitur <m>(m, g)</m>, pro <m>(m, g)</m> vero <m>(m, gg)</m> siue quod idem est <m>(m, 1)</m>, radices aequationis <m>z' = 0</m> erunt radices in <m>(m, g)</m> contentae, productumque <m>zz' = \frac{x^n - 1}{x - 1} = X</m>. Potest itaque <m>z</m> ad formam talem <m>R + S(m, 1) + T(m, g)</m> reduci, vbi <m>R</m>, <m>S</m>, <m>T</m> erunt functiones integrae ipsius <m>x</m>, quarum omnes coëfficientes etiam integri erunt; quo facto habebitur <m>z' = R + S(m, g) + T(m, 1)</m>. Hinc fit scribendo breuitatis caussa <m>p</m> et <m>q</m> pro <m>(m, 1)</m> et <m>(m, g)</m> resp., <m>2z = 2R + (S + T)(p + q) - (T - S)(p - q) = 2R - S - T - (T - S)(p - q)</m> similiterque <m>2z' = 2R - S - T + (T - S)(p - q)</m>, vnde ponendo <m>2R - S - T = Y</m>, <m>T - S = Z</m>, fit <m>4X = YY - (p - q)^2 ZZ</m>, adeoque quum <m>(p - q)^2 = \pm n</m>, <m>4X = YY \mp nZZ</m>, signo superiori valente quando <m>n</m> est formae <m>4k + 1</m>, inferiori quando <m>n</m> formae <m>4k + 3</m>. Hoc est theorema, cuius demonstrationem supra (art. 124<!-- XREF: sectio4, art. 124 -->) polliciti sumus. Terminos duos summos functionis <m>Y</m> semper fieri
+            <!-- page 638 (PDF 666) -->
+            <m>2x^m + x^{m-1}</m>; summumque functionis <m>Z</m>, <m>x^{m-1}</m> facile perspicietur; coëfficientes reliqui autem, qui manifesto omnes erunt integri, variant pro diuersa indole numeri <m>n</m>, nec formulae analyticae generali subiici possunt.
+        </p>
+        <!-- Original: "Ex." run-in, art. 357 -->
+        <example xml:id="sectio7-example-357">
+            <p>
+                <!-- As printed: "adices". The first term of R is printed with a worn exponent (8 required); its second term is printed "4x⁵" (zoomed at 600 dpi), though Y = 2R − S − T below requires 4x⁶. The sign before "2xx" in T has specks beside it; read as +. -->
+                Pro <m>n = 17</m> aequatio cuius radices sunt octo adices in <m>(8, 1)</m> contentae per praecepta <xref ref="sectio7-art-348" text="custom">art. 348</xref> eruitur <m>x^8 - px^7 + (4 + p + 2q)x^6 - (4p + 3q)x^5 + (6 + 3p + 5q)x^4 - (4p + 3q)x^3 + (4 + p + 2q)xx - px + 1 = 0</m>, vnde <m>R = x^8 + 4x^5 + 6x^4 + 4xx + 1</m>, <m>S = -x^7 + x^6 - 4x^5 + 3x^4 - 4x^3 + xx - x</m>, <m>T = 2x^6 - 3x^5 + 5x^4 - 3x^3 + 2xx</m>, atque hinc <m>Y = 2x^8 + x^7 + 5x^6 + 7x^5 + 4x^4 + 7x^3 + 5xx + x + 2</m>, <m>Z = x^7 + x^6 + x^5 + 2x^4 + x^3 + xx + x</m>. Ecce adhuc alia quaedam exempla:
+            </p>
+            <!-- As printed: for n = 13 the terms "− 4x⁴" and "− 4xx" of Y; the Errata (p. 638) say both should have the sign +. -->
+            <tabular>
+                <col halign="right" right="minor"/>
+                <col halign="left" right="minor"/>
+                <col halign="left"/>
+                <row bottom="minor">
+                    <cell><m>n</m></cell>
+                    <cell halign="center"><m>Y</m></cell>
+                    <cell halign="center"><m>Z</m></cell>
+                </row>
+                <row>
+                    <cell>3</cell>
+                    <cell><m>2x + 1</m></cell>
+                    <cell><m>1</m></cell>
+                </row>
+                <row>
+                    <cell>5</cell>
+                    <cell><m>2xx + x + 2</m></cell>
+                    <cell><m>x</m></cell>
+                </row>
+                <row>
+                    <cell>7</cell>
+                    <cell><m>2x^3 + xx - x - 2</m></cell>
+                    <cell><m>xx + x</m></cell>
+                </row>
+                <row>
+                    <cell>11</cell>
+                    <cell><line><m>2x^5 + x^4 - 2x^3 + 2xx</m></line><line><m>- x - 2</m></line></cell>
+                    <cell><m>x^4 + x</m></cell>
+                </row>
+                <row>
+                    <cell>13</cell>
+                    <cell><line><m>2x^6 + x^5 - 4x^4 - x^3</m></line><line><m>- 4xx + x + 2</m></line></cell>
+                    <cell><m>x^5 + x^3 + x</m></cell>
+                </row>
+                <row>
+                    <cell>19</cell>
+                    <cell><line><m>2x^9 + x^8 - 4x^7 + 3x^6</m></line><line><m>+ 5x^5 - 5x^4 - 3x^3</m></line><line><m>+ 4xx - x - 2</m></line></cell>
+                    <cell><line><m>x^8 - x^6 + x^5 + x^4 - x^3</m></line><line><m>+ x</m></line></cell>
+                </row>
+                <row>
+                    <cell>23</cell>
+                    <cell><line><m>2x^{11} + x^{10} - 5x^9 - 8x^8</m></line><line><m>- 7x^7 - 4x^6 + 4x^5</m></line><line><m>+ 7x^4 + 8x^3 + 5xx</m></line><line><m>- x - 2</m></line></cell>
+                    <cell><line><m>x^{10} + x^9 - x^7 - 2x^6 -</m></line><line><m>2x^5 - x^4 + xx + x</m></line></cell>
+                </row>
+            </tabular>
+        </example>
+    </section>
+
+    <!-- page 639 (PDF 667) -->
+    <!-- Original: art. 358 -->
+    <section xml:id="sectio7-art-358">
+        <title/>
+        <p>
+            Progredimus ad considerationem aequationum cubicarum, per quas in eo casu vbi <m>n</m> est formae <m>3k + 1</m> tria aggregata <m>\frac{1}{3}(n - 1)</m> terminorum complexum <m>\Omega</m> componentia determinantur. Sit <m>g</m> radix primitiua quaecunque pro modulo <m>n</m>, atque <m>\frac{1}{3}(n - 1) = m</m>, qui erit integer par. Tunc tria aggregata e quibus <m>\Omega</m> constat erunt <m>(m, 1)</m>, <m>(m, g)</m>, <m>(m, gg)</m> pro quibus resp. scribemus <m>p</m>, <m>p'</m>, <m>p''</m>, patetque primum continere radices <m>[1]</m>, <m>[g^3]</m>, <m>[g^6] \ldots [g^{n-4}]</m>, secundum has <m>[g]</m>, <m>[g^4] \ldots [g^{n-3}]</m>, tertium has <m>[gg]</m>, <m>[g^5] \ldots [g^{n-2}]</m>. Supponendo, aequationem quaesitam esse <m>x^3 - Axx + Bx - C = 0</m>, fit <m>A = p + p' + p''</m>, <m>B = pp' + p'p'' + pp''</m>, <m>C = pp'p''</m>, vnde protinus habetur <m>A = -1</m>. Sint residua minima positiua numerorum <m>g^3</m>, <m>g^6 \ldots g^{n-4}</m> secundum modulum <m>n</m> ordine arbitrario haec <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{C}</m> etc., atque <m>\mathfrak{K}</m> ipsorum complexus superadiecto numero 1; similiter sint <m>\mathfrak{A}'</m>, <m>\mathfrak{B}'</m>, <m>\mathfrak{C}'</m> etc. residua minima numerorum <m>g</m>, <m>g^4</m>, <m>g^7 \ldots g^{n-3}</m>, atque <m>\mathfrak{K}'</m> illorum complexus; denique <m>\mathfrak{A}''</m>, <m>\mathfrak{B}''</m>, <m>\mathfrak{C}''</m> etc. residua minima ipsorum <m>gg</m>, <m>g^5</m>, <m>g^8 \ldots g^{n-2}</m> et <m>\mathfrak{K}''</m> eorum complexus, vnde omnes numeri in <m>\mathfrak{K}</m>, <m>\mathfrak{K}'</m>, <m>\mathfrak{K}''</m> diuersi erunt et cum his <m>1, 2, 3 \ldots n - 1</m> conuenient. Ante omnia hic obseruandum est, numerum <m>n - 1</m> necessario in <m>\mathfrak{K}</m> reperiri, quippe quem esse residuum ipsius <m>g^{\frac{3}{2}m}</m> facile perspicitur. Hinc facile quoque consequitur, duos numeros tales <m>h</m>, <m>n - h</m> semper in <em>eodem</em> trium complexuum <m>\mathfrak{K}</m>, <m>\mathfrak{K}'</m>, <m>\mathfrak{K}''</m> reperiri, si enim alter est residuum potestatis <m>g^{\lambda}</m>, alter erit residuum potestatis <m>g^{\lambda + \frac{3}{2}m}</m>, aut huius <m>g^{\lambda - \frac{3}{2}m}</m> si <m>\lambda \gt \frac{3}{2}m</m>. Denotemus hocce signo <m>(\mathfrak{K}\mathfrak{K})</m> multitudinem nume<!-- page 640 (PDF 668) -->rorum in seriei <m>1, 2, 3 \ldots n - 1</m> qui tum ipsi tum simul numeri proximi vnitate maiores in <m>\mathfrak{K}</m> continentur; similiter sit <m>(\mathfrak{K}\mathfrak{K}')</m> multitudo numerorum in eadem serie qui ipsi in <m>\mathfrak{K}</m> proxime sequentes vero in <m>\mathfrak{K}'</m> continentur, vnde simul significatio signorum <m>(\mathfrak{K}\mathfrak{K}'')</m>, <m>(\mathfrak{K}'\mathfrak{K})</m>, <m>(\mathfrak{K}'\mathfrak{K}')</m>, <m>(\mathfrak{K}'\mathfrak{K}'')</m>, <m>(\mathfrak{K}''\mathfrak{K})</m>, <m>(\mathfrak{K}''\mathfrak{K}')</m>, <m>(\mathfrak{K}''\mathfrak{K}'')</m> sponte innotescet. Quo facto dico <em>primo</em>, fieri <m>(\mathfrak{K}\mathfrak{K}') = (\mathfrak{K}'\mathfrak{K})</m>. Supponendo enim, <m>h</m>, <m>h'</m>, <m>h''</m> etc. esse omnes numeros seriei <m>1, 2, 3 \ldots n - 1</m> qui ipsi in <m>\mathfrak{K}</m> proxime maiores <m>h + 1</m>, <m>h' + 1</m>, <m>h'' + 1</m> etc. autem in <m>\mathfrak{K}'</m> continentur, et quorum ideo multitudo <m>= (\mathfrak{K}\mathfrak{K}')</m>, manifestum est omnes numeros <m>n - h - 1</m>, <m>n - h' - 1</m>, <m>n - h'' - 1</m> etc. in <m>\mathfrak{K}'</m> contineri, proxime maiores vero <!-- As printed: "n − 1′" for n − h′ (clear on the zoom). --><m>n - h</m>, <m>n - 1'</m> etc. in <m>\mathfrak{K}</m>; quare quum tales numeri omnino dentur <m>(\mathfrak{K}'\mathfrak{K})</m>, certo nequit esse <m>(\mathfrak{K}'\mathfrak{K}) \lt (\mathfrak{K}\mathfrak{K}')</m>, et perinde demonstratur, esse non posse <m>(\mathfrak{K}\mathfrak{K}') \lt (\mathfrak{K}'\mathfrak{K})</m>, quocirca hi numeri necessario aequales erunt. Prorsus eodem modo probatur <m>(\mathfrak{K}\mathfrak{K}'') = (\mathfrak{K}''\mathfrak{K})</m>, <m>(\mathfrak{K}'\mathfrak{K}'') = (\mathfrak{K}''\mathfrak{K}')</m>. <em>Secundo</em>, quum necessario quemuis numerum ex <m>\mathfrak{K}</m>, maximo <m>n - 1</m> excepto, sequi debeat proxime maior vel in <m>\mathfrak{K}</m>, vel in <m>\mathfrak{K}'</m> vel in <m>\mathfrak{K}''</m> contentus, summa <m>(\mathfrak{K}\mathfrak{K}) + (\mathfrak{K}\mathfrak{K}') + (\mathfrak{K}\mathfrak{K}'')</m> fiet aequalis multitudini omnium numerorum in <m>\mathfrak{K}</m> vnitate deminutae puta <m>= m - 1</m>, et simili ratione erit <m>(\mathfrak{K}'\mathfrak{K}) + (\mathfrak{K}'\mathfrak{K}') + (\mathfrak{K}'\mathfrak{K}'') = (\mathfrak{K}''\mathfrak{K}) + (\mathfrak{K}''\mathfrak{K}') + (\mathfrak{K}''\mathfrak{K}'') = m</m>.
+        </p>
+        <p>
+            His ita praeparatis euoluimus per praecepta <xref ref="sectio7-art-345" text="custom">art. 345</xref> productum <m>pp'</m> in <m>(m, \mathfrak{A}' + 1) + (m, \mathfrak{B}' + 1) + (m, \mathfrak{C}' + 1) + \text{etc.}</m>, quam expressionem facile perspicietur reduci ad <m>(\mathfrak{K}'\mathfrak{K})p + (\mathfrak{K}'\mathfrak{K}')p' + (\mathfrak{K}'\mathfrak{K}'')p''</m>, et quum per <xref ref="sectio7-art-345" text="custom">art. 345</xref> I productum
+            <!-- page 641 (PDF 669) -->
+            <m>p'p''</m> ex illo oriatur, substituendo pro <m>(m, 1)</m>, <m>(m, g)</m>, <m>(m, gg)</m> resp. <m>(m, g)</m>, <m>(m, gg)</m>, <!-- As printed: "(mg³)", without the comma. --><m>(mg^3)</m> i. e. pro <m>p</m>, <m>p'</m>, <m>p''</m> resp. <m>p'</m>, <m>p''</m>, <m>p</m>, fiet <m>p'p'' = (\mathfrak{K}'\mathfrak{K})p' + (\mathfrak{K}'\mathfrak{K}')p'' + (\mathfrak{K}'\mathfrak{K}'')p</m>, et prorsus simili modo <m>p''p = (\mathfrak{K}'\mathfrak{K})p'' + (\mathfrak{K}'\mathfrak{K}')p + (\mathfrak{K}'\mathfrak{K}'')p'</m>. Hinc protinus sequitur <em>primo</em> <m>B = m(p + p' + p'') = -m</m>; <em>secundo</em> quum simili ratione, vt antea <m>pp'</m> euolutum est, etiam <m>pp''</m> ad <m>(\mathfrak{K}''\mathfrak{K})p + (\mathfrak{K}''\mathfrak{K}')p' + (\mathfrak{K}''\mathfrak{K}'')p''</m> reducatur, atque haec expressio cum praecedente identica esse debeat, necessario erit <m>(\mathfrak{K}''\mathfrak{K}) = (\mathfrak{K}'\mathfrak{K}')</m> et <m>(\mathfrak{K}''\mathfrak{K}'') = (\mathfrak{K}'\mathfrak{K})</m>. Hinc colligitur, statuendo <m>(\mathfrak{K}'\mathfrak{K}'') = (\mathfrak{K}''\mathfrak{K}') = a</m>, <m>(\mathfrak{K}''\mathfrak{K}'') = (\mathfrak{K}'\mathfrak{K}) = (\mathfrak{K}\mathfrak{K}') = b</m>, <m>(\mathfrak{K}'\mathfrak{K}') = (\mathfrak{K}''\mathfrak{K}) = (\mathfrak{K}\mathfrak{K}'') = c</m>, fieri <m>m - 1 = (\mathfrak{K}\mathfrak{K}) + (\mathfrak{K}\mathfrak{K}') + (\mathfrak{K}\mathfrak{K}'') = (\mathfrak{K}\mathfrak{K}) + b + c</m>, atque <m>a + b + c = m</m>, vnde <m>(\mathfrak{K}\mathfrak{K}) = a - 1</m>, ita vt illae nouem quantitates incognitae ad tres, <m>a</m>, <m>b</m>, <m>c</m> siue potius propter aequationem <m>a + b + c = m</m> ad duas reductae sint. Denique patet, quadratum <m>pp</m> euolui in <m>(m, 1 + 1) + (m, \mathfrak{A} + 1) + (m, \mathfrak{B} + 1) + (m, \mathfrak{C} + 1) + \text{etc.}</m>; inter partes huius expressionis reperietur <m>(m, n)</m> quae reducitur ad <m>(m, 0)</m> siue ad <m>m</m>, reliquas vero facile perspicietur reduci ad <m>(\mathfrak{K}\mathfrak{K})p + (\mathfrak{K}\mathfrak{K}')p' + (\mathfrak{K}\mathfrak{K}'')p''</m>, vnde habetur <m>pp = m + (a - 1)p + bp' + cp''</m>.
+        </p>
+        <p>
+            Hoc itaque modo per disquisitiones praecedentes quatuor hasce reductiones nacti sumus:
+            <md>
+                <mrow>pp \amp = m + (a - 1)p + bp' + cp''</mrow>
+                <mrow>pp' \amp = bp + cp' + ap''</mrow>
+                <mrow>pp'' \amp = cp + ap' + bp''</mrow>
+                <mrow>p'p'' \amp = ap + bp' + cp''</mrow>
+            </md>
+            <!-- page 642 (PDF 670) -->
+            vbi inter tres incognitas <m>a</m>, <m>b</m>, <m>c</m> aequatio conditionalis <m>a + b + c = m \ldots</m> (I) intercedit, insuperque certum est ipsas esse numeros integros. Hinc colligitur <m>C = p \times p'p'' = app + bpp' + cpp'' = am + (aa + bb + cc - a)p + (ab + bc + ac)p' + (ab + bc + ac)p''</m>. At quum <m>pp'p''</m> sit functio inuariabilis aggregatorum <m>p</m>, <m>p'</m>, <m>p''</m>, coëfficientes per quos haec in expr. praec. multiplicata sunt necessario aequales erunt (<xref ref="sectio7-art-350" text="custom">art. 350</xref>), vnde habetur aequatio noua <m>aa + bb + cc - a = ab + bc + ac \ldots</m> (II), atque hinc <m>C = am + (ab + bc + ac)(p + p' + p'')</m>, siue (propter I, et <m>p + p' + p'' = -1</m>), <m>C = aa - bc \ldots</m> (III). Iam etsi <m>C</m> hic a tribus incognitis pendeat, inter quas duae tantum aequationes habentur, tamen hae, adiumento conditionis ex qua <m>a</m>, <m>b</m>, <m>c</m> sunt integri, ad plenam determinationem ipsius <m>C</m> sufficiunt. Quod vt ostendamus, aequationem II ita exhibemus <m>12a + 12b + 12c + 4 = 36aa + 36bb + 36cc - 36ab - 36ac - 36bc - 24a + 12b + 12c + 4</m>; pars prior, per I, fit <m>= 12m + 4 = 4n</m>; posterior vero reducitur ad <m>(6a - 3b - 3c - 2)^2 + 27(b - c)^2</m>, aut scribendo <m>k</m> pro <m>2a - b - c</m>, ad <m>(3k - 2)^2 + 27(b - c)^2</m>. Hinc patet, numerum <m>4n</m> (i. e. generaliter quadruplum cuiuslibet primi formae <m>3n + 1</m>) per formam <m>xx + 27yy</m> repraesentari posse, quod quidem sine difficultate e theoria generali formarum binariarum deduci potest, attamen satis mirum est, talem discerptionem cum valoribus ipsarum <m>a</m>, <m>b</m>, <m>c</m> cohaerere. At numerus <m>4n</m> semper vnico tantum modo in quadratum et quadratum <m>27^{\mathrm{plex}}</m> discerpi potest,
+            <!-- page 643 (PDF 671) -->
+            quod ita demonstramus<!-- Original: footnote *) --><fn>Magis directe haecce propositio e principiis <xref ref="sectio5" text="custom">sect. V</xref> probari posset.</fn>. Si supponatur <m>4n = tt + 27uu = t't' + 27u'u'</m>, fieret <em>primo</em> <m>(tt' - 27uu')^2 + 27(tu' + t'u)^2 = 16nn</m>, <em>secundo</em> <m>(tt' + 27uu')^2 + 27(tu' - t'u)^2 = 16nn</m>, <em>tertio</em> <m>(tu' + t'u)(tu' - t'u) = 4n(u'u' - uu)</m>; ex aequatione tertia sequitur, ipsum <m>n</m>, quoniam est numerus primus, alterutrum numerorum <m>tu' + t'u</m>, <m>tu' - t'u</m> metiri; e prima et secunda vero patet, vtrumque hunc numerum esse minorem quam <m>n</m>; quare is quem <m>n</m> metitur necessario esse debet <m>= 0</m>, adeoque etiam <m>u'u' - uu = 0</m>, vnde <m>u'u' = uu</m> et <m>t't' = tt</m>, i. e. duae illae discerptiones non different. Si itaque discerptionem ipsius <m>4n</m> in quadratum et quadratum <m>27^{\mathrm{plex}}</m> notam supponimus (quam vel per methodum directam <xref ref="sectio5" text="custom">sect. V</xref> vel per indirectam in artt. 323<!-- XREF: sectio6, art. 323 -->, 324<!-- XREF: sectio6, art. 324 --> traditam eruere licet) puta si habetur <m>4n = MM + 27NN</m>, quadrata <m>(3k - 2)^2</m>, <m>(b - c)^2</m> determinata erunt, et loco aequationis II duas iam nacti erimus. Sed facile patet, non solum quadratum <m>(3k - 2)^2</m> sed etiam radicem ipsam <m>3k - 2</m> penitus determinatam esse; quum enim necessario sit vel <m>= +M</m> vel <m>= -M</m>, ambiguitas inde tolletur quod <m>k</m> fieri debet integer, quamobrem statuetur <m>3k - 2 = +M</m> vel <m>= -M</m>, prout <m>M</m> est formae <m>3z + 1</m> vel <m>3z + 2</m><!-- Original: footnote **) --><fn>Manifesto <m>M</m> nequit esse formae <m>3z</m>, alioquin enim <m>4n</m> per 3 diuisibilis euaderet. <mdash/> Ad ambiguitatem, vtrum <m>b - c</m> statui debeat <m>= N</m>, an <m>= -N</m>, hic non opus est respicere, neque etiam per rei naturam vllo modo <!-- The footnote continues at the foot of page 644 (PDF 672). --> auferri potest, quum ab electione radicis primitiuae <m>g</m> pendeat, ita vt pro aliis radicibus primitiuis differentia <m>b - c</m> positiua euadat, pro aliis negatiua.</fn>. Iam quum fiat <m>k</m>
+            <!-- page 644 (PDF 672) -->
+            <m>= 2a - b - c = 3a - m</m>, erit <m>a = \frac{1}{3}(m + k)</m>, <m>b + c = m - a = \frac{1}{3}(2m - k)</m>, vnde <m>C = aa - bc = aa - \frac{1}{4}(b + c)^2 + \frac{1}{4}(b - c)^2 = \frac{1}{9}(m + k)^2 - \frac{1}{36}(2m - k)^2 + \frac{1}{4}NN = \frac{1}{12}kk + \frac{1}{3}km + \frac{1}{4}NN</m>, atque sic omnes coëfficientes aequ. quaesitae inuenti. <em>Q. E. F.</em> <mdash/> Haec formula adhuc simplicior euadit, si pro <m>NN</m> eius valor ex aequ. <m>(3k - 2)^2 + 27NN = 4n = 12m + 4</m> substituitur, vnde elicitur calculo facto <m>C = \frac{1}{9}(m + k + 3km) = \frac{1}{9}(m + kn)</m>. Idem valor etiam ad <m>(3k - 2)NN + k^3 - 2kk + k - km + m</m> reduci potest, quae expressio, ad vsum quidem minus idonea, protinus monstrat, <m>C</m> vt par est certo euadere integrum.
+        </p>
+        <!-- Original: "Ex." run-in, art. 358 -->
+        <example xml:id="sectio7-example-358">
+            <p>
+                Pro <m>n = 19</m>, fit <m>4n = 49 + 27</m>, vnde <m>3k - 2 = +7</m>, <m>k = 3</m>, <m>C = \frac{1}{9}(6 + 57) = 7</m> et aequatio quaesita <m>x^3 + xx - 6x - 7 = 0</m> vt supra (<xref ref="sectio7-art-351" text="custom">art. 351</xref>). <mdash/> Simili modo pro <m>n = 7, 13, 31, 37, 43, 61, 67</m> valor ipsius <m>k</m> eruitur resp. <m>1, -1, 2, -3, -2, 1, -1</m>, vnde <m>C = 1, -1, 8, -11, -8, 9, -5</m>.
+            </p>
+        </example>
+        <p>
+            Ceterum etsi problema in hoc art. solutum satis intricatum sit, tamen id supprimere noluimus, tum propter solutionis elegantiam, tum quod variis artificiis in vsum vocandis occasionem dedit, quae in aliis quoque quaestionibus insigni cum fructu adhiberi poterunt.
+        </p>
+    </section>
+
+    <!-- page 645 (PDF 673) -->
+    <!-- Original: art. 359 -->
+    <section xml:id="sectio7-art-359">
+        <title/>
+        <p>
+            <!-- "affectarum reductionem ad puras" is set in small capitals. -->
+            Disquisitiones praecc. circa <em>inuentionem</em> aequationum auxiliarium versabantur: iam de earum <em>solutione</em> proprietatem magnopere insignem explicabimus. Constat, omnes summorum geometrarum labores, aequationum ordinem quartum superantium resolutionem generalem, siue (vt accuratius quid desideretur definiam) affectarum reductionem ad puras, inueniendi semper hactenus irritos fuisse, et vix dubium manet, quin hocce problema non tam analyseos hodiernae vires superet, quam potius aliquid impossibile proponat (Cf. quae de hoc argumento annotauimus in <pubtitle>Demonstr. noua</pubtitle> etc. <em>p.</em> 22<!-- XREF: Gauss, Demonstratio noua theorematis omnem functionem algebraicam ... (1799), page 22; not in this book -->). Nihilominus certum est, innumeras aequationes affectas cuiusque gradus dari, quae talem reductionem ad puras admittant, geometrisque gratum fore speramus, si nostras aequationes auxiliares semper huc referendas esse ostenderimus. Sed propter amplum ambitum huius disquisitionis, praecipua tantum momenta, quae ad possibilitatem ostendendam necessaria sunt, hoc loco tradimus, vberioremque tractationem qua hoc argumentum perdignum est ad aliud tempus differimus. Praemittendae sunt quaedam obseruationes generales circa radices aequ. <m>x^e - 1 = 0</m>, quae eum quoque casum complectantur, vbi <m>e</m> est numerus compositus.
+        </p>
+        <p>
+            I. Exhibentur hae radices (vt ex libris elementaribus notum est) per <m>\cos \frac{kP}{e} + i \sin \frac{kP}{e}</m>, vbi pro <m>k</m> accipiendi sunt <m>e</m> numeri <m>0, 1, 2, 3 \ldots e - 1</m>, aut quicunque alii his secundum modulum <m>e</m> congrui. Vna radix, pro <m>k = 0</m> aut ge<!-- page 646 (PDF 674) -->neraliter pro <m>k</m> per <m>e</m> diuisibili fit <m>= 1</m>; cuiuis alii valori ipsius <m>k</m> radix ab 1 diuersa respondet.
+        </p>
+        <p>
+            II. Quum sit <m>(\cos \frac{kP}{e} + i \sin \frac{kP}{e})^{\lambda} = \cos \frac{\lambda kP}{e} + i \sin \frac{\lambda kP}{e}</m>, patet, si <m>R</m> sit radix talis quae respondeat valori ipsius <m>k</m> ad <m>e</m> primo, in progressione <m>R</m>, <m>RR</m>, <m>R^3</m> etc. terminum <m>e^{\mathrm{tum}}</m> quidem esse <m>= 1</m>, omnes antecedentes vero ab 1 diuersos. Hinc statim sequitur, omnes <m>e</m> quantitates <m>1, R, RR, R^3 \ldots R^{e-1}</m> inaequales esse, et quum manifesto omnes aequationi <m>x^e - 1 = 0</m> satisfaciant, exhibebunt omnes radices huius aequationis.
+        </p>
+        <p>
+            III. Denique in eadem suppositione aggregatum <m>1 + R^{\lambda} + R^{2\lambda} \ldots + R^{\lambda(e-1)}</m> fit <m>= 0</m>, pro quouis valore integro ipsius <m>\lambda</m> per <m>e</m> non diuisibili; etenim est <m>= \frac{1 - R^{\lambda e}}{1 - R^{\lambda}}</m>, cuius fractionis numerator fit <m>= 0</m>, denominator vero non <m>= 0</m>. Quando vero <m>\lambda</m> per <m>e</m> diuisibilis est, illud aggregatum manifesto fit <m>= e</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 360 -->
+    <section xml:id="sectio7-art-360">
+        <title/>
+        <p>
+            <!-- The Errata (p. 646, l. 7 a calce) insert "α, β, γ" after "positiuis"; not applied. -->
+            Sit, vt semper in praecc., <m>n</m> numerus primus, <m>g</m> radix primitiua pro modulo <m>n</m>, atque <m>n - 1</m> productum e tribus integris positiuis; breuitatis caussa disquisitionem ita statim instituemus, vt etiam ad casus vbi <m>\alpha</m> aut <m>\gamma = 1</m> pateat; quando <m>\gamma = 1</m>, pro aggregatis <m>(\gamma, 1)</m>, <m>(\gamma, g)</m> etc. radices <m>[1]</m>, <m>[g]</m> etc. accipere oportebit. Supponamus itaque, ex omnibus <m>\alpha</m> aggregatis <m>\beta\gamma</m> terminorum cognitis <m>(\beta\gamma, 1)</m>, <m>(\beta\gamma, g)</m>,
+            <!-- page 647 (PDF 675) -->
+            <m>(\beta\gamma, gg) \ldots (\beta\gamma, g^{\alpha - 1})</m> deducenda esse aggregata <m>\gamma</m> terminorum, quod negotium supra ad aequationem affectam <m>\beta^{\mathrm{ti}}</m> gradus reduximus, nunc vero per puram aeque altam absoluere docebimus. Ad abbreuiandum pro aggregatis <m>(\gamma, 1)</m>, <m>(\gamma, g^{\alpha})</m>, <m>(\gamma, g^{2\alpha}) \ldots (\gamma, g^{\alpha\beta - \alpha})</m>, quae sub <m>(\beta\gamma, 1)</m> contenta sunt, scribemus <m>a, b, c \ldots m</m> resp.; pro his <m>(\gamma, g)</m>, <m>(\gamma, g^{\alpha + 1}) \ldots (\gamma, g^{\alpha\beta - \alpha + 1})</m> sub <m>(\beta\gamma, g)</m> contentis resp. <m>a', b' \ldots m'</m>; pro his <m>(\gamma, gg)</m>, <m>(\gamma, g^{\alpha + 2}) \ldots (\gamma, g^{\alpha\beta - \alpha + 2})</m> resp. <m>a'', b'' \ldots m''</m> etc. vsque ad ea quae sub <m>(\beta\gamma, g^{\alpha - 1})</m> continentur.
+        </p>
+        <p>
+            I. Iam designet <m>R</m> indefinite radicem aequationis <m>x^{\beta} - 1 = 0</m>, supponamusque ex euolutione potestatis <m>\beta^{\mathrm{tae}}</m> functionis <m>t = a + Rb + RRc \ldots + R^{\beta - 1}m</m> oriri per praecepta <xref ref="sectio7-art-345" text="custom">art. 345</xref>.
+            <md>
+                <mrow>N \amp + Aa \amp\amp + Bb \amp\amp + Cc \ldots \amp\amp + Mm</mrow>
+                <mrow>\amp + A'a' \amp\amp + B'b' \amp\amp + C'c' \ldots \amp\amp + M'm'</mrow>
+                <mrow>\amp + A''a'' \amp\amp + B''b'' \amp\amp + C''c'' \ldots \amp\amp + M''m''</mrow>
+                <mrow>\amp + \text{etc.} = T</mrow>
+            </md>
+            vbi omnes coëfficientes <m>N</m>, <m>A</m>, <m>B</m>, <m>A'</m> etc. erunt functiones rationales integrae ipsius <m>R</m>. Supponantur etiam potestates <m>\beta^{\mathrm{tae}}</m> duarum aliarum functionum <m>u = R^{\beta}a + Rb + RRc \ldots + R^{\beta - 1}m</m>, <!-- As printed: "R''d"; the Errata (p. 647, l. 5 a calce) read R². --><m>u' = b + Rc + R''d \ldots + R^{\beta - 2}m + R^{\beta - 1}a</m> resp. euolui in <m>U</m> et <m>U'</m>, perspicieturque facile ex <xref ref="sectio7-art-350" text="custom">art. 350.</xref>, quum <m>u'</m> oriatur ex <m>t</m> commutando aggregata <m>a, b, c \ldots m</m> resp. cum <m>b, c, d \ldots a</m>, fore <m>U' =</m>
+            <!-- page 648 (PDF 676) -->
+            <md>
+                <mrow>N \amp + Ab \amp\amp + Bc \amp\amp + Cd \ldots \amp\amp + Ma</mrow>
+                <mrow>\amp + A'b' \amp\amp + B'c' \amp\amp + C'd' \ldots \amp\amp + M'a'</mrow>
+                <mrow>\amp + A''b'' \amp\amp + B''c'' \amp\amp + C''d'' \ldots \amp\amp + M''a''</mrow>
+                <mrow>\amp + \text{etc.}</mrow>
+            </md>
+            Porro patet quum sit <m>u = Ru'</m>, fore <m>U = R^{\beta}U'</m>, quare propter <m>R^{\beta} = 1</m> coëfficientes correspondentes in <m>U</m> et <m>U'</m> aequales erunt; denique quum <m>t</m> et <m>u</m> in eo tantum differant, quod <m>a</m> in <m>t</m> per vnitatem, in <m>u</m> per <m>R^{\beta}</m> multiplicatur, facile intelligetur, omnes coëfficientes correspondentes (i. e. qui eadem aggregata multiplicant) in <m>T</m> et <m>U</m> aequales esse, et proin etiam omnes coëfficientes correspondentes in <m>T</m> et <m>U'</m>. Hinc tandem colligitur <m>A = B = C \text{ etc.} = M</m>; <m>A' = B' = C' \text{ etc.}</m>, <m>A'' = B'' = C'' \text{ etc. etc.}</m>, vnde <m>T</m> reducitur ad formam talem <m>N + A(\beta\gamma, 1) + A'(\beta\gamma, g) + A''(\beta\gamma, gg) \text{ etc.}</m>, vbi singuli coëfficientes <m>N</m>, <m>A</m>, <m>A'</m> etc. sub formam talem reducere licet <m>pR^{\beta - 1} + p'R^{\beta - 2} + p''R^{\beta - 3} + \text{etc.}</m> ita vt <m>p</m>, <m>p'</m>, <m>p''</m> etc. sint numeri integri dati.
+        </p>
+        <p>
+            II. Si pro <m>R</m> accipitur radix determinata aequationis <m>x^{\beta} - 1 = 0</m> (cuius solutionem iam haberi supponimus), et quidem talis cuius nulla inferior potestas quam <m>\beta^{\mathrm{ta}}</m> vnitati aequalis est, etiam <m>T</m> quantitas determinata erit, ex qua <m>t</m> per aequationem puram <m>t^{\beta} - T = 0</m> deriuare licet. At quum haec aequatio <m>\beta</m> radices habeat, quae erunt <m>t, Rt, RRt \ldots R^{\beta - 1}t</m>, dubium videri potest, quamnam radicem adoptare oporteat. Hoc vero prorsus <!-- As printed: "rbitrarium". -->rbitrarium esse, ita facile apparebit. Meminisse oportet, postquam omnia aggregata
+            <!-- page 649 (PDF 677) -->
+            <m>\beta\gamma</m> terminorum determinata sint, radicem <m>[1]</m> eatenus tantum definitam esse, vt aliqua ex <m>\beta\gamma</m> radicibus in <m>(\beta\gamma, 1)</m> contentis hoc signo denotari debeat; et <!-- As printed: "perin". -->perin omnino arbitrarium esse, quidnam ex <m>\beta</m> aggregatis ipsum <m>(\beta\gamma, 1)</m> constituentibus per <m>a</m> designare velimus. Quodsi iam, aliquo aggregato determinato per <m>a</m> expresso supponatur fieri <m>t = \mathfrak{T}</m>, facile perspicietur, si postea aggregatum id, quod modo designabatur per <m>b</m>, per <m>a</m> denotare lubeat, ea quae antea erant <m>c, d \ldots a, b</m> nunc fieri <m>b, c \ldots m, a</m>, adeoque valorem ipsius <m>t</m> nunc <m>= \frac{\mathfrak{T}}{R} = \mathfrak{T}R^{\beta - 1}</m>. Simili modo si per <m>a</m> id aggregatum exprimere placet quod ab initio erat <m>c</m>, valor ipsius <m>t</m> fiet <m>= \mathfrak{T}R^{\beta - 2}</m>, et ita porro <m>t</m> cuicunque quantitatum <m>\mathfrak{T}</m>, <m>\mathfrak{T}R^{\beta - 1}</m>, <m>\mathfrak{T}R^{\beta - 2}</m> etc. aequalis censeri potest, i. e. cuilibet radici aequ. <m>x^{\beta} - T = 0</m>, prout aliud aliudue aggregatum sub <m>(\beta\gamma, 1)</m> contentum per <m>(\gamma, 1)</m> expressum supponatur. <em>Q. E. D.</em>
+        </p>
+        <p>
+            III. Postquam quantitas <m>t</m> hoc modo determinata est, <m>\beta - 1</m> alias inuestigare oportet, quae ex <m>t</m> prodeunt, si in eius expressione pro <m>R</m> successiue <m>RR</m>, <m>R^3</m>, <m>R^4 \ldots R^{\beta}</m> substituuntur, puta <m>t' = a + RRb + R^4c \ldots + R^{2\beta - 2}m</m>, <m>t'' = a + R^3b + R^6c \ldots + R^{3\beta - 3}m</m> etc. Vltima quidem iam habetur, quum manifesto fiat <m>= a + b + c \ldots + m = (\beta\gamma, 1)</m>; reliquae vero sequenti modo erui possunt. Si per praecepta <xref ref="sectio7-art-345" text="custom">art. 345</xref>, simili modo vt <m>t^{\beta}</m> antea in I, productum <m>t^{\beta - 2}t'</m> euoluitur, probabitur per methodum praecedenti prorsus analogam, quod inde prodeat ad formam talem <m>\mathfrak{N} + \mathfrak{A}(\beta\gamma, 1) + \mathfrak{A}'(\beta\gamma, g) +</m>
+            <!-- page 650 (PDF 678) -->
+            <m>\mathfrak{A}''(\beta\gamma, gg) \text{ etc.} = T'</m> reduci posse, ita vt <m>\mathfrak{N}</m>, <m>\mathfrak{A}</m>, <m>\mathfrak{A}'</m> etc. sint functiones rationales integrae ipsius <m>R</m>, adeoque <m>T'</m> quantitas nota, vnde habebitur <m>t' = \frac{T'tt}{T}</m>. Prorsus eodem modo, si ex euolutione producti <m>t^{\beta - 3}t''</m> prodire supponitur <m>T''</m>, haec expressio similem formam habebit et proin ex eius valore noto deriuabitur <m>t''</m> per aequationem <m>t'' = \frac{T''t^3}{T}</m>; perinde <m>t'''</m> per aequationem talem inuenietur <m>t''' = \frac{T'''t^4}{T}</m> ita vt <m>T'''</m> sit quantitas nota etc.
+        </p>
+        <p>
+            Haec methodus non foret applicabilis, si fieri posset <m>t = 0</m>, vnde etiam esse deberet <m>T = T' = T'' \text{ etc.} = 0</m>; sed probari potest hoc esse impossibile, etsi demonstrationem propter prolixitatem hoc loco supprimere oporteat. <mdash/> Dantur etiam artificia peculiaria per quae fractiones <m>\frac{T'}{T}</m>, <m>\frac{T''}{T}</m> etc. in functiones rationales <em>integras</em> ipsius <m>R</m> conuertere licet; nec non methodi breuiores pro eo casu vbi <m>\alpha = 1</m> valores ipsarum <m>t'</m>, <m>t''</m> etc. eruendi, quae omnia hic silentio praeterire debemus.
+        </p>
+        <p>
+            IV. Denique simulac <m>t</m>, <m>t'</m>, <m>t''</m> etc. inuentae sunt, habebitur statim per obs. III <xref ref="sectio7-art-359" text="custom">art. praec.</xref> <m>t + t' + t'' + \text{etc.} = \beta a</m>, vnde valor ipsius <m>a</m> notus erit, ex quo per <xref ref="sectio7-art-346" text="custom">art. 346</xref> valores omnium reliquorum aggregatorum <m>\gamma</m> terminorum deriuari poterunt. <mdash/> Valores ipsorum <m>b</m>, <m>c</m>, <m>d</m> etc. etiam per aequationes sequentes elici possunt, quarum ratio cuiuis attendenti facile patebit: <m>\beta b = R^{\beta - 1}t +</m>
+            <!-- page 651 (PDF 679) -->
+            <m>R^{\beta - 2}t' + R^{\beta - 3}t'' + \text{etc.}</m>, <m>\beta c = R^{2\beta - 2}t + R^{2\beta - 4}t' + R^{2\beta - 6}t'' \text{ etc.}</m>, <m>\beta d = R^{3\beta - 3}t + R^{3\beta - 6}t' + \text{etc. etc.}</m>
+        </p>
+        <p>
+            Ex magno numero obseruationum ad disquisitionem praec. pertinentium hic vnam tantum attingimus. Quod attinet ad solutionem aequationis purae <m>x^{\beta} - T = 0</m>, facile patet, <m>T</m> in plerisque casibus valorem imaginarium <m>P + iQ</m> habere, vnde illa solutio partim a sectione anguli (cuius tangens <m>= \frac{Q}{P}</m>) partim a sectione rationis (vnitatis ad <m>\sqrt{(PP + QQ)}</m>) in <m>\beta</m> partes, vt constat, pendebit. Vbi valde mirabile est (quod tamen fusius hic non exsequimur), valorem ipsius <m>\sqrt[\beta]{(PP + QQ)}</m> semper <em>rationaliter</em> per quantitates iam notas exprimi posse, ita vt, praeter extractionem radicis quadraticae, ad solutionem <em>sola</em> sectio anguli requiratur, e. g. pro <m>\beta = 3</m> sola trisectio anguli, quum pro plerisque aliis aequationibus cubicis, quarum radices omnes reales sunt, simul anguli et rationis trisectio euitari nequeat.
+        </p>
+        <p>
+            <!-- "1°", "2°", "3°" (primo, secundo, tertio) are printed with a raised small o, written with PreTeXt's degree sign as in the other entries. -->
+            Tandem quum nihil obstet, quo minus statuamus <m>\alpha = 1</m>, <m>\gamma = 1</m> adeoque <m>\beta = n - 1</m>: manifestum est, solutionem aequationis <m>x^n - 1 = 0</m> statim reduci posse ad solutionem aequationis purae <m>n - 1^{\mathrm{ti}}</m> gradus <m>x^{n-1} - T = 0</m>, vbi <m>T</m> per radices aequationis <m>x^{n-1} - 1 = 0</m> determinabitur. Vnde adiumento obseruationis modo factae colligitur, sectionem circuli integri in <m>n</m> partes requirere 1<degree/> sectionem circuli integri in <m>n - 1</m> partes, 2<degree/> sectionem alius arcus, qui illa sectione facta construi potest, in <m>n - 1</m> partes, 3<degree/> extractionem vnius radicis quadraticae, et quidem ostendi potest, hanc semper esse <m>\sqrt{n}</m>.
+        </p>
+    </section>
+
+    <!-- page 652 (PDF 680) -->
+    <!-- Original: art. 361 -->
+    <section xml:id="sectio7-art-361">
+        <title/>
+        <p>
+            Superest vt nexum inter radices <m>\Omega</m> atque functiones trigonometricas angulorum <m>\frac{P}{n}</m>, <m>\frac{2P}{n}</m>, <m>\frac{3P}{n} \ldots \frac{(n - 1)P}{n}</m> adhuc propius contemplemur. Methodus quam pro inueniendis radicibus <m>\Omega</m> exposuimus ita comparata est, vt adhuc incertum relinquat (nisi tabulae sinuum inter laborem ita vt supra diximus consultae fuerint, quod tamen minus directum foret), <em>quaenam</em> radices <em>singulis</em> illis angulis respondeant i. e. quaenam radix sit <m>= \cos \frac{P}{n} + i \sin \frac{P}{n}</m>, quaenam <m>= \cos \frac{2P}{n} + i \sin \frac{2P}{n}</m> etc. Haec vero incertitudo facile discutitur, reflectendo, cosinus angulorum <m>\frac{P}{n}</m>, <m>\frac{2P}{n}</m>, <m>\frac{3P}{n} \ldots \frac{(n - 1)P}{2n}</m> continuo decrescere (siquidem etiam signorum ratio habeatur), sinus omnes positiuos esse; angulos <m>\frac{(n - 1)P}{n}</m>, <m>\frac{(n - 2)P}{n}</m>, <m>\frac{(n - 3)P}{n} \ldots \frac{(n + 1)P}{2n}</m> vero eosdem resp. cosinus habere vt illos, sinus autem negatiuos ceterum magnitudine absoluta sinubus illorum aequales. Quare e radicibus <m>\Omega</m> duae istae, quae partes reales maximas (inter se aequales) habent, respondebunt angulis <m>\frac{P}{n}</m>, <m>\frac{(n - 1)P}{n}</m>, et quidem priori ea vbi quantitas imaginaria <m>i</m> per quantitatem positiuam, posteriori ea vbi <m>i</m> per quantitatem negatiuam multiplicata est. Ex <m>n - 3</m> reliquis radicibus istae rursus quae maximas partes reales habent angulis <m>\frac{2P}{n}</m>, <m>\frac{(n - 2)P}{n}</m> respondebunt et sic porro.
+            <!-- page 653 (PDF 681) -->
+            <mdash/> Simulac ea radix cui angulus <m>\frac{P}{n}</m> respondet agnota est, eae quae angulis reliquis respondent etiam inde distingui poterunt, quod, si illa supponatur esse <!-- As printed: "=, [1]"; the Errata (p. 653, l. 4) read "= [λ],". --><m>=,\ [1]</m> angulis <m>\frac{2P}{n}</m>, <m>\frac{3P}{n}</m>, <m>\frac{4P}{n}</m> etc. manifesto respondebunt radices <m>[2\lambda]</m>, <m>[3\lambda]</m>, <m>[4\lambda]</m> etc. Ita in exemplo <xref ref="sectio7-art-353" text="custom">art. 353</xref> illico videtur, angulo <m>\frac{1}{19}P</m> aliam radicem respondere non posse quam hanc <m>[11]</m> anguloque <m>\frac{18}{19}P</m> radicem <m>[8]</m>; similiter angulis <m>\frac{2}{19}P</m>, <m>\frac{17}{19}P</m>, <m>\frac{3}{19}P</m>, <m>\frac{16}{19}P</m> etc. respondent radices <m>[3]</m>, <m>[16]</m>, <m>[14]</m>, <m>[5]</m> etc. In exemplo <xref ref="sectio7-art-354" text="custom">art. 354</xref> angulo <m>\frac{1}{17}P</m> manifesto respondet radix <m>[1]</m>, angulo <m>\frac{2}{17}P</m> haec <m>[2]</m> etc. Hoc itaque modo cosinus et sinus angulorum <m>\frac{P}{n}</m>, <m>\frac{2P}{n}</m> etc. plene determinati erunt.
+        </p>
+    </section>
+
+    <!-- Original: art. 362 -->
+    <section xml:id="sectio7-art-362">
+        <title/>
+        <p>
+            Quod vero attinet ad reliquas functiones trigonometricas horum angulorum, possent eae quidem e cosinubus et sinubus respondentibus per methodos vulgo notas facile deriuari, puta secantes et tangentes, diuidendo vnitatem et sinus per cosinus; nec non cosecantes et cotangentes, diuidendo vnitatem et cosinus per sinus. Sed commodius plerumque idem obtinetur adiumento formularum sequentium absque diuisionibus per meras additiones. Sit <m>\omega</m> angulus quicunque ex his <m>\frac{P}{n}</m>, <m>\frac{2P}{n} \ldots \frac{(n - 1)P}{n}</m> atque <m>\cos \omega + i \sin \omega = R</m>, vnde <m>R</m> erit aliqua e radicibus <m>\Omega</m>, <m>\cos \omega = \frac{1}{2}(R + \frac{1}{R}) = \frac{1 + RR}{2R}</m>, <m>\sin \omega = \frac{1}{2i}(R - \frac{1}{R}) = \frac{i(1 - RR)}{2R}</m>. Hinc fit <m>\sec \omega =</m>
+            <!-- page 654 (PDF 682) -->
+            <!-- As printed: "cotang ω = i(RR − 1)/(RR − 1)"; the Errata (p. 654, l. 2) give the numerator as i(RR + 1). -->
+            <m>\frac{2R}{1 + RR}</m>, <m>\operatorname{tang} \omega = \frac{i(1 - RR)}{1 + RR}</m>, <m>\operatorname{cosec} \omega = \frac{2Ri}{RR - 1}</m>, <m>\operatorname{cotang} \omega = \frac{i(RR - 1)}{RR - 1}</m>. Iam numeratores harum quatuor fractionum ita transformare ostendemus, vt per denominatores diuisibiles euadant.
+        </p>
+        <p>
+            I. Propter <m>R = R^{n+1} = R^{2n+1}</m>, fit <m>2R = R + R^{2n+1}</m>, quam expressionem per <m>1 + RR</m> diuisibilem esse patet, quum <m>n</m> sit numerus impar. Hinc fit <m>\sec \omega = R - R^3 + R^5 - R^7 \ldots + R^{2n-1}</m>, adeoque (quum propter <m>\sin \omega = \sin(2n - 1)\omega</m>, <m>\sin 3\omega = -\sin(2n - 3)\omega</m> etc. manifesto fiat <m>\sin \omega - \sin 3\omega + \sin 5\omega \ldots + \sin(2n - 1)\omega = 0</m>), <m>\sec \omega = \cos \omega - \cos 3\omega + \cos 5\omega \ldots + \cos(2n - 1)\omega</m>, siue tandem, (quoniam <m>\cos \omega = \cos(2n - 1)\omega</m>, <m>\cos 3\omega = \cos(2n - 3)\omega</m> etc), <m>= 2(\cos \omega - \cos 3\omega + \cos 5\omega \ldots \mp \cos(n - 2)\omega) \pm \cos n\omega</m>, signo <!-- As printed: "signo" repeated at the line break. -->signo superiori vel inferiori valente prout <m>n</m> est formae <m>4k + 1</m> vel <m>4k + 3</m>. Manifesto haec formula etiam ita exhiberi potest
+            <md>
+                <mrow>\sec \omega = \pm(1 - 2\cos 2\omega + 2\cos 4\omega \ldots \pm</mrow>
+                <mrow>2\cos(n - 1)\omega)</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- As printed: "R⁵" for the fourth term (zoomed at 600 dpi), where R⁶ is meant; "sin 2ω" for its first term, i sin 2ω being meant by the factor 2i. -->
+            II. Simili modo substituendo <m>1 - R^{2n+2}</m> pro <m>1 - RR</m>, prodit <m>\operatorname{tang} \omega = i(1 - RR + R^4 - R^5 \ldots - R^{2n})</m>, siue (quoniam <m>1 - R^{2n} = 0</m>, <m>RR - R^{2n-2} = 2i \sin 2\omega</m>, <m>R^4 - R^{2n-4} = 2i \sin 4\omega</m> etc.),
+            <md>
+                <mrow>\operatorname{tang} \omega = 2(\sin 2\omega - \sin 4\omega + \sin 6\omega \ldots</mrow>
+                <mrow>\mp \sin(n - 1)\omega)</mrow>
+            </md>
+        </p>
+        <p>
+            III. Quum habeatur <m>1 + RR + R^4 \ldots + R^{2n-2} = 0</m> fit <m>n = n - 1 - RR - R^4 \ldots</m>
+            <!-- page 655 (PDF 683) -->
+            <m>R^{2n-2} = (1 - 1) + (1 - RR) + (1 - R^4) \ldots + (1 - R^{2n-2})</m> cuius aggregati partes singulae per <m>1 - RR</m> sunt diuisibiles. Hinc <m>\frac{n}{1 - RR} = 1 + (1 + RR) + (1 + RR + R^4) \ldots + (1 + RR + R^4 \ldots + R^{2n-4}) = (n - 1) + (n - 2)RR + (n - 3)R^4 \ldots + R^{2n-4}</m>; quocirca multiplicando per 2, subtrahendo <m>0 = (n - 1)(1 + RR + R^4 \ldots + R^{2n-2})</m> rursusque per <m>R</m> multiplicando fit <m>\frac{2nR}{1 - RR} = (n - 1)R + (n - 3)R^3 + (n - 5)R^5 \ldots - (n - 3)R^{2n-3} - (n - 1)R^{2n-1}</m>, vnde protinus deducitur <m>\operatorname{cosec} \omega = \frac{1}{n}((n - 1)\sin \omega + (n - 3)\sin 3\omega \ldots - (n - 1)\sin(2n - 1)\omega) = \frac{2}{n}((n - 1)\sin \omega + (n - 3)\sin 3\omega - \text{etc.} + 2\sin(n - 2)\omega)</m>, quae formula etiam ita exhiberi potest
+            <md>
+                <mrow>\operatorname{cosec} \omega = -\frac{2}{n}(2\sin 2\omega + 4\sin 4\omega +</mrow>
+                <mrow>6\sin 6\omega \ldots + (n - 1)\sin(n - 1)\omega)</mrow>
+            </md>
+        </p>
+        <p>
+            IV. Multiplicando valorem ipsius <m>\frac{n}{1 - RR}</m> supra traditum per <m>1 + RR</m> et substrahendo <m>0 = (n - 1)(1 + RR + R^4 \ldots + R^{2n-2})</m>, prodit <m>\frac{n(1 + RR)}{1 - RR} = (n - 2)RR + (n - 4)R^4 + (n - 6)R^6 \ldots - (n - 2)R^{2n-2}</m>, vnde statim sequitur <!-- As printed: "(n − 2) sin(n − 2)ω" for the last term of the first sum. --><m>\operatorname{cotang} \omega = \frac{1}{n}((n - 2)\sin 2\omega + (n - 4)\sin 4\omega + (n - 6)\sin 6\omega \ldots - (n - 2)\sin(n - 2)\omega) = \frac{2}{n}((n - 2)\sin 2\omega + (n - 4)\sin 4\omega \ldots + 3\sin(n - 3)\omega + \sin(n - 1)\omega)</m>, quam formulam etiam hocce modo exhibere licet
+            <!-- page 656 (PDF 684) -->
+            <md>
+                <mrow>\operatorname{cotang} \omega = -\frac{2}{n}(\sin \omega + 3\sin 3\omega \ldots + (n</mrow>
+                <mrow>- 2)\sin(n - 2)\omega)</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: art. 363 -->
+    <section xml:id="sectio7-art-363">
+        <title/>
+        <p>
+            <!-- As printed: "aegulorum". -->
+            Quemadmodum, supponendo <m>n - 1 = ef</m>, functio <m>X</m> in <m>e</m> factores <m>f</m> dimensionem resolui potest, simulac valores omnium <m>e</m> aggregatorum <m>f</m> terminorum innotuerunt (<xref ref="sectio7-art-348" text="custom">art. 348</xref>): ita tunc etiam, supponendo <m>Z = 0</m> esse aequationem <m>n - 1^{\mathrm{ti}}</m> ordinis cuius radices sint sinus aut quaelibet aliae functiones trigonometricae aegulorum <m>\frac{P}{n}</m>, <m>\frac{2P}{n}</m>, <m>\frac{(n - 1)P}{n}</m>, functio <m>Z</m> in <m>e</m> factores <m>f</m> dimensionum resolui poterit, cuius rei praecipua momenta haec sunt.
+        </p>
+        <p>
+            Constet <m>\Omega</m> ex <m>e</m> periodis <m>f</m> terminorum his <m>(f, 1) = P</m>, <m>P'</m>, <m>P''</m> etc., periodusque <m>P</m> e radicibus <m>[1]</m>, <m>[a]</m>, <m>[b]</m>, <m>[c]</m> etc.; <m>P'</m> ex his <m>[a']</m>, <m>[b']</m>, <m>[c']</m> etc.; <m>P''</m> ex his <m>[a'']</m>, <m>[b'']</m>, <m>[c'']</m> etc. etc. Respondeat radici <m>[1]</m> angulus <m>\omega</m>, adeoque radicibus <m>[a]</m>, <m>[b]</m> etc. anguli <m>a\omega</m>, <m>b\omega</m> etc., radicibus <m>[a']</m>, <m>[b']</m> etc. anguli <m>a'\omega</m>, <m>b'\omega</m> etc., radicibus <m>[a'']</m>, <m>[b'']</m> etc. anguli <!-- As printed: "a''α" (the omega looks like α, worn); read as ω. --><m>a''\omega</m>, <m>b''\omega</m> etc. etc: perspicieturque facile, omnes hos angulos simul sumtos cum angulis <m>\frac{P}{n}</m>, <m>\frac{2P}{n}</m>, <m>\frac{3P}{n} \ldots \frac{(n - 1)P}{n}</m> respectu functionum trigonometricarum<!-- Original: footnote *) --><fn><!-- "secundum peripheriam congruos" is letterspaced. -->Hoc respectu duo anguli conueniunt, quorum differentia vel peripheriae integrae vel alicui eius multiplo aequalis est, quales <em>secundum peripheriam congruos</em> vocare possemus, si congruentiam sensu aliquantum latiori intelligere luberet.</fn> con<!-- page 657 (PDF 685) -->uenire. Quodsi itaque functio de qua agitur per characterem <m>\varphi</m> angulo praefixum denotetur; productum ex <m>e</m> factoribus <m>x - \varphi\omega</m>, <m>x - \varphi a\omega</m> etc. statuatur <m>= Y</m>, productum ex his <m>x - \varphi a'\omega</m>, <m>x - \varphi b'\omega</m> etc. <m>= Y'</m>, productum ex his <m>x - \varphi a''\omega</m>, <m>x - \varphi b''\omega</m> etc. <m>= Y''</m> etc.: necessario erit productum <m>YY'Y'' \ldots = Z</m>. Superest iam, vt demonstremus, omnes coëfficientes in functionibus <m>Y</m>, <m>Y'</m>, <m>Y''</m> etc. ad formam talem <m>A + B(f, 1) + C(f, g) + D(f, gg) \ldots + L(f, g^{e-1})</m> reduci posse, quo facto manifesto omnes pro cognitis habendi erunt, simulac valores omnium aggregatorum <m>f</m> terminorum innotuerunt: hoc sequenti modo efficiemus.
+        </p>
+        <p>
+            Sicuti <m>\cos \omega = \frac{1}{2}[1] + \frac{1}{2}[1]^{n-1}</m>, <m>\sin \omega = -\frac{1}{2}i[1] + \frac{1}{2}i[1]^{n-1}</m>, ita per <xref ref="sectio7-art-362" text="custom">art. praec.</xref> reliquae quoque functiones trigonometricae anguli <m>\omega</m> ad formam talem reduci possunt <m>\mathfrak{A} + \mathfrak{B}[1] + \mathfrak{C}[1]^2 + \mathfrak{D}[1]^3 + \text{etc.}</m>, nulloque negotio perspicietur, functionem anguli <m>k\omega</m> tunc fieri <m>= \mathfrak{A} + \mathfrak{B}[k] + \mathfrak{C}[k]^2 + \mathfrak{D}[k]^3 + \text{etc.}</m> denotante <m>k</m> integrum quemcunque. Iam quum singuli coëfficientes in <m>Y</m> sint functiones rationales integrae inuariabiles ipsarum <m>\varphi\omega</m>, <m>\varphi a\omega</m>, <m>\varphi b\omega</m> etc., perspicuum est, si pro his quantitatibus valores sui substituantur, singulos coëfficientes fieri functiones rationales integras inuariabiles ipsarum <m>[1]</m>, <m>[a]</m>, <m>[b]</m> etc.; quamobrem per <xref ref="sectio7-art-347" text="custom">art. 347</xref> ad formam <m>A + B(f, 1) + C(f, g) + \text{etc.}</m> reducentur. Et prorsus simili ratione etiam omnes coëfficientes in <m>Y'</m>, <m>Y''</m> etc. ad formam similem reducere licebit. <em>Q. E. D.</em>
+        </p>
+    </section>
+
+    <!-- Original: art. 364 -->
+    <section xml:id="sectio7-art-364">
+        <title/>
+        <p>
+            Circa problema <xref ref="sectio7-art-363" text="custom">art. praec.</xref> quasdam adhuc obseruationes adiicimus.
+        </p>
+        <!-- page 658 (PDF 686) -->
+        <p>
+            I. Quum singuli coëfficientes in <m>Y'</m> sint functiones tales radicum in periodo <m>P'</m> (quam <m>= (f, a')</m> statuere licet) contentarum, quales functiones radicum in <m>P</m> sunt coëfficientes respondentes in <m>Y</m>, ex <xref ref="sectio7-art-347" text="custom">art. 347</xref> manifestum est, <m>Y'</m> ex <m>Y</m> deriuari posse, si modo vbique in <m>Y</m> pro <m>(f, 1)</m>, <m>(f, g)</m>, <m>(f, gg)</m> etc. resp. substituantur <m>(f, a')</m>, <m>(f, a'g)</m>, <m>(f, a'gg)</m> etc. Et perinde <m>Y''</m> ex <m>Y</m> deriuabitur substituendo vbique in <m>Y</m> pro <m>(f, 1)</m>, <m>(f, g)</m>, <m>(f, gg)</m> etc. resp. <m>(f, a'')</m>, <m>(f, a''g)</m>, <m>(f, a''gg)</m> etc. etc. Simulatque igitur functio <m>Y</m> <!-- As printed: "euolnta" (turned u). -->euolnta est, reliquae <m>Y'</m>, <m>Y''</m> etc. nullo negotio inde sequuntur.
+        </p>
+        <p>
+            <!-- The φ of "φω, φaω, φbω" in the sum of roots is badly printed on the page. -->
+            II. Supponendo <m>Y = x^f - \alpha x^{f-1} + \beta x^{f-2} - \text{etc.}</m>, coëfficientes <m>\alpha</m>, <m>\beta</m> etc. erunt resp. summa radicum aequ. <m>Y = 0</m> i. e. quantitatum <m>\varphi\omega</m>, <m>\varphi a\omega</m>, <m>\varphi b\omega</m> etc., summa productorum e binis etc. At plerumque hi coëfficientes multo commodius eruuntur per methodum ei quae <xref ref="sectio7-art-349" text="custom">art. 349</xref> tradita est similem, computando summam radicum <m>\varphi\omega</m>, <m>\varphi a\omega</m>, <m>\varphi b\omega</m> etc., summam quadratorum, cuborum etc., atque hinc per theorema Newtonianum illos coëfficientes deducendo. <mdash/> Quoties <m>\varphi</m> designat tangentem, secantem, cotangentem aut cosecantem adhuc alia compendia dantur, quae tamen silentio hic praeterimus.
+        </p>
+        <p>
+            III. Considerationem peculiarem meretur is casus vbi <m>f</m> est numerus par, adeoque quaeuis periodus <m>P</m>, <m>P'</m>, <m>P''</m> etc. ex <m>\frac{1}{2}f</m> periodis binorum terminorum composita. Constet <m>P</m> ex his <m>(2, 1)</m> <m>(2, \mathfrak{a})</m>, <m>(2, \mathfrak{b})</m>, <m>(2, \mathfrak{c})</m> etc., conuenientque numeri <m>1, \mathfrak{a}, \mathfrak{b}, \mathfrak{c}</m> etc. atque <m>n - 1, n - \mathfrak{a}, n - \mathfrak{b}, n - \mathfrak{c}</m> etc. simul sumti, cum his <m>1, a, b, c</m>
+            <!-- page 659 (PDF 687) -->
+            <!-- On this page Y, Y', Y'' are printed in a swash italic capital; written Y, the same quantity as on PDF 685–686. -->
+            etc. aut saltem (quod hic eodem redit) his secundum modulum <m>n</m> congrui erunt. Sed est <m>\varphi(n - 1)\omega = \pm\varphi\omega</m>, <m>\varphi(n - \mathfrak{a})\omega = \pm\varphi\mathfrak{a}\omega</m> etc., signis superioribus valentibus quoties <m>\varphi</m> designat cosinum aut secantem, inferioribus quando <m>\varphi</m> exprimit sinum, tangentem, cotangentem aut cosecantem. Hinc colligitur, in duobus casibus prioribus inter factores e quibus compositus est <m>Y</m> binos semper aequales, adeoque <m>Y</m> quadratum esse, et quidem <m>Y = yy</m>, si <m>y</m> ponatur aequalis producto ex <m>x - \varphi\omega</m>, <m>x - \varphi\mathfrak{a}\omega</m>, <m>x - \varphi\mathfrak{b}\omega</m> etc. Similiter in iisdem casibus functiones reliquae <m>Y'</m>, <m>Y''</m> etc. quadrata erunt, et quidem supponendo <m>P'</m> constare ex <m>(2, \mathfrak{a}')</m>, <m>(2, \mathfrak{b}')</m>, <m>(2, \mathfrak{c}')</m> etc.; <m>P''</m> ex <m>(2, \mathfrak{a}'')</m>, <m>(2, \mathfrak{b}'')</m>, <m>(2, \mathfrak{c}'')</m> etc. etc., productum ex <m>x - \varphi\mathfrak{a}'\omega</m>, <m>x - \varphi\mathfrak{b}'\omega</m>, <m>x - \varphi\mathfrak{c}'\omega</m> etc. esse <m>= y'</m>, productum ex <m>x - \varphi\mathfrak{a}''\omega</m>, <m>x - \varphi\mathfrak{b}''\omega</m> etc., <m>= y''</m> etc. erit <m>Y' = y'y'</m>, <m>Y'' = y''y''</m> etc.; nec non etiam functio <m>Z</m> quadratum erit (conf. supra <xref ref="sectio7-art-337" text="custom">art. 337</xref>), et radix producto ex <m>y</m>, <m>y'</m>, <m>y''</m> etc. aequalis. Ceterum facile perspicietur, <m>y'</m>, <m>y''</m> etc. perinde ex <m>y</m> deriuari, vt <m>Y'</m>, <m>Y''</m> etc. ex <m>Y</m> sequi ante in I diximus; nec non singulos coëfficientes in <m>y</m> quoque ad formam <m>A + B(f, 1) + C(f, g) + \text{etc.}</m> posse, quum summae singularum potestatum aequ. <m>y = 0</m> manifesto sint semisses potestatum aequ. <m>Y = 0</m>, adeoque ad talem formam reducibiles. <mdash/> In quatuor casibus posterioribus autem <m>Y</m> erit productum e factoribus <m>xx - (\varphi\omega)^2</m>, <m>xx - (\varphi\mathfrak{a}\omega)^2</m>, <m>xx - (\varphi\mathfrak{b}\omega)^2</m> etc., adeoque formae <m>x^f - \lambda x^{f-2} + \mu x^{f-4} - \text{etc.}</m>, patetque coëfficientes <m>\lambda</m>, <m>\mu</m> etc. e summis quadratorum, biquadratorum etc. radicum <!-- As printed: a second term "φ" followed by a worn letter (like ω) stands between φω and φ𝔞ω; read as φω. --><m>\varphi\omega</m>, <m>\varphi\omega</m>, <m>\varphi\mathfrak{a}\omega</m>, <m>\varphi\mathfrak{b}\omega</m> etc. deduci posse; et similiter se habebunt functiones <m>Y'</m>, <m>Y''</m> etc.
+        </p>
+        <!-- page 660 (PDF 688) -->
+        <!-- Original: "Ex. I." and "Ex. II." run-in, art. 364 -->
+        <example xml:id="sectio7-example-364">
+            <p>
+                <!-- As printed: "15/16 x" with no exponent (zoomed at 540 dpi), where x⁴ is meant. -->
+                I. Sit <m>n = 17</m>, <m>f = 8</m> atque designet <m>\varphi</m> cosinum. Hinc fit <m>Z = (x^8 + \frac{1}{2}x^7 - \frac{7}{4}x^6 - \frac{3}{4}x^5 + \frac{15}{16}x + \frac{5}{16}x^3 - \frac{5}{32}xx - \frac{1}{32}x + \frac{1}{256})^2</m>, oportetque adeo <m>\sqrt{Z}</m> in duos factores quaternorum dimensionum <m>y</m>, <m>y'</m> resoluere. Periodus <m>P = (8, 1)</m> constat ex <m>(2, 1)</m>, <m>(2, 9)</m>, <m>(2, 13)</m>, <m>(2, 15)</m> vnde <m>y</m> erit productum e factoribus <m>x - \varphi\omega</m> <m>x - \varphi 9\omega</m>, <m>x - \varphi 13\omega</m>, <m>x - \varphi 15\omega</m>. Substituendo <m>\frac{1}{2}[k] + \frac{1}{2}[n - k]</m> pro <m>\varphi k\omega</m>, inuenitur <m>\varphi\omega + \varphi 9\omega + \varphi 13\omega + \varphi 15\omega = \frac{1}{2}(8, 1)</m>; <m>(\varphi\omega)^2 + (\varphi 9\omega)^2 + (\varphi 13\omega)^2 + (\varphi 15\omega)^2 = 2 + \frac{1}{4}(8, 1)</m>; perinde summa cuborum <m>= \frac{3}{8}(8, 1) + \frac{1}{8}(8, 3)</m>, summa biquadratorum <m>= 1\frac{1}{2} + \frac{5}{16}(8, 1)</m>; hinc per theorema Newtonianum coëfficientibus in <m>y</m> determinatis prodit <m>y = x^4 - \frac{1}{2}(8, 1)x^3 + \frac{1}{4}((8, 1) + 2(8, 3))xx - \frac{1}{8}((8, 1) + 3(8, 3))x + \frac{1}{16}((8, 1) + (8, 3))</m>; <m>y'</m> vero ex <m>y</m> deriuatur commutando <m>(8, 1)</m> cum <m>(8, 3)</m>; substituendo itaque pro <m>(8, 1)</m>, <m>(8, 3)</m> valores <m>-\frac{1}{2} + \frac{1}{2}\sqrt{17}</m>, <m>-\frac{1}{2} - \frac{1}{2}\sqrt{17}</m> fit
+                <md>
+                    <mrow>y = x^4 + (\tfrac{1}{4} - \tfrac{1}{4}\sqrt{17})x^3 - (\tfrac{3}{8} + \tfrac{1}{8}\sqrt{17})xx</mrow>
+                    <mrow>\quad + (\tfrac{1}{4} + \tfrac{1}{8}\sqrt{17})x - \tfrac{1}{16}</mrow>
+                    <mrow>y' = x^4 + (\tfrac{1}{4} + \tfrac{1}{4}\sqrt{17})x^3 - (\tfrac{3}{8} - \tfrac{1}{8}\sqrt{17})xx</mrow>
+                    <mrow>\quad + (\tfrac{1}{4} - \tfrac{1}{8}\sqrt{17})x - \tfrac{1}{16}</mrow>
+                </md>
+                <!-- As printed: "tertius (x − φ3)(x ω− φ5ω)", the ω of the first factor displaced into the second. -->
+                Simili modo <m>\sqrt{Z}</m> in quatuor factores binarum dimensionum resolui potest, quorum primus erit <m>(x - \varphi\omega)(x - \varphi 13\omega)</m>, secundus <m>(x - \varphi 9\omega)(x - \varphi 15\omega)</m>, tertius <m>(x - \varphi 3)(x\,\omega - \varphi 5\omega)</m>, quartus <m>(x - \varphi 10\omega)(x - \varphi 11\omega)</m>, omnesque coëfficientes in his factoribus per quatuor aggregata <m>(4, 1)</m> <m>(4, 9)</m>, <m>(4, 3)</m>, <m>(4, 10)</m> exprimi poterunt. Manifesto autem productum e factore
+                <!-- page 661 (PDF 689) -->
+                primo in secundum erit <m>y</m>, productum e tertio in quartum <m>y'</m>.
+            </p>
+            <p>
+                <!-- As printed: "9ω" without φ in the list of roots. "(½ − 9/64 8, 1)" lacks the opening bracket of (8, 1). -->
+                <!-- UNREADABLE: PDF page 689, the second figure of the numerator of the middle coefficient in the sum of eighth powers is broken; supplied as 27 (21/256 or 27/256 on the page), which the sum forces. -->
+                II. Si, omnibus reliquis manentibus, <m>\varphi</m> sinum indicare supponitur, ita vt <m>Z = x^{16} - \frac{17}{4}x^{14} + \frac{119}{16}x^{12} - \frac{221}{32}x^{10} + \frac{935}{256}x^8 - \frac{561}{512}x^6 + \frac{357}{2048}x^4 - \frac{51}{4096}xx + \frac{1}{65536}</m> in duos factores 8 dimensionum <m>y</m>, <m>y'</m> resoluere oporteat, erit <m>y</m> productum e quatuor factoribus duplicibus <m>xx - (\varphi\omega)^2</m>, <m>xx - (\varphi 9\omega)^2</m>, <m>xx - (\varphi 13\omega)^2</m>, <m>xx - (\varphi 15\omega)^2</m>. Iam quum sit <m>\varphi k\omega = -\frac{1}{2}i[k] + \frac{1}{2}i[n - k]</m>, erit <m>(\varphi k\omega)^2 = -\frac{1}{4}[2k] + \frac{1}{2}[n] - \frac{1}{4}[2n - 2k] = \frac{1}{2} - \frac{1}{4}[2k] - \frac{1}{4}[2n - 2k]</m>; hinc deducitur summa quadratorum radicum <m>\varphi\omega</m>, <m>9\omega</m>, <m>\varphi 13\omega</m>, <m>\varphi 15\omega</m> haec <m>2 - \frac{1}{4}(8, 1)</m>, earundem biquadratorum summa <m>= \frac{3}{2} - \frac{3}{16}(8, 1)</m>, summa potestatum sextarum <m>= \frac{5}{4} - \frac{9}{64}(8, 1) - \frac{1}{64}(8, 3)</m>, summa octauarum <m>\frac{35}{32} - \frac{27}{256}(8, 1) - \frac{1}{32}(8, 3)</m>. Hinc fit <m>y = x^8 - (2 - \frac{1}{4}(8, 1))x^6 + (\frac{3}{2} - \frac{5}{16}(8, 1) + \frac{1}{8}(8, 3))x^4 - (\frac{1}{2} - \frac{9}{64}\ 8, 1) + \frac{5}{64}(8, 3))xx + \frac{1}{16} - \frac{5}{256}(8, 1) + \frac{3}{256}(8, 3)</m>; <m>y'</m> deriuatur ex <m>y</m> commutando <m>(8, 1)</m>, <m>(8, 3)</m>, ita vt per substitutionem valorum horum aggregatorum habeatur
+                <!-- The exponent of the second term of y' looks like a 5 (flag top) on the zoom, that of y like a 6; x⁶ is meant in both. -->
+                <md>
+                    <mrow>y = x^8 - (\tfrac{17}{8} - \tfrac{1}{8}\sqrt{17})x^6 + (\tfrac{51}{32} - \tfrac{7}{32}\sqrt{17})x^4</mrow>
+                    <mrow>\quad - (\tfrac{17}{32} - \tfrac{7}{64}\sqrt{17})xx + \tfrac{17}{256} - \tfrac{1}{64}\sqrt{17}</mrow>
+                    <mrow>y' = x^8 - (\tfrac{17}{8} + \tfrac{1}{8}\sqrt{17})x^5 + (\tfrac{51}{32} + \tfrac{7}{32}\sqrt{17})x^4 -</mrow>
+                    <mrow>\quad (\tfrac{17}{32} + \tfrac{7}{64}\sqrt{17})xx + \tfrac{17}{256} + \tfrac{1}{64}\sqrt{17}</mrow>
+                </md>
+                Perinde <m>Z</m> in quatuor factores resolui potest, quo<!-- page 662 (PDF 690) -->rum coëfficientes per aggregata quatuor terminorum exprimi possunt, et quidem productum e duobus erit <m>y</m>, productum e duobus reliquis <m>y'</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 365 -->
+    <section xml:id="sectio7-art-365">
+        <title/>
+        <p>
+            Reduximus itaque, per disquisitiones praecedentes, sectionem circuli in <m>n</m> partes, si <m>n</m> est numerus primus, ad solutionem tot aequationum, in quot factores resoluere licet numerum <m>n - 1</m>, quarum aequationem gradus per magnitudinem factorum determinantur. Quoties itaque <m>n - 1</m> est potestas numeri 2, quod euenit pro valoribus ipsius <m>n</m> his <m>3, 5, 17, 257, 65537</m> etc., sectio circuli ad solas aequationes quadraticas reducetur, functionesque trigonometricae angulorum <m>\frac{P}{n}</m>, <m>\frac{2P}{n}</m> etc. per radices quadraticas plus minusue complicatas (pro magnitudine ipsius <m>n</m>) exhiberi poterunt; quocirca in his casibus sectio circuli in <m>n</m> partes, siue descriptio polygoni regularis <m>n</m> laterum manifesto per constructiones geometricas absolui poterit. Ita e. g. pro <m>n = 17</m> ex artt. <xref ref="sectio7-art-354" text="custom">354</xref>, <xref ref="sectio7-art-361" text="custom">361</xref> facile pro cosinu anguli <m>\frac{1}{17}P</m> expressio haec deriuatur:
+            <!-- The sign before ⅛√( is a clear minus on the zoom (600 dpi). -->
+            <md>
+                <mrow>-\tfrac{1}{16} + \tfrac{1}{16}\sqrt{17} + \tfrac{1}{16}\sqrt{(34 - 2\sqrt{17})} - \tfrac{1}{8}\sqrt{(17}</mrow>
+                <mrow>\quad + 3\sqrt{17} - \sqrt{(34 - 2\sqrt{17})} - 2\sqrt{(34 + 2\sqrt{17})})</mrow>
+            </md>
+            cosinus multiplorum illius anguli formam similem, sinus autem vno signo radicali plus habent. Magnopere sane est mirandum, quod, quum iam Euclidis temporibus circuli diuisibilitas geometrica in tres et quinque partes nota fuerit, nihil his inuentis interuallo 2000 annorum adiectum sit, omnesque geometrae tamquam certum
+            <!-- page 663 (PDF 691) -->
+            pronunciauerint, praeter illas sectiones easque quae sponte inde demanant, puta sectiones in 15, <m>3 \cdot 2^{\mu}</m>, <m>5 \cdot 2^{\mu}</m>, <m>15 \cdot 2^{\mu}</m> nec non in <m>2^{\mu}</m> partes, nullas alias per constructiones geometricas absolui posse. <mdash/> Ceterum facile probatur, si numerus primus <m>n</m> sit <m>= 2^m + 1</m>, etiam exponentem <m>m</m> alios factores primos quam numerum 2 implicare non posse, adeoque vel <m>= 1</m> vel <m>= 2</m> vel altiori potestati numeri 2 aequalem esse debere; si enim <m>m</m> per vllum numerum imparem <m>\zeta</m> (vnitate maiorem) diuisibilis esset atque <m>m = \zeta\nu</m>, foret <m>2^m + 1</m> diuisibilis per <m>2^{\nu} + 1</m>, adeoque necessario compositus. Omnes itaque valores ipsius <m>n</m>, pro quibus ad meras aequationes quadraticas deferimur, sub forma <m>2^{2^{\nu}} + 1</m> continentur; ita quinque numeri <m>3, 5, 17, 257, 65537</m> prodeunt statuendo <m>\nu = 0, 1, 2, 3, 4</m> siue <m>m = 1, 2, 4, 8, 16</m>. Neutiquam vero pro <em>omnibus</em> numeris sub illa forma contentis sectio circuli geometrice perficitur, sed pro iis tantum qui sunt numeri primi. Fermatius quidem inductione deceptus affirmauerat, omnes numeros sub illa forma contentos necessario primos esse; at ill. Euler hanc regulam iam pro <m>\nu = 5</m> siue <m>m = 32</m> erroneam esse, numero <m>2^{32} + 1 = 4294967297</m> factorem 641 inuoluente, primus animaduertit.
+        </p>
+        <p>
+            <!-- From "omnique rigore" to "reduci posse" the words are set in small capitals ("OMNIQVE RIGORE DEMONSTRARE POSSVMVS, HAS AEQVATIONES ELEVATAS NVLLO MODO NEC EVITARI NEC AD INFERIORES REDVCI POSSE"); written in ordinary case, V read as u. -->
+            Quoties autem <m>n - 1</m> alios factores primos praeter 2 implicat, semper ad aequationes altiores deferimur; puta ad vnam pluresue cubicas quando 3 semel aut pluries inter factores primos ipsius <m>n - 1</m> reperitur; ad aequationes quinti gradus, quando <m>n - 1</m> diuisibilis est per 5 etc., omnique rigore demonstrare possumus, has aequationes
+            <!-- page 664 (PDF 692) -->
+            eleuatas nullo modo nec euitari nec ad inferiores reduci posse, etsi limites huius operis hanc demonstrationem hic tradere non patiantur, quod tamen monendum esse duximus, ne quis adhuc alias sectiones praeter eas quas theoria nostra suggerit, e. g. sectiones in 7, 11, 13, 19 etc. partes, ad constructiones geometricas perducere speret, tempusque inutiliter terat.
+        </p>
+    </section>
+
+    <!-- Original: art. 366 -->
+    <section xml:id="sectio7-art-366">
+        <title/>
+        <p>
+            Si circulus in <m>a^{\alpha}</m> partes secandus est, designante <m>a</m> numerum primum, manifesto hoc geometrice perficere licet, quando <m>a = 2</m>, neque vero pro vllo alio valore ipsius <m>a</m>, siquidem <m>\alpha \gt 1</m>; tunc enim praeter eas aequationes quae ad sectionem in <m>a</m> partes requiruntur necessario adhuc <m>\alpha - 1</m> alias <m>a^{\mathrm{ti}}</m> gradus soluere oportet; etiam has nullo modo nec euitare nec deprimere licet. Gradus itaque aequationum necessariarum e factoribus primis numeri <m>(a - 1)a^{\alpha - 1}</m> generaliter (scilicet pro eo quoque casu vbi <m>\alpha = 1</m>) cognosci possunt.
+        </p>
+        <p>
+            Denique si circulus in <m>N = a^{\alpha}b^{\beta}c^{\gamma} \ldots</m> partes secandus est, denotantibus <m>a</m>, <m>b</m>, <m>c</m> etc. numeros primos inaequales, sufficit, sectiones in <m>a^{\alpha}</m>, <m>b^{\beta}</m>, <m>c^{\gamma}</m> etc. partes perfecisse (<xref ref="sectio7-art-336" text="custom">art. 336</xref>); quare vt gradus aequationum ad hunc finem necessariarum cognoscantur, factores primos numerorum <m>(a - 1)a^{\alpha - 1}</m>, <m>(b - 1)b^{\beta - 1}</m>, <m>(c - 1)c^{\gamma - 1}</m> etc., siue quod hic eodem redit producti ex his numeris considerare oportet. Obseruetur, hoc productum exprimere multitudinem numerorum ad <m>N</m> primorum ipsoque minorum (art. 38<!-- XREF: sectio2, art. 38 -->). Geometrice itaque sectio tunc tantummodo absoluitur,
+            <!-- page 665 (PDF 693) -->
+            quando hic numerus est potestas binarii; quando vero factores primos alios quam 2 puta <m>p</m>, <m>p'</m> etc. implicat; aequationes gradus <m>p^{\mathrm{ti}}</m>, <m>p'^{\mathrm{ti}}</m> etc. nullo modo euitari possunt. Hinc colligitur generaliter, vt circulus geometrice in <m>N</m> partes diuidi possit, <m>N</m> esse debere <em>vel</em> 2 aut altiorem potestatem ipsius 2, <em>vel</em> numerum primum formae <m>2^m + 1</m>, <em>vel</em> productum e pluribus huiusmodi numeris primis, <em>vel</em> productum ex vno tali primo aut pluribus in 2 aut potestatem altiorem ipsius 2; siue breuius, requiritur, vt <m>N</m> neque vllum factorem primum imparem qui non est formae <m>2^m + 1</m> implicet, neque etiam vllum factorem primum formae <m>2^m + 1</m> pluries. Huiusmodi valores ipsius <m>N</m> infra 300 reperiuntur hi 38:
+        </p>
+        <p>
+            2, 3, 4, 5, 6, 8, 10, 12, 15, 16, 17, 20, 24, 30, 32, 34, 40, 48, 51, 60, 64, 68, 80, 85, 96, 102, 120, 128, 136, 160, 170, 192, 204, 240, 255, 256, 257, 272.
+        </p>
+        <!-- A rule closes the section. -->
+    </section>
 </chapter>
