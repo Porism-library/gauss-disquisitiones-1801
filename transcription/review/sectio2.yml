@@ -1,0 +1,44 @@
+entry: sectio2
+decisions:
+  - pdf_page: 39
+    where: "art. 18, \"praeter 1 non habere\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the mark after the figure 1 is a faint speck, far lighter than the real comma after \"habere\"; no comma is printed there"
+  - pdf_page: 45
+    where: "art. 27, end: \"y = [ν; .... γ ϐ, α]\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "the page prints ν (no descender, unlike the μ of x and a just before), a misprint for μ; now kept as printed with a comment. The missing comma between γ and ϐ is recorded in the same comment"
+  - pdf_page: 47
+    where: "art. 30, \"vt v + m/δ x' fiat radix\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the δ is missing from the print, not unreadable: m over an empty bar, clean ink. Now kept as printed (\\frac{m}{}) with an as-printed comment"
+  - pdf_page: 49
+    where: "art. 31, property 2: \"aδ/bδ (mod. cδ)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "at the largest zoom, broken specks stand right where a small raised δ would be, just as faint as the δ of the denominator; the statement needs aδ. The existing comment already records the damaged type"
+  - pdf_page: 49
+    where: "art. 31, property 3: \"et a/b (mod. c)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "the denominator prints as a small round letter with no ascender, apparently a b whose ascender broke off; only b makes sense. The reading b is kept and a comment now says what the page shows"
+  - pdf_page: 57
+    where: "art. 37 (5), \"cum Σ(aξ, Σ(bν), Σ(cζ)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "no closing parenthesis is printed after Σ(aξ; now kept as printed with a comment"
+summary: "Three silent repairs were put back to what the page prints, each with an as-printed comment: ν for μ in art. 27, the missing δ in art. 30, and the missing parenthesis in art. 37. A comment now records the broken b in art. 31 (3). The comma in art. 18 and the δ in art. 31 (2) were rejected after checking the scan."
