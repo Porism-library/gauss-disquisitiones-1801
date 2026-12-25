@@ -1,7 +1,208 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="tabulae" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- The volume prints no general heading for the tables; the title "Tabulae" is the one the Contenta give. Each table has its own heading, set in small capitals ("TABVLA"), here in ordinary case. -->
     <title>Tabulae</title>
+
+    <!-- page [669] (PDF 697) -->
+    <!-- Original: Tabula I (artt. 58, 91). First column: the modulus; second: the primitive root (base) used; then the indices of the primes 2, 3, 5, ..., printed in groups of five separated by points ("2. 3. 5. 7.11"), here one number to a cell. "*" marks a prime that divides the modulus. From modulus 59 on, each modulus takes two lines, the second holding the indices of 53, 59, 61, ..., as the second heading line on PDF 698 shows. -->
+    <table xml:id="tabulae-tabula-1">
+        <title>Tabula I (artt. <xref ref="sectio3-art-58" text="custom">58</xref>, <xref ref="sectio3-art-91" text="custom">91</xref>)</title>
+        <tabular halign="right">
+            <col right="major"/>
+            <col right="minor"/>
+            <col/><col/><col/><col/><col/>
+            <col/><col/><col/><col/><col/>
+            <col/><col/><col/><col/><col/>
+            <row header="yes" bottom="minor"><cell/><cell/><cell>2</cell><cell>3</cell><cell>5</cell><cell>7</cell><cell>11</cell><cell>13</cell><cell>17</cell><cell>19</cell><cell>23</cell><cell>29</cell><cell>31</cell><cell>37</cell><cell>41</cell><cell>43</cell><cell>47</cell></row>
+            <row><cell>3</cell><cell>2</cell><cell>1</cell><cell colspan="14"/></row>
+            <row><cell>5</cell><cell>2</cell><cell>1</cell><cell>3</cell><cell colspan="13"/></row>
+            <row><cell>7</cell><cell>3</cell><cell>2</cell><cell>1</cell><cell>5</cell><cell colspan="12"/></row>
+            <row><cell>9</cell><cell>2</cell><cell>1</cell><cell>*</cell><cell>5</cell><cell>4</cell><cell colspan="11"/></row>
+            <row><cell>11</cell><cell>2</cell><cell>1</cell><cell>8</cell><cell>4</cell><cell>7</cell><cell colspan="11"/></row>
+            <row><cell>13</cell><cell>6</cell><cell>5</cell><cell>8</cell><cell>9</cell><cell>7</cell><cell>11</cell><cell colspan="10"/></row>
+            <row><cell>16</cell><cell>5</cell><cell>*</cell><cell>3</cell><cell>1</cell><cell>2</cell><cell>1</cell><cell>3</cell><cell colspan="9"/></row>
+            <row><cell>17</cell><cell>10</cell><cell>10</cell><cell>11</cell><cell>7</cell><cell>9</cell><cell>13</cell><cell>12</cell><cell colspan="9"/></row>
+            <row><cell>19</cell><cell>10</cell><cell>17</cell><cell>5</cell><cell>2</cell><cell>12</cell><cell>6</cell><cell>13</cell><cell>8</cell><cell colspan="8"/></row>
+            <row><cell>23</cell><cell>10</cell><cell>8</cell><cell>20</cell><cell>15</cell><cell>21</cell><cell>3</cell><cell>12</cell><cell>17</cell><cell>5</cell><cell colspan="7"/></row>
+            <row><cell>25</cell><cell>2</cell><cell>1</cell><cell>7</cell><cell>*</cell><cell>5</cell><cell>16</cell><cell>19</cell><cell>13</cell><cell>18</cell><cell>11</cell><cell colspan="6"/></row>
+            <row><cell>27</cell><cell>2</cell><cell>1</cell><cell>*</cell><cell>5</cell><cell>16</cell><cell>13</cell><cell>8</cell><cell>15</cell><cell>12</cell><cell>11</cell><cell colspan="6"/></row>
+            <row><cell>29</cell><cell>10</cell><cell>11</cell><cell>27</cell><cell>18</cell><cell>20</cell><cell>23</cell><cell>2</cell><cell>7</cell><cell>15</cell><cell>24</cell><cell colspan="6"/></row>
+            <row><cell>31</cell><cell>17</cell><cell>12</cell><cell>13</cell><cell>20</cell><cell>4</cell><cell>29</cell><cell>23</cell><cell>1</cell><cell>22</cell><cell>21</cell><cell>27</cell><cell colspan="5"/></row>
+            <row><cell>32</cell><cell>5</cell><cell>*</cell><cell>3</cell><cell>1</cell><cell>2</cell><cell>5</cell><cell>7</cell><cell>4</cell><cell>7</cell><cell>6</cell><cell>3</cell><cell>0</cell><cell colspan="4"/></row>
+            <row><cell>37</cell><cell>5</cell><cell>11</cell><cell>34</cell><cell>1</cell><cell>28</cell><cell>6</cell><cell>13</cell><cell>5</cell><cell>25</cell><cell>21</cell><cell>15</cell><cell>27</cell><cell colspan="4"/></row>
+            <row><cell>41</cell><cell>6</cell><cell>26</cell><cell>15</cell><cell>22</cell><cell>39</cell><cell>3</cell><cell>31</cell><cell>33</cell><cell>9</cell><cell>36</cell><cell>7</cell><cell>28</cell><cell>32</cell><cell colspan="3"/></row>
+            <row><cell>43</cell><cell>28</cell><cell>39</cell><cell>17</cell><cell>5</cell><cell>7</cell><cell>6</cell><cell>40</cell><cell>16</cell><cell>29</cell><cell>20</cell><cell>25</cell><cell>32</cell><cell>35</cell><cell>18</cell><cell colspan="2"/></row>
+            <row><cell>47</cell><cell>10</cell><cell>30</cell><cell>18</cell><cell>17</cell><cell>38</cell><cell>27</cell><cell>3</cell><cell>42</cell><cell>29</cell><cell>39</cell><cell>43</cell><cell>5</cell><cell>24</cell><cell>25</cell><cell>37</cell><cell/></row>
+            <row><cell>49</cell><cell>10</cell><cell>2</cell><cell>13</cell><cell>41</cell><cell>*</cell><cell>16</cell><cell>9</cell><cell>31</cell><cell>35</cell><cell>32</cell><cell>24</cell><cell>7</cell><cell>38</cell><cell>27</cell><cell>36</cell><cell>23</cell></row>
+            <row><cell>53</cell><cell>26</cell><cell>25</cell><cell>9</cell><cell>31</cell><cell>38</cell><cell>46</cell><cell>28</cell><cell>42</cell><cell>41</cell><cell>39</cell><cell>6</cell><cell>45</cell><cell>22</cell><cell>33</cell><cell>30</cell><cell>8</cell></row>
+            <!-- page [670] (PDF 698) -->
+            <!-- The page repeats the heading of the primes 2 to 47 and adds a second line, 53 to 89, for the second line of each modulus below. -->
+            <row><cell/><cell/><cell>2</cell><cell>3</cell><cell>5</cell><cell>7</cell><cell>11</cell><cell>13</cell><cell>17</cell><cell>19</cell><cell>23</cell><cell>29</cell><cell>31</cell><cell>37</cell><cell>41</cell><cell>43</cell><cell>47</cell></row>
+            <row bottom="minor"><cell/><cell/><cell>53</cell><cell>59</cell><cell>61</cell><cell>67</cell><cell>71</cell><cell>73</cell><cell>79</cell><cell>83</cell><cell>89</cell><cell colspan="6"/></row>
+            <row><cell>59</cell><cell>10</cell><cell>25</cell><cell>32</cell><cell>34</cell><cell>44</cell><cell>45</cell><cell>23</cell><cell>14</cell><cell>22</cell><cell>27</cell><cell>4</cell><cell>7</cell><cell>41</cell><cell>2</cell><cell>13</cell><cell>53</cell></row>
+            <row><cell/><cell/><cell>28</cell><cell colspan="14"/></row>
+            <row><cell>61</cell><cell>10</cell><cell>47</cell><cell>42</cell><cell>14</cell><cell>23</cell><cell>45</cell><cell>20</cell><cell>49</cell><cell>22</cell><cell>39</cell><cell>25</cell><cell>13</cell><cell>33</cell><cell>18</cell><cell>41</cell><cell>40</cell></row>
+            <row><cell/><cell/><cell>51</cell><cell>17</cell><cell colspan="13"/></row>
+            <row><cell>64</cell><cell>5</cell><cell>*</cell><cell>3</cell><cell>1</cell><cell>10</cell><cell>5</cell><cell>15</cell><cell>12</cell><cell>7</cell><cell>14</cell><cell>11</cell><cell>8</cell><cell>9</cell><cell>14</cell><cell>13</cell><cell>12</cell></row>
+            <row><cell/><cell/><cell>5</cell><cell>1</cell><cell>3</cell><cell colspan="12"/></row>
+            <row><cell>67</cell><cell>12</cell><cell>29</cell><cell>9</cell><cell>39</cell><cell>7</cell><cell>61</cell><cell>23</cell><cell>8</cell><cell>26</cell><cell>20</cell><cell>22</cell><cell>43</cell><cell>44</cell><cell>19</cell><cell>63</cell><cell>64</cell></row>
+            <row><cell/><cell/><cell>3</cell><cell>54</cell><cell>5</cell><cell colspan="12"/></row>
+            <row><cell>71</cell><cell>62</cell><cell>58</cell><cell>18</cell><cell>14</cell><cell>33</cell><cell>43</cell><cell>27</cell><cell>7</cell><cell>38</cell><cell>5</cell><cell>4</cell><cell>13</cell><cell>30</cell><cell>55</cell><cell>44</cell><cell>17</cell></row>
+            <row><cell/><cell/><cell>59</cell><cell>29</cell><cell>37</cell><cell>11</cell><cell colspan="11"/></row>
+            <row><cell>73</cell><cell>5</cell><cell>8</cell><cell>6</cell><cell>1</cell><cell>33</cell><cell>55</cell><cell>59</cell><cell>21</cell><cell>62</cell><cell>46</cell><cell>35</cell><cell>11</cell><cell>64</cell><cell>4</cell><cell>51</cell><cell>31</cell></row>
+            <row><cell/><cell/><cell>53</cell><cell>5</cell><cell>58</cell><cell>50</cell><cell>44</cell><cell colspan="10"/></row>
+            <row><cell>79</cell><cell>29</cell><cell>50</cell><cell>71</cell><cell>34</cell><cell>19</cell><cell>70</cell><cell>74</cell><cell>9</cell><cell>10</cell><cell>52</cell><cell>1</cell><cell>76</cell><cell>23</cell><cell>21</cell><cell>47</cell><cell>55</cell></row>
+            <row><cell/><cell/><cell>7</cell><cell>17</cell><cell>75</cell><cell>54</cell><cell>33</cell><cell>4</cell><cell colspan="9"/></row>
+            <row><cell>81</cell><cell>11</cell><cell>25</cell><cell>*</cell><cell>35</cell><cell>22</cell><cell>1</cell><cell>38</cell><cell>15</cell><cell>12</cell><cell>5</cell><cell>7</cell><cell>14</cell><cell>24</cell><cell>29</cell><cell>10</cell><cell>13</cell></row>
+            <row><cell/><cell/><cell>45</cell><cell>53</cell><cell>4</cell><cell>20</cell><cell>33</cell><cell>48</cell><cell>52</cell><cell colspan="8"/></row>
+            <row><cell>83</cell><cell>50</cell><cell>3</cell><cell>52</cell><cell>81</cell><cell>24</cell><cell>72</cell><cell>67</cell><cell>4</cell><cell>59</cell><cell>16</cell><cell>36</cell><cell>32</cell><cell>60</cell><cell>38</cell><cell>49</cell><cell>69</cell></row>
+            <row><cell/><cell/><cell>13</cell><cell>20</cell><cell>34</cell><cell>53</cell><cell>17</cell><cell>43</cell><cell>47</cell><cell colspan="8"/></row>
+            <row><cell>89</cell><cell>30</cell><cell>72</cell><cell>87</cell><cell>18</cell><cell>7</cell><cell>4</cell><cell>65</cell><cell>82</cell><cell>53</cell><cell>31</cell><cell>29</cell><cell>57</cell><cell>77</cell><cell>67</cell><cell>59</cell><cell>34</cell></row>
+            <row><cell/><cell/><cell>10</cell><cell>45</cell><cell>19</cell><cell>32</cell><cell>26</cell><cell>68</cell><cell>46</cell><cell>27</cell><cell colspan="7"/></row>
+            <row><cell>97</cell><cell>10</cell><cell>86</cell><cell>2</cell><cell>11</cell><cell>53</cell><cell>82</cell><cell>83</cell><cell>19</cell><cell>27</cell><cell>79</cell><cell>47</cell><cell>26</cell><cell>41</cell><cell>71</cell><cell>44</cell><cell>60</cell></row>
+            <row><cell/><cell/><cell>14</cell><cell>65</cell><cell>32</cell><cell>51</cell><cell>25</cell><cell>20</cell><cell>42</cell><cell>91</cell><cell>18</cell><cell colspan="6"/></row>
+        </tabular>
+    </table>
+
+    <!-- page [671] (PDF 699) -->
+    <!-- Original: Tabula II (art. 99). Set across two facing pages: the columns -1 to +37 on PDF 699, the columns +41 to +97 on PDF 700, each page with the column of moduli 3 to 97 at its left; here one grid in two parts, the second part (PDF 700) under the first with its own heading row, as the pages print them. A dash marks the number at the head of the column as a residue of the modulus at the left of the row (a dash also stands where row and column are the same prime). The plus signs of the headings are cast like daggers (conventions: +). -->
+    <table xml:id="tabulae-tabula-2">
+        <title>Tabula II (art. <xref ref="sectio4-art-99" text="custom">99</xref>)</title>
+        <tabular halign="center">
+            <col right="major"/>
+            <col right="minor"/><col right="minor"/><col right="minor"/><col right="minor"/><col right="minor"/><col right="minor"/><col right="minor"/>
+            <col right="minor"/><col right="minor"/><col right="minor"/><col right="minor"/><col right="minor"/><col/>
+            <row header="yes" bottom="minor"><cell/><cell><m>-1</m></cell><cell><m>+2</m></cell><cell><m>+3</m></cell><cell><m>+5</m></cell><cell><m>+7</m></cell><cell><m>+11</m></cell><cell><m>+13</m></cell><cell><m>+17</m></cell><cell><m>+19</m></cell><cell><m>+23</m></cell><cell><m>+29</m></cell><cell><m>+31</m></cell><cell><m>+37</m></cell></row>
+            <row><cell>3</cell><cell/><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell>5</cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/></row>
+            <row><cell>7</cell><cell/><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell></row>
+            <row><cell>11</cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell>13</cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/></row>
+            <row><cell>17</cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell/><cell/></row>
+            <row><cell>19</cell><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell/></row>
+            <row><cell>23</cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell/><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/></row>
+            <row><cell>29</cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/></row>
+            <row><cell>31</cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell/><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell/></row>
+            <row><cell>37</cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell><mdash/></cell></row>
+            <row><cell>41</cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell/><cell/><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell>43</cell><cell/><cell/><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/></row>
+            <row><cell>47</cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell/><cell/><cell/><cell/><cell><mdash/></cell></row>
+            <row><cell>53</cell><cell><mdash/></cell><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell></row>
+            <row><cell>59</cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/></row>
+            <row><cell>61</cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell/><cell/></row>
+            <row><cell>67</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell></row>
+            <row><cell>71</cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell/><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell></row>
+            <row><cell>73</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell></row>
+            <row><cell>79</cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/></row>
+            <row><cell>83</cell><cell/><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell>89</cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell/><cell/><cell/></row>
+            <row bottom="major"><cell>97</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell/><cell/><cell/><cell/><cell/><cell><mdash/></cell><cell/></row>
+            <!-- page [672] (PDF 700) -->
+            <!-- The right edge of PDF 700 is cut off in the scan: the last heading shows only "+9" and the dashes of its column only in part; the column is +97 (the primes run on from +89), and its dashes are read from what is left of them. -->
+            <row bottom="minor"><cell/><cell><m>+41</m></cell><cell><m>+43</m></cell><cell><m>+47</m></cell><cell><m>+53</m></cell><cell><m>+59</m></cell><cell><m>+61</m></cell><cell><m>+67</m></cell><cell><m>+71</m></cell><cell><m>+73</m></cell><cell><m>+79</m></cell><cell><m>+83</m></cell><cell><m>+89</m></cell><cell><m>+97</m></cell></row>
+            <row><cell>3</cell><cell/><cell><mdash/></cell><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell></row>
+            <row><cell>5</cell><cell><mdash/></cell><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/></row>
+            <row><cell>7</cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell/></row>
+            <row><cell>11</cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell>13</cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell/><cell><mdash/></cell><cell/><cell/><cell/></row>
+            <row><cell>17</cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/></row>
+            <row><cell>19</cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/></row>
+            <row><cell>23</cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell/><cell/></row>
+            <row><cell>29</cell><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell/><cell/></row>
+            <row><cell>31</cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell/><cell/><cell><mdash/></cell></row>
+            <row><cell>37</cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/></row>
+            <row><cell>41</cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/></row>
+            <row><cell>43</cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell></row>
+            <row><cell>47</cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell>53</cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell/><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell>59</cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell/></row>
+            <row><cell>61</cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell></row>
+            <row><cell>67</cell><cell/><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/></row>
+            <row><cell>71</cell><cell/><cell><mdash/></cell><cell/><cell/><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/></row>
+            <row><cell>73</cell><cell><mdash/></cell><cell/><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell>79</cell><cell/><cell/><cell/><cell/><cell/><cell/><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell>83</cell><cell><mdash/></cell><cell/><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell/><cell/><cell><mdash/></cell><cell/><cell/></row>
+            <row><cell>89</cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell></row>
+            <row><cell>97</cell><cell/><cell><mdash/></cell><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell/><cell/><cell><mdash/></cell><cell><mdash/></cell><cell/><cell><mdash/></cell><cell><mdash/></cell></row>
+        </tabular>
+    </table>
+
+    <!-- page [673] (PDF 701) -->
+    <!-- Original: Tabula III (art. 316). First column: the denominator; then the periods of the decimal fractions, "(0)..", "(1)..", ..., each period printed in groups of ten figures, running on to further lines as printed. A row with an empty first cell is a continuation line. -->
+    <table xml:id="tabulae-tabula-3">
+        <title>Tabula III (art. <xref ref="sectio6-art-316" text="custom">316</xref>)</title>
+        <tabular halign="left">
+            <col halign="right" right="major"/>
+            <col/>
+            <row><cell>3</cell><cell>(0)..3; (1)..6</cell></row>
+            <row><cell>7</cell><cell>(0)..142857</cell></row>
+            <row><cell>9</cell><cell>(0)..1; (1)..2; (2)..4; (3)..8; (4)..7; (5)..5</cell></row>
+            <row><cell>11</cell><cell>(0)..09; (1)..18; (2)..36; (3)..72; (4)..45</cell></row>
+            <row><cell>13</cell><cell>(0)..076923; (1)..461538</cell></row>
+            <!-- 17, 23: a parenthesis of "(0)" is lost in the print at the heavy rule ("(0 ..", "0).."). -->
+            <row><cell>17</cell><cell>(0)..0588235294 117647</cell></row>
+            <row><cell>19</cell><cell>(0)..0526315789 47368421</cell></row>
+            <row><cell>23</cell><cell>(0)..0434782608 6956521739 13</cell></row>
+            <row><cell>27</cell><cell>(0)..037; (1)..074; (2)..148; (3)..296;</cell></row>
+            <row><cell/><cell>(4)..592; (5)..185</cell></row>
+            <row><cell>29</cell><cell>(0)..0344827586 2068965517 24137931</cell></row>
+            <row><cell>31</cell><cell>(0)..0322580645 16129</cell></row>
+            <row><cell/><cell>(1)..5483870967 74193</cell></row>
+            <row><cell>37</cell><cell>(0)..027; (1)..135; (2)..675; (3)..378;</cell></row>
+            <row><cell/><cell>(4)..891; (5)..459; (6)..297; (7)..486;</cell></row>
+            <row><cell/><cell>(8)..432; (9)..162; (10)..810; (11)..054</cell></row>
+            <row><cell>41</cell><cell>(0)..02439; (1)..14634; (2)..87804; (3)..26829;</cell></row>
+            <row><cell/><cell>(4)..60975; (5)..65853; (6)..95121;</cell></row>
+            <row><cell/><cell>(7)..70731</cell></row>
+            <row><cell>43</cell><cell>(0)..0232558139 5348837209 3</cell></row>
+            <row><cell/><cell>(1)..6511627906 9767441860 4</cell></row>
+            <row><cell>47</cell><cell>(0)..0212765957 4468085106 3829787234</cell></row>
+            <row><cell/><cell>0425531914 893617</cell></row>
+            <row><cell>49</cell><cell>(0)..0204081632 6530612244 8979591836</cell></row>
+            <row><cell/><cell>7346938775 51</cell></row>
+            <row><cell>53</cell><cell>(0)..0188679245 283; (1)..4905660377 358</cell></row>
+            <row><cell/><cell>(2)..7547169811 320; (3)..6226415094 339</cell></row>
+            <row><cell>59</cell><cell>(0)..0169491525 4237288135 5932203389</cell></row>
+            <row><cell/><cell>8305084745 7627118644 06779661</cell></row>
+            <row><cell>61</cell><cell>(0)..0163934426 2295081967 2131147540</cell></row>
+            <row><cell/><cell>9836065573 7704918032 7868852459</cell></row>
+            <!-- page [674] (PDF 702) -->
+            <!-- Several parentheses at the heavy rule are lost in the print ("1)..", "(6 ..", "4).."); all are kept as "(n)". -->
+            <row><cell>67</cell><cell>(0)..0149253731 3432835820 8955223880</cell></row>
+            <row><cell/><cell>597</cell></row>
+            <row><cell/><cell>(1)..1791044776 1194029850 7462686567</cell></row>
+            <row><cell/><cell>164</cell></row>
+            <row><cell>71</cell><cell>(0)..0140845070 4225352112 6760563380</cell></row>
+            <!-- "28169": the 1 is broken in the print to a dotted stroke; the period of 1/71 requires 1. -->
+            <row><cell/><cell>28169</cell></row>
+            <row><cell/><cell>(1)..8732394366 1971830985 9154929577</cell></row>
+            <row><cell/><cell>46478</cell></row>
+            <row><cell>73</cell><cell>(0)..01369863; (1)..06849315; (2)..34246575</cell></row>
+            <row><cell/><cell>(3)..71232876; (4)..56164383; (5)..80821917</cell></row>
+            <row><cell/><cell>(6)..04109589; (7)..20547945; (8)..02739726</cell></row>
+            <row><cell>79</cell><cell>(0)..0126582278 481; (1)..3670886075 949</cell></row>
+            <row><cell/><cell>(2)..6455696202 531; (3)..7215189873 417</cell></row>
+            <row><cell/><cell>(4)..9240506329 113; (5)..7974683544 303</cell></row>
+            <row><cell>81</cell><cell>(0)..012345679; (1)..135802469</cell></row>
+            <row><cell/><cell>(2)..493827160; (3)..432098765</cell></row>
+            <row><cell/><cell>(4)..753086419; (5)..283950617</cell></row>
+            <row><cell>83</cell><cell>(0)..0120481927 7108433734 9397590361</cell></row>
+            <row><cell/><cell>4457831325 3</cell></row>
+            <row><cell/><cell>(1)..6024096385 5421686746 9879518072</cell></row>
+            <row><cell/><cell>2891566265 0</cell></row>
+            <row><cell>89</cell><cell>(0)..0112359550 5617977528 0898876404</cell></row>
+            <row><cell/><cell>4943820224 7191</cell></row>
+            <row><cell/><cell>(1)..3370786516 8539325842 6966292134</cell></row>
+            <row><cell/><cell>8314606741 5730</cell></row>
+            <row><cell>97</cell><cell>(0)..0103092783 5051546391 7525773195</cell></row>
+            <row><cell/><cell>8762886597 9381443298 9690721649</cell></row>
+            <row><cell/><cell>4845360824 7422680412 3711340206</cell></row>
+            <row><cell/><cell>185567</cell></row>
+        </tabular>
+    </table>
+
+    <!-- The printer's colophon, set in small capitals below a short rule, inside the frame of Tabula III at the foot of PDF 702. -->
     <p>
-        Not yet transcribed (printed pages [669]-[674]).
+        Goslariae ex Officina E. W. G. Kircher.
     </p>
 </appendix>
