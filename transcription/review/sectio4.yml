@@ -1,0 +1,86 @@
+entry: sectio4
+decisions:
+  - pdf_page: 120
+    where: "whole entry, number of displays"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The formulas on their own lines are tall fractions set within the running line (e.g. PDF 149 expression (A), PDF 150 the expression B and the fraction in III), with the text continuing on the same line; they are rightly kept inline. The other reviewer checked every page's displays and found them matching."
+  - pdf_page: 126
+    where: "art. 99, \"tautummodo\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints \"tautummodo\"; kept as printed with an as-printed comment already."
+  - pdf_page: 128
+    where: "art. 101, \"deducitur inde quadratum ispi A secundum modulum p²\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints the misprint \"ispi\"; restored as printed with an as-printed comment."
+  - pdf_page: 128
+    where: "art. 101, \"± (A − aa)/(2ap^μ)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The numerator shows a gap where the minus failed to print, not a different reading; the sign is required by A − aa above and the transcription already says so in a comment."
+  - pdf_page: 137
+    where: "art. 110, \"non-residunm\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints \"non-residunm\" (turned u); kept as printed with a comment."
+  - pdf_page: 137
+    where: "art. 112, \"nullos inueniri formarnm 8n + 3 et 8n + 5\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints \"formarnm\" (turned u); restored as printed with a comment, as for \"non-residunm\" and \"Numerornm\"."
+  - pdf_page: 139
+    where: "art. 112, theorem II, \"Numerornm\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints \"Numerornm\"; kept as printed with a comment."
+  - pdf_page: 148
+    where: "art. 123, italic clause \"esse residuuum omnium numerorum primorum\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints \"residuuum\"; restored as printed with an as-printed comment."
+  - pdf_page: 169
+    where: "art. 135, \"theorematis fundamen-|lalis\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The t opening the second half of the word shows no crossbar (worn type or a wrong sort). The reading \"fundamentalis\" is kept, and a comment now records what the page shows."
+  - pdf_page: 172
+    where: "art. 139, \"quales dari supra demonstrauimus (art. 125, 129)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints singular \"art.\"; the transcription had changed it to \"artt.\"."
+  - pdf_page: 187
+    where: "art. 149, \"Casum secundum et tertinm\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints \"tertinm\" (turned u); kept as printed with a comment."
+  - pdf_page: 187
+    where: "art. 149, \"−(4n − 1)\" and \"xx − Q simulque in forma 4n + 3\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Both places show a blank gap where the minus failed to print; the parallel expressions require it, and the transcription's comment says it was supplied."
+summary: "Four misprints that had been silently corrected (\"ispi\", \"formarnm\", \"residuuum\", and \"artt.\" for the printed \"art.\") are restored as printed with comments, and a comment now notes the broken t in \"fundamen-lalis\". The other findings were already right: the OCR-like words are printed that way, the supplied minus signs are commented gaps, and the tall fractions are inline on the page."

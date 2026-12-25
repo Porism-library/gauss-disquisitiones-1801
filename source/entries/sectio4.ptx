@@ -209,7 +209,8 @@
             Scilicet si quadratum habetur, <m>aa</m>, quod residuo dato <m>A</m> secundum modulum <m>p^{\mu}</m> est congruum, deducitur inde quadratum ipsi <m>A</m> secundum modulum <m>p^{\nu}</m> congruum (vbi <m>\nu \gt \mu</m> et <m>=</m> vel <m>\lt 2\mu</m> supponitur) sequenti modo. Ponatur radix quadrati quaesiti <m>= \pm a + xp^{\mu}</m>, quam formam eam habere debere facile perspicitur; debetque esse <m>aa \pm 2axp^{\mu} + xxp^{2\mu} \equiv A</m> (mod. <m>p^{\nu}</m>) siue propter <m>2\mu \gt \nu</m>, <m>A - aa \equiv \pm 2axp^{\mu}</m> (mod. <m>p^{\nu}</m>) Sit <m>A - aa = p^{\mu}d</m>, eritque, <m>x</m> valor expressionis <m>\pm \frac{d}{2a}</m> (mod. <m>p^{\nu - \mu}</m>) quae huic <!-- The minus sign in the numerator is not visible on the page; supplied from "A − aa" above. --><m>\pm \frac{A - aa}{2ap^{\mu}}</m> (mod. <m>p^{\nu}</m>) aequiualet.
         </p>
         <p>
-            Dato igitur quadrato ipsi <m>A</m> secundum <m>p</m> congruo, deducitur inde quadratum ipsi <m>A</m> secundum modulum <m>p^2</m> congruum; hinc ad modulum <m>p^4</m>, hinc ad <m>p^8</m> etc. ascendi poterit.
+            <!-- As printed: "ispi". -->
+            Dato igitur quadrato ipsi <m>A</m> secundum <m>p</m> congruo, deducitur inde quadratum ispi <m>A</m> secundum modulum <m>p^2</m> congruum; hinc ad modulum <m>p^4</m>, hinc ad <m>p^8</m> etc. ascendi poterit.
         </p>
         <!-- Original: "Ex." run-in, art. 101 -->
         <example xml:id="sectio4-example-residuum-6">
@@ -418,7 +419,8 @@
             Progredimur ad residua <m>+2</m> et <m>-2</m>.
         </p>
         <p>
-            Si ex tabula II<!-- XREF: tabulae, Tabula II --> colligimus omnes numeros primos quorum residuum est <m>+2</m>, hos habebimus: 7, 17, 23, 31, 41, 47, 71, 73, 79, 89, 97. Facile autem animaduertitur, inter hos numeros nullos inueniri formarum <m>8n + 3</m> et <m>8n + 5</m>.
+            <!-- As printed: "formarnm" (a turned u). -->
+            Si ex tabula II<!-- XREF: tabulae, Tabula II --> colligimus omnes numeros primos quorum residuum est <m>+2</m>, hos habebimus: 7, 17, 23, 31, 41, 47, 71, 73, 79, 89, 97. Facile autem animaduertitur, inter hos numeros nullos inueniri formarnm <m>8n + 3</m> et <m>8n + 5</m>.
         </p>
         <p>
             Videamus itaque, num haec inductio ad certitudinem euehi possit.
@@ -667,7 +669,7 @@
         <title/>
         <p>
             <!-- As printed: "vel 20 + 9" (n missing). The Errata (p. 120, l. 17) read "omnium numerorum imparium" for "omnium numerorum" before "qui ipsius 5 sint non-residua". -->
-            Ex inductione facile deprehenditur, <m>+5</m> et <m>-5</m> esse residua omnium numerorum primorum formae <m>20n + 1</m>, vel <m>20 + 9</m>. Quodsi hoc generaliter verum est, lex elegans habebitur, <m>+5</m> <em>esse residuum omnium numerorum primorum qui ipsius 5 sint residua</em>, (hi enim in alterutra formarum <m>5n + 1</m> vel <m>5n + 4</m> siue in aliqua harum, <m>20n + 1</m>, 9, 11, 19, continentur, de quarum tertia et quarta illud iam ostensum est) <em>non-residuum vero omnium numerorum qui ipsius 5 sint non-residua</em>, vt iam supra demonstrauimus. Clarum autem est, hoc theorema sufficere, ad diiudicandum, vtrum <m>+5</m> (eoque ipso, <m>-5</m>, si tamquam productum ex <m>+5</m> et <m>-1</m> consideretur) numeri cuiuscunque dati residuum sit an non-residuum. Denique obseruetur huius theorematis cum illo quod <xref ref="sectio4-art-120" text="custom">art. 120</xref> de residuo <m>-3</m> exposuimus analogia.
+            Ex inductione facile deprehenditur, <m>+5</m> et <m>-5</m> esse residua omnium numerorum primorum formae <m>20n + 1</m>, vel <m>20 + 9</m>. Quodsi hoc generaliter verum est, lex elegans habebitur, <m>+5</m> <!-- As printed: "residuuum". --><em>esse residuuum omnium numerorum primorum qui ipsius 5 sint residua</em>, (hi enim in alterutra formarum <m>5n + 1</m> vel <m>5n + 4</m> siue in aliqua harum, <m>20n + 1</m>, 9, 11, 19, continentur, de quarum tertia et quarta illud iam ostensum est) <em>non-residuum vero omnium numerorum qui ipsius 5 sint non-residua</em>, vt iam supra demonstrauimus. Clarum autem est, hoc theorema sufficere, ad diiudicandum, vtrum <m>+5</m> (eoque ipso, <m>-5</m>, si tamquam productum ex <m>+5</m> et <m>-1</m> consideretur) numeri cuiuscunque dati residuum sit an non-residuum. Denique obseruetur huius theorematis cum illo quod <xref ref="sectio4-art-120" text="custom">art. 120</xref> de residuo <m>-3</m> exposuimus analogia.
         </p>
         <p>
             At verificatio illius inductionis non adeo facilis. Quando numerus primus formae <m>20n + 1</m>, siue generalius formae <m>5n + 1</m> proponitur, res simili modo absolui potest, vt in artt. <xref ref="sectio4-art-114" text="custom">114</xref>, <xref ref="sectio4-art-119" text="custom">119</xref>. Sit scilicet numerus quicunque pro modulo <m>5n + 1</m> ad exponentem 5 pertinens <m>a</m>, quales dari ex <xref ref="sectio3" text="custom">sect. praec.</xref> manifestum, erit<!-- page 121 (PDF 149) -->que <m>a^5 \equiv 1</m>, siue <m>(a - 1)(a^4 + a^3 + a^2 + a + 1) \equiv 0</m> (mod. <m>5n + 1</m>). At quia nequit esse <m>a \equiv 1</m>, neque adeo <m>a - 1 \equiv 0</m>; necessario erit <m>a^4 + a^3 + a^2 + a + 1 \equiv 0</m>. Quare etiam <m>4(a^4 + a^3 + a^2 + a + 1) = (2aa + a + 2)^2 - 5a^2</m> erit <m>\equiv 0</m> i. e. <m>5a^2</m> erit residuum ipsius <m>5n + 1</m>, adeoque etiam 5, quia <m>a^2</m> est residuum per <m>5n + 1</m> non diuisibile (<m>a</m> enim per <m>5n + 1</m> non diuisibilis propter <m>a^5 \equiv 1</m>). <em>Q. E. D.</em>
@@ -1173,6 +1175,7 @@
         </definition>
         <p>
             <!-- page 141 (PDF 169) -->
+            <!-- "fundamen-|talis": the t opening the second line shows no crossbar ("lalis"), worn type or a wrong sort; read "fundamentalis". -->
             Simili modo intelligi debet, si theoremata artt. <xref ref="sectio4-art-131" text="custom">131</xref>, <xref ref="sectio4-art-132" text="custom">132</xref>, <xref ref="sectio4-art-133" text="custom">133</xref> vsque ad aliquem terminum vera esse dicemus. Facile vero perspicitur, si de veritate theorematis fundamentalis vsque ad aliquem terminum constet, has propositiones vsque ad eundum terminum locum esse habituras.
         </p>
     </section>
@@ -1274,7 +1277,7 @@
             </statement>
         </theorem>
         <p>
-            Capiatur aliquis numerus primus ipso <m>a</m> minor, cuius non-residuum sit <m>+a</m>, quales dari supra demonstrauimus (artt. <xref ref="sectio4-art-125" text="custom">125</xref>, <xref ref="sectio4-art-129" text="custom">129</xref>). Sed hic duos casus seorsim considerare oportet, prout hic numerus primus fuerit formae <m>4n + 1</m> vel <m>4n + 3</m>; non enim demonstratum fuit, dari tales numeros primos <em>vtriusque</em> formae.
+            Capiatur aliquis numerus primus ipso <m>a</m> minor, cuius non-residuum sit <m>+a</m>, quales dari supra demonstrauimus (art. <xref ref="sectio4-art-125" text="custom">125</xref>, <xref ref="sectio4-art-129" text="custom">129</xref>). Sed hic duos casus seorsim considerare oportet, prout hic numerus primus fuerit formae <m>4n + 1</m> vel <m>4n + 3</m>; non enim demonstratum fuit, dari tales numeros primos <em>vtriusque</em> formae.
         </p>
         <p>
             I. Sit iste numerus primus formae <m>4n + 1</m> et <m>= a'</m>. Tum erit <m>\pm a'Na</m> (<xref ref="sectio4-art-137" text="custom">art. 137</xref>) adeoque
