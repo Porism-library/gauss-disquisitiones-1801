@@ -2,7 +2,709 @@
 <!-- Original: Sectio secunda. De congruentiis primi gradus -->
 <chapter xml:id="sectio2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>De congruentiis primi gradus</title>
-    <p>
-        Not yet transcribed (printed pages 8-40).
-    </p>
+    <!-- page 8 (PDF 36) -->
+    <!-- The page prints, between rules: "SECTIO SECVNDA", "DE", "CONGRVENTIIS PRIMI GRADVS." -->
+
+    <!-- Original: art. 13 -->
+    <section xml:id="sectio2-art-13">
+        <title/>
+        <!-- Original: Theorema, art. 13 -->
+        <theorem xml:id="sectio2-theorem-productum-primum">
+            <statement>
+                <p>
+                    Productum e duobus numeris positiuis numero primo dato minoribus per hunc primum diuidi nequit.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Sit <m>p</m> primus, et <m>a</m> positiuus <m>\lt p</m>: tum nullus numerus positiuus <m>b</m> ipso <m>p</m> minor dabitur, ita vt sit <m>ab \equiv 0</m> (mod. <m>p</m>).
+        </p>
+        <!-- Original: "Dem." -->
+        <proof>
+            <p>
+                Si quis neget, supponamus dari numeros <m>b</m>, <m>c</m>, <m>d</m>, etc. omnes <m>\lt p</m>, ita vt <m>ab \equiv 0</m>; <m>ac \equiv 0</m>; <m>ad \equiv 0</m> etc. (mod. <m>p</m>). Sit omnium minimus <m>b</m>, ita vt omnes numeri ipso <m>b</m> minores hac proprietate sint destituti. Manifesto erit <m>b \gt 1</m>: si enim <m>b = 1</m>, foret <m>ab = a \lt p</m> (<em>hyp.</em>), adeoque per <m>p</m> non diuisibilis. Quare <m>p</m> tamquam primus per <m>b</m> diuidi non poterit, sed inter duo ipsius <m>b</m> multipla proxima <m>mb</m> et <m>(m + 1)b</m> cadet. <!-- The page shows a speck like a comma after "mb" in "p - mb = b'"; not printed here. -->Sit <m>p - mb = b'</m>, eritque <m>b'</m> numerus positiuus et <m>\lt b</m>. Iam quia supposuimus, <m>ab \equiv 0</m> (mod. <m>p</m>), habebitur quoque <m>mab \equiv 0</m> (<xref ref="sectio1-art-7" text="custom">art. 7</xref>), et hinc, subtrahendo ab <m>ap \equiv 0</m>, erit <m>a(p - mb) = ab' \equiv 0</m>; i. e. <m>b'</m> inter numeros
+                <!-- page 9 (PDF 37) -->
+                <m>b</m>, <m>c</m>, <m>d</m>, etc. referendus, licet minimo eorum <m>b</m> sit minor, <em>Q. E. A.</em>
+            </p>
+        </proof>
+    </section>
+
+    <!-- Original: art. 14 -->
+    <section xml:id="sectio2-art-14">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 14 -->
+        <proposition xml:id="sectio2-prop-productum-ab">
+            <statement>
+                <p>
+                    Si nec <m>a</m> nec <m>b</m> per numerum primum <m>p</m> diuidi potest: etiam productum <m>ab</m> per <m>p</m> diuidi non poterit.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Sint numerorum <m>a</m>, <m>b</m>, secundum modulum <m>p</m> residua minima positiua <m>\alpha</m>, <m>\beta</m>, quorum neutrum erit 0 (<em>hyp.</em>). Iam si esset <m>ab \equiv 0</m> (mod. <m>p</m>), foret quoque, propter <m>ab \equiv \alpha\beta</m>, <m>\alpha\beta \equiv 0</m>, quod cum theoremate praec. consistere nequit.
+        </p>
+        <p>
+            Huius theorematis demonstratio iam ab Euclide tradita, <pubtitle>El.</pubtitle> VII. 32. Nos tamen omittere eam noluimus, tum quod recentiorum complures seu ratiocinia vaga pro demonstratione venditauerunt, seu theorema omnino praeterierunt, tum quod indoles methodi hic adhibitae, qua infra ad multo reconditiora enodanda vtemur, e casu simpliciori facilius deprehendi poterit.
+        </p>
+    </section>
+
+    <!-- Original: art. 15 -->
+    <section xml:id="sectio2-art-15">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 15 -->
+        <proposition xml:id="sectio2-prop-productum-abcd">
+            <statement>
+                <p>
+                    Si nullus numerorum <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> etc. per numerum primum <m>p</m> diuidi potest, etiam productum <m>abcd</m> etc. per <m>p</m> diuidi non poterit.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Secundum <xref ref="sectio2-art-14" text="custom">artic. praec.</xref> <m>ab</m> per <m>p</m> diuidi nequit; ergo etiam <m>abc</m>; hinc <m>abcd</m>, etc.
+        </p>
+    </section>
+
+    <!-- Original: art. 16 -->
+    <section xml:id="sectio2-art-16">
+        <title/>
+        <!-- Original: Theorema, art. 16 -->
+        <theorem xml:id="sectio2-theorem-resolutio-unica">
+            <statement>
+                <p>
+                    Numerus compositus quicunque vnico tantum modo in factores primos resolui potest.
+                </p>
+            </statement>
+            <!-- Original: "Dem." -->
+            <proof>
+                <p>
+                    Quemuis numerum compositum in factores primos resolui posse, ex elementis constat, sed pluribus modis diuersis fieri hoc non posse perperam plerumque supponitur tacite. Fingamus numerum compositum <m>A</m>, qui sit <m>= a^{\alpha} b^{\beta} c^{\gamma}</m> etc., designantibus <m>a</m>, <m>b</m>, <m>c</m> etc. numeros primos inaequales, alio adhuc modo in factores primos esse resolubilem. Primo manife<!-- page 10 (PDF 38) -->stum est, in secundum hoc factorum systema alios primos quam <m>a</m>, <m>b</m>, <m>c</m> etc. ingredi non posse, quum quicunque alius primus numerum <m>A</m> ex his compositum metiri nequeat. Similiter etiam in secundo hoc factorum systemate nullus primorum <m>a</m>, <m>b</m>, <m>c</m> etc. deesse potest, quippe qui alias ipsum <m>A</m> non metiretur (<xref ref="sectio2-art-15" text="custom">art. praec.</xref>). Quare hae binae in factores resolutiones in eo tantummodo differre possunt, quod in altera aliquis primus pluries quam in altera habeatur. Sit talis primus <m>p</m>, qui in altera resolutione <m>m</m>, in altera vero <m>n</m> vicibus occurrat, sitque <m>m \gt n</m>: Iam deleatur ex utroque systemate factor <m>p</m>, <m>n</m> vicibus, quo fiet vt in altero adhuc <m>m - n</m> vicibus remaneat, ex altero vero omnino abierit. I. e. numeri <m>\frac{A}{p^n}</m> duae in factores resolutiones habentur, quarum altera a factore <m>p</m> prorsus libera, altera vero <m>m - n</m> vicibus eum continet, contra ea quae modo demonstrauimus.
+                </p>
+            </proof>
+        </theorem>
+    </section>
+
+    <!-- Original: art. 17 -->
+    <section xml:id="sectio2-art-17">
+        <title/>
+        <p>
+            Si itaque numerus compositus <m>A</m> est productum ex <m>B</m>, <m>C</m>, <m>D</m> etc., patet, inter factores primos numerorum <m>B</m>, <m>C</m>, <m>D</m> etc. alios esse non posse, quam qui etiam sint inter factores numeri <m>A</m>, et quemuis horum factorum toties in <m>B</m>, <m>C</m>, <m>D</m> coniunctim occurrere debere, quoties in <m>A</m>. Hinc colligitur criterium, vtrum numerus <m>B</m> alium <m>A</m> metiatur, necne. Illud eueniet, si <m>B</m> neque alios factores primos, neque vllum pluries inuoluit, quam <m>A</m>; quarum conditionum si aliqua deficit, <m>B</m> ipsum <m>A</m> non metietur.
+        </p>
+        <p>
+            Facile hinc calculi combinationum auxilio deriuari potest, si <m>A = a^{\alpha} b^{\beta} c^{\gamma}</m> etc., designanti<!-- page 11 (PDF 39) -->bus vt supra <m>a</m>, <m>b</m>, <m>c</m> etc., numeros primos diuersos: <m>A</m> habere <m>(\alpha + 1)(\beta + 1)(\gamma + 1)</m> etc. diuisores diuersos, inclusis etiam 1 et <m>A</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 18 -->
+    <section xml:id="sectio2-art-18">
+        <title/>
+        <p>
+            Si igitur <m>A = a^{\alpha} b^{\beta} c^{\gamma}</m> etc., <m>K = k^{\kappa} l^{\lambda} m^{\mu}</m> etc., atque primi <m>a</m>, <m>b</m>, <m>c</m> etc., <m>k</m>, <m>l</m>, <m>m</m> etc. omnes diuersi, patet <m>A</m> et <m>K</m> diuisorem communem praeter 1 non habere, siue inter se esse primos.
+        </p>
+        <p>
+            Pluribus numeris <m>A</m>, <m>B</m>, <m>C</m> etc. propositis <em>maxima omnibus communis mensura</em> ita determinatur. Resoluantur omnes in suos factores primos, atque ex his excerpantur ii, qui omnibus numeris <m>A</m>, <m>B</m>, <m>C</m> etc. sunt communes, (si tales non adsunt, nullus diuisor erit omnibus communis). Tum quoties quisque horum factorum primorum in singulis <m>A</m>, <m>B</m>, <m>C</m> etc. contineatur, siue <em>quot dimensiones</em> in singulis <m>A</m>, <m>B</m>, <m>C</m> quisque habeat, adnotetur. Tandem singulis factoribus primis tribuantur dimensiones omnium quas in <m>A</m>, <m>B</m>, <m>C</m> etc. habent minimae, componaturque productum ex iis, quod erit mensura communis quaesita.
+        </p>
+        <p>
+            Quando vero numerorum <m>A</m>, <m>B</m>, <m>C</m> etc. <em>minimus communis diuiduus</em> desideratur, ita procedendum. Colligantur omnes numeri primi, qui numerorum <m>A</m>, <m>B</m>, <m>C</m> etc. aliquem metiuntur, tribuatur cuiuis dimensio omnium quas in numeris <m>A</m>, <m>B</m>, <m>C</m> etc. habet maxima, sicque ex omnibus productum confletur, quod erit diuiduus quaesitus.
+        </p>
+        <p>
+            <!-- The exponent 5 in "2^5 3^3" and the exponent 3 in "2^6 3^3 5" are old-style figures hanging below the line, so that they look like subscripts; read as exponents (864 = 2^5 3^3, 60480 = 2^6 3^3 5 . 7). -->
+            <em>Ex.</em> Sit <m>A = 504 = 2^3 3^2 7</m>; <m>B = 2880 = 2^6 3^2 5</m>; <m>C = 864 = 2^5 3^3</m>. Pro inueniendo diui<!-- page 12 (PDF 40) -->sore communi maximo habentur factores primi 2, 3, quibus dimensiones 3, 2 tribuendi; <!-- "vnde": the n is worn on the page. -->vnde fiet <m>= 2^3 3^2 = 72</m>; diuiduus vero communis minimus erit <m>2^6 3^3 5 \cdot 7 = 60480</m>.
+        </p>
+        <p>
+            Demonstrationes propter facilitatem omittimus. Ceterum quomodo haec problemata soluenda sint, quando numerorum <m>A</m>, <m>B</m>, <m>C</m> etc. in factores resolutio non detur, ex elementis notum.
+        </p>
+    </section>
+
+    <!-- Original: art. 19 -->
+    <section xml:id="sectio2-art-19">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 19 -->
+        <proposition xml:id="sectio2-prop-productum-ad-k-primum">
+            <statement>
+                <p>
+                    Si numeri <m>a</m>, <m>b</m>, <m>c</m> etc. ad alium <m>k</m> sunt primi, etiam productum ex illis <m>abc</m> etc. ad <m>k</m> primum est.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Quia enim nulli numerorum <m>a</m>, <m>b</m>, <m>c</m> etc. factor primus cum <m>k</m> est communis productumque <m>abc</m> etc. alios factores primos habere nequit, quam qui sunt factores alicuius numerorum <m>a</m>, <m>b</m>, <m>c</m> etc., productum <m>abc</m> etc. etiam cum <m>k</m> factorem primum communem non habebit. Quare ex <xref ref="sectio2-art-18" text="custom">art. praec.</xref> <m>k</m> ad <m>abc</m> etc. primus.
+        </p>
+        <!-- Original: unnumbered italic statement, art. 19 -->
+        <proposition xml:id="sectio2-prop-productum-metitur-k">
+            <statement>
+                <p>
+                    Si numeri <m>a</m>, <m>b</m>, <m>c</m> etc. inter se sunt primi, aliumque <m>k</m> singuli metiuntur: etiam productum ex illis numerum <m>k</m> metietur.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Hoc aeque facile ex <xref ref="sectio2-art-17" text="custom">artt. 17</xref>, <xref ref="sectio2-art-18" text="custom">18</xref> deriuatur. Sit enim quicunque producti <m>abc</m> etc. diuisor primus <m>p</m>, quem contineat <m>\pi</m> vicibus, manifestumque est, aliquem numerorum <m>a</m>, <m>b</m>, <m>c</m> etc. eundem hunc diuisorem <m>\pi</m> vicibus continere debere. Quare etiam <m>k</m>, quem hic numerus metitur, <m>\pi</m> vicibus diuisorem <m>p</m> continet. Similiter de reliquis producti <m>abc</m> etc. diuisoribus.
+        </p>
+        <p>
+            Hinc <em>si duo numeri <m>m</m>, <m>n</m> secundum plures modulos inter se primos <m>a</m>, <m>b</m>, <m>c</m> etc. sunt congrui, etiam se<!-- page 13 (PDF 41) -->cundum productum ex his congrui erunt.</em> Quum enim <m>m - n</m> per singulos <m>a</m>, <m>b</m>, <m>c</m> etc. sit diuisibilis, etiam per eorum productum diuidi poterit.
+        </p>
+        <p>
+            <em>Denique si <m>a</m> ad <m>b</m> primus et <m>ak</m> per <m>b</m> diuisibilis, erit etiam <m>k</m> per <m>b</m> diuisibilis.</em> Namque quoniam <m>ak</m> tam per <m>a</m> quam per <m>b</m> diuisibilis, etiam per <m>ab</m> diuidi poterit, i. e. <m>\frac{ak}{ab} = \frac{k}{b}</m> erit integer.
+        </p>
+    </section>
+
+    <!-- Original: art. 20 -->
+    <section xml:id="sectio2-art-20">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 20 -->
+        <proposition xml:id="sectio2-prop-exponentes-divisibiles">
+            <statement>
+                <p>
+                    Quando <m>A = a^{\alpha} b^{\beta} c^{\gamma}</m> etc., designantibus <m>a</m>, <m>b</m>, <m>c</m> etc. numeros primos inaequales, est potestas aliqua, puta <m>= k^n</m>: omnes exponentes <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. per <m>n</m> erunt diuisibiles.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Numerus enim <m>k</m> alios factores primos quam <m>a</m>, <m>b</m>, <m>c</m> etc. non inuoluit. Contineat factorem <m>a</m>, <m>\alpha'</m> vicibus, continebitque <m>k^n</m> siue <m>A</m> hunc factorem <m>n\alpha'</m> vicibus; quare <m>n\alpha' = \alpha</m>, et <m>\frac{\alpha}{n}</m> integer. Similiter <m>\frac{\beta}{n}</m> etc. integros esse demonstratur.
+        </p>
+    </section>
+
+    <!-- Original: art. 21 -->
+    <section xml:id="sectio2-art-21">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 21 -->
+        <proposition xml:id="sectio2-prop-similes-potestates">
+            <statement>
+                <p>
+                    Quando <m>a</m>, <m>b</m>, <m>c</m> etc. sunt inter se primi, et productum <m>abc</m> etc. potestas aliqua, puta <m>= k^n</m>: singuli numeri <m>a</m>, <m>b</m>, <m>c</m> etc. similes potestates erunt.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Sit <m>a = l^{\lambda} m^{\mu} p^{\pi}</m> etc., designantibus <m>l</m>, <m>m</m>, <m>p</m> etc. numeros primos diuersos, quorum nullus per <em>hyp.</em> est factor numerorum <m>b</m>, <m>c</m> etc. Quare productum <m>abc</m> etc. factorem <m>l</m> implicabit <m>\lambda</m> vicibus, factorem <m>m</m> vero <m>\mu</m> vicibus etc.: hinc (<em><xref ref="sectio2-art-20" text="custom">art. praec.</xref></em>) <m>\lambda</m>, <m>\mu</m>, <m>\pi</m> etc. per <m>n</m> diuisibiles adeoque <m>\sqrt[n]{a} = l^{\frac{\lambda}{n}} m^{\frac{\mu}{n}} p^{\frac{\pi}{n}}</m> etc. integer. Similiter de reliquis <m>b</m>, <m>c</m> etc.
+        </p>
+        <p>
+            Haec de numeris primis praemittenda erant; iam ad ea quae finem nobis propositum propius attinent conuertimur.
+        </p>
+    </section>
+
+    <!-- page 14 (PDF 42) -->
+    <!-- Original: art. 22 -->
+    <section xml:id="sectio2-art-22">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 22 -->
+        <proposition xml:id="sectio2-prop-divisio-per-k">
+            <statement>
+                <p>
+                    Si numeri <m>a</m>, <m>b</m> per alium <m>k</m> diuisibiles secundum modulum <m>m</m> ad <m>k</m> primum sunt congrui: <m>\frac{a}{k}</m> et <m>\frac{b}{k}</m> secundum eundem modulum congrui erunt.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Patet enim <m>a - b</m> per <m>k</m> diuisibilem fore, nec minus per <m>m</m> (<em>hyp.</em>); quare (<em>art.</em> <xref ref="sectio2-art-19" text="custom">19</xref>) <m>\frac{a - b}{k}</m> per <m>m</m> diuisibilis erit, i. e. erit <m>\frac{a}{k} \equiv \frac{b}{k}</m> (mod. <m>m</m>.).
+        </p>
+        <p>
+            Si autem reliquis manentibus <m>m</m> et <m>k</m> habent diuisorem communem maximum <m>e</m>, erit <m>\frac{a}{k} \equiv \frac{b}{k}</m> (mod. <m>\frac{m}{e}</m>). Namque <m>\frac{k}{e}</m> et <m>\frac{m}{e}</m> inter se primi. At <m>a - b</m> tam per <m>k</m> quam per <m>m</m> diuisibilis adeoque etiam <m>\frac{a - b}{e}</m> tam per <m>\frac{k}{e}</m> quam per <m>\frac{m}{e}</m>, hincque per <m>\frac{km}{ee}</m> i. e. <m>\frac{a - b}{k}</m> per <m>\frac{m}{e}</m>, siue <m>\frac{a}{k} \equiv \frac{b}{k}</m> (mod. <m>\frac{m}{e}</m>).
+        </p>
+    </section>
+
+    <!-- Original: art. 23 -->
+    <section xml:id="sectio2-art-23">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 23 -->
+        <proposition xml:id="sectio2-prop-ae-af-incongrui">
+            <statement>
+                <p>
+                    Si <m>a</m> ad <m>m</m> primus, et <m>e</m>, <m>f</m> numeri secundum modulum <m>m</m> incongrui: erunt etiam <m>ae</m>, <m>af</m> incongrui secundum <m>m</m>.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Hoc est tantum conuersio theor. <xref ref="sectio2-art-22" text="custom">art. praec.</xref>
+        </p>
+        <p>
+            Hinc vero manifestum est, si <m>a</m> per omnes numeros integros a 0 vsque ad <m>m - 1</m> multiplicetur productaque secundum modulum <m>m</m> ad residua sua minima reducantur, haec omnia fore inaequalia. Et quum horum residuorum, quorum nullum <m>\gt m</m>, numerus sit <m>m</m>, totidemque dentur numeri a 0 usque ad <m>m - 1</m>, patet, nullum horum numerorum inter illa residua deesse posse.
+        </p>
+    </section>
+
+    <!-- Original: art. 24 -->
+    <section xml:id="sectio2-art-24">
+        <title/>
+        <!-- Original: unnumbered statement, art. 24; the words "denotantibus ... variabilem" are set upright in the original, the rest in italics. -->
+        <proposition xml:id="sectio2-prop-ax-b-congrua">
+            <statement>
+                <p>
+                    Expressio <m>ax + b</m>, denotantibus <m>a</m>, <m>b</m> numeros datos, <m>x</m> numerum indeterminatum seu variabilem, secundum modulum <m>m</m>, ad <m>a</m> primum, cuiuis numero dato congrua fieri potest.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            <!-- page 15 (PDF 43) -->
+            Sit numerus, cui congrua fieri debet, <m>c</m>, et residuum minimum positiuum ipsius <m>c - b</m> secundum modulum <m>m</m>, <m>e</m>. Ex <xref ref="sectio2-art-23" text="custom">art. praec.</xref> necessario datur valor ipsius <m>x \lt m</m>, talis, vt producti <m>ax</m> secundum modulum <m>m</m> residuum minimum fiat <m>e</m>; esto hic valor <m>v</m>, eritque <m>av \equiv e \equiv c - b</m>; vnde <m>av + b \equiv c</m> (mod. <m>m</m>) <em>Q. E. F.</em>
+        </p>
+    </section>
+
+    <!-- Original: art. 25 -->
+    <section xml:id="sectio2-art-25">
+        <title/>
+        <p>
+            Expressionem duas quantitates congruas exhibentem ad instar aequationum, <em>congruentiam</em> vocamus; quae si incognitam implicat, <em>resolui</em> dicitur, quando pro hac valor inuenitur congruentiae satisfaciens (<em>radix</em>). Hinc porro intelligitur, quid sit <em>congruentia resolubilis</em> et <em>congruentia irresolubilis</em>. Tandem facile perspicitur similes distinctiones locum hic habere posse vti in aequationibus. Congruentiarum <em>transscendentium</em> infra exempla occurrent; <em>algebraicae</em> vero secundum dimensionem maximam incognitae in congruentias primi, secundi altiorumque <em>graduum</em> distribuuntur. Nec minus congruentiae plures proponi possunt plures incognitas inuoluentes, de quarum <em>eliminatione</em> disquirendum.
+        </p>
+    </section>
+
+    <!-- Original: art. 26 -->
+    <section xml:id="sectio2-art-26">
+        <title/>
+        <p>
+            Congruentia itaque primi gradus, <m>ax + b \equiv c</m> ex <xref ref="sectio2-art-24" text="custom">art. 24</xref> semper resolubilis, quando modulus ad <m>a</m> est primus. Quodsi vero <m>v</m> fuerit valor idoneus ipsius <m>x</m>, siue radix congruentiae, palam est, omnes numeros, ipsi <m>v</m> secundum congruentiae propositae modulum congruos, etiam radices fore (<xref ref="sectio1-art-9" text="custom">art. 9.</xref>) Neque minus facile perspicitur, omnes radices ipsi <m>v</m> congruos esse debere: si enim alia radix fuerit <m>t</m>, erit <m>av + b \equiv at + b</m>. vnde <m>av \equiv at</m>, et hinc <m>v \equiv t</m> (<xref ref="sectio2-art-22" text="custom">art. 22</xref>). Hinc colligitur congruentiam <!-- As printed: "x + v"; the sense requires x ≡ v. The Errata (p. 16, l. vlt.) correct a "+" to "≡"; p. 16, l. vlt. prints no such "+", so the correction probably belongs here, at the last line of p. 15. --><m>x + v</m>
+            <!-- page 16 (PDF 44) -->
+            (mod. <m>m</m>.) exhibere resolutionem completam congruentiae <m>ax + b \equiv c</m>.
+        </p>
+        <p>
+            Quia resolutiones congruentiae per valores ipsius <m>x</m> congruos per se sunt obuiae, atque, hoc respectu, numeri congrui tamquam aequiualentes considerandi, tales congruentiae resolutiones pro vna eademque habebimus. Quamobrem quum nostra congruentia <m>ax + b \equiv c</m> alias resolutiones non admittat, pronunciabimus, vnico tantum modo eam esse resolubilem seu vnam tantum radicem habere. Ita <em>e. g.</em> congruentia <m>6x + 5 \equiv 13</m> (mod. 11) alias radices non admittit, quam quae sunt <m>\equiv 5</m> (mod. 11). Haud perinde res se habet in congruentiis altiorum graduum, siue etiam in congruentiis primi gradus, vbi incognita per numerum est multiplicata, ad quem modulus non est primus.
+        </p>
+    </section>
+
+    <!-- Original: art. 27 -->
+    <section xml:id="sectio2-art-27">
+        <title/>
+        <p>
+            Superest, vt de inuenienda resolutione ipsa congruentiae huiusmodi, quaedam adiiciamus. Primo obseruamus, congruentiam formae <m>ax + t \equiv u</m>, cuius modulum ad <m>a</m> primum supponimus, ab hac, <m>ax \equiv \pm 1</m>, pendere: si enim huic satisfacit <m>x \equiv r</m>, <!-- "illi": the second l is broken on the page. -->illi satisfaciet <m>x \equiv \pm(u - t)r</m>. At congruentiae <m>ax \equiv \pm 1</m>, modulo per <m>b</m> designato, aequiualet aequatio indeterminata <m>ax = by \pm 1</m>, quae quomodo sit soluenda hoc quidem tempore abunde est notum; quare nobis sufficiet, calculi algorithmum huc transscripsisse.
+        </p>
+        <p>
+            <!-- As printed: no comma between "alpha" and "B" in "A = alpha B = beta A + 1"; the Errata (p. 16, l. penult.) ask for one. -->
+            Si quantitates <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m>, <m>E</m> etc. ita ab his <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m>, etc. pendent, vt habeatur <m>A = \alpha \; B = \beta A + 1</m>; <m>C = \gamma B + A</m>; <m>D = \delta C + B</m>; <!-- page 17 (PDF 45) begins inside the next formula, before "+ C etc." --><m>E = \varepsilon D + C</m> etc., breuitatis gratia ita <!-- "eas": the second letter is broken (only a narrow stroke with a hook at the top shows); read as a, since the pronoun refers to "quantitates". -->eas designamus, <m>A = [\alpha]</m>; <m>B = [\alpha, \beta]</m>; <m>C = [\alpha, \beta, \gamma]</m>, <m>D = [\alpha, \beta, \gamma, \delta]</m> etc.<!-- Original: footnote *) --><fn>Multo generalius haecce relatio considerari potest, quod negotium alia forsan occasione suscipiemus. Hic duas tantum propositiones adiicimus, quae vsum suum in praesenti inuestigatione habent; scilicet, <!-- "1°.", "2°." (primo, secundo) are printed with a raised small o, written here with PreTeXt's degree sign. -->1<degree/>. <m>[\alpha, \beta, \gamma \ldots \lambda, \mu] \cdot [\beta, \gamma \ldots \lambda] - [\alpha, \beta, \gamma \ldots \lambda][\beta, \gamma, \ldots \lambda, \mu] = \pm 1</m>, <!-- The last letter of the fourth bracket is worn and looks like u; read as mu, as in the first bracket. -->vbi signum superius accipiendum quando numerorum <m>\alpha</m>, <m>\beta</m>, <m>\gamma \ldots \lambda</m>, <m>\mu</m> multitudo par, inferius quando impar. 2<degree/>. Numerorum <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. ordo inuerti potest, <!-- The page shows "[alpha; beta, ..." (a speck above the comma) and a point after the last alpha inside the bracket "[mu, lambda ... gamma, beta, alpha.]"; read as a comma, and the point is left out. --><m>[\alpha, \beta, \gamma \ldots \lambda, \mu] = [\mu, \lambda \ldots \gamma, \beta, \alpha]</m>. Demonstrationes quae non sunt difficiles hic supprimimus.</fn>. Iam proposita sit aequatio indeterminata <m>ax = by \pm 1</m>, vbi <m>a</m>, <m>b</m> positiui. Supponamus, id quod licet, <m>a</m> esse non <m>\lt b</m>. Tum ad instar algorithmi noti, secundum quem duorum numerorum diuisor communis maximus inuestigatur, formentur per diuisionem vulgarem aequationes,
+            <md>
+                <mrow>a = \alpha b + c</mrow>
+                <mrow>b = \beta c + d</mrow>
+                <mrow>c = \gamma d + e \quad \text{etc.}</mrow>
+            </md>
+            ita vt <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. <m>c</m>, <m>d</m>, <m>e</m> etc. sint integri positiui, et <m>b</m>, <m>c</m>, <m>d</m>, <m>e</m> continuo decrescentes, donec perueniatur ad
+            <md>
+                <mrow>m = \mu n + 1,</mrow>
+            </md>
+            quod tandem euenire debere constat. Erit itaque <m>a = [n, \mu, \ldots \gamma, \beta, \alpha]</m>; <m>b = [n, \mu \ldots \gamma, \beta]</m>. Tum fiat <m>x = [\mu \ldots \gamma, \beta]</m>, <!-- As printed: "[nu;" (no descender, unlike the mu of x and a just before), a misprint for mu; the speck above the comma is read as a comma. The page also prints no comma between gamma and beta at the start of the next line; the comma is kept for clarity. --><m>y = [\nu, \ldots \gamma, \beta, \alpha]</m>, eritque <m>ax = by + 1</m>, quando numerorum <m>\alpha</m>, <m>\beta</m>, <m>\gamma \ldots \mu</m>, <m>n</m> multitudo est par, aut <m>ax = by - 1</m>, quando est impar. <em>Q. E. F.</em>
+        </p>
+    </section>
+
+    <!-- Original: art. 28 -->
+    <section xml:id="sectio2-art-28">
+        <title/>
+        <p>
+            Resolutionem generalem huiusmodi aequationum indeterminatarum ill. Euler pri<!-- page 18 (PDF 46) -->mus docuit, <pubtitle>Comment. Petrop.</pubtitle> T. VII. p. 46. Methodus qua vsus est consistit in substitutione aliarum incognitarum loco ipsarum <m>x</m>, <m>y</m>, atque hoc quidem tempore satis est nota. Ill. la Grange paullo aliter rem aggressus est: scilicet ex theoria fractionum continuarum constat si fractio <m>\frac{b}{a}</m> in fractionem continuam
+            <md>
+                <mrow>\cfrac{1}{\alpha + \cfrac{1}{\beta + \cfrac{1}{\gamma + \text{etc.} + \cfrac{1}{\mu + \frac{1}{n}}}}}</mrow>
+            </md>
+            conuertatur, haecque deleta vltima sui parte <m>\frac{1}{n}</m> in fractionem communem <m>\frac{x}{y}</m> restituatur, fore <m>ax = by \pm 1</m>, siquidem fuerit <m>a</m> ad <m>b</m> primus. Ceterum ex vtraque methodo idem algorithmus deriuatur. Inuestigationes ill. la Grange exstant <pubtitle>Hist. de l'Ac. de Berlin</pubtitle> Année 1767 p. 175, et cum aliis in <em>Supplementis versioni gallicae Algebrae Eulerianae adiectis</em>.
+        </p>
+    </section>
+
+    <!-- Original: art. 29 -->
+    <section xml:id="sectio2-art-29">
+        <title/>
+        <p>
+            Congruentia <m>ax + t \equiv u</m> cuius modulus ad <m>a</m> non primus, facile ad casum praecedentem reducitur. Sit modulus <m>m</m>, maximusque numerorum <m>a</m>, <m>m</m> diuisor communis <m>\delta</m>. Primo patet quemuis valorem ipsius <m>x</m> congruentiae secundum modulum <m>m</m> satisfacientem eidem etiam secundum modulum <m>\delta</m> satisfacere (<xref ref="sectio1-art-5" text="custom">art. 5</xref>). At semper <m>ax \equiv 0</m> (mod. <m>\delta</m>) quoniam <m>\delta</m> ipsum <m>a</m> metitur. Quare, nisi <m>t \equiv u</m> (mod. <m>\delta</m>) i. e. <m>t - u</m> per <m>\delta</m> diuisibilis, congruentia proposita non est resolubilis.
+        </p>
+        <p>
+            <!-- page 19 (PDF 47) -->
+            Ponamus itaque <m>a = \delta e</m>, <m>m = \delta f</m>, <m>t - u = \delta k</m>, eritque <m>e</m> ad <m>f</m> primus. Tum vero congruentiae propositae <m>\delta ex + \delta k \equiv 0</m> (mod. <m>\delta f</m>) aequiualebit haec <m>ex + k \equiv 0</m> (mod. <m>f</m>), i. e. quicunque ipsius <m>x</m> valor huic satisfaciat, etiam illi satisfaciet et vice versa. Manifesto enim <m>ex + k</m> per <m>f</m> diuidi poterit, quando <m>\delta ex + \delta k</m> per <m>\delta f</m> diuidi potest, et vice versa. At congruentiam <m>ex + k \equiv 0</m> (mod. <m>f</m>) supra soluere docuimus; vnde simul patet, si <m>v</m> sit vnus ex valoribus ipsius <m>x</m>, <m>x \equiv v</m> (mod. <m>f</m>) exhibere resolutionem completam congruentiae propositae.
+        </p>
+    </section>
+
+    <!-- Original: art. 30 -->
+    <section xml:id="sectio2-art-30">
+        <title/>
+        <p>
+            Quando modulus est compositus, nonnumquam praestat sequenti methodo vti.
+        </p>
+        <p>
+            Sit modulus <m>= mn</m>, atque congruentia proposita <m>ax \equiv b</m>. Soluatur primo congruentia haec secundum modulum <m>m</m>, ponamusque ei satisfieri, si <m>x \equiv v</m> (mod. <m>\frac{m}{\delta}</m>), designante <m>\delta</m> diuisorem communem maximum numerorum <m>m</m>, <m>a</m>. Iam manifestum est, quemuis valorem ipsius <m>x</m> congruentiae <m>ax \equiv b</m> secundum modulum <m>mn</m> satisfacientem eidem etiam secundum modulum <m>m</m> satisfacere debere: adeoque in forma <m>v + \frac{m}{\delta}x'</m> contineri, designante <m>x'</m> numerum indeterminatum, quamuis non vice versa omnes numeri in forma <m>v + \frac{m}{\delta}x'</m> contenti congruentiae secundum mod. <m>mn</m> satisfaciant. Quomodo autem <m>x'</m> determinari debeat, vt <!-- As printed: m over an empty fraction bar, the ink clean; the delta of the two places just before is missing from the print. --><m>v + \frac{m}{}x'</m> fiat radix congruentiae <m>ax \equiv b</m> (mod. <m>mn</m>), ex solutione congruentiae <m>\frac{am}{\delta}x' + av \equiv b</m> (mod. <m>mn</m>) deduci potest, cui aequiualet haec <!-- As printed: (b - an)/m; the Errata (p. 19, l. 3 a calce) correct it to (b - av)/m. --><m>\frac{a}{\delta}x' \equiv \frac{b - an}{m}</m> (mod. <m>n</m>). Hinc colligitur solutionem congruentiae cuiuscunque primi gradus secundum modulum <m>mn</m>
+            <!-- page 20 (PDF 48) -->
+            reduci posse ad solutionem duarum congruentiarum secundum modulum <m>m</m> et <m>n</m>. Facile autem perspicietur, <!-- As printed: "si m iterum"; the Errata (p. 20, l. 3) correct m to n. -->si <m>m</m> iterum sit productum e duobus factoribus, solutionem congruentiae secundum modulum <m>n</m> pendere a solutione duarum congruentiarum quarum moduli sint illi factores. Generaliter solutio congruentiae secundum modulum compositum quemcumque pendet a solutione aliarum congruentiarum, quarum moduli sunt factores illius numeri; hi autem, si commodum esse videtur, ita semper accipi possunt, vt sint numeri primi.
+        </p>
+        <p>
+            <!-- "39x'" as printed (the second figure is a hanging old-style 9); the Errata (p. 20, l. 16) correct "30x'" to "38x'". -->
+            Ex. Si congruentia <m>19x \equiv 1</m> (mod. 140) proponitur: soluatur primo secundum modulum 2, eritque <m>x \equiv 1</m> (mod. 2). Ponatur <m>x = 1 + 2x'</m>, fietque <m>39x' \equiv -18</m> (mod. 140) cui aequiualet <m>19x' \equiv -9</m> (mod. 70). Si haec iterum secundum modulum 2 soluitur, fit <m>x' \equiv 1</m> (mod. 2) positoque <m>x' = 1 + 2x''</m>, fit <m>38x'' \equiv -28</m> (mod. 70) siue <m>19x'' \equiv -14</m> (mod. 35). Haec secundum 5 soluta dat <m>x'' \equiv 4</m> (mod. 5), substitutoque <m>x'' = 4 + 5x'''</m>, fit <m>95x''' \equiv -90</m> (mod. 35) siue <m>19x''' \equiv -18</m> (mod. 7). Ex hac tandem sequitur, <m>x''' \equiv 2</m> (mod. 7), positoque <m>x''' = 2 + 7x^{\mathrm{IV}}</m> colligitur <m>x = 59 + 140x^{\mathrm{IV}}</m>; quare <m>x \equiv 59</m> (mod. 140) est solutio completa congruentiae propositae.
+        </p>
+    </section>
+
+    <!-- Original: art. 31 -->
+    <section xml:id="sectio2-art-31">
+        <title/>
+        <p>
+            Simili modo vt aequationis <m>ax = b</m> radix per <m>\frac{b}{a}</m> exprimitur, etiam congruentiae <m>ax \equiv b</m> radicem quamcunque per <m>\frac{b}{a}</m> designabimus, congruentiae modulum, distinctionis gratia, ap<!-- page 21 (PDF 49) -->ponentes. Ita e. g. <m>\frac{19}{17}</m> (mod. 12) denotat quemuis numerum, qui est <m>\equiv 11</m> (mod. 12)<!-- Original: footnote *) --><fn>id quod ex analogia per <m>\frac{11}{1}</m> (mod. 12) designari potest.</fn>. Generaliter ex praecedentibus patet, <m>\frac{b}{a}</m> (mod. <m>c</m>) nihil reale significare (aut si quis malit aliquid imaginarii), si <m>a</m>, <m>c</m> habeant diuisorem communem, qui ipsum <m>b</m> non metiatur: At hoc casu excepto, expressio <m>\frac{b}{a}</m> (mod. <m>c</m>) semper valores reales habebit, et quidem infinitos: hi vero omnes secundum <m>c</m> erunt congrui quando <m>a</m> ad <m>c</m> primus, aut secundum <m>\frac{c}{\delta}</m>, quando <m>\delta</m> numerorum <m>c</m>, <m>a</m> diuisor communis maximus.
+        </p>
+        <p>
+            Hae expressiones similem fere habent algorithmum vt fractiones vulgares. Aliquot proprietates quae facile ex praecedentibus deduci possunt hic apponimus.
+            <ol marker="1.">
+                <li>
+                    <p>
+                        Si secundum modulum <m>c</m>, <m>a \equiv \alpha</m>, <m>b \equiv \beta</m> expressiones <m>\frac{a}{b}</m> (mod. <m>c</m>) et <m>\frac{\alpha}{\beta}</m> (mod. <m>c</m>) sunt aequiualentes.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <!-- UNREADABLE: PDF page 49, the numerator of the first fraction: an italic a with only specks to its right where a small raised delta would stand; read as a delta, as the denominator b delta and the modulus c delta require. -->
+                        <m>\frac{a\delta}{b\delta}</m> (mod. <m>c\delta</m>) et <m>\frac{a}{b}</m> (mod. <m>c</m>) sunt aequiualentes.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <!-- The denominator of the second fraction prints as a small round letter without ascender, apparently a b whose ascender has broken off; read as b. -->
+                        <m>\frac{ak}{bk}</m> (mod. <m>c</m>) et <m>\frac{a}{b}</m> (mod. <m>c</m>) sunt aequiualentes quando <m>k</m> ad <m>c</m> est primus.
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <p>
+            Multae aliae similes propositiones afferri possent: at quum nulli difficultati sint obnoxiae, neque ad sequentia adeo necessariae, ad alia properamus.
+        </p>
+    </section>
+
+    <!-- Original: art. 32 -->
+    <section xml:id="sectio2-art-32">
+        <title/>
+        <p>
+            Problema quod magnum in sequentibus vsum habebit, <em>inuenire omnes numeros, qui secundum modulos quotcunque datos residua data praebent,</em> facile ex praecedentibus solui potest. Sint pri<!-- page 22 (PDF 50) -->mo duo moduli, <m>A</m>, <m>B</m>, secundum quos numerus quaesitus, <m>z</m>, numeris <m>a</m>, <m>b</m> respectiue congruus esse debeat. Omnes itaque valores ipsius <m>z</m> sub forma <m>Ax + a</m> continentur, vbi <m>x</m> est indeterminatus sed talis vt fiat <m>Ax + a \equiv b</m> (mod. <m>B</m>). Quodsi iam numerorum <m>A</m>, <m>B</m> diuisor communis maximus est <m>\delta</m>, resolutio completa huius congruentiae hanc habebit formam: <m>x \equiv v</m> (mod. <m>\frac{B}{\delta}</m>) siue quod eodem redit, <m>x = v + \frac{kB}{\delta}</m>, denotante <m>k</m> numerum integrum arbitrarium. <!-- As printed: "Av" here, in the next sentence and twice below; the Errata (p. 22, l. 10, 12, 19 and 20) correct each to "a + Av". -->Hinc formula <m>Av + \frac{kAB}{\delta}</m> omnes ipsius <m>z</m> valores comprehendet, i. e. <m>z \equiv Av</m> (mod. <m>\frac{AB}{\delta}</m>) erit resolutio completa problematis. Si ad modulos <m>A</m>, <m>B</m>, tertius accedit, <m>C</m>, secundum quem numerus quaesitus <m>z</m>, debet esse <m>\equiv c</m>, manifesto eodem modo procedendum, quum binae priores conditiones in vnicam iam sint conflatae. Scilicet si numerorum <m>\frac{AB}{\delta}</m>, <m>C</m> diuisor communis maximus <m>= \varepsilon</m>, atque congruentiae <m>\frac{AB}{\delta}x + Av \equiv c</m> (mod. <m>C</m>) resolutio: <!-- As printed: C/delta; the Errata (p. 22, l. 19) correct it to C/epsilon. --><m>x \equiv w</m> (mod. <m>\frac{C}{\delta}</m>), problema per congruentiam <m>z \equiv \frac{ABw}{\delta} + Av</m> <!-- As printed: ABC/epsilon; the Errata (p. 22, l. 21) correct it to ABC/(delta epsilon). -->(mod. <m>\frac{ABC}{\varepsilon}</m>) complete erit resolutum. Similiter procedendum, quotcunque moduli proponantur. Obseruari conuenit <m>\frac{AB}{\delta}</m>, <m>\frac{ABC}{\delta\varepsilon}</m> esse numerorum <m>A</m>, <m>B</m>; et <m>A</m>, <m>B</m>, <m>C</m> respectiue minimos communes diuiduos, facileque inde perspicitur, quotcunque habeantur moduli <m>A</m>, <m>B</m>, <m>C</m> etc., si eorum minimus communis diuiduus sit <m>M</m>, resolutionem completam hanc formam habere, <m>z \equiv r</m> (mod. <m>M</m>). Ceterum quando vlla congruentiarum auxiliarum est irresolubilis, problema impossibilitatem inuoluere concludendum est. Perspicuum vero, hoc euenire non posse, quando omnes numeri <m>A</m>, <m>B</m>, <m>C</m> etc. inter se sint primi.
+        </p>
+        <p>
+            <!-- page 23 (PDF 51) -->
+            Ex. Sint numeri <m>A</m>, <m>B</m>, <m>C</m>; <m>a</m>, <m>b</m>, <m>c</m>, 504, 35, 16; 17, <m>-4</m>, 33; hic duae conditiones vt <m>z</m> sit <m>\equiv 17</m> (mod. 504) et <m>\equiv -4</m> (mod. 35) vnicae, vt sit <m>\equiv 521</m> (mod. 2520) aequiualent; ex qua cum hac: <m>z \equiv 33</m> (mod. 16) coniuncta, promanat <m>z \equiv 3041</m> (mod. 5040).
+        </p>
+    </section>
+
+    <!-- Original: art. 33 -->
+    <section xml:id="sectio2-art-33">
+        <title/>
+        <p>
+            Quando omnes numeri <m>A</m>, <m>B</m>, <m>C</m> etc. inter se sunt primi, constat, productum ex ipsis esse minimum omnibus communem diuiduum. In quo casu manifestum est, omnes congruentias <m>z \equiv a</m> (mod. <m>A</m>); <m>z \equiv b</m> (mod. <m>B</m>) etc. vnicae <m>z \equiv r</m> (mod. <m>R</m>) prorsus aequiualere, denotante <m>R</m> numerorum <m>A</m>, <m>B</m>, <m>C</m> etc. productum. Hinc vero vicissim sequitur, vnicam conditionem <m>z \equiv r</m> (mod. <m>R</m>) in plures dissolui posse; scilicet si <m>R</m> quomodocunque in factores inter se primos <m>A</m>, <m>B</m>, <m>C</m> etc. resoluitur, conditiones <m>z \equiv r</m> (mod. <m>A</m>), <m>z \equiv r</m> (mod. <m>B</m>), <m>z \equiv r</m> (mod. <m>C</m>), etc. propositam exhaurient. Haec obseruatio methodum nobis aperit non modo impossibilitatem, si quam forte conditiones propositae implicent, statim detegendi, sed etiam calculum commodius atque concinnius instituendi.
+        </p>
+    </section>
+
+    <!-- Original: art. 34 -->
+    <section xml:id="sectio2-art-34">
+        <title/>
+        <p>
+            Sint vt supra conditiones propositae, vt sit <m>z \equiv a</m> (mod. <m>A</m>) <m>z \equiv b</m> (mod. <m>B</m>), <m>z \equiv c</m> (mod. <m>C</m>). Resoluantur omnes moduli in factores inter se primos, <m>A</m> in <m>A'</m> <m>A''</m> <m>A'''</m> etc.; <m>B</m> in <m>B'</m> <m>B''</m> <m>B'''</m> etc. etc. et quidem ita vt numeri <m>A'</m>, <m>A''</m> etc. <m>B'</m>, <m>B''</m> etc. etc. sint aut primi, aut primorum potestates. Si vero aliquis numerorum <m>A</m>, <m>B</m>, <m>C</m> etc. iam per se est primus, aut primi potestas, nulla resolutione in factores pro hocce opus est. Tum vero ex praecedentibus pa<!-- page 24 (PDF 52) -->tescit, pro conditionibus propositis hasce substitui posse: <m>z \equiv a</m> (mod. <m>A'</m>), <m>z \equiv a</m> (mod. <m>A''</m>), <m>z \equiv a</m> (mod. <m>A'''</m>) etc., <m>z \equiv b</m> (mod. <m>B'</m>), <m>z \equiv b</m> (mod. <m>B''</m>) etc. etc. Iam nisi omnes numeri <m>A</m>, <m>B</m>, <m>C</m> etc. fuerint inter se primi, ex. gr. si <m>A</m> ad <m>B</m> non primus, manifestum est, omnes diuisores primos ipsorum <m>A</m>, <m>B</m> diuersos esse non posse, sed inter factores <m>A'</m>, <m>A''</m>, <m>A'''</m> etc. vnum aut alterum esse debere, qui inter <m>B'</m>, <m>B''</m>, <m>B'''</m> etc. aut aequalem aut multiplum aut submultiplum habeat. Si <em>primo</em> <m>A' = B'</m>, conditiones <m>z \equiv a</m> (mod. <m>A'</m>), <m>z \equiv b</m> (mod. <m>B'</m>) identicae esse debent, siue <m>a \equiv b</m> (mod. <m>A'</m> vel <m>B'</m>), quare alterutra reiici poterit. Si vero non <m>a \equiv b</m> (mod. <m>A'</m>), problema impossibilitatem implicat. Si <em>secundo</em> <m>B'</m> multiplum ipsius <m>A'</m>, conditio <m>z \equiv a</m> (mod. <m>A'</m>) in hac <m>z \equiv b</m> (mod. <m>B'</m>) contenta esse debet, siue haec <m>z \equiv b</m> (mod. <m>A'</m>) quae ex posteriori deducitur cum priori identica esse debet. Vnde sequitur conditionem <m>z \equiv a</m> (mod. <m>A'</m>), nisi alteri repugnet (in quo casu problema impossibile) reiici posse. Quando omnes conditiones superfluae ita reiectae sunt, patet, omnes modulos ex his <m>A'</m>, <m>A''</m>, <m>A'''</m> etc., <m>B'</m>, <m>B''</m>, <m>B'''</m> etc. etc. remanentes inter se primos fore: tum igitur de problematis possibilitate certi esse et secundum praecepta ante data procedere possumus.
+        </p>
+    </section>
+
+    <!-- Original: art. 35 -->
+    <section xml:id="sectio2-art-35">
+        <title/>
+        <p>
+            Ex. Si ut supra esse debet <m>z \equiv 17</m> (mod. 504); <m>\equiv -4</m> (mod. 35), et <m>\equiv 33</m> (mod. 16); hae conditiones in sequentes resolui possunt, <m>z \equiv 17</m> (mod 8), <m>\equiv 17</m> (mod. 9), <m>\equiv 17</m> (mod. 7); <m>\equiv -4</m> (mod. 5), <m>\equiv -4</m> (mod. 7); <m>\equiv 33</m> (mod. 16). Ex his conditiones <m>z \equiv 17</m> (mod. 8), <m>z \equiv 17</m> (mod. 7) reiici possunt,
+            <!-- page 25 (PDF 53) -->
+            quum prior in conditione <m>z \equiv 33</m> (mod. 16) contineatur, posterior vero cum hac <m>z \equiv -4</m> (mod. 7) sit identica; remanent itaque
+            <md>
+                <mrow>z \equiv \left\{\begin{array}{l} 17 \;(\text{mod. } 9)\\ -4 \;(\text{mod. } 5)\\ -4 \;(\text{mod. } 7)\\ 33 \;(\text{mod. } 16)\end{array}\right. \qquad \text{vnde colligitur } z \equiv 3041 \;(\text{mod. } 5040)</mrow>
+            </md>
+            Ceterum palam est, plerumque commodius fore, si de conditionibus remanentibus eaequae ex vna eademque conditione euolutae erant seorsim recolligantur, quum hoc nullo negotio fieri possit; <em>e. g.</em> quando ex conditionibus <m>z \equiv a</m> (mod. <m>A'</m>) <m>z \equiv a</m> (mod. <m>A''</m>) etc. aliquae abierunt: quae ex reliquis restituitur, haec erit, <m>z \equiv a</m> secundum modulum qui est productum omnium modulorum ex <m>A'</m>, <m>A''</m>, <m>A'''</m> etc. remanentium. Ita in nostro exemplo ex conditionibus <m>z \equiv -4</m> (mod. 5) <!-- As printed: "z ≡ 4 (mod. 7)", without the minus sign that the condition z ≡ -4 (mod. 7) above has. --><m>z \equiv 4</m> (mod. 7) ea ex qua ortae erant <m>z \equiv -4</m> (mod. 35) sponte restituitur. Porro hinc sequitur haud prorsus perinde esse, quaenam ex conditionibus superfluis reiiciantur, quantum ad calculi breuitatem: sed haec aliaque artificia practica, quae ex vsu multo facilius quam ex praeceptis ediscuntur hic tradere non est instituti nostri.
+        </p>
+    </section>
+
+    <!-- Original: art. 36 -->
+    <section xml:id="sectio2-art-36">
+        <title/>
+        <p>
+            Quando omnes moduli <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> etc. inter se sunt primi, sequenti methodo saepius praestat vti. Determinetur numerus <m>\alpha</m> secundum <m>A</m> vnitati, secundum reliquorum modulorum productum vero cifrae congruus, siue sit <m>\alpha</m> valor quicunque (plerumque praestat <em>minimum</em> accipere) expressionis <m>\frac{1}{BCD \text{ etc.}}</m> (mod. <m>A</m>), per <m>BCD</m> etc. multiplicatae (vid. <xref ref="sectio2-art-32" text="custom">art. 32</xref>); similiter sit
+            <!-- page 26 (PDF 54) -->
+            <m>\beta \equiv 1</m> (mod. <m>B</m>) et <m>\equiv 0</m> (mod. <m>ACD</m> etc.), <m>\gamma \equiv 1</m> (mod. <m>C</m>) et <m>\equiv 0</m> (mod. <m>ABD</m> etc.), etc. Tunc si numerus <m>z</m> desideratur, qui secundum modulus <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> etc. numeris <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> etc. respectiue sit congruus, poni poterit
+            <md>
+                <mrow>z \equiv \alpha a + \beta b + \gamma c + \delta d \text{ etc. } (\text{mod. } ABCD \text{ etc.}).</mrow>
+            </md>
+            Manifesto enim, <m>\alpha a \equiv a</m> (mod. <m>A</m>.); reliqua autem membra <m>\beta b</m>, <m>\gamma c</m> etc. omnia <m>\equiv 0</m> (mod. <m>A</m>); quare <m>z \equiv a</m> (mod. <m>A</m>). Similiter de reliquis modulis demonstratio adornatur. Haec solutio priori praeferenda, quando plura huiusmodi problemata sunt soluenda, pro quibus moduli <m>A</m>, <m>B</m>, <m>C</m> etc. valores suos retinent; tunc enim numeri <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. valores constantes nanciscuntur. Hoc vsu venit in problemate chronologico vbi quaeritur, quotus in periodo Juliana sit annus, cuius indictio, numerus aureus, et cyclus solaris dantur. Hic <m>A = 15</m>, <m>B = 19</m>, <m>C = 28</m>; quare, quum valor expressionis <m>\frac{1}{19 \cdot 28}</m> (mod. 15), siue <m>\frac{1}{532}</m> (mod. 15), sit 13, erit <m>\alpha = 6916</m>. Similiter pro <m>\beta</m> inuenitur 4200, et pro <m>\gamma</m> 4845, quare numerus quaesitus erit residuum minimum numeri <m>6916a + 4200b + 4845c</m>, denotantibus <m>a</m> indictionem, <m>b</m> numerum aureum, <m>c</m> cyclum solarem.
+        </p>
+    </section>
+
+    <!-- Original: art. 37 -->
+    <section xml:id="sectio2-art-37">
+        <title/>
+        <p>
+            Haec de congruentiis primi gradus vnicam incognitam continentibus sufficiant. Superest vt de congruentiis agamus, in quibus plures incognitae sunt permixtae. At quoniam hoc caput, si omni rigore singula exponere velimus, sine prolixitate absolui non potest, propositumque hoc loco nobis non est, omnia exhaurire, sed ea tantum tradere, quae atten<!-- page 27 (PDF 55) -->tione digniora videantur: hic ad paucas obseruationes inuestigationem restringimus, vberiorem huius rei expositionem ad aliam occasionem nobis reseruantes.
+        </p>
+        <p>
+            1) Simili modo, vt in aequationibus, perspicitur, etiam hic totidem congruentias haberi debere, quot sint incognitae determinandae
+        </p>
+        <p>
+            <!-- The labels (A), (A'), (A'') are preceded on the page by rows of dots (leaders), left out here. -->
+            2) Propositae sint igitur congruentiae
+            <md>
+                <mrow xml:id="sectio2-congruence-A">ax + by + cz \ldots \equiv f \;(\text{mod. } m) \tag{A}</mrow>
+                <mrow xml:id="sectio2-congruence-A1">a'x + b'y + c'z \ldots \equiv f' \tag{A'}</mrow>
+                <mrow xml:id="sectio2-congruence-A2">a''x + b''y + c''z \ldots \equiv f'' \tag{A''}</mrow>
+                <mrow>\text{etc.}</mrow>
+            </md>
+            totidem numero, quot sunt incognitae <m>x</m>, <m>y</m>, <m>z</m> etc.
+        </p>
+        <p>
+            Iam determinentur numeri <m>\xi</m>, <m>\xi'</m>, <m>\xi''</m> etc. ita vt sit
+            <md>
+                <mrow>b\xi + b'\xi' + b''\xi'' + \text{etc.} = 0.</mrow>
+                <mrow>c\xi + c'\xi' + c''\xi'' + \text{etc.} = 0.</mrow>
+                <mrow>\text{etc.}</mrow>
+            </md>
+            et quidem ita vt omnes sint integri nullumque factorem communem habeant, quod fieri posse ex theoria aequationum linearium constat. Simili modo determinentur <m>\nu</m>, <m>\nu'</m>, <m>\nu''</m> etc., <m>\zeta</m>, <m>\zeta'</m>, <m>\zeta''</m> etc. etc. ita vt sit
+            <md>
+                <mrow>a\nu + a'\nu' + a''\nu'' + \text{etc.} = 0.</mrow>
+                <mrow>c\nu + c'\nu' + c''\nu'' + \text{etc.} = 0.</mrow>
+                <mrow>\text{etc.}</mrow>
+                <mrow>a\zeta + a'\zeta' + a''\zeta'' + \text{etc.} = 0.</mrow>
+                <mrow>b\zeta + b'\zeta' + b''\zeta'' + \text{etc.} = 0.</mrow>
+                <mrow>\text{etc. etc.}</mrow>
+            </md>
+        </p>
+        <p>
+            3) Manifestum est si congruentiae <xref ref="sectio2-congruence-A" text="custom">A</xref>, <xref ref="sectio2-congruence-A1" text="custom">A'</xref>, <xref ref="sectio2-congruence-A2" text="custom">A''</xref> etc. per <m>\xi</m>, <m>\xi'</m>, <m>\xi''</m> etc.; tum per <m>\nu</m>, <m>\nu'</m>, <m>\nu''</m>, etc. etc. multiplicentur, tuncque addantur, has congruentias prouenturas esse:
+            <!-- page 28 (PDF 56) -->
+            <md>
+                <mrow>(a\xi + a'\xi' + a''\xi'' + \text{etc.})\,x \equiv f\xi + f'\xi' + f''\xi'' + \text{etc.}</mrow>
+                <mrow>(b\nu + b'\nu' + b''\nu'' + \text{etc.})\,y \equiv f\nu + f'\nu' + f''\nu'' + \text{etc.}</mrow>
+                <mrow>(c\zeta + c'\zeta' + c''\zeta'' + \text{etc.})\,z \equiv f\zeta + f'\zeta' + f''\zeta'' + \text{etc.}</mrow>
+                <mrow>\text{etc.}</mrow>
+            </md>
+            quas breuitatis gratia ita exhibemus:
+            <md>
+                <mrow>\Sigma(a\xi)\,x \equiv \Sigma(f\xi)</mrow>
+                <mrow>\Sigma(b\nu)\,y \equiv \Sigma(f\nu)</mrow>
+                <mrow>\Sigma(c\zeta)\,z \equiv \Sigma(f\zeta) \quad \text{etc.}</mrow>
+            </md>
+        </p>
+        <p>
+            4) Iam plures casus sunt distinguendi. <em>Primo</em> quando omnes incognitarum coefficientes, <!-- As printed: "Σ(aν)" for the second coefficient, which the next paragraph and the summed congruences give as Σ(bν). --><m>\Sigma(a\xi)</m>, <m>\Sigma(a\nu)</m> etc. ad congruentiarum modulum <m>m</m> sunt primi, hae congruentiae secundum praecepta ante tradita solui possunt, problematisque solutio completa per congruentias formae <m>x \equiv p</m> (mod. <m>m</m>), <m>y \equiv q</m> (mod. <m>m</m>) etc. exhibebitur<!-- Original: footnote *) --><fn>Obseruare conuenit hancce conclusionem demonstratione egere, quam autem hic supprimimus. Proprie enim nihil aliud ex analysi nostra sequitur, quam quod congruentiae propositae per alios incognitarum <m>x</m>, <m>y</m> etc. valores solui nequeant: hos vero satisfacere non sequitur. Fieri enim posset vt nulla omnino solutio daretur. Similis paralogismus etiam in aequationum linearium explicatione plerumque committitur.</fn>. E. g. Si proponuntur congruentiae <m>x + 3y + z \equiv 1</m>; <m>4x + y + 5z \equiv 7</m>; <m>2x + 2y + z \equiv 3</m> (mod. 8), inuenietur <m>\xi = 9</m>, <m>\xi' = 1</m>, <m>\xi'' = -14</m>, vnde fit <m>-15x \equiv -26</m>; quare <m>x \equiv 6</m> (mod. 8); eodem modo inuenitur <m>15y \equiv -4</m>, <m>15z \equiv 1</m>, et hinc <m>y \equiv 4</m>, <m>z \equiv 7</m> (mod. 8).
+        </p>
+        <p>
+            5) <em>Secundo</em> quando non omnes coefficientes, <m>\Sigma(a\xi)</m>, <m>\Sigma(b\nu)</m> etc. ad modulum sunt primi,
+            <!-- page 29 (PDF 57) -->
+            sint <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. diuisores communes maximi ipsius <m>m</m> cum <!-- As printed: no closing parenthesis after "Sigma(a xi". --><m>\Sigma(a\xi</m>,<m>\Sigma(b\nu)</m>, <m>\Sigma(c\zeta)</m> etc. resp., patetque problema impossibile esse, nisi illi numeros <m>\Sigma(f\xi)</m>, <m>\Sigma(f\nu)</m>, <m>\Sigma(f\zeta)</m> etc. resp. metiantur. Quando vero hae conditiones locum habent, congruentiae in (3) complete resoluentur per tales <m>x \equiv p</m> (mod. <m>\frac{m}{\alpha}</m>), <m>y \equiv q</m> (mod. <m>\frac{m}{\beta}</m>), <m>z \equiv r</m> (mod. <m>\frac{m}{\gamma}</m>) etc., aut si mauis dabuntur <m>\alpha</m> valores diuersi ipsius <m>x</m> (i. e. secundum <m>m</m> incongrui puta <m>p</m>, <m>p + \frac{m}{\alpha} \ldots p + \frac{(\alpha - 1)m}{\alpha}</m>), <m>\beta</m> valores diuersi ipsius <m>y</m> etc., illis congruentiis satisfacientes: manifestoque omnes solutiones congruentiarum propositarum (si quae omnino dantur) inter illas reperientur. Attamen hanc conclusionem conuertere non licet; nam plerumque non omnes combinationes omnium <m>\alpha</m> valorum ipsius <m>x</m> cum omnibus ipsius <m>y</m> cum omnibus ipsius <m>z</m> etc. problemati satisfaciunt, sed quaedam tantum, quarum nexum per vnam pluresue congruentias conditionales exhibere licet. At quum completa huius problematis resolutio ad sequentia non sit necessaria, hoc argumentum fusius hoc loco non exsequimur, exemploque ideam qualemcunque de eo dedisse sat habemus.
+        </p>
+        <p>
+            <!-- On this page the letters x, y, z after the coefficients 3, 5, 2 stand higher than the old-style figures, which hang below the line; they are not exponents. As printed: no comma between "22" (at the end of a line) and "-1". -->
+            Propositae sint congruentiae <m>3x + 5y + z \equiv 4</m>, <m>2x + 3y + 2z \equiv 7</m>, <m>5x + y + 3z \equiv 6</m> (mod. 12). Hic fiunt <m>\xi</m>, <m>\xi'</m>, <m>\xi''</m>; <m>\nu</m>, <m>\nu'</m>, <m>\nu''</m>; <m>\zeta</m>, <m>\zeta'</m>, <m>\zeta''</m> resp. <m>= 1, -2, 1; 1, 1, -1; -13, 22\;\; -1</m>, vnde <m>4x \equiv -4</m>, <m>7y \equiv 5</m>, <m>28z \equiv 96</m>. Hinc prodeunt quatuor valores ipsius <m>x</m> puta <m>\equiv 2, 5, 8, 11</m>; vnus valor ipsius <m>y</m> puta <m>\equiv 11</m>; quatuor valores ipsius <m>z</m> puta <m>\equiv 0, 3, 6, 9</m> (mod. 12). Iam vt sciamus, quasnam combina<!-- page 30 (PDF 58) -->tiones valorum ipsius <m>x</m> cum valoribus ipsius <m>z</m> adhibere liceat, substituimus in congruentiis propp. pro <m>x</m>, <m>y</m>, <m>z</m> resp. <m>2 + 3t</m>, 11, <m>3u</m>, vnde transeunt in has <m>57 + 9t + 3u \equiv 0</m>, <m>30 + 6t + 6u \equiv 0</m>, <m>15 + 15t + 9u \equiv 0</m> (mod. 12), quibus facile intelligitur aequiualere has <m>19 + 3t + u \equiv 0</m>, <m>10 + 2t + 2u \equiv 0</m>, <m>5 + 5t + 3u \equiv 0</m> (mod. 4). Prima manifesto requirit vt sit <m>u \equiv t + 1</m> (mod. 4), quo valore in reliquis substituto etiam his satisfieri inuenitur. Hinc colligitur, valores ipsius <m>x</m> hos 2, 5, 8, 11 (qui prodeunt statuendo <m>t \equiv 0, 1, 2, 3</m>) necessario combinandos esse cum valoribus ipsius <m>z</m> his <m>z \equiv 3, 6, 9, 0</m> resp., ita vt omnino quatuor solutiones habeantur
+            <md>
+                <mrow>\left.\begin{array}{rcl} x \amp \equiv \amp 2,\ \ 5,\ \ 8,\ 11\\ y \amp \equiv \amp 11, 11, 11, 11\\ z \amp \equiv \amp 3,\ \ 6,\ \ 9,\ \ 0\end{array}\right\} \;(\text{mod. } 12)</mrow>
+            </md>
+        </p>
+        <!-- The page prints a row of three asterisks here; the unnumbered paragraph that follows belongs to no article and is kept at the end of art. 37. -->
+        <p>
+            His disquisitionibus, per quas sectionis propositum iam absolutum est, adhac quasdam propositiones similibus principiis innixas adiungimus, quibus in sequentibus frequenter opus erit.
+        </p>
+    </section>
+
+    <!-- Original: art. 38 -->
+    <section xml:id="sectio2-art-38">
+        <title/>
+        <!-- Original: Problema, art. 38 -->
+        <problem xml:id="sectio2-problem-phi">
+            <statement>
+                <p>
+                    Inuenire, quot numeri positiui dentur numero positiuo dato <m>A</m> minores simulque ad ipsum primi.
+                </p>
+            </statement>
+        </problem>
+        <p>
+            Designemus breuitatis gratia multitudinem numerorum positiuorum ad numerum datum primorum ipsoque minorum per praefixum characterem <m>\varphi</m>. Quaeritur itaque <m>\varphi A</m>.
+        </p>
+        <p>
+            <!-- page 31 (PDF 59) -->
+            I. Quando <m>A</m> est primus, manifestum est omnes numeros ab 1 vsque ad <m>A - 1</m> ad <m>A</m> primos esse; quare in hoc casu erit <m>\varphi A = A - 1</m>.
+        </p>
+        <p>
+            <!-- The exponents m and m - 1 are set with an upright m. -->
+            II. Quando <m>A</m> est numeri primi potestas puta <m>= p^m</m>, omnes numeri per <m>p</m> diuisibiles ad <m>A</m> non erunt primi, reliqui erunt. Quamobrem de <m>p^m - 1</m> numeris hi sunt reiiciendi: <m>p</m>, <m>2p</m>, <m>3p \ldots (p^{m-1} - 1)p</m>; remanent igitur <m>p^m - 1 - (p^{m-1} - 1)</m> siue <m>p^{m-1}(p - 1)</m>. Hinc <m>\varphi p^m = p^{m-1}(p - 1)</m>.
+        </p>
+        <p>
+            <!-- As printed: "phi N phi P" with no comma between them; the Errata (p. 31, l. 20) ask for "phi N, phi P". -->
+            III. Reliqui casus facile ad hos reducuntur ope sequentis propositionis: <em>Si <m>A</m> in factores <m>M</m>, <m>N</m>, <m>P</m> etc. inter se primos est resolutus, erit <m>\varphi A = \varphi M \cdot \varphi N \cdot \varphi P</m> etc.</em>, quae ita demonstratur. Sint numeri ad <m>M</m> primi ipsoque <m>M</m> minores, <m>m</m>, <m>m'</m>, <m>m''</m> etc. quorum itaque multitudo <m>= \varphi M</m>. Similiter sint numeri ad <m>N</m>, <m>P</m> etc. respectiue primi ipsisque minores, <m>n</m>, <m>n'</m>, <m>n''</m> etc.; <m>p</m>, <m>p'</m>, <m>p''</m> etc. etc., quorum multitudo <m>\varphi N \; \varphi P</m> etc. Iam constat omnes numeros ad productum <m>A</m> primos etiam ad factores singulos <m>M</m>, <m>N</m>, <m>P</m> etc. primos fore et vice versa (<xref ref="sectio2-art-19" text="custom">art. 19</xref>); porro omnes numeros qui horum <m>m</m>, <m>m'</m>, <m>m''</m> etc. alicui sint congrui secundum modulum <m>M</m> ad <m>M</m> primos fore et vice versa, similiterque de <m>N</m>, <m>P</m> etc. Quaestio itaque huc reducta est: determinare quot dentur numeri infra <m>A</m>, qui secundum modulum <m>M</m>, alicui numerorum <m>m</m>, <m>m'</m>, <m>m''</m> etc. secundum modulum <m>N</m>, alicui ex his <m>n</m>, <m>n'</m>, <m>n''</m> etc. etc. sint congrui. Sed ex <xref ref="sectio2-art-32" text="custom">art. 32</xref> sequitur, omnes numeros, secundum singulos modulos <m>M</m>, <m>N</m>, <m>P</m> etc. residua determinata dantes, congruos secun<!-- page 32 (PDF 60) -->dum eorum productum <m>A</m> fore, adeoque infra <m>A</m> vnicum tantum dari, secundum singulos <m>M</m>, <m>N</m>, <m>P</m> etc. residuis datis congruum. Quare numerus quaesitus aequalis erit numero combinationum singulorum numerorum <!-- As printed: "m, m', n''" (n'' for m''). --><m>m</m>, <m>m'</m>, <m>n''</m> cum singulis <m>n</m>, <m>n'</m>, <m>n''</m> atque <m>p</m>, <m>p'</m>, <m>p''</m> etc. etc. Hunc vero esse <m>= \varphi M \cdot \varphi N \cdot \varphi P</m> etc. ex theoria combinationum constat. <em>Q. E. D.</em>
+        </p>
+        <p>
+            IV. Iam quomodo hoc ad casum de quo agimus applicandum sit facile intelligitur. Resoluatur <m>A</m> in factores suos primos siue reducatur ad formam <m>a^{\alpha} b^{\beta} c^{\gamma}</m> etc. designantibus <m>a</m>, <m>b</m>, <m>c</m> etc. numeros primos diuersos. Tum erit <m>\varphi A = \varphi a^{\alpha} \cdot \varphi b^{\beta} \cdot \varphi c^{\gamma} \text{ etc.} = a^{\alpha - 1}(a - 1) b^{\beta - 1}(b - 1) c^{\gamma - 1}(c - 1)</m> etc. seu concinnius <m>\varphi A = A \frac{a - 1}{a} \cdot \frac{b - 1}{b} \cdot \frac{c - 1}{c}</m> etc.
+        </p>
+        <p>
+            <em>Exempl.</em> Sit <m>A = 60 = 2^2 \cdot 3 \cdot 5</m>, adeoque <m>\varphi A = \frac{1}{2} \cdot \frac{2}{3} \cdot \frac{4}{5} \cdot 60 = 16</m>. Numeri hi ad 60 primi sunt 1, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 49, 53, 59.
+        </p>
+        <p>
+            Solutio prima huius problematis exstat in commentatione ill. Euleri, <pubtitle>theoremata arithmetica noua methodo demonstrata</pubtitle>, <pubtitle>Comm. nou. Ac. Petrop.</pubtitle> VIII. p. 74. Demonstratio postea repetita est in alia diss. <pubtitle>Speculationes circa quasdam insignes proprietates numerorum</pubtitle>, <pubtitle>Acta Petrop.</pubtitle> VIII p. 17.
+        </p>
+    </section>
+
+    <!-- Original: art. 39 -->
+    <section xml:id="sectio2-art-39">
+        <title/>
+        <p>
+            Si characteris <m>\varphi</m> significatio ita determinatur, vt <m>\varphi A</m> exprimat multitudinem numerorum ad <m>A</m> primorum ipsoque <m>A</m> <em>non maiorum</em> perspicuum est <m>\varphi 1</m> fore non amplius <m>= 0</m>, sed <m>= 1</m>; in omnibus reliquis casibus nihil hinc immutari. Hancce definitionem adoptantes sequens habebimus theorema.
+        </p>
+        <!-- page 33 (PDF 61) -->
+        <!-- Original: unnumbered italic statement, art. 39, introduced as "theorema" -->
+        <theorem xml:id="sectio2-theorem-summa-phi">
+            <statement>
+                <p>
+                    Si <m>a</m>, <m>a'</m>, <m>a''</m> etc. sunt omnes diuisores ipsius <m>A</m>, (vnitate et ipso <m>A</m> non exclusis) erit <m>\varphi a + \varphi a' + \varphi a'' + \text{etc.} = A</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- As printed: "3 phi" for phi 3 (the figure set before the letter). -->
+            Ex. sit <m>A = 30</m>; tum erit <m>\varphi 1 + \varphi 2 + 3\varphi + \varphi 5 + \varphi 6 + \varphi 10 + \varphi 15 + \varphi 30 = 1 + 1 + 2 + 4 + 2 + 4 + 8 + 8 = 30</m>.
+        </p>
+        <!-- Original: "Demonstr." -->
+        <proof>
+            <p>
+                Multiplicentur omnes numeri ad <m>a</m> primi ipsoque <m>a</m> non maiores per <m>\frac{A}{a}</m>, similiter omnes ad <m>a'</m> primi per <m>\frac{A}{a'}</m> etc., habebunturque <m>\varphi a + \varphi a' + \varphi a'' + \text{etc.}</m> numeri, omnes ipso <m>A</m> non maiores. At
+            </p>
+            <p>
+                <!-- As printed: "sequeretur mu N nu M", without the "=" that the Errata (p. 33, l. 18) supply. The small nu is faint in both places on the page. -->
+                1) omnes hi numeri erunt inaequales. Omnes enim eos qui ex <em>eodem</em> ipsius <m>A</m> diuisore sint generati, inaequales fore, per se clarum. Si vero e diuisoribus diuersis <m>M</m>, <m>N</m> numerisque <m>\mu</m>, <m>\nu</m> ad istos respectiue primis aequales prodiissent, <em>i. e.</em> si esset <m>\frac{A}{M}\mu = \frac{A}{N}\nu</m>, sequeretur <m>\mu N \;\; \nu M</m>. Ponatur <m>M \gt N</m> (id quod licet). Quoniam <m>M</m> ad <m>\mu</m> est primus, atque numerum <m>\mu N</m> metitur, etiam ipsum <m>N</m> metietur, maior minorem. <em>Q. E. A.</em>
+            </p>
+            <p>
+                2) inter hos numeros, omnes hi <m>1, 2, 3 \ldots A</m> inuenientur. Sit numerus quicunque ipsum <m>A</m> non superans <m>t</m>, maxima numerorum <m>A</m>, <m>t</m> communis mensura <m>\delta</m> eritque <m>\frac{A}{\delta}</m> diuisor ipsius <m>A</m> ad quem <m>\frac{t}{\delta}</m> primus. Manifesto hinc numerus <m>t</m> inter eos inuenietur qui ex diuisore <m>\frac{A}{\delta}</m> prodierunt.
+            </p>
+            <p>
+                3) Hinc colligitur horum numerorum multitudinem esse <m>A</m>, quare <m>\varphi a + \varphi a' + \varphi a'' + \text{etc.} = A</m>. <em>Q. E. D.</em>
+            </p>
+        </proof>
+    </section>
+
+    <!-- Original: art. 40 -->
+    <section xml:id="sectio2-art-40">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 40; the statement names the divisor mu, the proof lambda. -->
+        <proposition xml:id="sectio2-prop-aA-bB">
+            <statement>
+                <p>
+                    Si maximus numerorum <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> etc. diuisor communis <m>= \mu</m>: numeri <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> etc. ita determinari possunt, vt sit <m>aA + bB + cC + \text{etc.} = \mu</m>.
+                </p>
+            </statement>
+            <!-- page 34 (PDF 62) -->
+            <!-- Original: "Dem." -->
+            <proof>
+                <p>
+                    Consideremus primo duos tantum numeros <m>A</m>, <m>B</m>, sitque horum diuisor maximus communis <m>= \lambda</m>. Tum congruentia <m>Ax \equiv \lambda</m> (mod. <m>B</m>) erit resolubilis (<xref ref="sectio2-art-30" text="custom">art. 30</xref>). Sit radix <m>\equiv \alpha</m>, ponaturque <m>\frac{\lambda - A\alpha}{B} = \beta</m>. Tum erit <m>\alpha A + \beta B = \lambda</m>, vti desiderabatur.
+                </p>
+                <p>
+                    Accedente numero tertio <m>C</m>, sit maximus diuisor communis numerorum <m>\lambda</m>, <m>C</m>, <m>= \lambda'</m>, eritque hic simul maximus diuisor communis numerorum <m>A</m>, <m>B</m>, <m>C</m><!-- Original: footnote *) --><fn><!-- The page shows "A. B, C" (a point after A); read as a comma. -->Metietur enim manifesto <m>\lambda'</m> omnes <m>A</m>, <m>B</m>, <m>C</m>. Si vero non esset diuisor communis <em>maximus</em>: maximus foret maior quam <m>\lambda'</m> Iam quoniam hic diuisor maximus metitur ipsos <m>A</m> <m>B</m>; metietur etiam ipsum <m>\alpha A + \beta B</m> i. e. ipsum <!-- As printed: lambda' (with the accent). -->
+                    <m>\lambda'</m>, maior minorem <em>Q. E. A.</em> <mdash/> Facilius adhuc hoc ex <xref ref="sectio2-art-18" text="custom">art. 18</xref> deduci potest.</fn>. Determinentur numeri <m>k</m>, <m>\gamma</m> ita vt sit <m>k\lambda + \gamma C = \lambda'</m>, eritque <m>k\alpha A + k\beta B + \gamma C = \lambda'</m>.
+                </p>
+                <p>
+                    Accedente numero quarto <m>D</m>, ponatur maximus diuisor communis numerorum <m>\lambda'</m>, <m>D</m> (quem simul esse maximum diuisorem communem numerorum <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> facile perspicitur) <m>= \lambda''</m>, fiatque <m>k'\lambda' + \delta D = \lambda''</m>. Tum erit <m>kk'\alpha A + kk'\beta B + k'\gamma C + \delta D = \lambda''</m>.
+                </p>
+                <p>
+                    <!-- The page prints "proced ipotest", with the space misplaced. -->
+                    Simili modo procedi potest, quotcunque alii numeri accedant.
+                </p>
+            </proof>
+        </proposition>
+        <p>
+            Si itaque numeri <m>A</m>, <m>B</m>, <m>C</m>, <m>D</m> etc. diuisorem communem non habent, patet fieri posse <m>aA + bB + cC + \text{etc.} = 1</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 41 -->
+    <section xml:id="sectio2-art-41">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 41 -->
+        <proposition xml:id="sectio2-prop-permutationes">
+            <statement>
+                <p>
+                    Si <m>p</m> est numerus primus atque habentur <m>p</m> res, inter quas quotcunque aequales esse possunt, modo non omnes sint aequales: numerus permutationum harum rerum per <m>p</m> erit diuisibilis.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            <!-- page 35 (PDF 63) -->
+            <em>Exempl.</em> Quinque res <m>A</m>, <m>A</m>, <m>A</m>, <m>B</m>, <m>B</m>, decem modis diuersis possunt transponi.
+        </p>
+        <p>
+            <!-- The numerator of the fraction is printed "1 2 3 ... p", with spaces and no points between the figures. -->
+            Demonstratio huius theorematis facile quidem ex nota permutationum theoria peti potest. Si enim inter has res sunt primo <m>a</m> aequales nempe <m>= A</m>, tum <m>b</m> aequales nempe <m>= B</m>, tum <m>c</m> aequales nempe <m>= C</m> etc. (vbi numeri <m>a</m>, <m>b</m>, <m>c</m> etc. etiam unitatem designare possunt), ita vt habeatur <m>a + b + c + \text{etc.} = p</m>, numerus permutationum erit <m>= \frac{1\;\,2\;\,3 \ldots p}{1 \cdot 2 \cdot 3 \ldots a \cdot 1 \cdot 2 \ldots b \cdot 1 \cdot 2 \ldots c \text{ etc.}}</m>. Iam per se clarum est, huius fractionis numeratorem per denominatorem diuisibilem esse, quoniam numerus permutationum debet esse integer: at numerator per <m>p</m> diuisibilis est, denominator vero, qui ex factoribus ipso <m>p</m> minoribus est compositus, per <m>p</m> non diuisibilis (<xref ref="sectio2-art-15" text="custom">art. 15</xref>). Quare numerus permutationum per <m>p</m> erit diuisibilis (<xref ref="sectio2-art-19" text="custom">art. 19</xref>).
+        </p>
+        <p>
+            Speramus tamen fore quibus etiam sequens demonstratio haud ingrata sit futura.
+        </p>
+        <p>
+            Quando in duabus permutationibus rerum e quibus compositae sunt ordo in eo tantum discrepat, vt ea res quae in altera primum locum occupat, aliam sedem in altera teneat, reliquae autem eodem in vtraque ordine progrediuntur, eamque quae in altera vltima est, ea quae est prima, in altera excipit; <em>permutationes similes</em> vocemus<!-- Original: footnote *) --><fn>Si permutationes similes in circulum scriptae esse concipiuntur ita vt vltima res primae fiat contigua, nulla omnino erit discrepantia, quoniam nullus locus primus aut vltimus vocari poterit.</fn>. Ita in ex. nostro permutationes <m>ABAAB</m> et <m>ABABA</m> similes erunt,
+            <!-- page 36 (PDF 64) -->
+            quoniam res quae in priori primum secundum etc. locum occupant, in posteriori loco tertio quarto etc. eodem ordine sunt collocatae.
+        </p>
+        <p>
+            <!-- The letters before Z are italic capital Y, distinct from the T printed beside them. -->
+            Iam quoniam quaeque permutatio ex <m>p</m> rebus constat, patet cuiuis <m>p - 1</m> similes adinueniri posse, si ea res quae prima fuerat, ad secundum, tertium etc. locum promoueatur. Quarum si nullae identicae esse possunt manifestum est, omnium permutationum numerum per <m>p</m> diuisibilem euadere, quippe qui <m>p</m> vicibus maior sit quam numerus omnium permutationum dissimilium. Supponamus igitur duas permutationes <m>PQ \ldots TV \ldots YZ</m>; <m>V \ldots YZPQ \ldots T</m>, quarum altera ex altera per terminorum promotionem orta sit, identicas esse siue <m>P = V</m> etc. Sit terminus <m>P</m> qui in priori est primus, <m>n + 1</m> <em>tus</em> in posteriori. Erit igitur in serie posteriori terminus <m>n + 1</m> <em>tus</em> aequalis primo, <m>n + 2</m> <em>tus</em> secundo etc. vnde <m>2n + 1</m> <em>tus</em> rursus primo aequalis euadet, eademque ratione <m>3n + 1</m> <em>tus</em> etc.; generaliterque terminus <m>kn + m</m> <em>tus</em> <m>m</m> <em>to</em> (vbi quando <m>kn + m</m> ipsum <m>p</m> superat, aut series <m>V \ldots YZPQ \ldots T</m> semper ab initio repeti concipienda est, aut a <m>kn + m</m> multiplum ipsius <m>p</m> proxime minus rescindendum). Quamobrem si <m>k</m> ita determinatur, vt fiat <m>kn \equiv 1</m> (mod. <m>p</m>), quod fieri potest quia <m>p</m> primus, sequitur generaliter terminum <m>m</m> <em>tum</em> <m>m + 1</m> <em>to</em> aequalem esse, siue quemuis terminum sequenti, i. e. omnes terminos aequales esse contra hypothesin.
+        </p>
+    </section>
+
+    <!-- Original: art. 42 -->
+    <section xml:id="sectio2-art-42">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 42 -->
+        <proposition xml:id="sectio2-prop-coefficientes">
+            <statement>
+                <p>
+                    <!-- The labels (P), (Q) are preceded on the page by rows of dots (leaders), left out here. The exponent m is set upright. -->
+                    Si coefficientes <m>A</m>, <m>B</m>, <m>C \ldots N</m>; <m>a</m>, <m>b</m>, <m>c \ldots n</m> duarum functionum formae
+                    <!-- page 37 (PDF 65) -->
+                    <md>
+                        <mrow xml:id="sectio2-function-P">x^m + Ax^{m-1} + Bx^{m-2} + Cx^{m-3} \ldots + N \tag{P}</mrow>
+                        <mrow xml:id="sectio2-function-Q">x^{\mu} + ax^{\mu-1} + bx^{\mu-2} + cx^{\mu-3} \ldots + n \tag{Q}</mrow>
+                    </md>
+                    omnes sunt rationales, neque vero omnes integri, productumque ex <xref ref="sectio2-function-P" text="custom">(P)</xref> et <xref ref="sectio2-function-Q" text="custom">(Q)</xref> <m>=</m>
+                    <md>
+                        <mrow>x^{m+\mu} + \mathfrak{A}x^{m+\mu-1} + \mathfrak{B}x^{m+\mu-2} + \text{etc.} + \mathfrak{Z}:</mrow>
+                    </md>
+                    omnes coefficientes <m>\mathfrak{A}</m>, <m>\mathfrak{B} \ldots \mathfrak{Z}</m> integri esse nequeunt.
+                </p>
+            </statement>
+            <!-- Original: "Demonstr." -->
+            <proof>
+                <p>
+                    Exprimantur omnes fractiones in coefficientibus <m>A</m>, <m>B</m> etc. <m>a</m>, <m>b</m> etc. per numeros quam minimos, eligaturque ad libitum numerus primus <m>p</m>, qui aliquem aut plures ex denominatoribus harum fractionum metiatur. Ponamus, id quod licet, <m>p</m> metiri denominatorem alicuius coefficientis fracti in <xref ref="sectio2-function-P" text="custom">(P)</xref>, patetque si <xref ref="sectio2-function-Q" text="custom">(Q)</xref> per <m>p</m> diuidatur, etiam in <m>\frac{(Q)}{p}</m> dari ad minimum vnum coefficientem fractum cuius denominator implicet factorem <m>p</m> (puta coefficientem primum <m>\frac{1}{p}</m>). Iam facile perspicitur, in (P) datum iri terminum vnum, fractum, cuius denominator inuoluat <em>plures</em> dimensiones ipsius <m>p</m> quam denominatores omnium similium praecedentium, et <em>non pauciores</em> quam denominatores omnium sequentium; sit hic terminus <m>= Gx^g</m>, et multitudo dimensionum ipsius <m>p</m> in denominatore ipsius <m>G</m>, <m>= t</m>. Similis terminus dabitur in <m>\frac{(Q)}{p}</m>, qui sit <m>= \Gamma x^{\gamma}</m> et multitudo dimensionum ipsius <m>p</m> in denominatore ipsius <m>\Gamma</m>, <m>= \tau</m>. Manifesto hic erit <m>t + \tau</m> ad minimum <m>= 2</m>. His ita praeparatis, terminus <m>x^{g+\gamma}</m> producti ex (P) et (Q) coefficientem habebit fractum, cuius denominator <m>t + \tau - 1</m> dimensiones ipsius <m>p</m> inuoluet, id quod ita demonstratur.
+                </p>
+                <p>
+                    Sint termini qui in (P) terminum <m>Gx^g</m> praecedunt, <m>{}'Gx^{g+1}</m>, <m>{}''Gx^{g+2}</m>, etc. sequentes vero <m>G'x^{g-1}</m>, <m>G''x^{g-2}</m> etc.; similiterque in <m>\frac{(Q)}{p}</m>
+                    <!-- page 38 (PDF 66) -->
+                    praecedant terminum <m>\Gamma x^{\gamma}</m> termini <m>{}'\Gamma x^{\gamma+1}</m>, <m>{}''\Gamma x^{\gamma+2}</m> etc. sequantur autem termini <m>\Gamma'x^{\gamma-1}</m>, <m>\Gamma''x^{\gamma-2}</m> etc. Tum constat in producto ex (P), <m>\frac{(Q)}{p}</m> coefficientem termini <m>x^{g+\gamma}</m> fore <m>= G\Gamma</m>
+                    <md>
+                        <mrow>{}+ {}'G\Gamma' + {}''G\Gamma'' + \text{etc.}</mrow>
+                        <mrow>{}+ {}'\Gamma G' + {}''\Gamma G'' + \text{etc.}</mrow>
+                    </md>
+                    <!-- As printed: "dominatore" for denominatore, and "posiuus" (divided "posi-" / "uus" at the line end) for positiuus. -->
+                    Pars <m>G\Gamma</m> erit fractio quae si per numeros quam minimos exprimitur in denominatore <m>t + \tau</m> dimensiones ipsius <m>p</m> inuoluit, reliquae autem partes si sunt fractae, in dominatore pauciores dimensiones numeri <m>p</m> implicabunt, quoniam omnes sunt producta e binis factoribus quorum alter non plures quam <m>t</m>, alter vero pauciores quam <m>\tau</m> dimensiones ipsius <m>p</m> implicat; vel alter non plures quam <m>\tau</m>, alterque pauciores quam <m>t</m>. Hinc <m>G\Gamma</m> erit formae <m>\frac{e}{fp^{t+\tau}}</m>, reliquarum vero summa formae <m>\frac{e'}{f'p^{t+\tau-\delta}}</m>, vbi <m>\delta</m> posiuus et <m>e</m>, <m>f</m>, <m>f'</m> a factore <m>p</m> liberi: quare omnium summa erit <m>= \frac{ef' + e'fp^{\delta}}{ff'p^{t+\tau}}</m> cuius numerator per <m>p</m> non diuisibilis, adeoque denominator per nullam reductionem pauciores dimensiones quam <m>t + \tau</m> obtinere potest. Hinc coefficiens termini <m>x^{g+\gamma}</m> in producto ex (P), (Q) erit <m>= \frac{ef' + e'fp^{\delta}}{ff'p^{t+\tau-1}}</m>, i. e. <em>fractio</em> cuius denominator <m>t + \tau - 1</m> dimensiones ipsius <m>p</m> implicat. <em>Q. E. D.</em>
+                </p>
+            </proof>
+        </proposition>
+    </section>
+
+    <!-- Original: art. 43 -->
+    <section xml:id="sectio2-art-43">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 43; "(Vid. artt. 25, 26)" after it is set upright. -->
+        <proposition xml:id="sectio2-prop-radices-m">
+            <statement>
+                <p>
+                    <!-- As printed: "incongruos"; the Errata (p. 38, l. pen.) read "incongruas". -->
+                    Congruentia <m>m^{\mathrm{ti}}</m> gradus, <m>Ax^m + Bx^{m-1} + Cx^{m-2} + \text{etc.} + Mx + N \equiv 0</m>, cuius modulus est numerus primus <m>p</m>, ipsum <m>A</m> non metiens, pluribus quam <m>m</m> modis diuersis solui non potest, siue plures quam <m>m</m> radices secundum <m>p</m> incongruos non habet
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            (Vid. <xref ref="sectio2-art-25" text="custom">artt. 25</xref>, <xref ref="sectio2-art-26" text="custom">26</xref>)
+        </p>
+        <p>
+            <!-- page 39 (PDF 67) -->
+            <!-- As printed: "fieri deberi"; the Errata (p. 39, l. 18) delete "deberi". -->
+            Si quis neget, ponamus dari congruentias diuersorum graduum <m>m</m>, <m>n</m>, etc. quae plures quam <m>m</m>, <m>n</m> etc. radices habeant, sitque minimus gradus, <m>m</m>, ita vt omnes similes congruentiae inferiorum graduum theoremati nostro sint consentaneae. Quod quum de primo grado iam supra sit demonstratum (<xref ref="sectio2-art-26" text="custom">art. 26</xref>), manifestum est, <m>m</m> fore aut <m>= 2</m> aut maiorem. Admittet itaque congruentia <m>Ax^m + Bx^{m-1} + \text{etc.} + Mx + N \equiv 0</m> saltem <m>m + 1</m> radices, quae sint <m>x \equiv \alpha</m>, <m>x \equiv \beta</m>, <m>x \equiv \gamma</m> etc., ponamusque id quod licet omnes numeros <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. esse positiuos et minores quam <m>p</m>, omniumque minimum <m>\alpha</m>. Iam in congruentia proposita substituatur pro <m>x</m>, <m>y + \alpha</m>, transeatque inde in hanc
+            <md>
+                <mrow>A'y^m + B'y^{m-1} + C'y^{m-2} \ldots + M'y + N' \equiv 0.</mrow>
+            </md>
+            Tum manifestum est, huic congruentiae satisfieri deberi, si ponatur <m>y \equiv 0</m>, aut <m>\equiv \beta - \alpha</m>, aut <m>\equiv \gamma - \alpha</m> etc., quae radices omnes erunt diuersae, numerusque earum <m>= m + 1</m>. At ex eo quod <m>y \equiv 0</m> est radix, sequitur, <m>N'</m> per <m>p</m> diuisibilem fore. Quare etiam haec expressio, <m>y(A'y^{m-1} + B'y^{m-2} + \text{etc.} + M')</m> fiet <m>\equiv 0</m> (mod. <m>p</m>), si ipsi <m>y</m> vnus ex <m>m</m> valoribus, <m>\beta - \alpha</m>, <m>\gamma - \alpha</m>, etc. tribuitur, qui omnes sunt <m>\gt 0</m> et <m>\lt p</m>, adeoque in omnibus hisce casibus etiam <m>A'y^{m-1} + B'y^{m-2} + \text{etc.} + M'</m> fiet <m>\equiv 0</m> <xref ref="sectio2-art-22" text="custom">art. 22</xref>; i. e. congruentia <m>A'y^{m-1} + B'y^{m-2} + \text{etc.} + M' \equiv 0</m>, quae est gradus <m>m - 1^{\mathrm{ti}}</m>, <m>m</m> radices habet et proin theoremati nostro aduersatur (patet enim facile, <m>A'</m> fore <m>= A</m>, adeoque per <m>p</m> non diuisibilem, vti requiritur) licet supposuerimus, omnes congruentias inferioris gradus quam <m>m^{\mathrm{ti}}</m>, theoremati consentire. <em>Q. E. A.</em>
+        </p>
+    </section>
+
+    <!-- page 40 (PDF 68) -->
+    <!-- Original: art. 44 -->
+    <section xml:id="sectio2-art-44">
+        <title/>
+        <p>
+            Quamuis hic supposuerimus, modulum <m>p</m> non metiri coefficientem termini summi, tamen theorema ad hunc casum non restringitur. Si enim primus coefficiens siue etiam aliqui sequentium per <m>p</m> diuisibiles essent, hi termini tuto reiici possent, congruentiaque tandem ad inferiorem gradum deprimeretur, vbi coefficiens primus per <m>p</m> non amplius foret diuisibilis, siquidem non omnes coefficientes per <m>p</m> diuidi possunt; in quo casu, congruentia foret, identica atque incognita prorsus indeterminata.
+        </p>
+        <p>
+            <!-- As printed: "Comm. Ac. Petr. V."; the Errata (p. 40, l. 24) read "Comm. nou.". -->
+            Theorema hoc primum ab ill. La Grange propositum atque demonstratum est (<pubtitle>Mem. de l'Ac. de Berlin</pubtitle>, Année 1768 p. 192.). Exstat etiam in dissert. ill. Le Gendre, <pubtitle>Recherches d'Analyse indeterminée</pubtitle>, <pubtitle>Hist. de l'Acad. de Paris</pubtitle> 1785. p. 466. Ill. Euler in <pubtitle>Nou. Comm. Ac. Petr.</pubtitle> XVIII. p. 93 demonstrauit congruentiam <m>x^n - 1 \equiv 0</m> plures quam <m>n</m> radices diuersas habere non posse. Quae quamuis sit particularis, tamen methodus qua vir summus vsus est omnibus congruentiis facile adaptari potest. Casum adhuc magis limitatum iam antea absoluerat, <pubtitle>Comm. Ac. Petr.</pubtitle> V. p. 6, sed haec methodus generaliter adhiberi nequit. Infra Sect. VIII<!-- XREF: "Sect. VIII" as printed; the book has only seven sections, and no Sectio VIII is in this volume. -->, alio adhuc modo theorema demonstrabimus; at quantumuis diuersae primo aspectu omnes hae methodi videri possint, periti qui comparare eas voluerint facile certiores fient omnes eidem principio superstructas esse. Ceterum quum hoc theorema hic tantum tamquam lemma sit considerandum, neque completa expositio huc pertineat: de modulis compositis seorsim agere supersedemus.
+        </p>
+        <!-- A rule closes the section on the page. -->
+    </section>
 </chapter>
