@@ -1,0 +1,10 @@
+entry: sectio3
+decisions:
+  - pdf_page: 93
+    where: "second art. 67 (sectio3-art-67b), head of p. 65 (PDF 93), across the page break from p. 64"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 'siue' as the last word of p. 64 (in the running line, not a separate catchword) and again as the first word of p. 65. The transcription had dropped the second; it is now kept as printed, with a comment marking the doubled word."
+summary: "The one finding, a 'siue' printed twice across the p. 64/65 page break (PDF 92/93), is confirmed on the scan; the doubled word is now kept as printed with a comment. No other changes."
