@@ -2,7 +2,1601 @@
 <!-- Original: Sectio quarta. De congruentiis secundi gradus -->
 <chapter xml:id="sectio4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>De congruentiis secundi gradus</title>
-    <p>
-        Not yet transcribed (printed pages 92-164).
-    </p>
+    <!-- page 92 (PDF 120) -->
+    <!-- The page prints, between rules: "SECTIO QVARTA", "DE", "CONGRVENTIIS SECVNDI GRADVS." -->
+
+    <!-- Original: art. 94 -->
+    <section xml:id="sectio4-art-94">
+        <title/>
+        <!-- Original: Theorema, art. 94 -->
+        <theorem xml:id="sectio4-theorem-quadrata-numerus">
+            <statement>
+                <p>
+                    Numero quocunque, <m>m</m>, pro modulo accepto, ex numeris <m>0, 1, 2, 3 \ldots m - 1</m>, plures quam <m>\frac{1}{2}m + 1</m> quando <m>m</m> est par, siue plures quam <m>\frac{1}{2}m + \frac{1}{2}</m>, quando <m>m</m> est impar quadrato congrui fieri non possunt.
+                </p>
+            </statement>
+            <!-- Original: "Dem." -->
+            <proof>
+                <p>
+                    Quoniam numerorum congruorum quadrata sunt congrua: quiuis numerus, qui vlli quadrato congruus fieri potest, etiam quadrato alicui cuius radix <m>\lt m</m> congruus erit. Sufficit itaque residua minima quadratorum <m>0, 1, 4, 9 \ldots (m - 1)^2</m> considerare. At facile perspicitur, esse <m>(m - 1)^2 \equiv 1</m>, <m>(m - 2)^2 \equiv 2^2</m>, <m>(m - 3)^2 \equiv 3^2</m> etc. Hinc etiam, quando <m>m</m> est par, quadratorum <!-- As printed: "½(m − 1)²"; the Errata (p. 92, l. 6 a calce) correct it to "(½m − 1)²". --><m>\frac{1}{2}(m - 1)^2</m> et <m>(\frac{1}{2}m + 1)^2</m>, <m>(\frac{1}{2}m - 2)^2</m> et <m>(\frac{1}{2}m + 2)^2</m> etc. residua minima eadem erunt: quando vero <m>m</m> est impar, quadrata <m>(\frac{1}{2}m - \frac{1}{2})^2</m> et <m>(\frac{1}{2}m + \frac{1}{2})^2</m>; <m>(\frac{1}{2}m - \frac{3}{2})^2</m> et <m>(\frac{1}{2}m + \frac{3}{2})^2</m> etc. erunt congrua. Vnde palam est, alios numeros, quam qui alicui ex quadratis <m>0, 1,</m>
+                    <!-- page 93 (PDF 121) -->
+                    <m>4, 9 \ldots (\frac{1}{2}m)^2</m> congrui sint, quadrato congruos fieri non posse, quando <m>m</m> par; quando vero impar, quemuis numerum, qui vlli quadrato sit congruus, alicui ex his <m>0, 1, 4, 9 \ldots (\frac{1}{2}m - \frac{1}{2})^2</m> necessario congruum esse. Quare dabuntur ad summum in priori casu <m>\frac{1}{2}m + 1</m> residua minima diuersa, in posteriori <m>\frac{1}{2}m + \frac{1}{2}</m> <em>Q. E. D.</em>
+                </p>
+            </proof>
+        </theorem>
+    </section>
+
+    <!-- Original: art. 95. The Errata (p. 93) direct that art. 95 be joined to the preceding one and the number 95 be set before the following article. -->
+    <section xml:id="sectio4-art-95">
+        <title/>
+        <!-- Original: "Exemplum." run-in, art. 95 -->
+        <example xml:id="sectio4-example-modulus-13">
+            <p>
+                Secundum modulum 13 quadratorum numerorum <m>0, 1, 2, 3 \ldots 6</m> residua minima inueniuntur, 0, 1, 4, 9, 3, 12, 10, post haec vero eadem ordine inuerso recurrunt 10, 12, 3, etc. Quare numerus quisque, nulli ex istis residuis congruus, siue qui alicui ex his est congruus, 2, 5, 6, 7, 8, 11, nulli quadrato congruus esse potest.
+            </p>
+            <p>
+                <!-- As printed: "½n + ½", with n where m is meant (the letter is a clear n on the zoom). -->
+                Secundum modulum 15 haec inueniuntur residua, 0, 1, 4, 9, 1, 10, 6, 4 post quae eadem ordine inuerso recurrunt. Hic igitur numerus residuuorum, quae quadrato congrua fieri possunt, minor adhuc est, quam <m>\frac{1}{2}n + \frac{1}{2}</m>, quum sint 0, 1, 4, 6, 9, 10. Numeri autem 2, 3, 5, 7, 8, 11, 12, 13, 14, et qui horum alicui sunt congrui, nulli quadrato secundum mod. 15 congrui fieri possunt.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 96 (the first of two articles printed with the number 96; by the Errata it should be 95) -->
+    <section xml:id="sectio4-art-96-hinc">
+        <title/>
+        <p>
+            Hinc colligitur, pro quouis modulo omnes numeros in duas classes distingui posse, quarum altera contineat numeros, qui quadrato alicui congrui fieri possint, altera eos qui non possint. Illos appellabimus <em>residua quadratica</em>
+            <!-- page 94 (PDF 122) -->
+            <em>numeri istius quem pro modulo accepimus</em><!-- Original: footnote *) --><fn>Proprie quidem hic casu secundo alio sensu vtimur, quam hucusque fecimus. Dicere scilicet oporteret, <m>r</m> esse residuum quadrati <m>aa</m> secundum modulum <m>m</m> quando <m>r \equiv aa</m> (mod. <m>m</m>): at breuitatis gratia in hac sectione semper <m>r</m> <em>ipsius</em> <m>m</m> residuum quadraticum vocamus, <!-- The mark after "vocamus" looks like a full stop on the page; read as a comma, since "neque" follows in lower case. -->neque hinc vlla ambiguitas metuenda. Expressionem enim, <em>residuum</em>, quando idem significat quod numerus congruus, abhinc non adhibebimus, nisi forte de residuus <em>minimis</em> sermo sit, vbi nullum dubium esse potest.</fn>, hos vero <em>ipsius non-residua quadratica</em>, siue etiam, quoties ambiguitas nulla inde oriri potest, simpliciter <em>residua</em> et <em>non-residua</em>. Ceterum palam est sufficere, si omnes numeri <m>0, 1, 2 \ldots m - 1</m> in classes redacti sint: numeri enim congrui ad eandem classem erunt referendi.
+        </p>
+        <p>
+            Etiam in hac disquisitione a modulis primis initium faciemus, quod itaque subintelligendum erit, etiamsi expressis verbis non moneatur. Numerus primus 2 autem excludendus, siue numeri primi <em>impares</em> tantum considerandi.
+        </p>
+    </section>
+
+    <!-- Original: art. 96 (the second article printed with the number 96) -->
+    <section xml:id="sectio4-art-96">
+        <title/>
+        <!-- Original: unheaded italic statement, art. 96 -->
+        <theorem xml:id="sectio4-theorem-semissis-residua">
+            <statement>
+                <p>
+                    Numero primo <m>p</m> pro modulo accepto, numerorum <m>1, 2, 3 \ldots p - 1</m> semissis erunt residua quadratica, reliqui non-residua, i. e. dabuntur <m>\frac{1}{2}(p - 1)</m> residua, totidemque non-residua.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- As printed: "½(p − 1)²", the square of ½(p − 1) being meant. -->
+            Facile enim probatur, omnia quadrata <m>1, 4, 9 \ldots \frac{1}{2}(p - 1)^2</m> esse incongrua. Scilicet si fieri posset <m>rr \equiv r'r'</m> (mod. <m>p</m>) atque numeri <m>r</m>, <m>r'</m> inaequales et non maiores quam <m>\frac{1}{2}(p - 1)</m> posito <m>r \gt r'</m> i. q. licet, fieret <m>(r - r')(r + r')</m> positiuus et per <m>p</m> diuisibilis. At vter<!-- page 95 (PDF 123) -->que factor <m>r - r'</m>, et <m>r + r'</m> ipso <m>p</m> est minor, quare suppositio consistere nequit (art. 13<!-- XREF: sectio2, art. 13 -->). Habentur itaque <m>\frac{1}{2}(p - 1)</m> residua quadratica, inter hos numeros <m>1, 2, 3 \ldots p - 1</m> contenta; plura vero inter ipsos esse nequeunt quia accedente residuo 0 prodeunt <m>\frac{1}{2}(p + 1)</m>, quem numerum omnium residuorum multitudo superare nequit. Quare reliqui numeri erunt non residua horumque multitudo <m>= \frac{1}{2}(p - 1)</m>.
+        </p>
+        <p>
+            Quum cifra semper sit residuum, hanc numerosque per modulum diuisibiles ab inuestigationibus his excludimus, quia hic casus per se est clarus, theorematumque concinnitatem tantum turbaret. Ex eadem caussa etiam modulum 2 exclusimus.
+        </p>
+    </section>
+
+    <!-- Original: art. 97 -->
+    <section xml:id="sectio4-art-97">
+        <title/>
+        <p>
+            Quum plura quae in hac Sect. exponemus etiam ex principiis <xref ref="sectio3" text="custom">Sect. praec.</xref> deriuari possint, neque inutile sit, eandem veritatem per methodos diuersas perscrutari, hunc nexum ostendemus. Facile vero intelligitur, omnes numeros quadrato congruos, indices <em>pares</em> habere, eos contra, qui quadrato nullo modo congrui fieri possint, impares. Quia vero <m>p - 1</m> est numerus par, tot indices pares erunt quot impares, scilicet <m>\frac{1}{2}(p - 1)</m>, totidemque tum residua tum non residua dabuntur.
+        </p>
+        <!-- Original: "Exempla." run-in, art. 97 -->
+        <example xml:id="sectio4-example-residua-modulis">
+            <p>
+                Pro modulis sunt residua
+            </p>
+            <!-- The table is printed as "3 . . . . . 1." etc., a row of dots between the modulus and its residues. -->
+            <tabular halign="left">
+                <row>
+                    <cell>3</cell>
+                    <cell>1.</cell>
+                </row>
+                <row>
+                    <cell>5</cell>
+                    <cell>1, 4.</cell>
+                </row>
+                <!-- page 96 (PDF 124) -->
+                <row>
+                    <cell>7</cell>
+                    <cell>1, 2, 4.</cell>
+                </row>
+                <row>
+                    <cell>11</cell>
+                    <cell>1, 3, 4, 5, 9.</cell>
+                </row>
+                <row>
+                    <cell>13</cell>
+                    <cell>1, 3, 4, 9, 10, 12.</cell>
+                </row>
+                <row>
+                    <cell>17</cell>
+                    <cell>1, 2, 4, 8, 9, 13, 15, 16.</cell>
+                </row>
+                <row>
+                    <cell>etc.</cell>
+                    <cell/>
+                </row>
+            </tabular>
+            <p>
+                reliqui vero numeri, his modulis minores non residua.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 98 -->
+    <section xml:id="sectio4-art-98">
+        <title/>
+        <!-- Original: Theorema, art. 98 -->
+        <theorem xml:id="sectio4-theorem-productum-residuorum">
+            <statement>
+                <p>
+                    Productum e duobus residuis quadraticis numeri primi <m>p</m>, est residuum; productum e residuo in non residuum, est non residuum; denique productum e duobus non-residuis, residuum.
+                </p>
+            </statement>
+            <!-- Original: "Demonstr." -->
+            <proof>
+                <p>
+                    I. Sint <m>A</m>, <m>B</m> residua e quadratis <m>aa</m>, <m>bb</m> oriunda siue <m>A \equiv aa</m>, <m>B \equiv bb</m>, eritque productum <m>AB</m> quadrato numeri <m>ab</m> congruum i. e. residuum.
+                </p>
+                <p>
+                    II. Quando <m>A</m> est residuum, puta <m>\equiv aa</m>, <m>B</m> vero non residuum, <m>AB</m> erit non-residuum. Ponatur enim si fieri potest <m>AB \equiv kk</m>, sitque valor expressionis <m>\frac{k}{a}</m> (mod. <m>p</m>) <m>\equiv b</m>; erit itaque <m>aaB \equiv aabb</m>, vnde <m>B \equiv bb</m>, i. e. <m>B</m> residuum contra hyp.
+                </p>
+                <p>
+                    <!-- As printed: "multiudo". -->
+                    <em>Aliter.</em> Multiplicentur omnes numeri qui inter hos <m>1, 2, 3 \ldots p - 1</m> sunt residua (quorum multiudo <m>= \frac{1}{2}(p - 1)</m>), per <m>A</m> omniaque producta erunt residua quadratica, et quidem erunt omnia incongrua. Iam si non-residuum <m>B</m> per <m>A</m> multiplicatur, productum nulli productorum quae iam habentur congruum erit; quare si residuum esset, haberentur <m>\frac{1}{2}(p + 1)</m> residua incongrua inter quae nondum est residuum 0, contra <xref ref="sectio4-art-96" text="custom">art. 96</xref>.
+                </p>
+                <!-- page 97 (PDF 125) -->
+                <p>
+                    III. Sint <m>A</m>, <m>B</m>, non-residua. Multiplicentur omnes numeri qui inter hos <m>1, 2, 3 \ldots p - 1</m> sunt residua per <m>A</m>, habebunturque <m>\frac{1}{2}(p - 1)</m> non-residua inter se incongrua (II); iam productum <m>AB</m> nulli illorum congruum esse potest; quodsi igitur esset non-residuum, haberentur <m>\frac{1}{2}(p + 1)</m> non-residua inter se incongrua, contra <!-- As printed: "art. 95"; the Errata (p. 97, l. 8) correct it to 96. The link goes to the second art. 96. --><xref ref="sectio4-art-96" text="custom">art. 95</xref>. Quare productum etc. <em>Q. E. D.</em>
+                </p>
+            </proof>
+        </theorem>
+        <p>
+            Facilius adhuc haec theoremata e principiis <xref ref="sectio3" text="custom">sect. praec.</xref> deriuantur. Quia enim residuorum indices semper sunt pares, non-residuorum vero impares, index producti e duobus residuis vel non-residuis erit par, adeoque productum ipsum, residuum. Contra index producti e residuo in non-residuum erit impar adeoque productum ipsum non-residuum.
+        </p>
+        <p>
+            Vtraque demonstrandi methodus etiam pro his theorematibus adhiberi potest: <em>Expressionis <m>\frac{a}{b}</m> (mod. <m>p</m>) valor erit residuum, quando numeri <m>a</m>, <m>b</m> simul sunt residua, vel simul non residua; contra autem erit non-residuum, quando numerorum <m>a</m>, <m>b</m> alter est residuum alter non-residuum.</em> Possunt etiam ex conuersione theorr. <xref ref="sectio4-art-97" text="custom">art. praec.</xref> obtineri.
+        </p>
+    </section>
+
+    <!-- Original: art. 99 -->
+    <section xml:id="sectio4-art-99">
+        <title/>
+        <p>
+            Generaliter, productum ex quotcunque factoribus est residuum tum quando omnes sunt residua, tum quando non residuorum, quae inter eos occurrunt, multitudo est par; quando vero multitudo non residuorum quae inter factores reperiuntur est impar, productum erit non-residuum. Facile itaque diiudicari potest,
+            <!-- page 98 (PDF 126) -->
+            <!-- As printed: "tautummodo". -->
+            vtrum numerus compositus sit residuum, necne, si modo quid sint singuli ipsius factores constet. Quamobrem in tabula II<!-- XREF: tabulae, Tabula II --> numeros primos tautummodo recepimus. Oeconomia huius tabulae haec est. In margine positi sunt moduli,<!-- Original: footnote *) --><fn><!-- The note ends with a comma-like mark on the page; read as a full stop. -->Quomodo etiam modulis compositis carere possimus mox docebimus.</fn> in facie vero numeri primi successiui; quando ex his aliquis fuit residuum moduli alicuius, in spatio vtrique respondente lineola collocata est, quando vero numerus primus fuit non residuum moduli, spatium respondens vacuum mansit.
+        </p>
+    </section>
+
+    <!-- Original: art. 100 -->
+    <section xml:id="sectio4-art-100">
+        <title/>
+        <p>
+            Antequam ad difficiliora progrediamur, quaedam de modulis non primis adiicienda sunt.
+        </p>
+        <!-- The statement is printed in roman type as an ordinary paragraph, not set as a theorem. -->
+        <p>
+            Si numeri primi <m>p</m>, potestas aliqua <m>p^n</m> pro modulo assumitur (vbi <m>p</m> non esse 2 supponimus), omnium numerorum per <m>p</m> non diuisibilium moduloque minorum altera semissis erunt residua, altera non residua, i. e. vtrorumque multitudo <m>= \frac{1}{2}(p - 1)p^{n - 1}</m>.
+        </p>
+        <p>
+            Si enim <m>r</m> est residuum: quadrato alicui congruus erit, cuius radix moduli dimidium non superat, vid. <xref ref="sectio4-art-94" text="custom">art. 94</xref>. Iam facile perspicitur, dari <m>\frac{1}{2}(p - 1)p^{n - 1}</m> numeros per <m>p</m> non diuisibiles modulique semisse minoribus; superest itaque vt demonstretur, omnium horum numerorum quadrata incongrua esse, siue residua quadratica diuersa suppeditare. Quodsi duorum numerorum <m>a</m>, <m>b</m> per <m>p</m> non diuisibilium
+            <!-- page 99 (PDF 127) -->
+            modulique semisse minorum quadrata essent congrua, foret <m>aa - bb</m> siue <m>(a - b)(a + b)</m> per <m>p^n</m> diuisibilis (posito i. q. licet <m>a \gt b</m>) Hoc vero fieri non potest, nisi <em>vel</em> alter numerorum <m>a - b</m>, <m>a + b</m> per <m>p^n</m> fuerit diuisibilis, quod fieri nequit, quoniam vterque <m>\lt p^n</m>, <em>vel</em> alter per <m>p^m</m> alter vero per <!-- As printed: "p^{n−μ}"; the Errata (p. 99, l. 7) correct μ to m. --><m>p^{n - \mu}</m>, i. e. vterque per <m>p</m>. Sed etiam hoc fieri nequit. Manifesto enim etiam summa et differentia <m>2a</m> et <m>2b</m> per <m>p</m> foret diuisibilis adeoque etiam <m>a</m> et <m>b</m> contra hyp. <mdash/> Hinc tandem colligitur inter numeros per <m>p</m> non diuisibiles moduloque minores <!-- As printed: "½(p − 1)p^n", where the theorem has p^{n−1}; not in the Errata. --><m>\frac{1}{2}(p - 1)p^n</m> residua dari, reliquos quorum multitudo aeque magna, esse non-residua <em>Q. E. D.</em> <mdash/> Potest etiam theorema hoc ex consideratione indicum deriuari simili modo vt <xref ref="sectio4-art-97" text="custom">art. 97</xref>.
+        </p>
+    </section>
+
+    <!-- Original: art. 101 -->
+    <section xml:id="sectio4-art-101">
+        <title/>
+        <!-- Original: unheaded italic statement, art. 101 -->
+        <theorem xml:id="sectio4-theorem-residuum-potestatis">
+            <statement>
+                <p>
+                    Quiuis numerus per <m>p</m> non diuisibilis, qui ipsius <m>p</m> est residuum, erit residuum etiam ipsius <m>p^n</m>; qui vero ipsius <m>p</m> est non-residuum, etiam ipsius <m>p^n</m> non-residuum erit.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Pars posterior huius propositionis per se est manifesta. Si itaque prior falsa esset, inter numeros ipso <m>p^n</m> minores simulque per <m>p</m> non diuisibiles plures forent residua ipsius <m>p</m>, quam ipsius <m>p^n</m>, <em>i. e.</em> plures quam <m>\frac{1}{2}p^{n - 1}(p - 1)</m>. Nullo vero negotio perspici poterit, multitudinem residuorum numeri <m>p</m> inter illos numeros esse praecise <m>= p^{n - 1}(p - 1)</m>.
+        </p>
+        <p>
+            Aeque facile est, quadratum reipsa inuenire, quod secundum modulum <m>p^n</m> residuo dato sit congruum, si quadratum huic residuo secundum modulum <m>p</m> congruum habetur.
+        </p>
+        <p>
+            <!-- page 100 (PDF 128) -->
+            Scilicet si quadratum habetur, <m>aa</m>, quod residuo dato <m>A</m> secundum modulum <m>p^{\mu}</m> est congruum, deducitur inde quadratum ipsi <m>A</m> secundum modulum <m>p^{\nu}</m> congruum (vbi <m>\nu \gt \mu</m> et <m>=</m> vel <m>\lt 2\mu</m> supponitur) sequenti modo. Ponatur radix quadrati quaesiti <m>= \pm a + xp^{\mu}</m>, quam formam eam habere debere facile perspicitur; debetque esse <m>aa \pm 2axp^{\mu} + xxp^{2\mu} \equiv A</m> (mod. <m>p^{\nu}</m>) siue propter <m>2\mu \gt \nu</m>, <m>A - aa \equiv \pm 2axp^{\mu}</m> (mod. <m>p^{\nu}</m>) Sit <m>A - aa = p^{\mu}d</m>, eritque, <m>x</m> valor expressionis <m>\pm \frac{d}{2a}</m> (mod. <m>p^{\nu - \mu}</m>) quae huic <!-- The minus sign in the numerator is not visible on the page; supplied from "A − aa" above. --><m>\pm \frac{A - aa}{2ap^{\mu}}</m> (mod. <m>p^{\nu}</m>) aequiualet.
+        </p>
+        <p>
+            <!-- As printed: "ispi". -->
+            Dato igitur quadrato ipsi <m>A</m> secundum <m>p</m> congruo, deducitur inde quadratum ispi <m>A</m> secundum modulum <m>p^2</m> congruum; hinc ad modulum <m>p^4</m>, hinc ad <m>p^8</m> etc. ascendi poterit.
+        </p>
+        <!-- Original: "Ex." run-in, art. 101 -->
+        <example xml:id="sectio4-example-residuum-6">
+            <p>
+                Proposito residuo 6, quod secundum modulum 5 quadrato 1 congruum, inuenitur quadratum <m>9^2</m> cui secundum 25 est congruum, <m>16^2</m> cui secundum 125 congruum etc.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 102 -->
+    <section xml:id="sectio4-art-102">
+        <title/>
+        <p>
+            <!-- The Errata (p. 100, l. 8 a calce) read "ipsius p^n"; this copy already prints "ipsius p^n" in that line. -->
+            Quod vero attinet ad numeros per <m>p</m> diuisibiles, patet, eorum quadrata per <m>pp</m> fore diuisibilia, adeoque omnes numeros per <m>p</m> quidem diuisibiles, neque vero per <m>pp</m>, ipsius <m>p^n</m> fore non residua. Generaliter vero, si proponitur numerus <m>p^kA</m> vbi <m>A</m> per <m>p</m> non est diuisibilis, hi casus erunt distinguendi:
+            <ol marker="1)">
+                <li>
+                    <p>
+                        Quando <m>k = </m> vel <m>\gt n</m>, erit <m>p^kA \equiv 0</m> (mod. <m>p^n</m>), i. e. residuum.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Quando <m>k \lt n</m> atque impar, erit <m>p^kA</m> non residuum.
+                    </p>
+                    <p>
+                        <!-- page 101 (PDF 129) -->
+                        <!-- As printed: "s per p^{2κ+1}"; the Errata (p. 101, l. 3) correct "2n + 1" to "n + 1". -->
+                        Si enim esset <m>p^kA = p^{2\kappa + 1}A \equiv ss</m> (mod. <m>p^n</m>), <m>ss</m> per <m>p^{2\kappa + 1}</m> diuisibilis esset, id quod aliter fieri nequit, quam si fuerit <m>s</m> per <m>p^{2\kappa + 1}</m> diuisibilis. Tunc vero <m>ss</m> etiam per <m>p^{2\kappa + 2}</m> diuisibilis, adeoque etiam (quia <m>2\kappa + 2</m> certo non maior quam <m>n</m>) <m>p^kA</m>, i. e. <m>p^{2\kappa + 1}A</m>; siue <m>A</m> per <m>p</m>, contra hyp.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Quando <m>k \lt n</m> atque par. Tum <m>p^kA</m> erit residuum vel non-residuum ipsius <m>p^n</m>, prout <m>A</m> est residuum vel non-residuum ipsius <m>p</m>. Quando enim <m>A</m> est residuum ipsius <m>p</m>, erit etiam residuum ipsius <m>p^{n - k}</m>. Posito autem <m>A \equiv aa</m> (mod. <m>p^{n - k}</m>) erit <m>Ap^k \equiv aap^k</m> (mod. <m>p^n</m>) <m>aap^k</m> vero est quadratum. Quando autem <m>A</m> est non-residuum ipsius <m>p</m>, <m>p^kA</m> residuum ipsius <m>p^n</m> esse nequit. Ponatur enim <m>p^kA \equiv aa</m> (mod. <m>p^n</m>), eritque necessario <m>aa</m> per <m>p^k</m> diuisibilis. Quotiens erit quadratum cui <m>A</m> secundum modulum <m>p^{n - k}</m> adeoque etiam secundum modulum <m>p</m> congruus, i. e. <m>A</m> erit residuum ipsius <m>p</m> contra hyp.
+                    </p>
+                </li>
+            </ol>
+        </p>
+    </section>
+
+    <!-- Original: art. 103 -->
+    <section xml:id="sectio4-art-103">
+        <title/>
+        <p>
+            Quoniam casum <m>p = 2</m> exclusimus, de hoc adhuc quaedam dicenda. Quando numerus 2 est modulus, numerus quicunque erit residuum, non-residua nulla erunt. Quando vero 4 est modulus, omnes numeri impares formae <m>4k + 1</m> erunt residua, omnes vero formae <m>4k + 3</m> non-residua. Tandem quando 8 aut altior potestas numeri 2 est modulus, omnes numeri impares formae <m>8k + 1</m> erunt residua, reliqui vero, seu ii qui sunt formarum <m>8k + 3</m>, <m>8k + 5</m>, <m>8k + 7</m>, erunt non-residua. Pars posterior huius propositionis inde clara, quod quadratum cuiusuis numeri imparis, siue sit formae <m>4k + 1</m>, siue formae <m>4k - 1</m>, fit formae <m>8k + 1</m>. Priorem ita probamus.
+            <!-- page 102 (PDF 130) -->
+            <ol marker="1)">
+                <li>
+                    <p>
+                        Si duorum numerorum vel summa vel differentia per <m>2^{n - 1}</m> est diuisibilis, numerorum quadrata erunt congrua secundum modulum <m>2^n</m>. Si enim alter ponitur <m>= a</m>, erit alter formae <m>2^{n - 1}h \pm a</m>, cuius quadratum inuenitur <m>\equiv aa</m> (mod. <m>2^n</m>).
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Quiuis numerus impar, qui ipsius <m>2^n</m> est residuum quadraticum, congruus erit quadrato alicui, cuius radix est numerus impar et <m>\lt 2^{n - 2}</m> Sit enim quadratum quodcunque cui numerus ille congruus, <m>aa</m> atque numerus <m>a \equiv \pm \alpha</m> (mod. <m>2^{n - 1}</m>) ita vt <m>\alpha</m> moduli semissem non superet (<xref ref="sectio1-art-4" text="custom">art. 4</xref>), eritque <m>aa \equiv \alpha\alpha</m>. Quare etiam numerus propositus erit <m>\equiv \alpha\alpha</m>. Manifesto vero tum <m>a</m> tum <m>\alpha</m> erunt impares atque <m>\alpha \lt 2^{n - 2}</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Omnium numerorum imparium ipso <m>2^{n - 2}</m> minorum quadrata secundum modulum <m>2^n</m> incongrua erunt, Sint enim duo tales numeri <m>r</m> et <m>s</m>, quorum quadrata si secundum <m>2^n</m> essent congrua, foret <m>(r - s)(r + s)</m> per <m>2^n</m> diuisibilis (posito <m>r \gt s</m>). Facile vero perspicitur numeros <m>r - s</m>, <m>r + s</m>, simul per 4 diuisibiles esse non posse, quare si alter tantummodo per 2 est diuisibilis, alter vt productum per <m>2^n</m> diuisibilis fieret, per <m>2^{n - 1}</m> diuisibilis esse deberet, <em>Q. E. A.</em> quoniam vterque <m>\lt 2^{n - 1}</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Quodsi denique haec quadrata ad <em>residua</em> sua <em>minima positiua</em> reducuntur, habebuntur <m>2^{n - 3}</m> residua quadratica diuersa modulo minora, quorum quoduis erit formae <m>8k + 1</m>.
+                        <!-- page 103 (PDF 131) -->
+                        Sed quum praecise <m>2^{n - 3}</m> numeri formae <m>8k + 1</m> modulo minores exstent, necessario hi omnes inter illa residua reperientur. <em>Q. E. D.</em>
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <p>
+            <!-- As printed: "art. 102" (twice); the method of finding the square is given in art. 101. -->
+            Vt quadratum numero dato formae <m>8k + 1</m> secundum modulum <m>2^n</m> congruum inueniatur, methodus similis adhiberi potest, vt in <xref ref="sectio4-art-102" text="custom">art. 102</xref>; vid. etiam art. 88<!-- XREF: sectio3, art. 88 -->. <mdash/> Denique de numeris paribus eadem valent, quae <xref ref="sectio4-art-102" text="custom">art. 102</xref> generaliter exposuimus.
+        </p>
+    </section>
+
+    <!-- Original: art. 104 -->
+    <section xml:id="sectio4-art-104">
+        <title/>
+        <p>
+            Circa multitudinem valorum diuersorum (i. e. secundum modulum incongruorum), quos expressio talis <m>V = \sqrt{A}</m> (mod. <m>p^n</m>) admittit, siquidem <m>A</m> est residuum ipsius <m>p^n</m>, facile e praecc. colliguntur haec. (Numerum <m>p</m> supponimus esse primum, vt ante, et breuitatis caussa casum <m>n = 1</m> statim includimus). I. Si <m>A</m> per <m>p</m> non est diuisibilis, <m>V</m> <em>vnum</em> valorem habet pro <m>p = 2</m>, <m>n = 1</m>, puta <m>V \equiv 1</m>; <em>duos</em>, quando <m>p</m> est impar, nec non pro <m>p = 2</m>, <m>n = 2</m>, puta ponendo vnum <m>\equiv v</m>, alter erit <m>\equiv -v</m>; <em>quatuor</em> pro <m>p = 2</m>, <m>n \gt 2</m>, scilicet ponendo vnum <m>\equiv v</m>, reliqui erunt <m>\equiv -v</m>, <m>2^{n - 2} + v</m>, <m>2^{n - 2} - v</m>. II. Si <m>A</m> per <m>p</m> diuisibilis est, neque vero per <m>p^n</m>, sit potestas altissima ipsius <m>p</m> ipsum <m>A</m> metiens <m>p^{2\mu}</m> (manifesto enim ipsius exponens par esse debebit) atque <m>A = ap^{2\mu}</m>. Tunc patet, omnes valores ipsius <m>V</m> per <m>p^{\mu}</m> diuisibiles esse, et quotientes e diuisione ortos fieri valores expr. <m>V' = \sqrt{a}</m> (mod. <m>p^{n - 2\mu}</m>); hinc omnes valores diuersi ipsius <m>V</m> prodibunt, multiplicando omnes valores expr. <m>V'</m> inter 0 et <m>p^{n - \mu}</m> sitos per <m>p^{\mu}</m>; quare illi exhibebuntur per <m>vp^{\mu}</m>, <m>vp^{\mu} + p^{n - \mu}</m>, <m>vp^{\mu} + 2p^{n - \mu} \ldots vp^{\mu} + (p^{\mu} - 1)p^{n - \mu}</m>,
+            <!-- page 104 (PDF 132) -->
+            si <m>v</m> indefinite omnes valores <em>diuersos</em> expr. <m>V'</m> exprimit, ita vt illorum multitudo fiat <m>p^{\mu}</m>, <m>2p^{\mu}</m> vel <m>4p^{\mu}</m>, prout multitudo horum (per casum I) est 1, 2 vel 4. III. Si <m>A</m> per <m>p^n</m> diuisibilis est, facile perspicietur, statuendo <m>n = 2m</m> vel <m>= 2m - 1</m>, prout par est vel impar, omnes numeros per <m>p^m</m> diuisibiles, neque vllos alios, esse valores ipsius <m>V</m>; quare omnes valores diuersi hi erunt <m>0, p^m, 2p^m \ldots (p^{n - m} - 1)p^m</m>, quorum multitudo <m>p^{n - m}</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 105 -->
+    <section xml:id="sectio4-art-105">
+        <title/>
+        <p>
+            Superest casus, vbi modulus <m>m</m> e pluribus numeris primis compositus est. Sit <m>m = abc \ldots</m>, designantibus <m>a</m>, <m>b</m>, <m>c</m> etc. numeros primos diuersos aut primorum diuersorum potestates, patetque statim, si <m>n</m> sit residuum ipsius <m>m</m>, fore etiam <m>n</m> residuum singulorum <m>a</m>, <m>b</m>, <m>c</m> etc., adeoque <m>n</m> certo nonresiduum ipsius <m>m</m> esse, si fuerit NR. vllius e numeris <m>a</m>, <m>b</m>, <m>c</m> etc. Vice versa autem, si <m>n</m> singulorum <m>a</m>, <m>b</m>, <m>c</m> etc. residuum est, etiam residuum producti <m>m</m> erit. Supponendo enim, <m>n \equiv A^2</m>, <m>B^2</m>, <m>C^2</m> etc. sec. mod. <m>a</m>, <m>b</m>, <m>c</m> etc. resp., patet, si numerus <m>N</m> ipsis <m>A</m>, <m>B</m>, <m>C</m> etc. sec. mod. <m>a</m>, <m>b</m>, <m>c</m> etc. resp. congruus eruatur (art. 32<!-- XREF: sectio2, art. 32 -->), fore <m>n \equiv NN</m> secundum omnes hos modulos adeoque etiam secundum productum <m>m</m>. <mdash/> <!-- The word is damaged at the line end: "Quu" and a blur; read "Quum". -->Quum facile perspiciatur, hoc modo e combinatione <em>cuiusuis</em> valoris ipsius <m>A</m> siue expr. <m>\sqrt{n}</m> (mod. <m>a</m>) cum <em>quouis</em> valore ipsius <m>B</m> cum <em>quouis</em> valore ipsius <m>C</m> etc. oriri valorem ipsius <m>N</m> siue expr. <m>\sqrt{n}</m> (mod. <m>m</m>), nec non e combinationibus diuersis produci diuersos <m>N</m>, et e cunctis cunctos: multitudo omnium valorum diuersorum ipsius <m>N</m> aequalis
+            <!-- page 105 (PDF 133) -->
+            erit producto e multitudinibus valorum ipsorum <m>A</m>, <m>B</m>, <m>C</m> etc. quas determinare in <xref ref="sectio4-art-104" text="custom">art. praec.</xref> docuimus. <mdash/> Porro manifestum est, si vnus valor expressionis <m>\sqrt{n}</m> (mod. <m>m</m>) siue ipsius <m>N</m> fuerit notus, hunc simul fore valorem omnium <m>A</m>, <m>B</m>, <m>C</m> etc.; et quum hinc per <xref ref="sectio4-art-104" text="custom">art. praec.</xref> omnes reliqui valores harum quantitatum deduci possint, facile sequitur, ex vno valore ipsius <m>N</m> omnes reliquos obtineri posse.
+        </p>
+        <!-- Original: "Ex." run-in, art. 105 -->
+        <example xml:id="sectio4-example-modulus-315">
+            <p>
+                Sit modulus 315 cuius residuum an non-residuum sit 46, quaeritur. Diuisores primi numeri 315 sunt 3, 5, 7, atque numerus 46 residuum cuiusuis eorum quare etiam ipsius 315 erit residuum. Porro, quia <m>46 \equiv 1</m>, et <m>\equiv 64</m> (mod. 9); <m>\equiv 1</m> et <m>\equiv 16</m> (mod. 5); <m>\equiv 4</m> et <m>\equiv 25</m> (mod. 7), inueniuntur radices quadratorum, quibus 46 secundum modulum 315 congruus, 19, 26, 44, 89, 226, 271, 289, 296.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 106 -->
+    <section xml:id="sectio4-art-106">
+        <title/>
+        <p>
+            Ex praecedentibus colligitur, si tantummodo semper dignosci possit vtrum <em>numerus primus</em> datus numeri <em>primi dati</em> residuum sit an nonresiduum, omnes reliquos casus ad hunc reduci posse. Pro illo itaque casu criteria certa omni studio nobis erunt indaganda. Antequam <!-- UNREADABLE: PDF page 133, line 7 of art. 106: the first letters of the word before "hanc" did not print; the page shows only "em". Read "autem", which the sense requires. -->autem hanc perquisitionem aggrediamur, criterium quoddam exhibemus ex <!-- As printed: "ex Sect. petitum"; the Errata (p. 105, l. 8 a calce) read "Sect. praec.". --><xref ref="sectio3" text="custom">Sect.</xref> petitum quod quamuis in praxi nullum fere vsum habeat tamen propter simplicitatem atque generalitatem memoratu dignum est.
+        </p>
+        <!-- Original: unheaded italic statement, art. 106 -->
+        <theorem xml:id="sectio4-theorem-criterium-potestas">
+            <statement>
+                <p>
+                    Numerus quicunque <m>A</m> per numerum primum <m>2m + 1</m> non diuisibilis, huius primi residuum est vel non-residuum, prout <m>A^m \equiv +1</m> vel <m>\equiv -1</m> (mod. <m>2m + 1</m>).
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- page 106 (PDF 134) -->
+            <!-- As printed: "Hinc denique A^n" (the exponent looks like n; A^m is meant). -->
+            Sit enim pro modulo <m>2m + 1</m> in systemate quocunque numeri <m>A</m> index, <m>a</m>, eritque <m>a</m> par, quando <m>A</m> est residuum ipsius <m>2m + 1</m>, impar vero quando <m>A</m> non-residuum. At numeri <m>A^m</m> index erit <m>ma</m>, i. e. <m>\equiv 0</m> vel <m>\equiv m</m> (mod. <m>2m</m>), prout <m>a</m> par vel impar. Hinc denique <m>A^n</m> in priori casu erit <m>\equiv +1</m>, in posteriori vero <m>\equiv -1</m> (mod. <m>2m + 1</m>). V. artt. 57, 62<!-- XREF: sectio3, artt. 57, 62 -->.
+        </p>
+        <!-- Original: "Ex." run-in, art. 106 -->
+        <example xml:id="sectio4-example-criterium-13">
+            <p>
+                3 ipsius 13 est residuum quia <m>3^6 \equiv 1</m> (mod. 13), 2 vero ipsius 13 non-residuum, quoniam <m>2^6 \equiv -1</m> (mod. 13).
+            </p>
+        </example>
+        <p>
+            At quoties numeri examinandi mediocriter sunt magni, hoc criterium ob calculi immensitatem prorsus inuitile erit.
+        </p>
+    </section>
+
+    <!-- Original: art. 107 -->
+    <section xml:id="sectio4-art-107">
+        <title/>
+        <p>
+            Facillimum quidem est, proposito modulo, omnes assignare numeros, qui ipsius residua sunt vel non residua. Scilicet si ille numerus ponitur <m>= m</m>, determinari debent quadrata, quorum radices semissem ipsius <m>m</m> non superant, siue etiam numeri his quadratis secundum <m>m</m> congrui (ad praxin methodi adhuc expeditiores dantur), tuncque omnes numeri horum alicui secundum <m>m</m> congrui, erunt residua ipsius <m>m</m>, omnes autem numeri nulli istorum congrui erunt non-residua. <mdash/> At quaestio inuersa, <em>proposito numero aliquo, assignare omnes numeros quorum ille sit residuum vel non-residuum</em>, multo altioris est indaginis. Hoc itaque problema, a cuius solutione illud quod in <xref ref="sectio4-art-106" text="custom">art. praec.</xref> nobis proposuimus pendet, in sequentibus perscrutabimur, a casibus simplicissimis inchoantes.
+        </p>
+    </section>
+
+    <!-- Original: art. 108 -->
+    <section xml:id="sectio4-art-108">
+        <title/>
+        <!-- page 107 (PDF 135) -->
+        <!-- Original: Theorema, art. 108 -->
+        <theorem xml:id="sectio4-theorem-minus-unitas">
+            <statement>
+                <p>
+                    <!-- As printed: "Omnium numerorum formae"; the Errata (p. 107, l. 1) read "numerorum primorum". -->
+                    Omnium numerorum formae <m>4n + 1</m>, <m>-1</m> est residuum quadraticum, omnium vero numerorum primorum formae <m>4n + 3</m>, non-residuum.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: "Ex." run-in, art. 108 -->
+        <example xml:id="sectio4-example-minus-unitas">
+            <p>
+                <!-- As printed: "respetiue". -->
+                <m>-1</m> est residuum numerorum 5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97 etc., e quadratis numerorum 2, 5, 4, 12, 6, 9, 23, 11, 27, 34, 22 etc. respetiue oriundum; contra non-residuum est numerorum 3, 7, 11, 19, 23, 31, 43, 47, 59, 67, 71, 79, 83 etc.
+            </p>
+        </example>
+        <p>
+            Mentionem huius theor. iam in art. 64<!-- XREF: sectio3, art. 64 --> fecimus. Demonstratio vero facile ex <xref ref="sectio4-art-106" text="custom">art. 106</xref> petitur. Etenim pro numero primo formae <m>4n + 1</m> est <m>(-1)^{2n} \equiv 1</m>, pro numero autem formae <m>4n + 3</m> habetur <m>(-1)^{2n + 1} \equiv -1</m>. Conuenit haec demonstratio cum ea quam <em>l. c.</em> tradidimus. Sed propter theorematis elegantiam atque vtilitatem non superfluum erit, alio adhuc modo idem ostendisse.
+        </p>
+    </section>
+
+    <!-- Original: art. 109 -->
+    <section xml:id="sectio4-art-109">
+        <title/>
+        <p>
+            Designemus complexum omnium residuorum numeri primi <m>p</m>, quae ipso <m>p</m> sunt minora, excluso residuo 0, per literam <m>C</m>, et quoniam horum residuorum multitudo semper <m>= \frac{p - 1}{2}</m>, manifestum est, eam fore parem, quoties <m>p</m> sit formae <m>4n + 1</m>, imparem vero, quoties <m>p</m> sit formae <m>4n + 3</m>. Dicantur, ad instar art. 77<!-- XREF: sectio3, art. 77 -->, vbi de numeris in genere agebatur, <em>residua socia</em> talia, quorum productum <m>\equiv 1</m> (mod. <m>p</m>); manifesto enim si <m>r</m> est residuum, etiam <m>\frac{1}{r}</m> (mod. <m>p</m>) residuum erit. Et quoniam idem residuum plura socia inter residua <m>C</m> habere nequit, patet omnia residua <m>C</m> in classes distribui posse,
+            <!-- page 108 (PDF 136) -->
+            <!-- As printed: "bina residuae inaequalia" and "erit a numeros par". -->
+            quarum quaeuis bina residua socia contineat. Iam perspicuum est, si nullum residuum daretur, quod sibi ipsi esset socium, i. e. si quaeuis classis bina residuae <em>inaequalia</em> contineret, omnium residuorum numerum fore duplum numeri omnium classium; quodsi vero aliqua dantur residua sibi ipsis socia, i. e. aliquae classes quae vnicum tantum residuum aut, si quis malit, idem residuum bis continent, posita harum classium multitudine <m>= a</m>, reliquarumque multitudine <m>= b</m>; erit omnium residuorum <m>C</m> numerus <m>= a + 2b</m>. Quare quando <m>p</m> est formae <m>4n + 1</m>, erit <m>a</m> numeros par; quando autem <m>p</m> est formae <m>4n + 3</m>, erit <m>a</m> impar. At numeri ipso <m>p</m> minores alii, quam 1 et <m>p - 1</m>, sibi ipsis socii esse nequeunt (vid. art. 77<!-- XREF: sectio3, art. 77 -->); priorque 1 certo inter residua occurrit; vnde in priori casu <m>p - 1</m> (seu quod hic idem valet, <m>-1</m>) debet esse residuum, in posteriori vero non-residuum; alias enim in illo casu foret <m>a = 1</m>, in hoc autem <m>= 2</m>, quod fieri nequit.
+        </p>
+    </section>
+
+    <!-- Original: art. 110 -->
+    <section xml:id="sectio4-art-110">
+        <title/>
+        <p>
+            <!-- The Errata (p. 108) say that between the last two lines of the page these words fell out: "4n + 1; impar quando p est formae". Kept as printed. -->
+            Etiam haec demonstratio ill. Eulero debetur, qui et priorem primus inuenit. V. <pubtitle>Opusc. Anal.</pubtitle> T. I. p. 135. <mdash/> Facile quisquis videbit eam similibus principiis innixam esse, vt demonstratio nostra secunda theor. Wilsoniani art. 77<!-- XREF: sectio3, art. 77 -->. Si vero hoc theorema supponere velimus, facilius adhuc demonstratio exhiberi poterit. Scilicet inter numeros <m>1, 2, 3 \ldots p - 1</m> erunt <m>\frac{p - 1}{2}</m> residua quadratica ipsius <m>p</m> totidemque non-residua; quare non-residuorum multitudo erit par, quando <m>p</m> est formae <m>4n + 3</m>. Hinc productum ex omnibus numeris
+            <!-- page 109 (PDF 137) -->
+            <!-- As printed: "non-residunm" (a turned u). -->
+            <m>1, 2, 3 \ldots p - 1</m> in priori casu erit residuum, in posteriori non-residuum (<xref ref="sectio4-art-99" text="custom">art. 99</xref>). At productum hoc semper <m>\equiv -1</m> (mod. <m>p</m>); adeoque etiam <m>-1</m> in priori casu residuum, in posteriori non-residunm erit.
+        </p>
+    </section>
+
+    <!-- Original: art. 111 -->
+    <section xml:id="sectio4-art-111">
+        <title/>
+        <p>
+            Si itaque <m>r</m> est residuum numeri alicuius primi formae <m>4n + 1</m>, etiam <m>-r</m> huius primi residuum erit, omnia autem talis numeri non-residua, etiam signo contrario sumta non-residua manebunt.<!-- Original: footnote *). The page prints no footnote mark in the text; the note is attached here, where its sense belongs. --><fn><!-- "formae" and "tribuere" are worn on the page ("foimae", "tribuere" with a broken u). -->Quando igitur de numero quocunque loquemur quatenus numeri formae <m>4n + 1</m> residuum vel non-residuum est, ipsius signum omnino negligere siue etiam signum anceps <m>\pm</m> ipsi tribuere poterimus.</fn> Contrarium euenit pro numeris primis formae <m>4n + 3</m>, quorum residua quando signum mutatur, non-residua fiunt et vice versa, vid. <xref ref="sectio4-art-98" text="custom">art. 98</xref>.
+        </p>
+        <p>
+            <!-- As printed: "praecadentibus", "ullum". -->
+            Ceterum facile ex praecadentibus deriuatur regula generalis: <m>-1</m> residuum omnium numerorum qui neque per 4 neque per ullum numerum primum formae <m>4n + 3</m>, diuidi possunt; omnium reliquorum non-residuum. V. artt. <xref ref="sectio4-art-103" text="custom">103</xref> et <xref ref="sectio4-art-105" text="custom">105</xref>.
+        </p>
+    </section>
+
+    <!-- Original: art. 112 -->
+    <section xml:id="sectio4-art-112">
+        <title/>
+        <p>
+            Progredimur ad residua <m>+2</m> et <m>-2</m>.
+        </p>
+        <p>
+            <!-- As printed: "formarnm" (a turned u). -->
+            Si ex tabula II<!-- XREF: tabulae, Tabula II --> colligimus omnes numeros primos quorum residuum est <m>+2</m>, hos habebimus: 7, 17, 23, 31, 41, 47, 71, 73, 79, 89, 97. Facile autem animaduertitur, inter hos numeros nullos inueniri formarnm <m>8n + 3</m> et <m>8n + 5</m>.
+        </p>
+        <p>
+            Videamus itaque, num haec inductio ad certitudinem euehi possit.
+        </p>
+        <p>
+            Primum obseruamus quemuis numerum compositum formae <m>8n + 3</m> vel <m>8n + 5</m> neces<!-- page 110 (PDF 138) -->sario factorem primum alterutrius formae <m>8n + 3</m> vel <m>8n + 5</m>, inuoluere; manifesto enim e solis numeris primis formarum <m>8n + 1</m>, <m>8n + 7</m>, alii numeri quam qui sunt formae <m>8n + 1</m> vel <m>8n + 7</m>, componi nequeunt. Quodsi itaque <!-- As printed: "inducto", "cuius residuum sit − 2", "repirirentur", "mi-mimum". -->inducto nostra generaliter est vera, nullus omnino numerus formae <m>8n + 3</m>, <m>8n + 5</m> dabitur, cuius residuum <m>+2</m>; sicque nullus certe numerus huius formae infra 100 exstat, cuius residuum sit <m>-2</m>. Si autem vltra hunc limitem tales numeri repirirentur, ponamus mimimum omnium <m>= t</m>. Erit itaque <m>t</m> vel formae <m>8n + 3</m> vel <m>8n + 5</m>; <m>+2</m> ipsius residuum erit, omnium autem numerorum similium minorum non-residuum. Ponatur <m>2 \equiv aa</m> (mod. <m>t</m>) poteritque <m>a</m> ita semper accipi vt sit impar simulque <m>\lt t</m>, (habebit enim <m>a</m> ad minimum duos valores positiuos ipso <m>t</m> minores quorum summa <m>= t</m>, quorumque adeo alter par alter impar v. art. <xref ref="sectio4-art-104" text="custom">104</xref>. <xref ref="sectio4-art-105" text="custom">105</xref>). Quo facto sit <m>aa = 2 + tu</m>, siue <m>tu = aa - 2</m>, eritque <m>aa</m> formae <m>8n + 1</m>, <m>tu</m> igitur formae <m>8n - 1</m>, adeoque <m>u</m> formae <m>8n + 3</m> vel <m>8n + 5</m>, prout <m>t</m> est formae posterioris vel prioris. At ex aequatione <m>aa = 2 + tu</m> sequitur, etiam <!-- As printed: "2 ≡ a", with a single a. --><m>2 \equiv a</m> (mod. <m>u</m>) <em>i. e.</em> 2 etiam ipsius <m>u</m> residuum fore. Facile vero perspicitur, esse <m>u \lt t</m>; quare <m>t</m> non est minimus numerus inductioni nostrae contrarius contra hyp. Vnde manifesto sequitur id quod per inductionem inueneramus generaliter verum esse.
+        </p>
+        <p>
+            Combinando haec cum prop. <xref ref="sectio4-art-111" text="custom">art. 111</xref>. sequentia theoremata nanciscimur.
+        </p>
+        <!-- page 111 (PDF 139) -->
+        <!-- Original: I., art. 112 (italic statement) -->
+        <theorem xml:id="sectio4-theorem-duo-8n3">
+            <statement>
+                <p>
+                    Numerorum omnium primorum formae <m>8n + 3</m>, <m>+2</m> erit non-residuum, <m>-2</m> vero residuum.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: II., art. 112 (italic statement; "Numerornm" with a turned u, as printed) -->
+        <theorem xml:id="sectio4-theorem-duo-8n5">
+            <statement>
+                <p>
+                    Numerornm omnium primorum formae <m>8n + 5</m>, tum <m>+2</m> tum <m>-2</m> erunt non-residua.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: art. 113 -->
+    <section xml:id="sectio4-art-113">
+        <title/>
+        <p>
+            <!-- As printed: the list omits 43; the Errata (p. 111, l. 7) direct that 43 be inserted. -->
+            Per similem inductionem ex tab. II<!-- XREF: tabulae, Tabula II --> inueniuntur numeri primi quorum residuum est <m>-2</m> hi: 3, 11, 17, 19, 41, 59, 67, 73, 83, 89, 97<!-- Original: footnote *) --><fn>Considerando scilicet <m>-2</m> tamquam productum ex <m>+2</m> et <m>-1</m> V. <xref ref="sectio4-art-111" text="custom">art. 111</xref>.</fn>. Inter quos quum nulli inueniantur formarum <m>8n + 5</m>, <m>8n + 7</m>, num etiam haec inductio theorematis generalis vim adipisci possit inuestigemus. Ostenditur simili modo vt in <xref ref="sectio4-art-112" text="custom">art. praec.</xref> quemuis numerum compositum formae <m>8n + 5</m> vel <m>8n + 7</m>, factorem primum inuoluere formae <m>8n + 5</m> vel formae <m>8n + 7</m>, ita vt, si inductio nostra generaliter vera, <m>-2</m> nullius omnino numeri formae <m>8n + 5</m> vel <m>8n + 7</m> residuum esse possit. Si autem tales numeri darentur, ponatur omnium minimus <m>= t</m>, fiatque <m>-2 = aa - tu</m>. Vbi si vti supra <m>a</m> impar ipsoque <m>t</m> minor accipitur, <m>u</m> erit formae <m>8n + 5</m> vel <m>8n + 7</m>, prout <m>t</m> formae <m>8n + 7</m> vel <m>8n + 5</m>. At ex eo quod <m>aa + 2 = tu</m> atque <m>a \lt t</m>; quisquis facile deriuari poterit, etiam <m>u</m> ipso <m>t</m> minorem fore. Denique <m>-2</m> etiam ipsius <m>u</m> residuum erit; i. e. <m>t</m> non erit minimus numerus qui inductioni nostrae aduersatur, contra hyp. Quare necessario <m>-2</m> omnium numerorum formarum <m>8n + 5</m>, <m>8n + 7</m> non residuum.
+        </p>
+        <p>
+            <!-- page 112 (PDF 140) -->
+            Combinando haec cum propp. <xref ref="sectio4-art-111" text="custom">art. 111</xref>, prodeunt theoremata haec:
+        </p>
+        <!-- Original: I., art. 113 (italic statement; the words "vti iam in art. praec. inuenimus" are set upright) -->
+        <theorem xml:id="sectio4-theorem-duo-8n5-bis">
+            <statement>
+                <p>
+                    Omnium numerorum primorum formae <m>8n + 5</m>, tum <m>-2</m>, tum <m>+2</m> sunt non-residua, vti iam in <xref ref="sectio4-art-112" text="custom">art. praec.</xref> inuenimus.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: II., art. 113 (italic statement; "primorumm" as printed) -->
+        <theorem xml:id="sectio4-theorem-duo-8n7">
+            <statement>
+                <p>
+                    Omnium numerorum primorumm formae <m>8n + 7</m>, <m>-2</m> est non-residuum, <m>+2</m> vero residuum.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Ceterum in vtraque demonstratione pro <m>a</m> etiam valorem parem accipere potuissemus; tunc autem casum vbi <m>a</m> fuisset formae <m>4n + 2</m>, ab eo distinguere oportuisset, vbi <m>a</m> formae <m>4n</m>. Euolutio autem perinde procedit vti supra, nullique difficultati est obnoxia.
+        </p>
+    </section>
+
+    <!-- Original: art. 114 -->
+    <section xml:id="sectio4-art-114">
+        <title/>
+        <p>
+            Vnus adhuc superest casus, scilicet vbi numerus primus est formae <m>8n + 1</m>. Hic vero methodum praecedentem eludit, artificiaque prorsus peculiaria postulat.
+        </p>
+        <p>
+            Sit pro modulo primo <m>8n + 1</m>, radix quaecunque primitiua, <m>a</m>, eritque (art. 62<!-- XREF: sectio3, art. 62 -->) <m>a^{4n} \equiv -1</m> (mod. <m>8n + 1</m>), quae congruentia ita etiam exhiberi potest, <m>(a^{2n} + 1)^2 \equiv 2a^{2n}</m> (mod. <m>8n + 1</m>), siue etiam ita, <m>(a^{2n} - 1)^2 \equiv -2a^{2n}</m>. Vnde sequitur tum <m>2a^{2n}</m>, tum <m>-2a^{2n}</m> ipsius <m>8n + 1</m> esse residuum: at quia <m>a^{2n}</m> est quadratum per modulum non diuisibile, manifesto etiam tum <m>+2</m> tum <m>-2</m> residua erunt (<xref ref="sectio4-art-98" text="custom">art. 98</xref>.)
+        </p>
+    </section>
+
+    <!-- Original: art. 115 -->
+    <section xml:id="sectio4-art-115">
+        <title/>
+        <p>
+            Haud inutile erit, adhuc aliam huius theorematis demonstrationem adiicere, quae similem relationem ad praecedentem habet, vt theorematis <xref ref="sectio4-art-108" text="custom">art. 108</xref> demonstratio secunda
+            <!-- page 113 (PDF 141) -->
+            (<xref ref="sectio4-art-109" text="custom">art. 109</xref>) ad primam (<xref ref="sectio4-art-108" text="custom">art. 108</xref>). Periti facilius tunc perspicient, binas demonstrationes tam illas quam has non adeo heterogeneas esse, quam primo forsan aspectu videantur.
+        </p>
+        <p>
+            I. Pro modulo quocunque primo formae <m>4m + 1</m>, inter numeros ipso minores <m>1, 2, 3 \ldots 4m</m>, reperientur <m>m</m> qui biquadrato congrui esse possunt, reliqui vero <m>3m</m> non poterunt.
+        </p>
+        <p>
+            Facile quidem hoc ex principiis <xref ref="sectio3" text="custom">sect. praec.</xref> deriuatur, sed etiam absque his demonstratio haud difficilis. Demonstrauimus enim pro tali modulo <m>-1</m> semper esse residuum quadraticum. Sit itaque <m>ff \equiv -1</m> patetque, si <m>z</m> fuerit numerus quicunque per modulum non diuisibilis, quaternorum numerorum <m>+z</m>, <m>-z</m>, <m>+fz</m>, <m>-fz</m> (quos incongruos esse facile perspicitur) biquadrata inter se congrua fore; porro manifestum est biquadratum numeri cuiuscunque, qui nulli ex his quatuor congruus, illorum biquadratis congruum fieri non posse, (alias enim congruentia <m>x^4 \equiv z^4</m> quae est quarti gradus plures quam 4 radices haberet, contra art. 43<!-- XREF: sectio2, art. 43 -->). Hinc facile colligitur, omnes numeros <m>1, 2, 3, \ldots 4m</m>, tantummodo <m>m</m> biquadrata incongrua praebere, quibus inter eosdem numeros <m>m</m> congrui reperientur, reliqui autem nulli biquadrato congrui esse poterunt.
+        </p>
+        <p>
+            II. Secundum modulum primum formae <m>8n + 1</m>, <m>-1</m> biquadrato congruus fieri poterit (<m>-1</m> erit <em>residuum biquadraticum</em> huius numeri primi).
+        </p>
+        <p>
+            <!-- page 114 (PDF 142) -->
+            Omnium enim residuorum biquadraticorum ipso <m>8n + 1</m> minorum (cifra exclusa) multitudo erit <m>= 2n</m> i. e. par. Porro facile probatur, si <m>r</m> fuerit residuum biquadraticum ipsius <m>8n + 1</m>, etiam valorem expr. <m>\frac{1}{r}</m> (mod. <m>8n + 1</m>) fore tale residuum. Hinc omnia residua biquadratica in classes simili modo distribui poterunt, vti in <xref ref="sectio4-art-109" text="custom">art. 109</xref> residua quadratica distribuimus: nec non reliqua demonstrationis pars prorsus eodem modo procedit vt illic.
+        </p>
+        <p>
+            III. Iam sit <m>g^4 \equiv -1</m>, et <m>h</m> valor expr. <m>\frac{1}{g}</m> (mod. <m>8n + 1</m>). Tunc erit <m>(g \pm h)^2 = g^2 + h^2 \pm 2gh \equiv g^2 + h^2 \pm 2</m> (propter <m>gh \equiv 1</m>). At <m>g^4 \equiv -1</m>, adeoque <m>-h^2 \equiv g^4h^2 \equiv g^2</m>, vnde tandem <m>g^2 + h^2 \equiv 0</m>, atque <m>(g \pm h)^2 \equiv \pm 2</m> <em>i. e.</em> tum <m>+2</m>, tum <m>-2</m> residuum quadraticum ipsius <m>8n + 1</m>. <em>Q. E. D.</em>
+        </p>
+    </section>
+
+    <!-- Original: art. 116 -->
+    <section xml:id="sectio4-art-116">
+        <title/>
+        <p>
+            Ceterum ex <xref ref="sectio4-art-115" text="custom">praec.</xref> facile regula sequens generalis deducitur: <m>+2</m> <em>est residuum numeri cuiusuis, qui neque per 4, neque per vllum primum formae <m>8n + 3</m> vel <m>8n + 5</m> diuidi potest, reliquorum autem</em> (ex. gr. omnium numerorum formarum <m>8n + 3</m>, <m>8n + 5</m>, siue sint primi, siue compositi) <em>non-residuum.</em>
+        </p>
+        <p>
+            <em><m>-2</m> est residuum numeri cuiusuis, qui neque per 4, neque per vllum primum formae <m>8n + 5</m> vel <m>8n + 7</m> diuidi potest, omnium autem reliquorum non-residuum.</em>
+        </p>
+        <p>
+            Theoremata haec elegantia iam sagaci Fermatio innotuerunt, <pubtitle>Op. Mathem.</pubtitle> p. 168.
+            <!-- page 115 (PDF 143) -->
+            Demonstrationem vero quam se habere professus est, nusquam communicauit. Postea ab ill. Euler frustra semper est inuestigata: at ill. La Grange primus demonstrationem rigorosam reperit, <pubtitle>Nouv. Mem. de l'Ac. de Berlin</pubtitle> 1775. p. 349, 351. Quod ill. Eulerum adhuc latuisse videtur, quando scripsit diss. in <pubtitle>Opusc. Analyt.</pubtitle> conseruatam, T. I. p. 259.
+        </p>
+    </section>
+
+    <!-- Original: art. 117 -->
+    <section xml:id="sectio4-art-117">
+        <title/>
+        <p>
+            Pergimus ad residua <m>+3</m> et <m>-3</m>. A posteriori initium faciamus.
+        </p>
+        <p>
+            <!-- As printed: "adeoque u formae 6u + 5" (the letter after 6 is shaped like u). -->
+            Reperiuntur ex tab. II.<!-- XREF: tabulae, Tabula II --> numeri primi quorum residuum est <m>-3</m>, hi: 3, 7, 13, 19, 31, 37, 43, 61, 67, 73, 79, 97, inter quos nullus inuenitur formae <m>6n + 5</m>. Quod vero etiam vltra tabulae limites nulli primi huius formae dantur quorum residuum <m>-3</m>, ita demonstramus: Primo patet quemuis numerum compositum formae <m>6n + 5</m> necessario factorem primum aliquem eiusdem formae inuoluere. Quousque igitur nulli numeri primi formae <m>6n + 5</m> dantur, quorum residuum <m>-3</m>, eousque tales etiam compositi non dabuntur. Quodsi vero vltra tabulae nostrae limites tales numeri darentur, sit omnium minimus <m>= t</m>, ponaturque <m>-3 = aa - tu</m>. Tunc erit, si acceperis <m>a</m> parem ipsoque <m>t</m> minorem, <m>u \lt t</m>, atque <m>-3</m> residuum ipsius <m>u</m>. Sed quando <m>a</m> formae <m>6n \pm 2</m>, <m>tu</m> erit formae <m>6n + 1</m>, adeoque <m>u</m> formae <m>6u + 5</m>, <em>Q. E. A.</em> quia <m>t</m> minimum esse numerum inductioni nostrae aduersantem supposuimus. Quando vero <m>a</m> formae <m>6n</m>, erit <m>tu</m> formae <m>36n + 3</m> adeoque <m>\frac{1}{3}tu</m> formae <m>12n + 1</m>,
+            <!-- page 116 (PDF 144) -->
+            quare <m>\frac{1}{3}u</m> erit formae <m>6n + 5</m>; patet autem <m>-3</m> etiam ipsius <m>\frac{1}{3}u</m> residuum fore, atque esse <m>\frac{1}{3}u \lt t</m>, <em>Q. E. A.</em> Manifestum itaque, <m>-3</m> nullius numeri formae <m>6n + 5</m> residuum esse posse.
+        </p>
+        <p>
+            Quoniam quisque numerus formae <m>6n + 5</m> necessario vel sub forma <m>12n + 5</m>, vel sub hac <m>12n + 11</m> continetur, prior autem forma sub hac <m>4n + 1</m>, posterior sub hac <m>4n + 3</m>, haec habentur theoremata:
+        </p>
+        <!-- Original: I., art. 117 (italic statement) -->
+        <theorem xml:id="sectio4-theorem-tria-12n5">
+            <statement>
+                <p>
+                    Cuiusuis numeri primi formae <m>12n + 5</m>, tum <m>-3</m> tum <m>+3</m> non-residuum est.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: II., art. 117 (italic statement) -->
+        <theorem xml:id="sectio4-theorem-tria-12n11">
+            <statement>
+                <p>
+                    Cuiusuis numeri primi formae <m>12n + 11</m>, <m>-3</m> est non-residuum, <m>+3</m> vero residuum.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: art. 118 -->
+    <section xml:id="sectio4-art-118">
+        <title/>
+        <p>
+            Numeri quorum residuum est <m>+3</m> ex tabula II.<!-- XREF: tabulae, Tabula II --> inueniuntur hi: 3, 11, 13, 23, 37, 47, 59, 61, 71, 73, 83, 97, inter quos nulli sunt formae <m>12n + 5</m>, vel <m>12n + 7</m>. Nullos autem omnino numeros formarum <m>12n + 5</m>, <m>12n + 7</m> dari quorum <m>+3</m> sit residuum, eodem prorsus modo, vt in artt. <xref ref="sectio4-art-112" text="custom">112</xref>, <xref ref="sectio4-art-113" text="custom">113</xref>, <xref ref="sectio4-art-117" text="custom">117</xref>, comprobari potest, quare hoc negotio supersedemus. Habemus itaque collato <xref ref="sectio4-art-111" text="custom">art. 111</xref> theoremata:
+        </p>
+        <!-- Original: I., art. 118 (italic statement; "(vti iam in art. praec. inuenimus)" is set upright) -->
+        <theorem xml:id="sectio4-theorem-tria-12n5-bis">
+            <statement>
+                <p>
+                    Numeri cuiusuis primi formae <m>12n + 5</m>, non-residua sunt tum <m>+3</m> tum <m>-3</m>, (vti iam in <xref ref="sectio4-art-117" text="custom">art. praec.</xref> inuenimus).
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: II., art. 118 (italic statement) -->
+        <theorem xml:id="sectio4-theorem-tria-12n7">
+            <statement>
+                <p>
+                    Numeri cuiusuis primi formae <m>12n + 7</m> non-residuum est <m>+3</m>, <m>-3</m> vero residuum.
+                </p>
+            </statement>
+        </theorem>
+    </section>
+
+    <!-- Original: art. 119 -->
+    <section xml:id="sectio4-art-119">
+        <title/>
+        <!-- page 117 (PDF 145) -->
+        <p>
+            Nihil autem per hanc methodum pro numeris formae <m>12n + 1</m> inueniri potest, qui proin artificia singularia requirunt. Ex inductione quidem facile colligitur, omnium numerorum primorum huius formae residua esse <m>+3</m> et <m>-3</m>. Manifesto autem demonstrari tantummodo debet, numerorum talium residuum esse <m>-3</m>, quia tunc necessario etiam <m>+3</m> residuum esse debet (<xref ref="sectio4-art-111" text="custom">art. 111</xref>). Ostendemus autem generalius, <m>-3</m> esse residuum numeri cuiusuis primi formae <m>3n + 1</m>.
+        </p>
+        <p>
+            Sit <m>p</m> huiusmodi primus atque <m>a</m> numerus pro modulo <m>p</m> ad exponentem 3 pertinens (quales dari ex art. 55<!-- XREF: sectio3, art. 55 --> manifestum, quia 3 submultiplum ipsius <m>p - 1</m>). Erit itaque <m>a^3 \equiv 1</m> (mod. <m>p</m>) i. e. <m>a^3 - 1</m> siue <m>(a^2 + a + 1)(a - 1)</m> per <m>p</m> diuisibilis. Sed patet <m>a</m> esse non posse <m>\equiv 1</m> (mod. <m>p</m>), quia 1 ad exponentem 1 pertinet, quare <m>a - 1</m> per <m>p</m> diuisibilis non erit; sed <m>a^2 + a + 1</m> erit, hincque etiam <m>4aa + 4a + 4</m>; i. e. erit <!-- The minus sign before 3 is broken: only a faint speck shows between the congruence sign and the 3. Read −3, as "siue −3 residuum" requires. --><m>(2a + 1)^2 \equiv -3</m> (mod. <m>p</m>) siue <m>-3</m> residuum ipsius <m>p</m>. <em>Q. E. D.</em>
+        </p>
+        <p>
+            Ceterum patet, hanc demonstrationem (quae a praecedentibus est independens) etiam numeros primos formae <m>12n + 7</m> complecti quos iam in <xref ref="sectio4-art-118" text="custom">art. praec.</xref> absoluimus.
+        </p>
+        <p>
+            Obseruare adhuc conuenit, hanc analysin ad instar methodi in artt. <xref ref="sectio4-art-109" text="custom">109</xref>, <xref ref="sectio4-art-115" text="custom">115</xref> vsitatae exhiberi posse, at breuitatis gratia huic rei non immoramur.
+        </p>
+    </section>
+
+    <!-- Original: art. 120 -->
+    <section xml:id="sectio4-art-120">
+        <title/>
+        <p>
+            Colliguntur facile ex <xref ref="sectio4-art-119" text="custom">praec.</xref> theoremata haec (vid. artt. <xref ref="sectio4-art-102" text="custom">102</xref>, <xref ref="sectio4-art-103" text="custom">103</xref>, <xref ref="sectio4-art-105" text="custom">105</xref>).
+        </p>
+        <!-- page 118 (PDF 146) -->
+        <!-- Original: I., art. 120 (italic statement) -->
+        <theorem xml:id="sectio4-theorem-minus-tria-generalis">
+            <statement>
+                <p>
+                    <m>-3</m> est residuum omnium numerorum, qui neque per 8, neque per 9, neque per vllum numerum primum formae <m>6n + 5</m> diuidi possunt, non-residuum autem omnium reliquorum.
+                </p>
+            </statement>
+        </theorem>
+        <!-- Original: II., art. 120 (italic statement) -->
+        <theorem xml:id="sectio4-theorem-plus-tria-generalis">
+            <statement>
+                <p>
+                    <m>+3</m> est residuum omnium numerorum, qui neque per 4, neque per 9, neque per vllum primum formae <m>12n + 5</m> vel <m>12n + 7</m> diuidi possunt, omnium reliquorum non-residuum.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Teneatur imprimis casus particularis hic:
+        </p>
+        <p>
+            <m>-3</m> est <em>residuum</em> omnium numerorum primorum formae <m>3n + 1</m>, seu quod idem est <em>omnium, qui ipsius 3 sunt residua</em>, <em>non-residuum</em> vero omnium numerorum primorum formae <m>6n + 5</m>, seu, excluso numero 2, omnium formae <m>3n + 2</m>, i. e. <em>omnium qui ipsius 3 sunt non-residua.</em> Facile vero perspicitur omnes reliquos casus ex hoc sponte sequi.
+        </p>
+        <p>
+            <!-- As printed: "demonstrationen". -->
+            Propositiones ad residua <m>+3</m> et <m>-3</m> pertinentia iam Fermatio notae fuerunt, <pubtitle>Opera Wallisii</pubtitle> T. II. p. 857. At ill. Euler primus demonstrationes tradidit, <pubtitle>Comm. nou. Petr.</pubtitle> T. VIII. p. 105 sqq. Eo magis est mirandum, demonstrationen propositionum ad residua <m>+2</m> et <m>-2</m> pertinentium, prorsus similibus artificiis innixas, semper ipsius sagacitatem fugisse. Vid. etiam comment. ill. La Grange, <pubtitle>Nouv. Mem. de l'Ac. de Berlin</pubtitle>, 1775 p. 352.
+        </p>
+    </section>
+
+    <!-- Original: art. 121 -->
+    <section xml:id="sectio4-art-121">
+        <title/>
+        <p>
+            Per inductionem deprehenditur, <m>+5</m> nullius numeri imparis formae <m>5n + 2</m>, vel <m>5n + 3</m> residuum esse, i. e. nullius numeri impa<!-- page 119 (PDF 147) -->ris qui ipsius non-residuum sit. Hanc vero regulam nullam exceptionem pati, ita demonstratur. Sit numerus minimus, si quis datur, ab hac regula excipiendus <m>= t</m>, qui itaque numeri 5 est non-residuum, 5 autem ipsius <m>t</m> residuum. Sit <m>aa = 5 + tu</m>, ita vt <m>a</m> sit par ipsoque <m>t</m> minor. Erit igitur <m>u</m> impar ipsoque <m>t</m> minor, <m>+5</m> autem ipsius <m>u</m> residuum erit. Quodsi iam <m>a</m> per 5 non est diuisibilis, etiam <m>u</m> non erit; manifesto autem <m>tu</m> ipsius 5 est residuum, quare quum <m>t</m> ipsius 5 sit non-residuum, etiam <m>u</m> non-residuum erit; i. e. datur <!-- The Errata (p. 119, l. 13) read "nonresiduum impar". -->non-residuum numeri 5 cuius residuum est <m>+5</m>, ipso <m>t</m> minus, contra hyp. Si vero <m>a</m> per 5 est diuisibilis, ponatur <m>a = 5b</m>, atque <m>u = 5v</m>, vnde <m>tv \equiv -1 \equiv 4</m> (mod. 5), <em>i. e.</em> <m>tv</m> erit residuum numeri 5. In reliquis demonstratio perinde procedit vt in casu priori.
+        </p>
+    </section>
+
+    <!-- Original: art. 122 -->
+    <section xml:id="sectio4-art-122">
+        <title/>
+        <p>
+            Omnium igitur numerorum primorum, qui simul sunt ipsius 5 non-residua simulque formae <m>4n + 1</m>, i. e. omnium numerorum primorum formae <m>20n + 13</m> vel <m>20n + 17</m>, tum <m>+5</m> quam <m>-5</m> non residua erunt; omnium autem numerorum primorum formae <m>20n + 3</m> vel <m>20n + 7</m>, non residuum erit <m>+5</m>, <m>-5</m> residuum.
+        </p>
+        <p>
+            Potest vero prorsus simili modo demonstrari, <m>-5</m> esse non-residuum omnium numerorum primorum formarum <m>20n + 11</m>, <m>20n + 13</m>, <m>20n + 17</m>, <m>20n + 19</m>, facileque perspicitur hinc sequi, <m>+5</m> esse residuum omnium numerorum primorum formae <m>20n + 11</m>, vel <m>20n + 19</m>, non-<!-- page 120 (PDF 148) -->residuum autem omnium formae <m>20n + 13</m>, vel <m>20n + 17</m>. Et quoniam quiuis numerus primus, praeter 2 et 5 (quorum residuum <m>\pm 5</m>), in aliqua harum formarum continetur <m>20n + 1</m>, 3, 7, 9, 11, 13, 17, 19, patet, de omnibus iam iudicium ferri posse, exceptis iis qui sint formae <m>20n + 1</m>, vel formae <m>20n + 9</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 123 -->
+    <section xml:id="sectio4-art-123">
+        <title/>
+        <p>
+            <!-- As printed: "vel 20 + 9" (n missing). The Errata (p. 120, l. 17) read "omnium numerorum imparium" for "omnium numerorum" before "qui ipsius 5 sint non-residua". -->
+            Ex inductione facile deprehenditur, <m>+5</m> et <m>-5</m> esse residua omnium numerorum primorum formae <m>20n + 1</m>, vel <m>20 + 9</m>. Quodsi hoc generaliter verum est, lex elegans habebitur, <m>+5</m> <!-- As printed: "residuuum". --><em>esse residuuum omnium numerorum primorum qui ipsius 5 sint residua</em>, (hi enim in alterutra formarum <m>5n + 1</m> vel <m>5n + 4</m> siue in aliqua harum, <m>20n + 1</m>, 9, 11, 19, continentur, de quarum tertia et quarta illud iam ostensum est) <em>non-residuum vero omnium numerorum qui ipsius 5 sint non-residua</em>, vt iam supra demonstrauimus. Clarum autem est, hoc theorema sufficere, ad diiudicandum, vtrum <m>+5</m> (eoque ipso, <m>-5</m>, si tamquam productum ex <m>+5</m> et <m>-1</m> consideretur) numeri cuiuscunque dati residuum sit an non-residuum. Denique obseruetur huius theorematis cum illo quod <xref ref="sectio4-art-120" text="custom">art. 120</xref> de residuo <m>-3</m> exposuimus analogia.
+        </p>
+        <p>
+            At verificatio illius inductionis non adeo facilis. Quando numerus primus formae <m>20n + 1</m>, siue generalius formae <m>5n + 1</m> proponitur, res simili modo absolui potest, vt in artt. <xref ref="sectio4-art-114" text="custom">114</xref>, <xref ref="sectio4-art-119" text="custom">119</xref>. Sit scilicet numerus quicunque pro modulo <m>5n + 1</m> ad exponentem 5 pertinens <m>a</m>, quales dari ex <xref ref="sectio3" text="custom">sect. praec.</xref> manifestum, erit<!-- page 121 (PDF 149) -->que <m>a^5 \equiv 1</m>, siue <m>(a - 1)(a^4 + a^3 + a^2 + a + 1) \equiv 0</m> (mod. <m>5n + 1</m>). At quia nequit esse <m>a \equiv 1</m>, neque adeo <m>a - 1 \equiv 0</m>; necessario erit <m>a^4 + a^3 + a^2 + a + 1 \equiv 0</m>. Quare etiam <m>4(a^4 + a^3 + a^2 + a + 1) = (2aa + a + 2)^2 - 5a^2</m> erit <m>\equiv 0</m> i. e. <m>5a^2</m> erit residuum ipsius <m>5n + 1</m>, adeoque etiam 5, quia <m>a^2</m> est residuum per <m>5n + 1</m> non diuisibile (<m>a</m> enim per <m>5n + 1</m> non diuisibilis propter <m>a^5 \equiv 1</m>). <em>Q. E. D.</em>
+        </p>
+        <p>
+            At casus, vbi numerus primus formae <m>5n + 4</m> proponitur, subtiliora artificia postulat. Quoniam vero propositiones quarum ope negotium absoluitur in sequentibus generalius tractabuntur, hic breuiter tantum eas attingimus.
+        </p>
+        <p>
+            I. Si <m>p</m> est numerus primus atque <m>b</m> non-residuum quadraticum datum ipsius <m>p</m>, valor expressionis (<m>A</m>)<m>\ldots \frac{(x + \sqrt{b})^{p + 1} - (x - \sqrt{b})^{p + 1}}{\sqrt{b}}</m> (ex qua euoluta irrationalitatem abire facile perspicitur), semper per <m>p</m> diuisibilis erit, quicunque numerus pro <m>x</m> assumatur. Patet enim ex inspectione coefficientium qui ex euolutione ipsius <m>A</m> obtinentur, omnes terminos a secundo vsque ad penultimum (incl.) per <m>p</m> diuisibiles fore, adeoque esse <m>A \equiv 2(p + 1)(x^p + xb^{\frac{p - 1}{2}})</m>, (mod. <m>p</m>). At quoniam <m>b</m> ipsius <m>p</m> non-residuum est, erit <m>b^{\frac{p - 1}{2}} \equiv -1</m> (mod. <m>p</m>), (<xref ref="sectio4-art-106" text="custom">art. 106</xref>); <m>x^p</m> autem semper est <m>\equiv x</m> (<xref ref="sectio3" text="custom">sect. praec.</xref>) vnde fit <m>A \equiv 0</m>. <em>Q. E. D.</em>
+        </p>
+        <p>
+            II. In congruentia <m>A \equiv 0</m> (mod. <m>p</m>), indeterminata <m>x</m> habet <m>p</m> dimensiones, omnesque
+            <!-- page 122 (PDF 150) -->
+            numeri <m>0, 1, 2 \ldots p - 1</m> illius radices erunt. Iam ponatur <m>e</m> esse diuisorem ipsius <m>p + 1</m>, eritque expressio <m>\frac{(x + \sqrt{b})^e - (x - \sqrt{b})^e}{\sqrt{b}}</m> (quam per <m>B</m> designamus) si euoluitur, ab irrationalitate libera, indeterminata <m>x</m> in ipsa <m>e - 1</m> dimensiones habebit, constatque ex analyseos primis elementis, <m>A</m> per <m>B</m> (indefinite) esse diuisibilem. Iam dico <m>e - 1</m> valores ipsius <m>x</m> dari, quibus in <m>B</m> substitutis, <m>B</m> per <m>p</m> diuisibilis euadat. Ponatur enim <m>A = BC</m>, habebitque <m>x</m> in <m>C</m> dimensiones <m>p - e + 1</m>, adeoque congruentia <m>C \equiv 0</m> (mod. <m>p</m>) non plures quam <m>p - e + 1</m> radices. Vnde facile patet, omnes reliquos numeros ex his <m>0, 1, 2, 3 \ldots p - 1</m>, quorum multitudo <m>= e - 1</m>, congruentiae <m>B \equiv 0</m> radices fore.
+        </p>
+        <p>
+            III. Iam ponatur <m>p</m> esse formae <m>5n + 4</m>, <m>e = 5</m>, <m>b</m> non-residuum ipsius <m>p</m>, atque numerum <m>a</m> ita determinatum, vt sit <m>\frac{(a + \sqrt{b})^5 - (a - \sqrt{b})^5}{\sqrt{b}}</m> per <m>p</m> diuisibilis. At illa expressio fit <m>= 10a^4 + 20aab + 2bb = 2((b + 5aa)^2 - 20a^4)</m>. Erit igitur etiam <m>(b + 5aa)^2 - 20a^4</m> per <m>p</m> diuisibilis i. e. <m>20a^4</m> residuum ipsius <m>p</m>; at quoniam <m>4a^4</m> residuum est per <m>p</m> non diuisibile (facile enim intelligitur, <m>a</m> per <m>p</m> diuidi non posse), etiam 5 residuum ipsius <m>p</m> erit. <em>Q. E. D.</em>
+        </p>
+        <p>
+            Hinc patet theorema in initio huius articuli prolatum generaliter verum esse. <mdash/>
+            <!-- page 123 (PDF 151) -->
+            Obseruamus adhuc, demonstrationes pro vtroque casu ill. La Grange deberi, <pubtitle>Mem. de l'Ac. de Berlin</pubtitle> 1775, p. 352 sqq.
+        </p>
+    </section>
+
+    <!-- Original: art. 124 -->
+    <section xml:id="sectio4-art-124">
+        <title/>
+        <p>
+            <!-- The letters "st" of "demonstratur" are broken on the page ("demon.'ratur"). -->
+            Per similem methodum demonstratur,
+        </p>
+        <!-- Original: unheaded italic statement, art. 124 -->
+        <theorem xml:id="sectio4-theorem-minus-septem">
+            <statement>
+                <p>
+                    <!-- UNREADABLE: PDF page 151, art. 124: the word at the end of the line after "primi" shows only "q"; read "qui", which the sense requires. The Errata (p. 123, l. 6) read "numeri qui ipsius 7", without "primi". -->
+                    <m>-7</m> esse non-residuum cuiusuis numeri primi qui ipsius 7 sit non-residuum.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Ex inductione vero concludi potest,
+        </p>
+        <!-- Original: unheaded italic statement, art. 124 (stated as found by induction) -->
+        <theorem xml:id="sectio4-theorem-minus-septem-residuum">
+            <statement>
+                <p>
+                    <m>-7</m> esse residuum cuiusuis numeri qui ipsius 7 sit residuum.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- As printed: "(a² − a)²" three times and "neque ≡ 1" (the Errata, p. 123, l. 7, 6 and 5 a calce and l. vlt., read "(a² + a)²" and "−1"), and "a − 1", "(a − 1)²a²" on p. 124 (the Errata, p. 124, l. 1 and 2, read "+" for "−"). -->
+            At hoc a nemine hactenus rigorose demonstratum. Pro iis quidem residuis ipsius 7, qui sunt formae <m>4n - 1</m>, facilis est demonstratio; etenim per methodum ex <xref ref="sectio4-art-123" text="custom">praec.</xref> abunde notam ostendi potest, <m>+7</m> semper esse talium numerorum primorum non-residuum, adeoque <m>-7</m> residuum. Sed parum hinc lucramur: reliqui enim casus per hanc methodum tractari nequeunt. Vnum quidem adhuc casum simili mod. vt artt. <xref ref="sectio4-art-119" text="custom">119</xref>, <xref ref="sectio4-art-123" text="custom">123</xref> absoluere possumus. Scilicet si <m>p</m> est numerus primus formae <m>7n + 1</m>, atque <m>a</m> pro modulo <m>p</m> ad exponentem 7 pertinens, facile perspicitur <m>\frac{4(a^7 - 1)}{a - 1} = (2a^3 + a^2 - a - 2)^2 + 7(a^2 - a)^2</m> per <m>p</m> diuisibilem, adeoque <m>-7(a^2 - a)^2</m> ipsius <m>p</m> residuum fore. At <m>(a^2 - a)^2</m>, tamquam quadratum, ipsius <m>p</m> residuum est, insuperque per <m>p</m> non diuisibile; quum enim <m>a</m> ad exponentem 7 pertinere supponatur, neque <m>\equiv 0</m>, neque <m>\equiv 1</m> (mod. <m>p</m>) esse potest, i. e. neque <m>a</m>
+            <!-- page 124 (PDF 152) -->
+            neque <m>a - 1</m> per <m>p</m> diuisibilis erit, adeoque etiam quadratum <m>(a - 1)^2a^2</m>. Vnde manifesto etiam 7 ipsius <m>p</m> residuum erit. <em>Q. E. D.</em> <mdash/> At primi numeri formae <m>7n + 2</m> vel <m>7n + 4</m> omnes methodos hucusque traditas eludunt. Ceterum etiam haec demonstratio ab ill. La Grange primum est detecta <em>l. c.</em> <mdash/> Infra <xref ref="sectio7" text="custom">sect. VII</xref>. docebimus generaliter, expressionem <m>\frac{4(x^p - 1)}{x - 1}</m> semper ad formam <m>X^2 \mp pY^2</m> reduci posse, (vbi signum superius est accipiendum quando <m>p</m> est numerus primus formae <m>4n + 1</m>, inferius quando est formae <m>4n + 3</m>), denotantibus <m>X</m>, <m>Y</m> functiones rationales ipsius <m>x</m>, a fractionibus liberas. Hanc discerptionem ill. La Grange vltra casum <m>p = 7</m> non perfecit v. <em>l. c.</em> p. 352.
+        </p>
+    </section>
+
+    <!-- Original: art. 125 -->
+    <section xml:id="sectio4-art-125">
+        <title/>
+        <p>
+            Quoniam igitur methodi praecedentes ad demonstrationes generales stabiliendas non sufficiunt, iam tempus est, aliam ab hoc defectu liberam exponere. Initium facimus a theoremate, cuius demonstratio satis diu operam nostram elusit, quamuis primo aspectu tam obuium videatur, vt quidam ne necessitatem quidem demonstrationis intellexerint. Est vero hoc: <em>Quemuis numerum, praeter quadrata positiue sumta aliquorum numerorum primorum non-residuum esse.</em> Quia vero hoc theoremate tantummodo tamquam auxiliari ad alia demonstranda vsuri sumus, alios casus hic non explicamus quam quibus ad hunc finem indigemus. De reliquis casibus postea sponte idem consta<!-- page 125 (PDF 153) -->bit. Ostendemus itaque, <em>quemuis numerum primum formae <m>4n + 1</m>, siue positiue siue negatiue accipiatur</em><!-- Original: footnote *) --><fn><m>+1</m> autem excipi oportere per se manifestum est.</fn>, <em>non-residuum esse aliquorum numerorum primorum</em>, et quidem talium qui ipso sint minores.
+        </p>
+        <p>
+            <em>Primo</em>, quando numerus primus <m>p</m>, formae <m>4n + 1</m>, <em>negatiue</em> sumendus proponitur, sit <m>2a</m> numerus par proxime maior quam <m>\sqrt{p}</m>; tum facile perspicitur, <m>4aa</m> semper fore <m>\lt 2p</m> siue <m>4aa - p \lt p</m>. At <m>4aa - p</m> est formae <m>4n + 3</m>, <m>+p</m> autem residuum quadraticum ipsius <m>4aa - p</m>, (quoniam <m>p \equiv 4aa</m> (mod. <m>4aa - p</m>)); quodsi igitur <m>4aa - p</m> est numerus primus, <m>-p</m> ipsius non-residuum erit; sin minus, necessario factor aliquis ipsius <m>4aa - p</m> formae <m>4n + 3</m> erit; et quum <m>+p</m> etiam huius residuum esse debeat, <m>-p</m> ipsius non-residuum erit. <em>Q. E. D.</em>
+        </p>
+        <p>
+            <!-- As printed: "(prout a par vel impar)" without the opening parenthesis. The radical in "√½p" is printed short; it covers ½p, since a must satisfy 2aa < p. -->
+            Pro numeris primis <em>positiue</em> sumendis duos casus distinguimus. <em>Primo</em> sit <m>p</m> numerus primus formae <m>8n + 5</m>. Sit <m>a</m> numerus quicunque positiuus <m>\lt \sqrt{\frac{1}{2}p}</m>. Tum <m>8n + 5 - 2aa</m> erit numerus positiuus formae <m>8n + 5</m> vel <m>8n + 3</m>, prout <m>a</m> par vel impar) adeoque necessario per numerum aliquem primum formae <m>8n + 3</m> vel <m>8n + 5</m> diuisibilis, productum enim ex quotcunque numeris formae <m>8n + 1</m> et <m>8n + 7</m> neque formam <m>8n + 3</m> neque hanc <m>8n + 5</m> habere potest. Sit hic <m>q</m>, eritque <m>8n + 5 \equiv 2a^2</m> (mod. <m>q</m>). At 2
+            <!-- page 126 (PDF 154) -->
+            ipsius <m>q</m> non-residuum erit (<xref ref="sectio4-art-112" text="custom">art. 112</xref>), adeoque etiam <m>2a^2</m><!-- Original: footnote *) --><fn>Art 98<!-- "Art 98" without a full stop, as printed -->. Patet enim <m>a^2</m> esse residuum ipsius <m>q</m> per <m>q</m> non diuisibile, nam alias etiam numerus primus <m>p</m> per <m>q</m> foret diuisibilis. <em>Q. E. A.</em></fn> et <m>8n + 5</m>. <em>Q. E. D.</em>
+        </p>
+    </section>
+
+    <!-- Original: art. 126 -->
+    <section xml:id="sectio4-art-126">
+        <title/>
+        <p>
+            <!-- As printed: "Praetermittus"; the Errata (p. 126, l. 10) read "Praemittimus". -->
+            Sed numerum quemuis primum formae <m>8n + 1</m> positiue acceptum semper alicuius numeri primi ipso minoris non residuum esse, per artificia tam obuia demonstrari nequit. Quum autem haec veritas maximi sit momenti, demonstrationem rigorosam, quamuis aliquantum prolixa sit, praeterire non possumus. Praetermittus sequens
+        </p>
+        <!-- Original: Lemma, art. 126 -->
+        <lemma xml:id="sectio4-lemma-duae-series">
+            <statement>
+                <p>
+                    <!-- The words "(vtrum terminorum multitudo in vtraque idem sit necne nihil interest)" are set upright. As printed: "idem"; the Errata (p. 126, l. 13) read "eadem". -->
+                    Si habentur duae series numerorum, <m>A, B, C, \text{etc.} \ldots</m> (I), <m>A', B', C', \text{etc.} \ldots</m> (II), (vtrum terminorum multitudo in vtraque idem sit necne nihil interest) ita comparatae, vt, denotante <m>p</m> numerum quemcunque primum aut numeri primi potestatem, terminum aliquem secundae seriei (siue etiam plures) metientem, totidem ad minimum termini in serie prima sint per <m>p</m> diuisibiles, quot sunt in secunda: tum dico productum ex omnibus numeris (I) diuisibile fore per productum ex omnibus numeris (II).
+                </p>
+            </statement>
+        </lemma>
+        <!-- Original: "Exempl." run-in, art. 126 -->
+        <example xml:id="sectio4-example-lemma-series">
+            <p>
+                Constet (I) e numeris 12, 18, 45; (II) ex his 3, 4, 5, 6, 9. Tum diuisibiles erunt per 2, 4, 3, 9, 5 in (I) 2, 1, 3, 2, 1 termini, in (II) 2, 1, 3, 1, 1 termini, respectiue; productum autem omnium terminorum (I) <m>= 9720</m> diuisibile est per productum omnium terminorum (II), 3240.
+            </p>
+        </example>
+        <!-- page 127 (PDF 155) -->
+        <!-- Original: "Demonstr." -->
+        <proof>
+            <p>
+                Sit productum ex omnibus terminis (I) <m>= Q</m>, productum omnium terminorum seriei (II), <m>= Q'</m>. Patet quemuis numerum primum qui sit diuisor ipsius <m>Q'</m> etiam ipsius <m>Q</m> diuisorem fore. Iam ostendemus quemuis factorem primum ipsius <m>Q'</m>, in <m>Q</m> totidem ad minimum dimensiones habere quot habeat in <m>Q'</m>. Esto talis diuisor <m>p</m>, ponaturque, in serie (I) <m>a</m> terminos esse per <m>p</m> diuisibiles neque vero per <m>p^2</m>, <m>b</m> terminos per <m>p^2</m> non autem per <m>p^3</m> diuisibiles, <m>c</m> terminos per <m>p^3</m> non autem per <m>p^4</m> etc. similia denotent literae <m>a'</m>, <m>b'</m>, <m>c'</m> etc. pro serie (II), perspicieturque facile, <m>p</m> in <m>Q</m> habere <m>a + b + c + \text{etc.}</m> dimensiones, in <m>Q'</m> vero <m>a' + b' + c' + \text{etc.}</m> At <m>a'</m> certe non maior quam <m>a</m>, <m>b'</m> non maior quam <m>b</m> etc. (hyp.); quare <m>a' + b' + c' \text{ etc.}</m> certo non erit <m>\gt a + b + c \text{ etc.}</m> <mdash/> Quum itaque nullus numerus primus in <m>Q'</m> plures dimensiones habere possit, quam in <m>Q</m>, <m>Q</m> per <m>Q'</m> diuisibilis erit (art. 17<!-- XREF: sectio2, art. 17 -->) <em>Q. E. D.</em>
+            </p>
+        </proof>
+    </section>
+
+    <!-- Original: art. 127 -->
+    <section xml:id="sectio4-art-127">
+        <title/>
+        <!-- Original: Lemma, art. 127 -->
+        <lemma xml:id="sectio4-lemma-progressio">
+            <statement>
+                <p>
+                    In progressione <m>1, 2, 3, 4 \ldots n</m>, plures termini esse nequeunt per numerum quemcunque <m>h</m> diuisibiles, quam in hac <m>a, a + 1, a + 2 \ldots a + n - 1</m> ex totidem terminis constante.
+                </p>
+            </statement>
+        </lemma>
+        <p>
+            <!-- As printed: "n = h + f"; the Errata (p. 127, l. 3 a calce) read "n ≡ he + f". -->
+            Nullo enim negotio perspicitur si <m>n</m> fuerit multiplum ipsius <m>h</m>, in vtraque progressione <m>\frac{n}{h}</m> terminos fore per <m>h</m> diuisibiles; sin minus, ponatur <m>n = h + f</m>, ita vt <m>f</m> sit <m>\lt h</m>, eruntque in priori serie <m>e</m> termini per <m>h</m> diuisibiles, in posteriori autem vel totidem vel <m>e + 1</m>.
+        </p>
+        <p>
+            <!-- page 128 (PDF 156) -->
+            Hinc tamquam Coroll. sequitur propositio ex numerorum figuratorum theoria nota, sed a nemine, ni fallimur, hactenus directe demonstrata, <m>\frac{a \cdot a + 1 \cdot a + 2 \ldots a + n - 1}{1 \cdot 2 \cdot 3 \ldots n}</m> semper esse numerum integrum.
+        </p>
+        <p>
+            Denique Lemma hoc generalius ita proponi potuisset:
+        </p>
+        <p>
+            <!-- As printed: "a, a + 1, a + 1, ...." (the second a + 1 for a + 2). -->
+            In progressione <m>a, a + 1, a + 1, \ldots a + n - 1</m> totidem ad minimum dantur termini secundum modulum <m>h</m> numero cuicunque dato, <m>r</m>, congrui, quot in hac, <m>1, 2, 3 \ldots n</m> termini per <m>h</m> diuisibiles.
+        </p>
+    </section>
+
+    <!-- Original: art. 128 -->
+    <section xml:id="sectio4-art-128">
+        <title/>
+        <!-- Original: Theorema, art. 128 -->
+        <theorem xml:id="sectio4-theorem-progressio-8n1">
+            <statement>
+                <p>
+                    <!-- The last sentence, "Priorem progressionem ... per (II).", is set upright. -->
+                    Sit <m>a</m> numerus quicunque formae <m>8n + 1</m>, <m>p</m> numerus quicunque ad <m>a</m> primus, cuius residuum <m>+a</m>, tandem <m>m</m> numerus arbitrarius: tum dico, in progressione <m>a</m>, <m>\frac{1}{2}(a - 1)</m>, <m>2(a - 4)</m>, <m>\frac{1}{2}(a - 9)</m>, <m>2(a - 16)</m>, <m>\ldots 2(a - m^2)</m>, vel <m>\frac{1}{2}(a - m^2)</m>, prout <m>m</m> par vel impar, totidem ad minimum dari terminos per <m>p</m> diuisibiles quot dentur in hac <m>1, 2, 3 \ldots 2m + 1</m>. Priorem progressionem designamus per (I) posteriorem per (II).
+                </p>
+            </statement>
+            <!-- Original: "Demonstr." -->
+            <proof>
+                <p>
+                    I. Quando <m>p = 2</m>, in (I) omnes termini praeter primum, i. e. <m>m</m> termini diuisibiles erunt; totidem autem erunt in (II).
+                </p>
+                <p>
+                    <!-- As printed: "cum (I) et (II)"; the Errata (p. 128, l. vlt.) delete "(I) et". -->
+                    II. Sit <m>p</m> numerus impar, vel numeri imparis duplum vel quadruplum, atque <m>a \equiv rr</m> (mod. <m>p</m>). Tum in progressione, <m>-m, -(m - 1), -(m - 2) \ldots + m</m> (quae terminorum multitudine cum (I) et (II) conuenit et per
+                    <!-- page 129 (PDF 157) -->
+                    (III) designabitur) totidem ad minimum termini erunt secundum modulum <m>p</m> ipsi <m>r</m> congrui, quot in serie (II) per <m>p</m> diuisibiles (<xref ref="sectio4-art-127" text="custom">art. praec.</xref>). Inter illos autem, bini, qui signo tantum, non magnitudine, discrepent, occurrere nequeunt<!-- Original: footnote *) --><fn>Si enim esset <m>r \equiv -f \equiv +f</m> (mod. <m>p</m>), fieret <m>2f</m> per <m>p</m> diuisibilis, adeoque etiam <m>2a</m> (propter <m>ff \equiv a</m> (mod. <m>p</m>)) Hoc autem aliter fieri nequit, quam si <m>p = 2</m>, quum per hyp. <m>a</m> ad <m>p</m> sit primus. Sed de hoc casu iam seorsim diximus.</fn>. Tandem quisque eorum correspondentem habebit in serie (I), qui per <m>p</m> erit diuisibilis. Scilicet si fuerit <m>\pm b</m> aliquis terminus seriei (III) ipsi <m>r</m> secundum <m>p</m> congruus, erit <m>a - bb</m> per <m>p</m> diuisibilis. Quodsi igitur <m>b</m> est par, terminus seriei (I), <m>2(a - bb)</m>, per <m>p</m> diuisibilis erit. Si vero <m>b</m> impar, terminus <m>\frac{1}{2}(a - bb)</m> per <m>p</m> diuisibilis erit: namque manifesto <m>\frac{a - bb}{p}</m> erit integer <em>par</em>, quoniam <m>a - bb</m> per 8, <m>p</m> autem ad summum per 4 diuisibilis (<m>a</m> enim per hyp. est formae <m>8n + 1</m>, <m>bb</m> autem ideo quod est numeri imparis quadratum eiusdem formae erit, quare differentia erit formae <m>8n</m>). Hinc tandem concluditur, in serie (I) totidem terminos esse per <m>p</m> diuisibiles, quot in (III) sint ipsi <m>r</m> secundum <m>p</m> congrui, <em>i. e.</em> totidem aut plures quam in (II) sint per <m>p</m> diuisibiles. <em>Q. E. D.</em>
+                </p>
+                <p>
+                    III. Sit <m>p</m> formae <m>8n</m>, atque <m>a \equiv rr</m> (mod. <m>2p</m>). Facile enim perspicitur, <m>a</m>, quum ex hyp. ipsius <m>p</m> sit residuum, etiam ipsius <m>2p</m> residuum
+                    <!-- page 130 (PDF 158) -->
+                    <!-- As printed: "½(a − rr)" and "2(a − rr)"; the Errata (p. 130, l. 7 and 8) read "b − rr" for "a − rr". -->
+                    fore. Tum in serie (III) totidem ad minimum termini erunt ipsi <m>r</m> secundum <m>p</m> congrui, quot in (II) sunt per <m>p</m> diuisibiles, illique omnes magnitudine erunt inaequales. At cuique eorum respondebit aliquis in (I) per <m>p</m> diuisibilis. Si enim <m>+b</m> vel <m>-b \equiv r</m> (mod. <m>p</m>), erit <m>bb \equiv rr</m> (mod. <m>2p</m>),<!-- Original: footnote *) --><fn>Erit scilicet <m>bb - rr = (b - r)(b + r)</m> e duobus factoribus compositus, quorum alter per <m>p</m> diuisibilis (hyp.), alter per 2 (quia tum <m>b</m> tum <m>r</m> sunt impares); adeoque <m>bb - rr</m> per <m>2p</m> diuisibilis.</fn> adeoque terminus <m>\frac{1}{2}(a - rr)</m> per <m>p</m> diuisibilis, multoque magis <m>2(a - rr)</m>. Quare in (I) totidem ad minimum termini erunt per <m>p</m> diuisibiles quam in (II). <em>Q. E. D.</em>
+                </p>
+            </proof>
+        </theorem>
+    </section>
+
+    <!-- Original: art. 129 -->
+    <section xml:id="sectio4-art-129">
+        <title/>
+        <!-- Original: Theorema, art. 129 -->
+        <theorem xml:id="sectio4-theorem-infra-2-radix">
+            <statement>
+                <p>
+                    Si <m>a</m> est numerus primus formae <m>8n + 1</m>, necessario infra <m>2\sqrt{a}</m> dabitur aliquis numerus primus cuius non-residuum sit <m>a</m>.
+                </p>
+            </statement>
+            <!-- Original: "Demonstr." -->
+            <proof>
+                <p>
+                    Esto, si fieri potest, <m>a</m> residuum omnium primorum ipso <m>2\sqrt{a}</m> minorum. Tum facile perspicietur, <m>a</m> etiam omnium numerorum compositorum ipso <m>2\sqrt{a}</m> minorum residuum fore (conferantur praecepta per quae diiudicare docuimus, vtrum numerus propositus sit numeri compositi residuum necne; <xref ref="sectio4-art-105" text="custom">art. 105</xref>). Sit numerus proxime minor quam <m>\sqrt{a} = m</m>. Tum in serie (I)<m>\ldots a, \frac{1}{2}(a - 1), 2(a - 4), \frac{1}{2}(a - 9) \ldots 2(a - mm)</m>, vel <m>\frac{1}{2}(a - mm)</m>, totidem aut plures termini erunt per numerum quemcunque ipso <m>2\sqrt{a}</m> minorem diuisibiles, quam in hac (II)<m>\ldots 1, 2, 3, 4 \ldots 2m + 1</m> (<xref ref="sectio4-art-128" text="custom">art. praec.</xref>). Hinc vero sequitur, productum ex omnibus terminis (I) per productum omnium terminorum (II) diuisibile
+                    <!-- page 131 (PDF 159) -->
+                    <!-- In "(a − 4)" after "a(a − 1)" the minus sign is worn away; read as minus, as in the product two lines below. -->
+                    esse, (<xref ref="sectio4-art-126" text="custom">art. 126</xref>). At illud est aut <m>= a(a - 1)(a - 4) \ldots (a - mm)</m> aut semissis huius producti (prout <m>m</m> aut par aut impar). Quare productum <m>a(a - 1)(a - 4) \ldots (a - mm)</m> certo per productum omnium terminorum (II) diuidi poterit, et, quia omnes hi termini ad <m>a</m> sunt primi, etiam productum illud omisso factore <m>a</m>. Sed productum ex omnibus terminis (II) ita etiam exhiberi potest, <m>(m + 1) \cdot ((m + 1)^2 - 1) \cdot ((m + 1)^2 - 4) \ldots ((m + 1)^2 - m^2)</m>. Fiet igitur
+                    <!-- As printed: the first factor is 1/(m + 1)²; the Errata (p. 131, l. 11) read 1/(m + 1). The product is broken after the third factor at the end of a line. -->
+                    <md>
+                        <mrow>\frac{1}{(m + 1)^2} \cdot \frac{a - 1}{(m + 1)^2 - 1} \cdot \frac{a - 4}{(m + 1)^2 - 4} \cdots \frac{a - m^2}{(m + 1)^2 - m^2}</mrow>
+                    </md>
+                    numerus integer, quamquam sit productum ex fractionibus vnitate minoribus: quia enim necessario <m>\sqrt{a}</m> irrationalis esse debet; erit <m>m + 1 \gt \sqrt{a}</m>, adeoque <m>(m + 1)^2 \gt a</m>. Hinc tandem concluditur suppositionem nostram locum habere non posse. <em>Q. E. D.</em>
+                </p>
+            </proof>
+        </theorem>
+        <p>
+            Iam quia <m>a</m> certo <m>\gt 4</m>, erit <m>2\sqrt{a} \lt a</m>, dabiturque adeo aliquis primus <m>\lt a</m> cuius non residuum <m>a</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 130 -->
+    <section xml:id="sectio4-art-130">
+        <title/>
+        <p>
+            Postquam rigorose demonstrauimus quemuis numerum primum formae <m>4n + 1</m>, et positiue et negatiue acceptum, alicuiuis numeri primi ipso minoris non-residuum esse, ad comparationem exactiorem et generaliorem numerorum primorum quatenus vnus alterius residuum vel non-residuum est, statim transimus.
+        </p>
+        <p>
+            Omni rigore supra demonstrauimus, <m>-3</m> et <m>+5</m> esse residua vel non-residua omnium numerorum primorum, qui ipsorum 3, 5 respectiue sint residua vel non-residua.
+        </p>
+        <p>
+            <!-- page 132 (PDF 160) -->
+            Per inductionem autem circa numeros sequentes institutam, inuenitur:
+        </p>
+        <p>
+            <m>-7</m>, <m>-11</m>, <m>+13</m>, <m>+17</m>, <m>-19</m>, <m>-23</m>, <m>+29</m>, <m>-31</m>, <m>+37</m>, <m>+41</m>, <m>-43</m>, <m>-47</m>, <m>+53</m>, <m>-59</m> etc. esse residua vel non-residua omnium numerorum primorum, qui, positiui sumti, illorum primorum respectiue sint residua vel non-residua. Inductio haec perfacile adiumento tabulae II<!-- XREF: tabulae, Tabula II --> confici potest.
+        </p>
+        <p>
+            Quiuis autem leui attentione adhibita obseruabit, ex his numeris primis signo positiuo affectos esse eos, qui sint formae <m>4n + 1</m>, negatiuo autem eos, qui sint formae <m>4n + 3</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 131 -->
+    <section xml:id="sectio4-art-131">
+        <title/>
+        <p>
+            Quod hic per inductionem deteximus, generaliter locum habere mox demonstrabimus. Antequam autem hoc negotium adeamus, necesse erit, omnia quae ex theoremate, si verum esse supponitur, sequuntur, eruere. Theorema ipsum ita enunciamus.
+        </p>
+        <!-- Original: unheaded italic statement, art. 131 (named "theorema fundamentale" in the next paragraph) -->
+        <theorem xml:id="sectio4-theorem-fundamentale">
+            <statement>
+                <p>
+                    Si <m>p</m> est numerus primus formae <m>4n + 1</m>, erit <m>+p</m>, si vero <m>p</m> formae <m>4n + 3</m>, erit <m>-p</m> residuum vel non-residuum cuiusuis numeri primi qui positiue acceptus ipsius <m>p</m> est residuum vel non-residuum.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Quia omnia fere quae de residuis quadraticis dici possunt, huic theoremati innituntur, denominatio <em>theorematis fundamentalis</em>, qua in sequentibus vtemur, haud absona erit.
+        </p>
+        <p>
+            Vt ratiocinia nostra quam breuissime exhiberi possint, per <m>a</m>, <m>a'</m>, <m>a''</m> etc. numeros primos
+            <!-- page 133 (PDF 161) -->
+            formae <m>4n + 1</m>, per <m>b</m>, <m>b'</m>, <m>b''</m> etc. numeros primos formae <m>4n + 3</m> denotabimus; per <m>A</m>, <m>A'</m>, <m>A''</m> etc. numeros quoscunque formae <m>4n + 1</m>, per <m>B</m>, <m>B'</m>, <m>B''</m> etc. autem numeros quoscunque formae <m>4n + 3</m>; tandem litera <m>R</m> duabus quantitatibus interposita indicabit, priorem sequentis esse residuum, sicuti litera <m>N</m> significationem contrariam habebit. Ex. gr. <m>+5R11</m>, <m>\pm 2N5</m>, indicabit <m>+5</m> ipsius 11 esse residuum, <m>+2</m> vel <m>-2</m> esse ipsius 5 non-residuum. Iam collato theoremate fundamentali cum theorematibus <xref ref="sectio4-art-111" text="custom">art. 111</xref>, sequentes propositiones facile deducentur.
+        </p>
+        <!-- The propositions are printed as a table headed "Si" and "erit", each numbered, with a row of dots between the two columns. A bracket encloses two cases; in the right-hand column only the opening bracket is printed. -->
+        <tabular halign="left">
+            <row header="yes">
+                <cell/>
+                <cell>Si</cell>
+                <cell>erit</cell>
+            </row>
+            <row>
+                <cell>1.</cell>
+                <cell><m>\pm aRa'</m></cell>
+                <cell><m>\pm a'Ra</m></cell>
+            </row>
+            <row>
+                <cell>2.</cell>
+                <cell><m>\pm aNa'</m></cell>
+                <cell><m>\pm a'Na</m></cell>
+            </row>
+            <row>
+                <cell>3.</cell>
+                <cell><m>\left[\begin{array}{l} + aRb \\ - aNb \end{array}\right]</m></cell>
+                <cell><m>\pm bRa</m></cell>
+            </row>
+            <row>
+                <cell>4.</cell>
+                <cell><m>\left[\begin{array}{l} + aNb \\ - aRb \end{array}\right]</m></cell>
+                <cell><m>\pm bNa</m></cell>
+            </row>
+            <row>
+                <cell>5.</cell>
+                <cell><m>\pm bRa</m></cell>
+                <cell><m>\left[\begin{array}{l} + aRb \\ - aNb \end{array}\right.</m></cell>
+            </row>
+            <row>
+                <cell>6.</cell>
+                <cell><m>\pm bNa</m></cell>
+                <cell><m>\left[\begin{array}{l} + aNb \\ - aRb \end{array}\right.</m></cell>
+            </row>
+            <row>
+                <cell>7.</cell>
+                <cell><m>\left[\begin{array}{l} + bRb' \\ - bNb' \end{array}\right]</m></cell>
+                <cell><m>\left[\begin{array}{l} + b'Nb \\ - b'Rb \end{array}\right.</m></cell>
+            </row>
+            <row>
+                <cell>8.</cell>
+                <!-- As printed: "− b'Na" in the last line; the Errata (p. 133, l. vlt.) read b for a. -->
+                <cell><m>\left[\begin{array}{l} + bNb' \\ - bRb' \end{array}\right]</m></cell>
+                <cell><m>\left[\begin{array}{l} + b'Rb \\ - b'Na \end{array}\right.</m></cell>
+            </row>
+        </tabular>
+    </section>
+
+    <!-- Original: art. 132 -->
+    <section xml:id="sectio4-art-132">
+        <title/>
+        <!-- page 134 (PDF 162) -->
+        <p>
+            In his omnes casus, qui, duos numeros primos comparando, occurrere possunt, continentur: quae sequuntur, ad numeros quoscunque pertinent: sed harum demonstrationes minus sunt obuiae.
+        </p>
+        <tabular halign="left">
+            <row header="yes">
+                <cell/>
+                <cell>Si</cell>
+                <cell>erit</cell>
+            </row>
+            <row>
+                <cell>9.</cell>
+                <cell><m>\pm aRA</m></cell>
+                <cell><m>\pm ARa</m></cell>
+            </row>
+            <row>
+                <cell>10.</cell>
+                <cell><m>\pm bRA</m></cell>
+                <cell><m>\left[\begin{array}{l} + ARb \\ - ANb \end{array}\right.</m></cell>
+            </row>
+            <row>
+                <cell>11.</cell>
+                <cell><m>+ aRB</m></cell>
+                <cell><m>\pm BRa</m></cell>
+            </row>
+            <row>
+                <cell>12.</cell>
+                <cell><m>- aRB</m></cell>
+                <cell><m>\pm BNa</m></cell>
+            </row>
+            <row>
+                <cell>13.</cell>
+                <cell><m>+ bRB</m></cell>
+                <cell><m>\left[\begin{array}{l} - BRb \\ + BNb \end{array}\right.</m></cell>
+            </row>
+            <row>
+                <cell>14.</cell>
+                <!-- As printed: upper sign −, lower +; the Errata (p. 134) direct that in theorem 14 the upper sign be + and the lower −. -->
+                <cell><m>- bRB</m></cell>
+                <cell><m>\left[\begin{array}{l} - BRb \\ + BNb \end{array}\right.</m></cell>
+            </row>
+        </tabular>
+        <p>
+            <!-- "prop. 9" is the ninth line of the table above. -->
+            Quum omnium harum propositionum demonstrationes ex iisdem principiis sint petendae, necesse non erit omnes euoluere: demonstratio prop. 9, quam apponimus tamquam exemplum inseruire potest. Ante omnia autem obseruetur, quemuis numerum formae <m>4n + 1</m> aut nullum factorem formae <m>4n + 3</m> habere, aut duos, aut quatuor etc. i. e. multitudinem talium factorum (inter quos etiam aequales esse possunt) semper fore parem: quemuis vero formae <m>4n + 3</m> multitudinem imparem factorum formae <m>4n + 3</m> (i. e. aut vnum aut tres aut
+            <!-- page 135 (PDF 163) -->
+            quinque etc.) implicare. Multitudo factorum formae <m>4n + 1</m> indeterminata manet.
+        </p>
+        <p>
+            <em>Prop.</em> 9 ita demonstratur. Sit <m>A</m> productum e factoribus primis <m>a'</m>, <m>a''</m>, <m>a'''</m> etc., <m>b</m>, <m>b'</m>, <m>b''</m> etc.; eritque factorum <m>b</m>, <m>b'</m>, <m>b''</m> multitudo par (possunt etiam nulli adesse, quod eodem redit). Iam si <m>a</m> est residuum ipsius <m>A</m>, erit residuum etiam omnium factorum <m>a'</m>, <m>a''</m>, <m>a'''</m> etc. <m>b</m>, <m>b'</m>, <m>b''</m> etc. quare per propp. 1, 3 <xref ref="sectio4-art-131" text="custom">art. praec.</xref> singuli hi factores erunt residua ipsius <m>a</m>, adeoque etiam productum <m>A</m>. <m>-A</m> vero idem esse debet. <mdash/> Quodsi vero <m>-a</m> est residuum ipsius <m>A</m>, eoque ipso omnium factorum <m>a'</m>, <m>a''</m> etc. <m>b</m>, <m>b'</m> etc.; singuli <m>a'</m>, <m>a''</m> etc erunt ipsius <m>a</m> residua, singuli <m>b</m>, <m>b'</m> etc. autem non residua. Sed quum posteriorum multitudo sit par, productum ex omnibus, <em>i. e.</em> <m>A</m>, ipsius <m>a</m> residuum erit, hincque etiam <m>-A</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 133 -->
+    <section xml:id="sectio4-art-133">
+        <title/>
+        <p>
+            Inuestigationem adhuc generalius instituamus. Contemplemur duos numeros quoscunque impares inter se primos, signis quibuscunque affectos, <m>P</m> et <m>Q</m>. Concipiatur <m>P</m> sine respectu signi sui in factores suos primos resolutus, designeturque per <m>p</m>, quot inter hos reperiantur quorum non-residuum sit <m>Q</m>. Si vero aliquis numerus primus, cuius non-residuum est <m>Q</m>, pluries inter factores ipsius <m>P</m> occurrit, pluries etiam numerandus erit. Similiter sit <m>q</m> multitudo factorum primorum ipsius <m>Q</m>, quorum non-residuum est <m>P</m>. Tum numeri <m>p</m>, <m>q</m> certam relationem mutuam habebunt ab
+            <!-- page 136 (PDF 164) -->
+            indole numerorum <m>P</m>, <m>Q</m> pendentem. Scilicet si alter numerorum <m>p</m>, <m>q</m> est par vel impar, numerorum <m>P</m>, <m>Q</m> forma docebit, vtrum alter par sit vel impar. Haec relatio in sequenti tabula exhibetur.
+        </p>
+        <p>
+            Erunt <m>p</m>, <m>q</m> simul pares vel simul impares, quando numeri <m>P</m>, <m>Q</m> habent formas:
+        </p>
+        <tabular halign="left">
+            <row>
+                <cell>1.</cell>
+                <cell><m>+A, +A'</m></cell>
+            </row>
+            <row>
+                <cell>2.</cell>
+                <cell><m>+A, -A'</m></cell>
+            </row>
+            <row>
+                <cell>3.</cell>
+                <cell><m>+A, +B</m></cell>
+            </row>
+            <row>
+                <cell>4.</cell>
+                <cell><m>+A, -B</m></cell>
+            </row>
+            <row>
+                <cell>5.</cell>
+                <cell><m>-A, -A'</m></cell>
+            </row>
+            <row>
+                <cell>6.</cell>
+                <cell><m>+B, -B'</m></cell>
+            </row>
+        </tabular>
+        <p>
+            Contra numerorum <m>p</m>, <m>q</m> alter erit par, alter impar, quando numeri <m>P</m>, <m>Q</m> habent formas:
+        </p>
+        <tabular halign="left">
+            <row>
+                <cell>7.</cell>
+                <cell><m>-A, +B</m></cell>
+            </row>
+            <row>
+                <cell>8.</cell>
+                <cell><m>-A, -B</m></cell>
+            </row>
+            <row>
+                <cell>9.</cell>
+                <cell><m>+B, +B'</m></cell>
+            </row>
+            <row>
+                <cell>10.</cell>
+                <cell><m>-B, -B'</m>.</cell>
+            </row>
+        </tabular>
+        <!-- Original: "Ex." run-in, art. 133 -->
+        <example xml:id="sectio4-example-55-1197">
+            <p>
+                Sint numeri propositi <m>-55</m> et <m>+1197</m>, qui ad casum quartum erunt referendi. Est autem 1197 non-residuum vnius factoris primi ipsius 55, scilicet numeri 5, <m>-55</m> autem non-residuum trium factorum primorum ipsius 1197, scilicet numerorum 3, 3, 19.
+            </p>
+        </example>
+        <p>
+            Si <m>P</m> et <m>Q</m> numeros primos designant, propositiones hae abeunt in eas quas <xref ref="sectio4-art-131" text="custom">art. 131</xref> tra<!-- page 137 (PDF 165) -->didimus. Hic scilicet <m>p</m> et <m>q</m> maiores quam 1 fieri nequeunt, quare quando <m>p</m> ponitur esse par necessario erit <m>= 0</m> i. e. <m>Q</m> erit residuum ipsius <m>P</m>, quando vero <m>p</m> est impar, <m>Q</m> ipsius <m>P</m> non-residuum erit. Et vice versa. Ita scriptis <m>a</m>, <m>b</m> loco ipsorum <m>A</m>, <m>B</m>, ex 8 sequitur, si <m>-a</m> fuerit residuum vel non-residuum ipsius <m>b</m>, fore <m>-b</m> non-residuum vel residuum ipsius <m>a</m>, quod cum 3 et 4 <xref ref="sectio4-art-131" text="custom">art. 131</xref> conuenit.
+        </p>
+        <p>
+            Generaliter vero patet, <m>Q</m> residuum ipsius <m>P</m> esse non posse nisi fuerit <m>p = 0</m>; si igitur <m>p</m> impar, <m>Q</m> certo ipsius <m>P</m> non-residuum erit.
+        </p>
+        <p>
+            Hinc etiam propp. <xref ref="sectio4-art-132" text="custom">art. praec.</xref> sine difficultate deriuari possunt.
+        </p>
+        <p>
+            Ceterum mox patebit, hanc repraesentationem generalem plus esse quam speculationem sterilem, quum theorematis fundamentalis demonstratio completa absque ea vix perfici possit.
+        </p>
+    </section>
+
+    <!-- Original: art. 134 -->
+    <section xml:id="sectio4-art-134">
+        <title/>
+        <p>
+            Aggrediamur nunc deductionem harum propositionum.
+        </p>
+        <p>
+            I. Concipiatur, vt ante, <m>P</m> in factores suos primos resolutus, signis neglectis, insuperque etiam <m>Q</m> in factores quomodocunque resoluatur, ita tamen vt signi ipsius <m>Q</m> ratio habeatur. Combinentur illi singuli cum singulis his. Tum si <m>s</m> designat multitudinem omnium combinationum, in quibus factor ipsius <m>Q</m> est non-residuum factoris ipsius <m>P</m>, <m>p</m> et <m>s</m> vel simul pares vel
+            <!-- page 138 (PDF 166) -->
+            simul impares erunt. Sint enim factores primi ipsius <m>P</m>, hi <m>f</m>, <m>f'</m> <m>f''</m> etc. et inter factores in quibus <m>Q</m> est resolutus, sint <m>m</m> qui ipsius <m>f</m> sint non-residua, <m>m'</m> non-residua ipsius <m>f'</m>, <m>m''</m> non-residua ipsius <m>f''</m> etc. Tum facile quisquis perspiciet, fore <m>s = m + m' + m'' + \text{etc.}</m>, <m>p</m> autem exprimere quot numeri inter ipsos <m>m</m>, <m>m'</m>, <m>m''</m> etc. sint impares. Vnde sponte patet, <m>s</m> fore parem, quando <m>p</m> sit par, imparem quando <m>p</m> sit impar.
+        </p>
+        <p>
+            <!-- As printed: "indenticas". -->
+            II. Haec generaliter valent, quomodocunque <m>Q</m> in factores sit resolutus. Descendamus ad casus particulares. Contemplemur primo casus, vbi alter numerorum, <m>P</m>, est positiuus, alter vero, <m>Q</m>, vel formae <m>+A</m> vel formae <m>-B</m>. Resoluantur <m>P</m>, <m>Q</m> in factores suos primos, attribuatur singulis factoribus ipsius <m>P</m> signum positium, singulis autem factoribus ipsius <m>Q</m> signum positiuum vel negatiuum, prout sunt formae <m>a</m> vel <m>b</m>; tunc autem manifesto <m>Q</m> fiet vel formae <m>+A</m> vel <m>-B</m> vti requiritur. Combinentur factores singuli ipsius <m>P</m> cum singulis factoribus ipsius <m>Q</m>, designetque vt ante <m>s</m> multitudinem combinationum in quibus factor ipsius <m>Q</m> est non residuum factoris ipsius <m>P</m>, similiterque <m>t</m> multitudinem combinationum in quibus factor ipsius <m>P</m> est non-residuum factoris ipsius <m>Q</m>. At ex theoremate fundamentali sequitur illas combinationes indenticas fore cum his adeoque <m>s = t</m>. Tandem ex iis quae modo demonstrauimus sequitur esse <m>p \equiv s</m> (mod. 2); <m>q \equiv t</m> (mod. 2), vnde fit <m>p \equiv q</m> (mod. 2).
+        </p>
+        <p>
+            <!-- page 139 (PDF 167) -->
+            Habentur itaque propp. 1, 3, 4 et 6 <xref ref="sectio4-art-133" text="custom">art. 133</xref>.
+        </p>
+        <p>
+            Propositiones reliquae per methodum similem directe erui possunt, sed vna consideratione noua indigent; facilius autem ex praecedentibus sequenti modo deriuantur.
+        </p>
+        <p>
+            <!-- As printed: "numerus quoscunque". -->
+            III. Denotent rursus <m>P</m>, <m>Q</m>, numerus quoscunque impares inter se primos, <m>p</m>, <m>q</m> multitudinem factorum primorum ipsorum <m>P</m>, <m>Q</m>, quorum non-residua <m>Q</m>, <m>P</m> respectiue. Tandem sit <m>p'</m> multitudo factorum primorum ipsius <m>P</m>, quorum non-residuum est <m>-Q</m> (quando <m>Q</m> per se est negatiuus, manifesto <m>-Q</m> numerum positiuum indicabit). Iam omnes factores primi ipsius <m>P</m> in quatuor classes distribuantur.
+            <ol marker="1)">
+                <li>
+                    <p>
+                        in factores formae <m>a</m>, quorum residuum est <m>Q</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        factores formae <m>b</m>, quorum residuum <m>Q</m>. Horum multitudo sit <m>\chi</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        factores formae <m>a</m>, quorum non-residuum est <m>Q</m>. Horum multitudo sit <m>\psi</m>.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        factores formae <m>b</m>, quorum non-residuum <m>Q</m>. Quorum multitudo <m>= \omega</m>.
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <p>
+            Tum facile perspicitur fore <m>p = \psi + \omega</m>, <m>p' = \chi + \psi</m>.
+        </p>
+        <p>
+            Iam quando <m>P</m> est formae <m>\pm A</m>, erit <m>\chi + \omega</m> adeoque etiam <m>\chi - \omega</m> numerus par: quare fiet <m>p' = p + \chi - \omega \equiv p</m> (mod. 2); quando vero <m>P</m> est formae <m>\pm B</m>, per simile ratiocinium in<!-- page 140 (PDF 168) -->uenitur, numeros <m>p</m>, <m>p'</m> sec. mod. 2 incongruos fore.
+        </p>
+        <p>
+            <!-- As printed: "formae + A, Q formae − A"; the Errata (p. 140, l. 8) exchange the signs: "− A" for "+ A" and "+ A" for "− A". -->
+            IV. Applicemus haec ad casus singulos. Sit primo tum <m>P</m>, tum <m>Q</m> formae <m>+A</m>, eritque ex prop. 1. <m>p \equiv q</m> (mod. 2); at erit <m>p' \equiv p</m> (mod. 2); quare etiam <m>p' \equiv q</m> (mod. 2). Quod conuenit cum prop. 2. <mdash/> Simili modo si <m>P</m> est formae <m>+A</m>, <m>Q</m> formae <m>-A</m>, erit <m>p \equiv q</m> (mod. 2) ex prop. 2 quam modo demonstrauimus; hinc, ob <m>p' \equiv p</m>, erit <m>p' \equiv q</m>. Est itaque etiam prop. 5 demonstrata.
+        </p>
+        <p>
+            Eodem modo prop. 7 ex 3; prop. 8 vel ex 4 vel ex 7; prop. 9 ex 6; ex eademque prop. 10 deriuantur.
+        </p>
+    </section>
+
+    <!-- Original: art. 135 -->
+    <section xml:id="sectio4-art-135">
+        <title/>
+        <p>
+            Per <xref ref="sectio4-art-134" text="custom">art. praec.</xref> propositiones <xref ref="sectio4-art-133" text="custom">art. 133</xref> non quidem sunt demonstratae, sed tamen earum veritas a veritate theorematis fundamentalis quam aliquantisper supposuimus pendere ostensa est. At ex ipsa deductionis methodo manifestum est, illas valere pro numeris <m>P</m>, <m>Q</m>, si modo theorema fundamentale pro omnibus factoribus primis horum numerorum inter se comparatis locum habeat, etiamsi generaliter verum non sit. Nunc igitur ipsius theorematis fundamentalis demonstrationem aggrediamur. Cui praemittimus sequentem explicationem.
+        </p>
+        <!-- Original: unheaded italic statement, art. 135 -->
+        <definition xml:id="sectio4-definition-vsque-ad-M">
+            <statement>
+                <p>
+                    Theorema fundamentale vsque ad numerum aliquem <m>M</m> verum esse dicemus, si valet pro duobus numeris primis quibuscunque, quorum neuter ipsum <m>M</m> superat.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            <!-- page 141 (PDF 169) -->
+            <!-- "fundamen-|talis": the t opening the second line shows no crossbar ("lalis"), worn type or a wrong sort; read "fundamentalis". -->
+            Simili modo intelligi debet, si theoremata artt. <xref ref="sectio4-art-131" text="custom">131</xref>, <xref ref="sectio4-art-132" text="custom">132</xref>, <xref ref="sectio4-art-133" text="custom">133</xref> vsque ad aliquem terminum vera esse dicemus. Facile vero perspicitur, si de veritate theorematis fundamentalis vsque ad aliquem terminum constet, has propositiones vsque ad eundum terminum locum esse habituras.
+        </p>
+    </section>
+
+    <!-- Original: art. 136 -->
+    <section xml:id="sectio4-art-136">
+        <title/>
+        <p>
+            Theorema fundamentale pro numeris paruis verum esse per inductionem facile confirmari, atque sic limes determinari potest vsque ad quem certo loco teneat. Hanc inductionem institutam esse postulamus: prorsus autem indifferens est quousque eam persequuti simus; sufficeret adeo, si tantummodo vsque ad numerum 5 eam confirmauissemus, hoc autem per vnicam obseruationem absoluitur, quod est <m>+5N3</m>, <m>\pm 3N5</m>.
+        </p>
+        <p>
+            Iam si theorema fundamentale generaliter verum non est, dabitur limes aliquis, <m>T</m>, vsque ad quem valebit, ita tamen vt vsque ad numerum proxime maiorem, <m>T + 1</m>, non amplius valeat. Hoc autem idem est ac si dicamus, dari duos numeros primos quorum maior sit <m>T + 1</m>, et qui inter se comparati theoremati fundamentali repugnent, binos autem alios numeros primos quoscunque, si modo ambo ipso <m>T + 1</m> sint minores, huic theoremati esse consentaneos. Vnde sequitur, propositiones artt. <xref ref="sectio4-art-131" text="custom">131</xref>, <xref ref="sectio4-art-132" text="custom">132</xref>, <xref ref="sectio4-art-133" text="custom">133</xref> vsque ad <m>T</m> etiam locum habituras. Hanc vero suppositionem consistere non posse nunc ostendemus. Erunt autem secundum formas diuersas, quas tum
+            <!-- page 142 (PDF 170) -->
+            <m>T + 1</m>, tum numerus primus ipso <m>T + 1</m> minor, quem cum <m>T + 1</m> comparatum theoremati repugnare supposuimus, habere possunt, casus sequentes distinguendi. Numerum istum primum per <m>p</m> designamus.
+        </p>
+        <p>
+            Quando tum <m>T + 1</m> tum <m>p</m> sunt formae <m>4n + 1</m>, theorema fundamentale duobus modis falsum esse posset, scilicet si simul esset, <em>vel</em> <m>\pm pR(T + 1)</m> et <m>\pm(T + 1)Np</m>, <em>vel simul</em> <m>\pm pN(T + 1)</m> et <m>\pm(T + 1)Rp</m>.
+        </p>
+        <p>
+            Quando tum <m>T + 1</m> tum <m>p</m> sunt formae <m>4n + 3</m>, theor. fund. falsum erit, si simul fuerit <em>vel</em> <m>+pR(T + 1)</m>, et <m>-(T + 1)Np</m> (siue quod eodem redit <m>-pN(T + 1)</m> et <m>+(T + 1)Rp</m>); <em>vel</em> <m>+pN(T + 1)</m> et <m>-(T + 1)Rp</m> (siue <m>-pR(T + 1)</m> et <m>+(T + 1)Np</m>).
+        </p>
+        <p>
+            Quando <m>T + 1</m> est formae <m>4n + 1</m>, <m>p</m> vero formae <m>4n + 3</m>, theor. fund. falsum erit, si fuerit <em>vel</em> <m>\pm pR(T + 1)</m> et <m>+(T + 1)Np</m> (siue <m>-(T + 1)Rp</m>); <em>vel</em> <m>\pm pN(T + 1)</m> et <m>-(T + 1)Np</m> (siue <m>+(T + 1)Rp</m>).
+        </p>
+        <p>
+            Quando <m>T + 1</m> est formae <m>4n + 3</m>, <m>p</m> vero formae <m>4n + 1</m>, theor. fund. falsum erit, si fuerit <em>vel</em> <m>+pR(T + 1)</m>, (siue <m>-pN(T + 1)</m>) et <m>\pm(T + 1)Np</m>, <em>vel</em> <m>+pN(T + 1)</m>(siue <m>-pR(T + 1)</m>), et <m>\pm(T + 1)Rp</m>.
+        </p>
+        <p>
+            Si demonstrari poterit, nullum horum octo casuum locum habere posse, simul certum erit, theorematis fundamentalis veritatem nul<!-- page 143 (PDF 171) -->lis limitibus circumscriptam esse. Hoc itaque negotium nunc aggredimur: at quoniam alii horum casuum ab aliis sunt dependentes, eundum ordinem, quo eos hic enumerauimus seruare non licebit.
+        </p>
+    </section>
+
+    <!-- Original: art. 137 -->
+    <section xml:id="sectio4-art-137">
+        <title/>
+        <!-- Original: "Casus primus." (italic), art. 137 -->
+        <theorem xml:id="sectio4-theorem-casus-primus">
+            <title>Casus primus</title>
+            <statement>
+                <p>
+                    Quando <m>T + 1</m> est formae <m>4n + 1</m>, (<m>= a</m>), atque <m>p</m> eiusdem formae; insuper vero <m>\pm pRa</m>, non potest esse <m>\pm aNp</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Hic casus supra fuit primus.
+        </p>
+        <p>
+            Sit <m>+p \equiv e^2</m> (mod. <m>a</m>), atque <m>e</m> par et <m>\lt a</m>, (quod semper obtineri potest). Iam duo casus sunt distinguendi.
+        </p>
+        <p>
+            I. Quando <m>e</m> per <m>p</m> non est diuisibilis. Ponatur <m>e^2 = p + af</m>, eritque <m>f</m> positiuus, formae <m>4n + 3</m> (siue formae <m>B</m>), <m>\lt a</m>, et per <m>p</m> non diuisibilis. Porro erit <m>e^2 \equiv p</m> (mod. <m>f</m>), i. e. <m>pRf</m> adeoque ex prop. 11 <xref ref="sectio4-art-132" text="custom">art. 132</xref> <m>\pm fRp</m> (quia enim <m>p</m>, <m>f \lt a</m>, pro his propositiones istae valebunt). At est etiam <m>afRp</m>, quare fiet quoque <m>\pm aRp</m>.
+        </p>
+        <p>
+            <!-- "e² ≡ p + aph": the sign has three bars on a zoom at 600 dpi, as printed (case I has "e² = p + af"). -->
+            II. quando <m>e</m> per <m>p</m> est diuisibilis, ponatur <m>e = gp</m>, atque <m>e^2 \equiv p + aph</m>, siue <m>pg^2 = 1 + ah</m>. Tum erit <m>h</m> formae <m>4n + 3</m> (<m>B</m>), atque ad <m>p</m> et <m>g^2</m> primus. Porro erit <m>pg^2Rh</m>, adeoque etiam <m>pRh</m>, hinc (prop. 11 <xref ref="sectio4-art-132" text="custom">art. 132</xref>), <m>\pm hRp</m>. At est etiam <m>-ahRp</m>, quia <m>-ah \equiv 1</m> (mod. <m>p</m>); quare fiet etiam <m>\mp aRp</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 138 -->
+    <section xml:id="sectio4-art-138">
+        <title/>
+        <!-- Original: "Casus secundus." (italic), art. 138 -->
+        <theorem xml:id="sectio4-theorem-casus-secundus">
+            <title>Casus secundus</title>
+            <statement>
+                <p>
+                    Quando <m>T + 1</m> est formae <m>4n + 1</m>, (<m>= a</m>), <m>p</m> formae <m>4n + 3</m>, atque
+                    <!-- page 144 (PDF 172) -->
+                    <m>\pm pR(T + 1)</m>, non potest esse <m>+(T + 1)Np</m>, siue <m>-(T + 1)Rp</m>.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Hic casus supra fuit quintus.
+        </p>
+        <p>
+            Sit vt supra <m>e^2 = p + fa</m> atque <m>e</m> par et <m>\lt a</m>.
+        </p>
+        <p>
+            I. Quando <m>e</m> per <m>p</m> non est diuisibilis, erit etiam <m>f</m> per <m>p</m> non diuisibilis. Praeterea autem erit <m>f</m> positiuus, formae <m>4n + 1</m> (siue <m>A</m>), atque <m>\lt a</m>; <m>+pRf</m>, adeoque (prop. 10 <xref ref="sectio4-art-132" text="custom">art. 132</xref>) <m>+fRp</m>. Sed est etiam <m>+faRp</m>, quare fiet <m>+aRp</m>, siue <m>-aNp</m>.
+        </p>
+        <p>
+            <!-- As printed: "(prop, 13 art 132)". -->
+            II. Quando <m>e</m> per <m>p</m> est diuisibilis, sit <m>e = pg</m>, atque <m>f = ph</m>. Erit itaque <m>g^2p = 1 + ha</m>. Tum <m>h</m> erit positiuus, formae <m>4n + 3</m> (<m>B</m>), et ad <m>p</m> et <m>g^2</m> primus. Porro <m>+g^2pRh</m>, adeoque <m>+pRh</m>; hinc fit (prop, 13 <xref ref="sectio4-art-132" text="custom">art 132</xref>) <m>-hRp</m>. At est <m>-haRp</m>, vnde fit <m>+aRp</m> atque <m>-aNp</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 139 -->
+    <section xml:id="sectio4-art-139">
+        <title/>
+        <!-- Original: "Casus tertius." (italic), art. 139; "(Supra casus secundus)." is set upright -->
+        <theorem xml:id="sectio4-theorem-casus-tertius">
+            <title>Casus tertius</title>
+            <statement>
+                <p>
+                    Quando <m>T + 1</m> est formae <m>4n + 1</m>, (<m>= a</m>), <m>p</m> eiusdem formae, atque <m>\pm pNa</m>: non potest esse <m>\pm aNp</m>. (Supra casus secundus).
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Capiatur aliquis numerus primus ipso <m>a</m> minor, cuius non-residuum sit <m>+a</m>, quales dari supra demonstrauimus (art. <xref ref="sectio4-art-125" text="custom">125</xref>, <xref ref="sectio4-art-129" text="custom">129</xref>). Sed hic duos casus seorsim considerare oportet, prout hic numerus primus fuerit formae <m>4n + 1</m> vel <m>4n + 3</m>; non enim demonstratum fuit, dari tales numeros primos <em>vtriusque</em> formae.
+        </p>
+        <p>
+            I. Sit iste numerus primus formae <m>4n + 1</m> et <m>= a'</m>. Tum erit <m>\pm a'Na</m> (<xref ref="sectio4-art-137" text="custom">art. 137</xref>) adeoque
+            <!-- page 145 (PDF 173) -->
+            <m>\pm a'pRa</m>. Sit igitur <m>e^2 \equiv a'p</m> (mod. <m>a</m>) atque <m>e</m> par, <m>\lt a</m>. Tunc iterum quatuor casus erunt distinguendi.
+            <ol marker="1)">
+                <li>
+                    <p>
+                        Quando <m>e</m> neque per <m>p</m> neque per <m>a'</m> est diuisibilis. Ponatur <m>e^2 = a'p \pm af</m>, signis ita acceptis vt <m>f</m> fiat positiuus. Tum erit <m>f \lt a</m>, ad <m>a'</m> et <m>p</m> primus atque pro signo superiori formae <m>4n + 3</m>, pro inferiori formae <m>4n + 1</m>. Designemus breuitatis gratia per <m>[x, y]</m> multitudinem factorum primorum numeri <m>y</m> quorum non-residuum est <m>x</m>. Tum erit <m>a'pRf</m> adeoque <m>[a'p, f] = 0</m>. Hinc erit <m>[f, a'p]</m> numerus par, (prop. 1, 3, <xref ref="sectio4-art-133" text="custom">art. 133</xref>.), i. e. aut <m>= 0</m> aut <m>= 2</m>. Quare erit <m>f</m> aut residuum vtriusque numerorum <m>a'</m>, <m>p</m>, aut neutrius. Illud autem est impossibile, quum <m>\pm af</m> sit residuum ipsius <m>a'</m>, atque <m>\pm aNa'</m> (hyp.); vnde fit <m>\pm fNa'</m>. Hinc <m>f</m> debet esse vtriusque numerorum <m>a'</m>, <m>p</m> non-residuum. At propter <m>\pm afRp</m> erit <m>\pm aNp</m>. <em>Q. E. D.</em>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <!-- As printed: "(prop, 1, 3, art. 153)"; the middle figure has the flag of a 5 on a zoom at 600 dpi. Art. 133 is meant, as in case 1); the link goes there. -->
+                        Quando <m>e</m> per <m>p</m>, neque vero per <m>a'</m> est diuisibilis, sit <m>e = gp</m>, atque <m>g^2p = a' \pm ah</m>, signo ita determinato, vt <m>h</m> fiat positiuus. Tum erit <m>h \lt a</m>, ad <m>a'</m>, <m>g</m>, et <m>p</m> primus, atque pro signo superiori formae <m>4n + 3</m>, pro inferiori vero formae <m>4n + 1</m>. Ex aequatione <m>g^2p = a' \pm ah</m> si per <m>p</m>, et <m>a'</m> multiplicatur, nullo negotio deduci potest, <m>pa'Rh \ldots (\alpha)</m>; <m>\pm ahpRa' \ldots (\beta)</m> <m>aa'hRp \ldots (\gamma)</m>. Ex (<m>\alpha</m>) sequitur <m>[pa', h] = 0</m>, adeoque (prop, 1, 3, <xref ref="sectio4-art-133" text="custom">art. 153</xref>) <m>[h, pa']</m> par, i. e. erit <m>h</m> non-residuum vel vtriusque <m>p</m>, <m>a'</m>, vel
+                        <!-- page 146 (PDF 174) -->
+                        <!-- As printed: "pro numeris p', a'". -->
+                        neutrius. <em>Priori in casu</em> ex (<m>\beta</m>) sequitur, <m>\pm apNa'</m>, et quum per hyp. sit <m>\pm aNa'</m>, erit <m>\pm pRa'</m>, Hinc per theor. fundam. quod pro numeris <m>p'</m>, <m>a'</m> ipso <m>T + 1</m> minoribus valet, <m>\pm a'Rp</m>. Hinc et ex eo quod <m>hNp</m>, fit per (<m>\gamma</m>) <m>\pm aNp</m> <em>Q. E. D.</em> <em>Posteriori casu</em> ex (<m>\beta</m>) sequitur <m>\pm apRa'</m>, hinc <m>\pm pNa'</m>, <m>\pm a'Np</m> hincque tandem et ex <m>hRp</m> fit ex (<m>\gamma</m>) <m>\pm aNp</m> <em>Q. E. D.</em>
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        Quando <m>e</m> per <m>a'</m> non autem per <m>p</m> est diuisibilis. Pro hoc casu demonstratio tantum non eodem modo procedit vt in praec., neminemque qui hanc penetrauit poterit morari.
+                    </p>
+                </li>
+                <li>
+                    <p>
+                        <!-- As printed: "esse aNa' iam in hypothesi aNp"; the Errata (p. 146, l. 17) exchange a' and p. -->
+                        Quando <m>e</m> tum per <m>a'</m> tum per <m>p</m> est diuisibilis adeoque etiam per productum <m>a'p</m> (numeros <m>a'</m>, <m>p</m> enim <em>inaequales</em> esse supponimus, quia alias id quod demonstrare operam damus, esse <m>aNa'</m> iam in hypothesi <m>aNp</m> contentum foret), sit <m>e = ga'p</m> atque <m>g^2a'p = 1 \pm ah</m>. Tum erit <m>h \lt a</m>, ad <m>a'</m> et <m>p</m> primus atque pro signo superiori formae <m>4n + 3</m>, pro inferiori formae <m>4n + 1</m>. Facile vero perspicitur, ex ista aequatione deduci posse haec <m>a'pRh</m>, <m>\pm ahpRa'</m>, <m>\pm aa'hRp</m>; quae cum iis quae in (2) inuenimus conueniunt. In reliquis autem demonstratio est eadem.
+                    </p>
+                </li>
+            </ol>
+        </p>
+        <p>
+            II. Quando iste numerus primus est formae <m>4n + 3</m>, demonstratio praecedenti tam similis est, vt eam apponere superfluum nobis visum sit. In eorum gratiam qui per se eam euoluere gestiunt (quod maxime commenda<!-- page 147 (PDF 175) -->mus), id tantum obseruamus, postquam ad talem aequationem <m>e^2 = bp \pm af</m> (designante <m>b</m> illum numerum primum) peruentum fuerit, ad perspicuitatem profuturum, si vtrumque signum seorsim consideretur.
+        </p>
+    </section>
+
+    <!-- Original: art. 140 -->
+    <section xml:id="sectio4-art-140">
+        <title/>
+        <!-- Original: "Casus quartus." (italic), art. 140; "(Casus sextus supra)." is set upright -->
+        <theorem xml:id="sectio4-theorem-casus-quartus">
+            <title>Casus quartus</title>
+            <statement>
+                <p>
+                    Quando <m>T + 1</m> est formae <m>4n + 1</m>, (<m>= a</m>), <m>p</m> formae <m>4n + 3</m>, atque <m>\pm pNa</m>, non poterit esse <m>+aRp</m>, siue <m>-aNp</m>. (Casus sextus supra).
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Etiam huius casus demonstrationem quum prorsus similis sit demonstrationi casus tertii breuitatis gratia omittimus.
+        </p>
+    </section>
+
+    <!-- Original: art. 141 -->
+    <section xml:id="sectio4-art-141">
+        <title/>
+        <!-- Original: "Casus quintus." (italic), art. 141; "(Casus tertius supra)." is set upright -->
+        <theorem xml:id="sectio4-theorem-casus-quintus">
+            <title>Casus quintus</title>
+            <statement>
+                <p>
+                    Quando <m>T + 1</m> est formae <m>4n + 3</m>, (<m>= b</m>), <m>p</m> eiusdem formae, atque <m>+pRb</m> (siue <m>-pNb</m>), nequit esse <m>+bRp</m>, siue <m>-bNp</m>. (Casus tertius supra).
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Sit <m>p \equiv e^2</m> (mod. <m>b</m>), atque <m>e</m> par et <m>\lt b</m>.
+        </p>
+        <p>
+            I. Quando <m>e</m> per <m>p</m> non est diuisibilis. Ponatur <m>e^2 = p + bf</m>, eritque <m>f</m> positiuus, formae <m>4n + 3</m>, <m>\lt b</m> atque ad <m>p</m> primus. Porro erit <m>pRf</m> adeoque per prop. 13. <xref ref="sectio4-art-132" text="custom">art 132</xref>, <m>-fRp</m>. Hinc et ex <m>+bfRp</m> fit <m>-bRp</m> adeoque <m>+bNp</m> <em>Q. E. D.</em>
+        </p>
+        <p>
+            II. Quando <m>e</m> per <m>p</m> est diuisibilis, sit <m>e = pg</m>, atque <m>ggp = 1 + bh</m>. Tum erit <m>h</m> formae <m>4n + 1</m> atque ad <m>p</m> primus, <m>p \equiv g^2p^2</m> (mod. <m>h</m>), adeoque <m>pRh</m>; hinc fit <m>+hRp</m> (prop.
+            <!-- page 148 (PDF 176) -->
+            <!-- "siue + bNp": a faint short stroke under the plus sign; read +, which the sense requires (−bRp, i.e. +bNp). -->
+            10 <xref ref="sectio4-art-132" text="custom">art. 132</xref>), vnde et ex <m>-bhRp</m> sequitur <m>-bRp</m>, siue <m>+bNp</m>. <em>Q. E. D.</em>
+        </p>
+    </section>
+
+    <!-- Original: art. 142 -->
+    <section xml:id="sectio4-art-142">
+        <title/>
+        <!-- Original: "Casus sextus." (italic), art. 142; "Supra casus septimus." is set upright -->
+        <theorem xml:id="sectio4-theorem-casus-sextus">
+            <title>Casus sextus</title>
+            <statement>
+                <p>
+                    Quando <m>T + 1</m> est formae <m>4n + 3</m>, (<m>= b</m>), <m>p</m> formae <m>4n + 1</m>, atque <m>pRb</m>, non poterit esse <m>\pm bNp</m>. Supra casus septimus.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- As printed: "Demontrationem". -->
+            Demontrationem praecedenti omnino similem, omittimus.
+        </p>
+    </section>
+
+    <!-- Original: art. 143 -->
+    <section xml:id="sectio4-art-143">
+        <title/>
+        <!-- Original: "Casus septimus." (italic), art. 143; "(Casus quartus supra)" is set upright -->
+        <theorem xml:id="sectio4-theorem-casus-septimus">
+            <title>Casus septimus</title>
+            <statement>
+                <p>
+                    Quando <m>T + 1</m> est formae <m>4n + 3</m>, (<m>= b</m>), <m>p</m> eiusdem formae atque <m>+pNb</m> siue <m>-pRb</m>, non poterit esse <m>+bNp</m> siue <m>-bRp</m>. (Casus quartus supra)
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Sit <m>-p \equiv e^2</m> (mod. <m>b</m>), atque <m>e</m> par et <m>\lt b</m>.
+        </p>
+        <p>
+            I. Quando <m>e</m> per <m>p</m> non diuisibilis. Sit <m>-p = e^2 - bf</m> eritque <m>f</m> positiuus, formae <m>4n + 1</m>, ad <m>p</m> primus ipsoque <m>b</m> minor (etenim <m>e</m> certo non maior quam <m>b - 1</m>, <m>p \lt b - 1</m>, quare erit <m>bf = e^2 + p \lt b^2 - b</m>. i. e. <m>f \lt b - 1</m>). Porro erit <m>-pRf</m>, hinc (prop. 10 <xref ref="sectio4-art-132" text="custom">art. 132</xref>) <m>+fRp</m>, vnde et ex <m>+bfRp</m> fit <m>+bRp</m>, siue <m>-bNp</m>.
+        </p>
+        <p>
+            <!-- As printed: "Porro erit pRh" and "equitur"; the Errata (p. 148, l. 3 a calce and l. pen.) read "− pRh" and "sequitur". -->
+            II. Quando <m>e</m> per <m>p</m> est diuisibilis, sit <m>e = pg</m>, atque <m>g^2p = -1 + bh</m>. Tum erit <m>h</m> positiuus, formae <m>4n + 3</m>, ad <m>p</m> primus et <m>\lt b</m>. Porro erit <m>pRh</m>, vnde fit (prop. 14 <xref ref="sectio4-art-132" text="custom">art 132</xref>) <m>+hRp</m>. Hinc et ex <m>bRp</m> equitur <m>+bRp</m> siue <m>-bNp</m>. <em>Q. E. D.</em>
+        </p>
+    </section>
+
+    <!-- Original: art. 144 -->
+    <section xml:id="sectio4-art-144">
+        <title/>
+        <!-- page 149 (PDF 177) -->
+        <!-- Original: "Casus octauus." (italic), art. 144; "Casus vltimus supra." is set upright -->
+        <theorem xml:id="sectio4-theorem-casus-octauus">
+            <title>Casus octauus</title>
+            <statement>
+                <p>
+                    Quando <m>T + 1</m> est formae <m>4n + 3</m>, (<m>= b</m>), <m>p</m> formae <m>4n + 1</m>, atque <m>+pNb</m> siue <m>-pRb</m>, non poterit esse <m>\pm bRp</m>. Casus vltimus supra.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Demonstratio perinde procedit vt in casu praecedente.
+        </p>
+    </section>
+
+    <!-- Original: art. 145 -->
+    <section xml:id="sectio4-art-145">
+        <title/>
+        <p>
+            <!-- "art. 137 . 144": the mark between the numbers is a small blot, read as a dash (the range of articles). As printed: "demonstratos". -->
+            In demonstrat. praec. semper pro <m>e</m> valorem parem accepimus (art. <xref ref="sectio4-art-137" text="custom">137</xref><ndash/><xref ref="sectio4-art-144" text="custom">144</xref>); obseruare conuenit, etiam valorem imparem adhiberi potuisse, sed tum plures adhuc distinctiones introducendae fuissent. Qui his disquisitionibus delectantur, haud inutile facient, si vires suas in euolutione horum casuum exercitent. Praeterea theoremata ad residua <m>+2</m> et <m>-2</m> pertinentia tunc supponi debuissent; quum vero nostra demonstratio absque his theorematibus sit perfecta, nouam hinc methodum nanciscimur, illa demonstrandi. Quae minime est contemnenda, quum methodi, quibus supra pro demonstratione theorematis, <m>\pm 2</m> esse residuum cuiusuis numeri primi formae <m>8n + 1</m>, vsi sumus, minus directae videri possint. Reliquos casus (qui ad numeros primos formarum <m>8n + 3</m>, <m>8n + 5</m>, <m>8n + 7</m> spectant) per methodus supra traditas demonstratos, illudque theorema tantummodo per inductionem inuentum esse supponemus; hanc autem inductionem per sequentes reflexiones ad certitudinis gradum euehemus.
+        </p>
+        <p>
+            Si <m>\pm 2</m> omnium numerorum primorum formae <m>8n + 1</m> residuum non esset, ponatur
+            <!-- page 150 (PDF 178) -->
+            minimus primus huius formae, cuius non-residuum <m>\pm 2</m>, <m>= a</m>, ita vt pro omnibus primis ipso <m>a</m> minoribus theorema valeat. Tum accipiatur numerus aliquis primus <m>\lt \frac{1}{2}a</m>, cuius non-residuum <m>a</m> (qualem dari ex <xref ref="sectio4-art-129" text="custom">art. 129</xref> facile deducitur). Sit hic <m>= p</m> eritque per theor. fund. <m>pNa</m>. Hinc fit <m>\pm 2pRa</m>. <mdash/> Sit itaque <m>e^2 \equiv 2p</m> (mod. <m>a</m>) ita vt <m>e</m> sit impar atque <m>\lt a</m>. Tum duo casus erunt distinguendi.
+        </p>
+        <p>
+            I. Quando <m>e</m> per <m>p</m> non est diuisibilis. Sit <m>e^2 = 2p + aq</m> eritque <m>q</m> positiuus, formae <m>8n + 7</m> vel formae <m>8n + 3</m>, (prout <m>p</m> est formae <m>4n + 1</m> vel <m>4n + 3</m>), <m>\lt a</m>, atque per <m>p</m> non diuisibilis. Iam omnes factores primi ipsius <m>q</m> in quatuor classes distribuantur, sint scilicet <m>e</m> formae <m>8n + 1</m>, <m>f</m> formae <m>8n + 3</m>, <m>g</m> formae <m>8n + 5</m>, <m>h</m> formae <m>8n + 7</m>; productum e factoribus primae classis sit <m>E</m>, producta e factoribus secundae, tertiae, quartae classis respectiue, <m>F</m>, <m>G</m>, <m>H</m><!-- Original: footnote *) --><fn>Si ex aliqua classe nulli factores adessent, loco producti ex his 1 scribere oporteret.</fn>. His ita factis, consideremus <em>primo</em> casum vbi <m>p</m> est formae <m>4n + 1</m>, siue <m>q</m> formae <m>8n + 7</m>. Tum facile perspicitur fore <m>2RE</m>, <m>2RH</m>, vnde <m>pRE</m>, <m>pRH</m>, hincque tandem <m>ERp</m>, <m>HRp</m>. Porro erit 2 non-residuum cuiusuis factoris formae <m>8n + 3</m> aut <m>8n + 5</m>, adeoque etiam <m>p</m>; hinc quiuis talis factor non-residuum ipsius <m>p</m>; vnde facile concluditur <m>FG</m> fore ipsius <m>p</m> residuum, si <m>f + g</m> fuerit par, non-residuum, si <m>f + g</m> fuerit impar. At <m>f + g</m> impar esse non potest; facile enim perspicietur omnes casus enumerando, <m>EFGH</m> siue <m>q</m> fieri
+            <!-- page 151 (PDF 179) -->
+            vel formae <m>8n + 3</m> vel <m>8n + 5</m>, si fuerit <m>f + g</m> impar, quidquid sint singuli <m>e</m>, <m>f</m>, <m>g</m>, <m>h</m>. contra hyp. Erit igitur <m>FGRp</m>, <m>EFGHRp</m>, siue <m>qRp</m>, hincque tandem, propter <m>aqRp</m>, <m>aRp</m> <em>contra hyp.</em> <em>Secundo</em> quando <m>p</m> est formae <m>4n + 3</m>, simili modo ostendi potest, fore <m>pRE</m> adeoque <m>ERp</m>, <m>-pRF</m> adeoque <m>FRp</m>, tandem <m>g + h</m> parem hincque <m>GHRp</m>, vnde tandem sequitur <m>qRp</m>, <m>aRp</m> <em>contra hyp.</em>
+        </p>
+        <p>
+            II. Quando <m>e</m> per <m>p</m> diuisibilis, demonstratio simili modo adornari, et a peritis (quibus solis hic articulus est scriptus) haud difficulter euolui poterit. Nos breuitatis gratia eam omittimus.
+        </p>
+    </section>
+
+    <!-- Original: art. 146 -->
+    <section xml:id="sectio4-art-146">
+        <title/>
+        <p>
+            Per theorema fundamentale atque propositiones ad residua <m>-1</m> et <m>\pm 2</m> pertinentes semper determinari potest vtrum numerus quicunque datus numeri primi dati residuum sit an non-residuum. At haud inutile erit, reliqua etiam quae supra tradidimus hic iterum in conspectum producere, vt omnia coniuncta habeantur quae sunt necessaria ad solutionem
+        </p>
+        <!-- Original: "PROBLEMATIS:" in small capitals, the last word of the sentence before, followed by the italic statement, art. 146 -->
+        <problem xml:id="sectio4-problem-relatio">
+            <title>Problematis</title>
+            <statement>
+                <p>
+                    Propositis duobus numeris quibuscunque <m>P</m>, <m>Q</m>, inuenire, vtrum alter <m>Q</m>, alterius <m>P</m> residuum sit an non-residuum.
+                </p>
+            </statement>
+            <!-- Original: "Sol." -->
+            <solution>
+                <p>
+                    I. Sit <m>P = a^{\alpha}b^{\beta}c^{\gamma}</m> etc. designantibus <m>a</m>, <m>b</m>, <m>c</m> etc. numeros primos inaequales positiue acceptos (nam <m>P</m> manifesto absolute est sumendus). Breuitatis gratia in hoc art. <em>relationem</em> duorum numerorum <m>x</m>, <m>y</m> simpliciter di<!-- page 152 (PDF 180) -->cemus eam quatenus prior <m>x</m> posterioris <m>y</m> residuum est vel non-residuum. Pendet igitur relatio ipsorum <m>Q</m>, <m>P</m> a relationibus ipsorum <m>Q, a^{\alpha}</m> <m>Q, b^{\beta}</m> etc. (<xref ref="sectio4-art-105" text="custom">art. 105</xref>).
+                </p>
+                <p>
+                    II. Vt relatio ipsorum <m>Q, a^{\alpha}</m> (de reliquis enim <m>Q, b^{\beta}</m> etc. idem valet) innotescat, duo casus distinguendi.
+                </p>
+                <p>
+                    1. Quando <m>Q</m> per <m>a</m> est diuisibilis. Ponatur <m>Q = Q'a^e</m>, ita vt <m>Q'</m> per <m>a</m> non sit diuisibilis. Tunc si <m>e = \alpha</m> vel <m>e \gt \alpha</m>, erit <m>QRa^{\alpha}</m>; si vero <m>e \lt \alpha</m> atque impar, erit <m>QNa^{\alpha}</m>: tandem si <m>e \lt \alpha</m> atque par, habebit <m>Q</m> ad <m>a^{\alpha}</m> eandem relationem quam habet <m>Q'</m> ad <m>a^{\alpha - e}</m>. Reductus est itaque hic casus ad
+                </p>
+                <p>
+                    2. Quando <m>Q</m> per <m>a</m> non est diuisibilis. Hic denuo duos casus distinguimus.
+                </p>
+                <p>
+                    (<m>A</m>) Quando <m>a = 2</m>. Tunc semper erit <m>QRa^{\alpha}</m>, quando <m>\alpha = 1</m>; quando vero <m>\alpha = 2</m>, requiritur, vt sit <m>Q</m> formae <m>4n + 1</m>; denique quando <m>\alpha = 3</m> vel <m>\gt 3</m>. <m>Q</m> debet esse formae <m>8n + 1</m>. Quae conditio si locum habet, erit <m>QRa^{\alpha}</m>.
+                </p>
+                <p>
+                    (<m>B</m>) Quando <m>a</m> est alius numerus primus. Tunc <m>Q</m> ad <m>a^{\alpha}</m> eandem relationem habebit quam habet ad <m>a</m>. (V. <xref ref="sectio4-art-101" text="custom">art. 101</xref>).
+                </p>
+                <p>
+                    III. Relatio numeri cuiuscunque <m>Q</m> ad numerum primum <m>a</m> (imparem) ita inuestigatur.
+                    <!-- page 153 (PDF 181) -->
+                    Quando <m>Q \gt a</m>, substituatur loco ipsius <m>Q</m> ipsius residuum minimum positiuum secundum modulum <m>a</m><!-- Original: footnote *) --><fn><em>Residuum</em> in signific. <xref ref="sectio1-art-4" text="custom">art. 4</xref>. <mdash/> Plerumque praestat residuum <em>absolute</em> minimum accipere.</fn>. Hoc ad <m>a</m> eandem relationem habebit quam habet <m>Q</m>.
+                </p>
+                <p>
+                    Porro resoluatur <m>Q</m>, siue numerus ipsius loco assumtus, in factores suos primos <m>p</m>, <m>p'</m>, <m>p''</m> etc., quibus adiungendus factor <m>-1</m>, quando <m>Q</m> est negatiuus. Tum constat relationem ipsius <m>Q</m> ad <m>a</m> pendere a relationibus singulorum <m>p</m>, <m>p'</m>, <m>p''</m> etc. ad <m>a</m>. Scilicet si inter illos factores sunt <m>2m</m> non-residua ipsius <m>a</m> erit <m>QRa</m>, si vero <m>2m + 1</m>, erit <m>QNa</m>. Facile autem perspicitur, si inter factores <m>p</m>, <m>p'</m>, <m>p''</m> etc., bini aut quaterni aut seni aut generaliter <m>2k</m> aequales occurrant hos tuto eiici posse.
+                </p>
+                <p>
+                    <!-- As printed: "tractando numerus a, p". -->
+                    IV. Si inter factores <m>p</m>, <m>p'</m>, <m>p''</m> reperiuntur <m>-1</m> et 2, horum relatio ad <m>a</m> ex artt. <xref ref="sectio4-art-108" text="custom">108</xref>, <xref ref="sectio4-art-112" text="custom">112</xref>, <xref ref="sectio4-art-113" text="custom">113</xref>, <xref ref="sectio4-art-114" text="custom">114</xref> inueniri potest. Reliquorum autem relatio ad <m>a</m> pendet a relatione ipsius <m>a</m> ad ipsos (<em>theor. fund.</em>, atque propp. <xref ref="sectio4-art-131" text="custom">art. 131</xref>). Sit <m>p</m> vnus ex ipsis, inuenieturque, (tractando numerus <m>a</m>, <m>p</m> eodem modo vt antea <m>Q</m> et <m>a</m> illis respectiue maiores) relationem ipsius <m>a</m> ad <m>p</m> aut per artt. <xref ref="sectio4-art-108" text="custom">108</xref><ndash/><xref ref="sectio4-art-114" text="custom">114</xref> determinari posse (si scilicet residuum minimum ipsius <m>a</m> (mod. <m>p</m>) nullos factores primos impares habeat), aut insuper a relatione ipsius <m>p</m> ad numeros quosdam primos ipso <m>p</m> minores pendere. Idem valet de reliquis factoribus <m>p'</m>, <m>p''</m> etc. Facile
+                    <!-- page 154 (PDF 182) -->
+                    iam perspicitur per continuationem huius operationes tandem ad numeros peruentum iri quorum relationes per propp. artt. <xref ref="sectio4-art-108" text="custom">108</xref><ndash/><xref ref="sectio4-art-114" text="custom">114</xref> determinari possint. Per exemplum haec clariora fient.
+                </p>
+            </solution>
+        </problem>
+        <!-- Original: "Ex." run-in, art. 146 -->
+        <example xml:id="sectio4-example-453-1236">
+            <p>
+                <!-- In "−20 = −1. 2. 2. 5" the minus before 1 is faint (a short speck). -->
+                Quaeritur relatio numeri <m>+453</m> ad 1236. Est <m>1236 = 4 \cdot 3 \cdot 103</m>; <m>+453R4</m> per II. 2 (<m>A</m>); <m>+453R3</m> per II. 1. Superest igitur vt relatio ipsius <m>+453</m> ad 103 exploretur. Eadem autem erit quam habet <m>+41</m> (<m>\equiv 453</m>, mod. 103) ad 103; eadem ipsius <m>+103</m> ad 41 (<em>theor. fund.</em>), siue ipsius <m>-20</m> ad 41. At est <m>-20R41</m>; namque <m>-20 = -1 \cdot 2 \cdot 2 \cdot 5</m>; <m>-1R41</m>, (<xref ref="sectio4-art-108" text="custom">art. 108</xref>); atque <m>+5R41</m> ideo quod <m>41 \equiv 1</m> adeoque ipsius 5 residuum est (theor. fund.). Hinc sequitur <m>+453R103</m>, hincque tandem <m>+453R1236</m>. Est autem reuera <m>453 \equiv 297^2</m> (mod. 1236).
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 147 -->
+    <section xml:id="sectio4-art-147">
+        <title/>
+        <p>
+            Proposito numero quocunque <m>A</m>, <em>formulae</em> certae exhiberi possunt, sub quibus omnes numeri ad <m>A</m> primi quorum residuum est <m>A</m> continentur, siue omnes qui esse possunt <em>diuisores</em> numerorum formae <m>xx - A</m> (designante <m>xx</m> quadratum indeterminatum)<!-- Original: footnote *) --><fn>Huiusmodi numeros simpliciter <em>diuisores ipsius <m>xx - A</m></em> dicemus vnde sponte patet quid sint <em>non-diuisores</em>.</fn>. Sed breuitatis gratia ad eos tantum diuisores respiciemus, qui sunt impares atque ad <m>A</m> primi, quum ad hos casus reliqui facile reduci possint.
+        </p>
+        <p>
+            <!-- page 155 (PDF 183) -->
+            <!-- As printed: "in aliqua formarum primorum continentur"; the Errata (p. 155, l. 22) read "priorum". -->
+            Sit primo <m>A</m> aut numerus primus positiuus formae <m>4n + 1</m>, aut negatiuus formae <m>4n - 1</m>. Tum secundum theorema fundamentale omnes numeri primi, qui, positiue sumti, sunt residua ipsius <m>A</m>, erunt diuisores ipsius <m>xx - A</m>: omnes autem numeri primi (excepto numero 2 qui semper est diuisor) qui ipsius <m>A</m> sunt non residua erunt non diuisores ipsius <m>xx - A</m>. Sint omnia residua ipsius <m>A</m> ipso <m>A</m> minora (exclusa cifra), <m>r</m>, <m>r'</m> <m>r''</m> etc. omnia non-residua vero <m>n</m>, <m>n'</m> <m>n''</m> etc. Tum quiuis numerus primus, in aliqua formarum <m>Ak + r</m>, <m>Ak + r'</m>, <m>Ak + r''</m> etc. contentus, erit diuisor ipsius <m>xx - A</m>, quiuis autem primus in aliqua formarum <m>Ak + n</m>, <m>Ak + n'</m> etc. contentus non-diuisor erit, designante <m>k</m> numerum integrum indeterminatum. Illas formas dicimus <em>formas diuisorum ipsius <m>xx - A</m></em>, has vero <em>formas non-diuisorum</em>. Vtrorumque multitudo erit <m>\frac{1}{2}(A - 1)</m>. Porro si <m>B</m> est numerus compositus impar atque <m>ARB</m>, omnes factores primi ipsius <m>B</m> in aliqua formarum primorum continentur adeoque etiam <m>B</m>. Quare <em>quiuis</em> numerus impar in forma non-diuisorum contentus, erit non-diuisor formae <m>xx - A</m>. Sed hoc theorema conuertere non licet; nam si <m>B</m> est non-diuisor compositus impar formae <m>xx - A</m>, inter factores primos ipsius <m>B</m> aliqui non-diuisores erunt, quorum multitudo si est <em>par</em>, <m>B</m> nihilominus in aliqua forma diuisorum reperietur, V. <xref ref="sectio4-art-99" text="custom">art. 99</xref>.
+        </p>
+        <!-- Original: "Ex." run-in, art. 147 -->
+        <example xml:id="sectio4-example-minus-11">
+            <p>
+                Hoc modo pro <m>A = -11</m> formae diuisorum ipsius <m>xx + 11</m> inueniuntur hae;
+                <!-- page 156 (PDF 184) -->
+                <m>11k + 1</m>, 3, 4, 5, 9, formae non diuisorum autem erunt <m>11k + 2</m>, 6, 7, 8, 10. Erit itaque <m>-11</m> non-residuum omnium numerorum imparium, qui in aliqua posteriorum formarum continentur, residuum autem omnium primorum ad aliquam priorum pertinentium.
+            </p>
+        </example>
+        <p>
+            Similes formae dantur pro diuisoribus atque non-diuisoribus ipsius <m>xx - A</m>, quemcunque numerum designet <m>A</m>. Sed facile perspicitur, eos ipsius <m>A</m> valores tantummodo considerari oportere, qui per nullum quadratum sint diuisibiles; patet enim si fuerit <m>A = a^2A'</m>, omnes diuisores<!-- Original: footnote *) --><fn>Nempe qui sint primi ad <m>A</m>.</fn> ipsius <m>xx - A</m> etiam fore diuisores ipsius <m>xx - A'</m>, similiterque non-diuisores. <mdash/> Distinguemus autem tres casus, 1) quando <m>A</m> est formae <m>+(4n + 1)</m> vel <m>-(4n - 1)</m>. 2) quando <m>A</m> est formae <m>-(4n + 1)</m> vel <m>+(4n - 1)</m>. 3) quando <m>A</m> est par siue formae <m>\pm(4n + 2)</m>
+        </p>
+    </section>
+
+    <!-- Original: art. 148 -->
+    <section xml:id="sectio4-art-148">
+        <title/>
+        <p>
+            <em>Casus primus</em>, quando <m>A</m> est formae <m>+(4n + 1)</m> vel <m>-(4n - 1)</m>. Resoluatur <m>A</m> in factores suos primos, tribuaturque iis qui sunt formae <m>4n + 1</m> signum positiuum, iis vero qui sunt formae <m>4n - 1</m> signum negatiuum (vnde fiet productum ex ipsis <m>= A</m>). Sint hi factores <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> etc. Distribuantur omnes numeri ipso <m>A</m> minores et ad <m>A</m> primi in duas classes, et quidem in primam classem omnes nu<!-- page 157 (PDF 185) -->meri qui sunt nullius ex numeris <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> etc. non-residua, aut duorum, aut quatuor aut generaliter multitudinis paris; in secundam vero ii, qui sunt non-residua vnius ex numeris <m>a</m>, <m>b</m>, <m>c</m> etc. aut trium etc. aut generaliter multitudinis imparis. Designentur priores per <m>r</m>, <m>r'</m> <m>r''</m>, etc. posteriores per <m>n</m>, <m>n'</m>, <m>n''</m> etc. Tum formae <m>Ak + r</m>, <m>Ak + r'</m> <m>Ak + r''</m> etc. erunt formae diuisorum ipsius <m>xx - A</m>, formae vero <!-- As printed: "Ak − n, Ak − n'" (minus signs). --><m>Ak - n</m>, <m>Ak - n'</m> etc. erunt formae non-diuisorum ipsius <m>xx - A</m> (<em>i. e. numerus quicunque primus, praeter 2, erit diuisor aut non diuisor ipsius <m>xx - A</m> prout in aliqua formarum priorum aut posteriorum continetur</em>). Si enim <m>p</m> est numerus primus positiuus atque alicuius ex numeris <m>a</m>, <m>b</m>, <m>c</m> etc. residuum vel non-residuum, hic ipse numerus ipsius <m>p</m> residuum vel non-residuum erit (theor. fund.). Quare si inter numeros <m>a</m>, <m>b</m>, <m>c</m> etc. sunt <m>m</m>, quorum non-residuum est <m>p</m>, totidem erunt non-residua ipsius <m>p</m>, adeoque si <m>p</m> in aliqua formarum priorum continetur, erit <m>m</m> par et <m>ARp</m>, si vero in aliqua posteriorum, erit <m>m</m> impar atque <m>ANp</m>.
+        </p>
+        <!-- Original: "Ex." run-in, art. 148 -->
+        <example xml:id="sectio4-example-105">
+            <p>
+                <!-- As printed: "(qui sunt non-residua numerorum 3, 5;" without the closing parenthesis. -->
+                Sit <m>A = +105</m>, <m>= -3 \times +5 \times -7</m>. Tum numeri <m>r</m>, <m>r'</m>, <m>r''</m>, etc. erunt hi: 1, 4, 16, 46, 64, 79, (qui sunt non-residua nullius numerorum 3, 5, 7); 2, 8, 23, 32, 53, 92 (qui sunt non-residua numerorum 3, 5; 26, 41, 59, 89, 101, 104 (qui sunt non residua numerorum 3, 7); 13, 52, 73, 82, 97, 103 (qui sunt non-residua numerorum 5, 7). <mdash/> Numeri autem <m>n</m>, <m>n'</m>, <m>n''</m> etc. erunt hi: 11, 29, 44, 71, 74, 86; 22, 37, 43, 58, 67, 88; 19, 31, 34, 61, 76, 94; 17, 38, 47, 62, 68,
+                <!-- page 158 (PDF 186) -->
+                83. Seni primi sunt non-residua ipsius 3, seni posteriores non-residua ipsius 5, tum sequuntur non-residua ipsius 7, tandem ii qui sunt non-residua omnium trium simul.
+            </p>
+        </example>
+        <p>
+            <!-- As printed: "Scilicet posterior ... posterior vero" (posterior twice) and "ungendo". -->
+            Facile ex combinationum theoria atque artt. 32<!-- XREF: sectio2, art. 32 -->, <xref ref="sectio4-art-96" text="custom">96</xref> deducitur, numerorum <m>r</m>, <m>r'</m>, <m>r''</m> etc. multitudinem fore <m>= t(1 + \frac{l \cdot l - 1}{1 \cdot 2} + \frac{l \cdot l - 1 \cdot l - 2 \cdot l - 3}{1 \cdot 2 \cdot 3 \cdot 4} \ldots)</m>, numerorum <m>n</m>, <m>n'</m>, <m>n''</m> etc. multitudinem <m>= t(l + \frac{l \cdot l - 1 \cdot l - 2}{1 \cdot 2 \cdot 3} + \frac{l \cdot l - 1 \ldots l - 4}{1 \cdot 2 \ldots 5} \ldots)</m>, vbi <m>l</m> designat multitudinem numerorum <m>a</m>, <m>b</m>, <m>c</m> etc.; <m>t = 2^{-l}(a - 1)(b - 1)(c - 1)</m> etc., et vtraque series continuanda donec abrumpatur. (Dabuntur scilicet <m>t</m> numeri, qui sunt residua omnium <m>a</m>, <m>b</m>, <m>c</m> etc. <m>\frac{t \cdot l \cdot l - 1}{1 \cdot 2}</m>, qui sunt non-residua duorum etc. sed demonstrationem hanc fusius explicare breuitas non permittit). Vtriusque autem seriei summa<!-- Original: footnote *) --><fn>Neglecto factore <m>t</m>.</fn> est <m>= 2^{l - 1}</m>. Scilicet posterior prodit ex hac <m>1 + (l - 1) + \frac{l - 1 \cdot l - 2}{1 \cdot 2}</m> etc. iungendo terminum secundum et tertium, quartum et quintum etc. posterior vero ex eadem ungendo terminum primum atque secundum, tertium et quartum etc. Dabuntur
+            <!-- page 159 (PDF 187) -->
+            itaque tot formae diuisorum ipsius <m>xx - A</m>, quot dantur formae non-diuisorum, scilicet <m>\frac{1}{2}(a - 1)(b - 1)(c - 1)</m> etc.
+        </p>
+    </section>
+
+    <!-- Original: art. 149 -->
+    <section xml:id="sectio4-art-149">
+        <title/>
+        <p>
+            <!-- As printed: "tertinm" (a turned u), "in art praec.", "in forme 4n + 1". In "−(4n − 1)" and in "xx − Q simulque in forma 4n + 3" the minus sign did not print; it is supplied from the parallel expressions. -->
+            <em>Casum secundum et tertinm</em> hic simul contemplari possumus. Poterit scilicet <m>A</m> semper hic poni <m>= (-1)Q</m>, aut <m>= (+2)Q</m> aut <m>= (-2)Q</m>, designante <m>Q</m> numerorum formae <m>+(4n + 1)</m>, aut <m>-(4n - 1)</m>, quales in art <xref ref="sectio4-art-148" text="custom">praec.</xref> consideramus. Sit generaliter <m>A = \alpha Q</m>. ita vt sit <m>\alpha</m> aut <m>= -1</m>, aut <m>= \pm 2</m>. Tum erit <m>A</m> residuum omnium numerorum, quorum residuum est aut vterque <m>\alpha</m> et <m>Q</m>, aut neuter; non-residuum autem omnium, quorum non residuum alteruter tantum numerorum <m>\alpha</m>, <m>Q</m>. Hinc formae diuisorum ac non-diuisorum ipsius <m>xx - A</m> facile deriuantur. Si <m>\alpha = -1</m> distribuantur omnes numeri ipso <m>4A</m> minores ad ipsumque primi in duas classes, in priorem ii, qui sunt in aliqua forma diuisorum ipsius <m>xx - Q</m>, simulque in forme <m>4n + 1</m>, iique, qui sunt in aliqua forma non-diuisorum ipsius <m>xx - Q</m> simulque in forma <m>4n + 3</m>; in posteriorem reliqui. Sint priores <m>r</m>, <m>r'</m>, <m>r''</m> etc., posteriores <m>n</m>, <m>n'</m>, <m>n''</m> etc., eritque <m>A</m> residuum omnium numerorum primorum in aliqua formarum <m>4Ak + r</m>, <m>4Ak + r'</m>, <m>4Ak + r''</m> etc. contentorum, non-residuum autem omnium primorum in aliqua formarum <m>4Ak + n</m>, <m>4Ak + n'</m> etc. contentorum. <mdash/> Si <m>\alpha = \pm 2</m>, distribuantur omnes numeri ipso <m>8Q</m> minores ad ipsumque primi in duas classes, in primam ii, qui continentur in aliqua forma diuisorum ipsius <m>xx - Q</m> simulque in aliqua formarum <m>8n + 1</m>, <m>8n</m>
+            <!-- page 160 (PDF 188) -->
+            <m>+ 7</m> pro signo superiori, vel formarum <m>8n + 1</m>, <m>8n + 3</m> pro inferiori, iique qui contenti sunt in aliqua forma non-diuisorum ipsius <m>xx - Q</m> simulque in aliqua harum <m>8n + 3</m>, <m>8n + 5</m> pro signo superiori, vel harum <m>8n + 5</m>, <m>8n + 7</m> pro inferiori, <mdash/> in secundam reliqui. Tum designatis numeris classis prioris per <m>r</m>, <m>r'</m>, <m>r''</m> etc., numerisque classis posterioris per <m>n</m>, <m>n'</m>, <m>n''</m> etc. <m>\pm 2Q</m> erit residuum omnium numerorum primorum in aliqua formarum <m>8Qk + r</m>, <m>8Qk + r'</m>, <m>8Qk + r''</m> etc. contentorum, omnium autem primorum in aliqua formarum <m>8Qk + n</m>, <m>8Qk + n'</m>, <m>8Qk + n''</m> etc. non-residuum. Ceterum facile demonstrari potest, etiam hic totidem formas diuisorum ipsius <m>xx - A</m> datum iri ac non-diuisorum.
+        </p>
+        <!-- Original: "Ex." run-in, art. 149 -->
+        <example xml:id="sectio4-example-plus-10">
+            <p>
+                Hoc modo inuenitur <m>+10</m> esse residuum omnium numerorum primorum in aliqua formarum <m>40k + 1</m>, 3, 9, 13, 27, 31, 37, 39, contentorum, non-residuum vero omnium primorum, qui sub aliqua formarum <m>40k + 7</m>, 11, 17, 19, 21, 23, 29, 33 continentur.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 150 -->
+    <section xml:id="sectio4-art-150">
+        <title/>
+        <p>
+            Formae hae plures habent proprietates satis memorabiles, quarum tamen vnam tantummodo apponimus. Si <m>B</m> est numerus compositus ad <m>A</m> primus, inter cuius factores primos occurrunt <m>2m</m>, qui in aliqua forma non-diuisorum ipsius <m>xx - A</m> continentur, <m>B</m> in aliqua forma diuisorum ipsius <m>xx - A</m> contentus erit; si vero multitudo factorum primorum ipsius <m>B</m> in aliqua forma non-diuisorum ipsius
+            <!-- page 161 (PDF 189) -->
+            <!-- As printed. The Errata (p. 161, l. 1) supply the words that fell out: "xx − A contentorum impar est, B quoque in forma non diuisorum contentus erit." -->
+            <m>xx - A</m> contentus erit. Demonstrationem quae non est difficilis omittimus. Hinc vero sequitur, non modo quemuis numerum primum sed etiam quemuis compositum imparem ad <m>A</m> primum, qui in aliqua forma non-diuisorum contineatur, non-diuisorem fore; necessario enim aliquis factor primus talis numeri debet esse non-diuisor.
+        </p>
+    </section>
+
+    <!-- Original: art. 151 -->
+    <section xml:id="sectio4-art-151">
+        <title/>
+        <p>
+            Theorema fundamentale, quod sane inter elegantissima in hoc genere est referendum, in eadem forma simplici, in qua supra propositum est, a nemine hucusque fuit prolatum. Quod eo magis est mirandum, quum aliae quaedam propositiones illi superstruendae ex quibus ad illud facile reueniri potuisset, ill. Eulero iam innotuerint. Formas certas dari, in quibus omnes diuisores primi numerorum formae <m>xx - A</m> contineantur, aliasque in quibus omnes non-diuisores primi numerorum eiusdem formae sint comprehensi, ita vt hae illas excludant, nouerat, methodumque illas formas inueniendi eruerat: sed omnes ipsius conatus ad demonstrationem perueniendi semper irriti fuerunt, veritatique illi per inductionem inuentae maiorem tantummodo verisimilitudinem conciliauerunt. In aliqua quidem tractatione, <articletitle>Nouae demonstrationes circa diuisores numerorum formae <m>xx + nyy</m></articletitle>, quae in Acad. Petrop. recitata est 1775 Nou. 20, et post mortem viri summi in <pubtitle>T. I. Nou. Act.</pubtitle> huius Ac. p. 47 sqq. est conseruata, voti se compotem credidisse videtur: sed hic error irrepsit, scilicet p. 65. <em>tacite</em> supposuit, formas tales diuisorum
+            <!-- page 162 (PDF 190) -->
+            et non-diuisorum exstare<!-- Original: footnote *) --><fn>Nempe dari numeros <m>r</m>, <m>r'</m>, <m>r''</m> etc.; <m>n</m>, <m>n'</m>, <m>n''</m> etc omnes diuersos et <m>\lt 4A</m> tales vt omnes diuisores primi ipsius <m>xx - A</m> sub aliqua formarum <m>4Ak + r</m>, <m>4Ak + r'</m> etc. contineatur, omnesque non-diuisores primi sub aliqua harum <m>4Ak + n</m>, <m>4Ak + n'</m> etc. (designante <m>k</m> numerum indeterminatum).</fn>, vnde non difficile erat <em>quales</em> esse debeant deriuare: methodus autem qua vsus est ad comprobationem illius suppositionis haud idonea videtur. In alio schediasmate, <articletitle>De criteriis aequationis <m>fxx + gyy = hzz</m> vtrumque resolutionem admittat necne</articletitle>, <pubtitle>Opusc. Anal.</pubtitle> T. I. (vbi <m>f</m>, <m>g</m>, <m>h</m> sunt dati, <m>x</m>, <m>y</m>, <m>z</m> indeterminati) per inductionem inuenit, si aequatio pro aliquo valore ipsius <m>h = s</m> solubilis sit, eandem pro quouis alio valore ipsi <m>s</m> secundum mod. <m>4fg</m> congruo, siquidem sit numerus primus, solubilem fore, ex qua propositione suppositio de qua diximus haud difficile demonstrari potest. Sed etiam huius theorematis demonstratio omnes ipsius labores elusit<!-- Original: footnote **) --><fn><!-- As printed: "Anall.", "Couf." (for "Conf."), "csus" (for "casus"). -->Vti ipse fatetur, l. c. p. 216 <q>Huius elegantissimi theorematis demonstratio adhuc desideratur, postquam a pluribus iamdudum frustra est inuestigata<ellipsis/> Quocirca plurimum is praestitisse censendus erit, cui successerit demonstrationem huius theorematis inuenire.</q> <mdash/> Quanto ardore vir immortalis demonstrationem huius theorematis aliorumque, quae tantummodo csus speciales theor. fundam. sunt, desiderauerit, videre licet ex multis aliis locis <pubtitle>Opusc. Anall.</pubtitle> Couf. <em>Additamentum ad diss. VIII, T. I.</em> et <em>diss. XIII, T. II.</em> pluresque diss. in <pubtitle>Comment. Petrop.</pubtitle>, iam passim laudatae.</fn>, quod non est mirandum, quia nostro iudicio a theoremate fundamentali erat proficiscendum. Ceterum veritas huius propositionis ex iis quae in <xref ref="sectio5" text="custom">sect. sequenti</xref> docebimus sponte demanabit.
+        </p>
+        <p>
+            Post Eulerum, clar. Le Gendre eidem argumento operam nauauit, in egregia tract. <articletitle>Re<!-- page 163 (PDF 191) -->cherches d'analyse indeterminée</articletitle>, <pubtitle>Hist. de l'Ac. des Sc.</pubtitle> 1785, p. 465 <em>sqq.</em>, vbi peruenit ad theorema, quod si rem ipsam spectas cum th. fund. idem est, scilicet designantibus <m>p</m>, <m>q</m> duos numeros primos positiuos, fore residua absolute minima potestatum <m>p^{\frac{q - 1}{2}}</m>, <m>q^{\frac{p - 1}{2}}</m> sec. mod. <m>q</m>, <m>p</m> resp. aut ambo <m>+1</m>, aut ambo <m>-1</m>, quando aut <m>p</m> aut <m>q</m> sit formae <m>4n + 1</m>; quando vero tum <m>p</m> tum <m>q</m> sit formae <m>4n + 3</m>; alterum res. min fore <m>+1</m>, alterum <m>-1</m>, p 516, ex quo sec. <xref ref="sectio4-art-106" text="custom">art. 106</xref>. deriuatur, <em>relationem</em> (in signif. <xref ref="sectio4-art-146" text="custom">art. 146</xref> acceptam) ipsius <m>p</m> ad <m>q</m> ipsiusque <m>q</m> ad <m>p</m> <em>eandem</em> esse, quando aut <m>p</m> aut <m>q</m> sit formae <m>4n + 1</m>, <em>oppositam</em>, quando tum <m>p</m> tum <m>q</m> sit formae <m>4n + 3</m>. Propos. haec inter propp <xref ref="sectio4-art-131" text="custom">art. 131</xref> est contenta, sequitur etiam ex 1, 3, 9, <xref ref="sectio4-art-133" text="custom">art 133</xref>; vicissim autem theor. fund. ex ipsa deriuari potest. Clar. Le Gendre etiam demonstrationem tentauit, de qua quum perquam ingeniosa sit in <xref ref="sectio5" text="custom">Sect. seq.</xref> fusius loquemur. Sed quoniam in ea plura sine demonstratione supposuit (vti ipse fatetur p. 520. <foreign xml:lang="fr">Nous avons supposé seulement</foreign> etc.), quae partim a nemine hucusque sunt demonstrata, partim nostro quidem iudicio sine theor. fund. ipso demonstrari nequeunt: via quam ingressus est, ad scopum deducere non posse videtur, nostraque demonstratio pro prima erit habenda. <mdash/> Ceterum infra <em>duas alias demonstrationes</em> eiusdem grauissimi theorematis trademus, a praec. et inter se toto coelo diuersas.
+        </p>
+    </section>
+
+    <!-- Original: art. 152 -->
+    <section xml:id="sectio4-art-152">
+        <title/>
+        <p>
+            Hactenus congruentiam puram <m>xx \equiv A</m> (mod. <m>m</m>) tractauimus, ipsiusque resolubilitatem dignoscere docuimus. <em>Radicum ipsarum</em>
+            <!-- page 164 (PDF 192) -->
+            <!-- As printed: "mothodos". -->
+            <em>inuestigatio</em> per <xref ref="sectio4-art-105" text="custom">art. 105</xref> ad eum casum est reducta, vbi <m>m</m> est aut primus aut primi potestas, posterior vero per <xref ref="sectio4-art-101" text="custom">art. 101</xref> ad eum vbi <m>m</m> est primus. Pro hoc autem casu ea quae in art. 61 <em>sqq.</em><!-- XREF: sectio3, art. 61 --> tradidimus vna cum iis quae in <xref ref="sectio5" text="custom">sect. V</xref> et VIII<!-- XREF: "sect. VIII" as printed; the book has only seven sections, and no Sectio VIII is in this volume. --> docebimus, omnia fere complectuntur quae per mothodos directas erui possunt. Sed hae vbi sunt applicabiles plerumque infinities prolixiores sunt quam indirectae quas in <xref ref="sectio6" text="custom">sect. VI.</xref> docebimus, adeoque non tam propter vtilitatem suam in praxi quam propter pulcritudinem memorabiles. <mdash/> <em>Congruentiae secundi gradus non purae</em> ad puras facile reduci possunt. Proposita congruentia <m>axx + bx + c \equiv 0</m> secundum mod. <m>m</m> soluenda, huic aequiualebit congruentia <m>4aaxx + 4abx + 4ac \equiv 0</m> (mod. <m>4am</m>), i. e. quiuis numerus alteri satisfaciens etiam alteri satisfaciet. Haec vero ita exhiberi potest <m>(2ax + b)^2 \equiv bb - 4ac</m> (mod. <m>4am</m>), vnde omnes valores ipsius <m>2ax + b</m> minores quam <m>4am</m> si qui dantur inueniri possunt. Quibus per <m>r</m>, <m>r'</m>, <m>r''</m> etc. designatis, omnes solutiones congr. prop. deducentur ex solutionibus congruentiarum <m>2ax \equiv r - b</m>, <m>2ax \equiv r' - b</m> etc (mod. <m>4am</m>) etc., quas in <xref ref="sectio2" text="custom">sect. II</xref> inuenire docuimus. Ceterum obseruamus, solutionem plerumque per varia artificia contrahi posse, ex gr. loco congr. prop. aliam inueniri posse <m>a'xx + 2b'x + c' \equiv 0</m>, illi aequipollentem, et in qua <m>a'</m> ipsum <m>m</m> metiatur; haec vero de quibus Sect. vltima<!-- XREF: "Sect. vltima", probably Sect. VIII of the author's plan, not in this book --> conferri potest, hic explicare breuitas non permittit.
+        </p>
+        <!-- A rule closes the section. -->
+    </section>
 </chapter>
