@@ -1,7 +1,168 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="praefatio" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- page vii (PDF 17) -->
+    <!-- The title is printed in spaced capitals, PRAEFATIO, with a short rule below it.
+         The preface prints no byline and no signature. -->
     <title>Praefatio</title>
+
+    <!-- The first letter, D, is a two-line initial in the original. -->
     <p>
-        Not yet transcribed (printed pages vii-xii).
+        Disquisitiones in hoc opere contentae ad eam Matheseos partem pertinent,
+        quae circa numeros integros versatur, fractis plerumque<!-- a speck over the final e, not an accent -->,
+        surdis semper exclusis. Analysis indeterminata quam vocant seu Diophantaea,
+        quae ex infinitis solutionibus problemati indeterminato satisfacientibus eas
+        seligere docet, quae per numeros integros<!-- a small mark after "integros", read as a speck, not a comma -->
+        aut saltem rationales absoluuntur (plerumque ea quoque conditione adiecta vt
+        sint positiui) non est illa disciplina ipsa, sed potius pars eius valde
+        specialis, ad eamque ita fere se habet, vt ars aequationes reducendi et
+        soluendi (Algebra)<!-- the closing parenthesis is printed faint and broken, a thin stroke --> ad vniuersam Analysin. Nimirum quemadmodum ad
+        <em>Analyseos</em> ditionem referuntur omnes quae circa quantitatum
+        affectiones generales institui possunt disquisitiones: ita numeri integri
+        (fractique quatenus per integros determinantur) obiectum proprium
+        <!-- "Arithmeticae" is printed in small capitals. -->Arithmeticae constituunt.
+        Sed quum ea, quae Arithmetices nomine vulgo traduntur, vix vltra artem
+        numerandi et calculandi<!-- the second l is broken and reads like i -->
+        (i. e. numeros per signa idonea e. g. secundum systema decadicum exhibendi,
+        operationesque arithmeticas perficiendi) extendantur, adiectis nonnullis quae
+        vel ad Arithmeticam omnino non pertinent (vt doctrina de logarithmis) vel
+        saltem
+        <!-- page viii (PDF 18) -->
+        numeris integris non sunt propria sed ad omnes quantitates patent: e re esse
+        videtur, duas Arithmeticae partes distinguere, illaque ad Arithmeticam
+        elementarem referre, omnes autem disquisitiones generales de numerorum
+        integrorum affectionibus propriis <em>Arithmeticae Sublimiori</em>, de qua
+        sola hic sermo erit, vindicare.
     </p>
+
+    <p>
+        Pertinent ad Arithmeticam Sublimiorem ea, quae Euclides in Elementis L. VII
+        sqq. elegantia<!-- a speck over the final a, not an accent --> et rigore apud
+        veteres consuetis tradidit: attamen ad prima initia huius scientiae
+        limitantur. Diophanti opus celebre, quod totum problematis indeterminatis
+        dicatum est, multas quaestiones continet, quae propter difficultatem suam
+        artificiorumque subtilitatem de auctoris ingenio et acumine existimationem
+        haud mediocrem suscitant, praesertim si subsidiorum quibus illi vti licuit
+        tenuitatem consideres. At quum haec problemata dexteritatem quandam potius
+        scitamque tractationem, quam principia profundiora postulent, praetereaque
+        nimis specialia sint raroque ad conclusiones generaliores deducant: hic liber
+        ideo<!-- a small mark below the o of "ideo", read as a speck, not a comma --> magis epocham in historia Matheseos constituere videtur, quod prima
+        artis characteristicae et Algebrae vestigia sistit, quam quod
+        Arithmeticam<!-- the c is blotted --> Sublimiorem inuentis nouis auxerit.
+        Longe plurima recentioribus debentur, inter quos pauci quidem sed immortalis
+        gloriae viri
+        <!-- The four names are printed in small capitals: P. DE FERMAT (the "de fermat"
+             in small capitals throughout), L. EVLER, L. LA GRANGE, A. M. LE GENDRE.
+             Set here in ordinary case, the capital V of EVLER read as u. -->
+        P. de Fermat, L. Euler, L. La Grange, A. M. Le Gendre (vt paucos alios
+        praeteream) introitum ad penetralia huius diuinae scientiae aperuerunt,
+        quantisque diuitiis abundent patefecerunt. Quaenam vero inuenta a singulis
+        his geometris profecta
+        <!-- page ix (PDF 19) -->
+        sint, hic enarrare supersedeo, quum e praefationibus Additamentorum quibus
+        ill. La Grange Euleri Algebram ditauit operisque mox memorandi ab ill.
+        Le Gendre nuper editi cognosci possint, insuperque pleraque
+        locis<!-- a speck over the o, not an accent --> suis in his Disquisitionibus
+        Arithmeticis laudentur.
+    </p>
+
+    <p>
+        Propositum huius operis, ad quod edendum iam annos abhinc quinque publice
+        fidem dederam, id fuit, vt disquisitiones ex Arithmetica Sublimiori, quas
+        partim ante id tempus partim postea institui, diuulgarem. Ne quis vero
+        miretur, scientiam hic a primis propemodum initiis repetitam, multasque
+        disquisitiones hic denuo resumtas esse, quibus alii operam suam iam
+        nauarunt, monendum esse duxi, me, quum primum initio a. 1795 huic
+        disquisitionum generi animum applicaui, omnium quae quidem a recentioribus
+        in hac arena elaborata fuerint ignarum, omniumque subsidiorum per quae de
+        his quidpiam comperire potuissem expertem fuisse. Scilicet in alio forte
+        labore tunc occupatus, casu incidi in eximiam quandam veritatem
+        arithmeticam (fuit autem ni fallor theorema art. 108<!-- XREF: sectio4, art. 108 -->),
+        quam quum et per se pulcherrimam aestimarem et cum maioribus connexam esse
+        suspicarer, summa qua potui contentione in id incubui, vt principia quibus
+        inniteretur perspicerem, demonstrationemque rigorosam nanciscerer. Quod
+        postquam tandem ex voto successisset, illecebris harum quaestionum ita fui
+        implicatus, vt eas deserere non potuerim; quo pacto, dum alia semper ad alia
+        viam sternebant, ea quae in quatuor primis Sectionibus huius operis traduntur
+        ad maxi<!-- page x (PDF 20) -->mam partem absoluta erant, antequam de aliorum
+        geometrarum laboribus similibus quidquam vidissem. Dein copia mihi facta,
+        horum summorum ingeniorum scripta euoluendi, maiorem quidem partem
+        meditationum mearum rebus dudum transactis impensam esse agnoui: sed eo
+        alacrior, illorum vestigiis insistens, Arithmeticam vlterius excolere
+        studui; ita variae disquisitiones institutae sunt, quarum partem Sectiones
+        <xref ref="sectio5" text="custom">V</xref>, <xref ref="sectio6" text="custom">VI</xref>
+        et <xref ref="sectio7" text="custom">VII</xref> tradunt. Postquam interiecto
+        tempore consilium de fructibus vigiliarum in publicum edendis cepi: eo
+        lubentius, quod plures optabant, mihi persuaderi passus sum, ne quid vel ex
+        illis inuestigationibus prioribus supprimerem, quod tum temporis liber non
+        habebatur, ex quo<!-- specks over the e of "ex" and the o of "quo", not accents -->
+        aliorum geometrarum labores de his rebus, in Academiarum Commentariis
+        sparsi, edisci potuissent; quod multae ex illis omnino nouae et pleraeque
+        per methodos nouas tractatae erant; denique quod omnes tum inter se tum cum
+        disquisitionibus posterioribus tam arcto nexu cohaerebant, vt ne noua quidem
+        satis commode explicari possent, nisi reliquis ab initio repetitis.
+    </p>
+
+    <p>
+        Prodiit interea opus egregium viri iam antea de Arithmetica Sublimiori
+        magnopere meriti, <em>Le Gendre</em> <pubtitle>Essai d<rsq/> une theorie des
+        nombres</pubtitle>, <em>Paris a. VI</em>, in quo non modo omnia quae hactenus
+        in hac scientia elaborata sunt diligenter collegit et in ordinem redegit,
+        sed permulta insuper noua de suo adiecit. Quum hic liber serius ad manum
+        mihi peruenerit; postquam maxima operis pars typis iam exscripta esset;
+        nullibi, vbi rerum analogia occasionem dare potuisset,
+        <!-- page xi (PDF 21) -->
+        eius mentionem iniicere licuit; de paucis tantummodo locis quaedam
+        obseruationes in <xref ref="additamenta" text="custom">Additamentis</xref>
+        adiungere necessarium videbatur, quas vir humanissimus et candidissimus
+        benigne vt spero interpretabitur.
+    </p>
+
+    <p>
+        Inter impressionem huius operis, quae pluries interrupta variisque
+        impedimentis vsque in quartum annum protracta est, non modo eas
+        inuestigationes, quas quidem iam antea susceperam,<!-- a faint dot above the comma, read as a speck; the comma suits the paired relative clauses -->
+        sed<!-- a speck after "sed", like a comma at the baseline, read as a speck -->
+        quarum promulgationem in aliud tempus differre constitueram, ne liber nimis
+        magnus euaderet, vlterius continuaui, sed plures etiam alias nouas aggressus
+        sum. Plures quoque, quas ex eadem ratione leuiter tantum attigi, quum tractatio
+        vberior minus necessaria videretur (e. g. eae quae in artt.
+        37<!-- XREF: sectio2, art. 37 -->, 82<!-- XREF: sectio3, art. 82 --> sqq.
+        aliisque locis traduntur), postea resumtae sunt, disquisitionibusque
+        generalioribus quae luce perdignae videntur locum dederunt (Conf. etiam quae
+        in <xref ref="additamenta" text="custom">Additamentis</xref> de
+        art. 306<!-- XREF: sectio5, art. 306 --> dicuntur). Denique quum liber
+        praesertim propter amplitudinem Sect. <xref ref="sectio5" text="custom">V</xref>
+        in longe maius quam exspectaueram volumen excresceret, plura quae ab initio
+        ei destinata erant, interque ea totam Sectionem
+        <em>octauam</em><!-- XREF: Sectio octaua, never printed, not in this book -->
+        (quae passim iam in hoc volumine commemoratur, atque tractationem generalem
+        de congruentiis algebraicis cuiusuis gradus continet) resecare oportuit.
+        Haec omnia, quae volumen huic aequale facile explebunt, publici iuris fient,
+        quamprimum occasio aderit.
+    </p>
+
+    <p>
+        Quod, in pluribus quaestionibus difficilibus, demonstrationibus syntheticis
+        vsus sum, analysinque per quam erutae sunt suppressi, imprimis
+        <!-- page xii (PDF 22) -->
+        breuitatis studio tribuendum est, cui quantum fieri poterat consulere
+        oportebat.
+    </p>
+
+    <p>
+        Theoria diuisionis circuli, siue polygonorum regularium, quae in
+        Sect. <xref ref="sectio7" text="custom">VII</xref> tractatur, <em>ipsa</em>
+        quidem <em>per se</em> ad Arithmeticam non pertinet, attamen eius
+        <em>principia</em> vnice ex Arithmetica Sublimiori petenda sunt: quod forsan
+        geometris tam inexspectatum erit, quantum veritates nouas, quas ex hoc fonte
+        haurire licuit, ipsis gratas fore spero.
+    </p>
+
+    <p>
+        Haec sunt, de quibus lectorem praemonere volui. De rebus ipsis non meum est
+        iudicare. Nihil equidem magis opto, quam vt iis, quibus scientiarum
+        incrementa cordi sunt, placeant, quae<!-- specks over the e of "quae" and the u of "hactenus", not accents -->
+        vel hactenus desiderata explent, vel aditum ad noua aperiunt.
+    </p>
+    <!-- A rule closes the preface on p. xii (PDF 22). -->
 </preface>

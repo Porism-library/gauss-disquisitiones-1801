@@ -1,0 +1,30 @@
+entry: praefatio
+decisions:
+  - pdf_page: 18
+    where: "p. viii, paragraph 'Pertinent ad ...', 'hic liber ideo, ma-'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "The mark below the o of 'ideo' is a speck below the baseline, not a comma, and a comma makes no sense there. The text stays 'ideo magis'. A comment saying what the page shows was added, as for the other specks in this entry."
+  - pdf_page: 20
+    where: "p. x, paragraph 'Prodiit interea ...', 'mihi peruenerit; postquam'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints a semicolon after 'peruenerit', the same as the 'esset;' that follows. The transcription had a comma."
+  - pdf_page: 21
+    where: "p. xi, paragraph 'Inter impressionem ...', 'Plures quoque, quas ex eadem ratione'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: dropped
+    note: "The page clearly prints 'quas ex eadem ratione'. The word 'ex' had been left out."
+  - pdf_page: 21
+    where: "p. xi, paragraph 'Inter impressionem ...', 'quas quidem iam antea susceperam,'"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "There is a faint dot above the comma. It is read as a speck, because the comma fits the paired relative clauses ('quas ... susceperam, sed quarum ...'). The comma is kept, and a comment saying what the page shows was added. The scan could not be zoomed in this session, because Bash was not permitted, so this was judged on the full page image."
+summary: "Four findings, all settled on the page images. Fixed: the dropped 'ex' (p. xi) and a semicolon after 'peruenerit' (p. x). The comma-like marks after 'ideo' (p. viii) and 'susceperam' (p. xi) are specks; each now has a comment saying so. The scan zoom could not be run (no Bash), so the full 150 dpi page images were read directly."
