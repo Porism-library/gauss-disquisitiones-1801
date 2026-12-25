@@ -45,7 +45,7 @@
         tenuitatem consideres. At quum haec problemata dexteritatem quandam potius
         scitamque tractationem, quam principia profundiora postulent, praetereaque
         nimis specialia sint raroque ad conclusiones generaliores deducant: hic liber
-        ideo magis epocham in historia Matheseos constituere videtur, quod prima
+        ideo<!-- a small mark below the o of "ideo", read as a speck, not a comma --> magis epocham in historia Matheseos constituere videtur, quod prima
         artis characteristicae et Algebrae vestigia sistit, quam quod
         Arithmeticam<!-- the c is blotted --> Sublimiorem inuentis nouis auxerit.
         Longe plurima recentioribus debentur, inter quos pauci quidem sed immortalis
@@ -108,7 +108,7 @@
         nombres</pubtitle>, <em>Paris a. VI</em>, in quo non modo omnia quae hactenus
         in hac scientia elaborata sunt diligenter collegit et in ordinem redegit,
         sed permulta insuper noua de suo adiecit. Quum hic liber serius ad manum
-        mihi peruenerit, postquam maxima operis pars typis iam exscripta esset;
+        mihi peruenerit; postquam maxima operis pars typis iam exscripta esset;
         nullibi, vbi rerum analogia occasionem dare potuisset,
         <!-- page xi (PDF 21) -->
         eius mentionem iniicere licuit; de paucis tantummodo locis quaedam
@@ -120,11 +120,11 @@
     <p>
         Inter impressionem huius operis, quae pluries interrupta variisque
         impedimentis vsque in quartum annum protracta est, non modo eas
-        inuestigationes, quas quidem iam antea susceperam,
+        inuestigationes, quas quidem iam antea susceperam,<!-- a faint dot above the comma, read as a speck; the comma suits the paired relative clauses -->
         sed<!-- a speck after "sed", like a comma at the baseline, read as a speck -->
         quarum promulgationem in aliud tempus differre constitueram, ne liber nimis
         magnus euaderet, vlterius continuaui, sed plures etiam alias nouas aggressus
-        sum. Plures quoque, quas eadem ratione leuiter tantum attigi, quum tractatio
+        sum. Plures quoque, quas ex eadem ratione leuiter tantum attigi, quum tractatio
         vberior minus necessaria videretur (e. g. eae quae in artt.
         37<!-- XREF: sectio2, art. 37 -->, 82<!-- XREF: sectio3, art. 82 --> sqq.
         aliisque locis traduntur), postea resumtae sunt, disquisitionibusque
