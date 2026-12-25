@@ -2,7 +2,897 @@
 <!-- Original: Sectio tertia. De residuis potestatum -->
 <chapter xml:id="sectio3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>De residuis potestatum</title>
-    <p>
-        Not yet transcribed (printed pages 41-91).
-    </p>
+    <!-- page 41 (PDF 69) -->
+    <!-- The page prints, between rules: "SECTIO TERTIA", "DE", "RESIDVIS POTESTATVM." -->
+
+    <!-- Original: art. 45 -->
+    <section xml:id="sectio3-art-45">
+        <title/>
+        <!-- Original: Theorema., art. 45 -->
+        <theorem xml:id="sectio3-theorem-terminus-unitati-congruus">
+            <statement>
+                <p>
+                    In omni progressione geometrica, <m>1, a, aa, a^3</m> etc. praeter primum 1, alius adhuc datur terminus, <m>a^{t}</m>, secundum modulum <m>p</m> ad <m>a</m> primum vnitati congruus, cuius exponens <m>t \lt p</m>.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    <!-- The page shows a speck after "inter" ("inter, terminos"), not read as a comma. -->
+                    Quoniam modulus <m>p</m> ad <m>a</m>, adeoque ad quamuis ipsius <m>a</m> potestatem est primus, nullus progressionis terminus erit <m>\equiv 0</m> (mod. <m>p</m>.), sed quiuis alicui ex his numeris <m>1, 2, 3 \ldots\ldots p - 1</m> congruus. Quorum multitudo quum sit <m>p - 1</m>, manifestum est, si plures quam <m>p - 1</m> progressionis termini considerentur, omnes residua minima diuersa habere non posse. Quocirca inter terminos <m>1, a, aa, a^3 \ldots\ldots a^{p-1}</m> bini ad minimum congrui inuenientur. Sit itaque <m>a^{m} \equiv a^{n}</m> et <m>m \gt n</m>, fietque diuidendo per <m>a^{n}</m>, <m>a^{m-n} \equiv 1</m> (art. 22<!-- XREF: sectio2, art. 22 -->) vbi <m>m - n \lt p</m>, et <m>\gt 0</m>. <em>Q. E. D.</em>
+                </p>
+            </proof>
+        </theorem>
+        <example xml:id="sectio3-example-art-45">
+            <p>
+                <!-- "2^{12} = 4096": the sign is worn and could be counted as three bars; an equality, as the sense requires (conventions). -->
+                In progressione <m>1, 2, 4, 8</m> etc. terminus primus qui secundum modulum 13 vnitati
+                <!-- page 42 (PDF 70) -->
+                est congruus, inuenitur <m>2^{12} = 4096</m>. At secundum modulum 23 in eadem progressione fit <m>2^{11} = 2048 \equiv 1</m>. Similiter numeri 5 potestas sexta, 15625, vnitati congrua secundum modulum 7, quinta vero, 3125, secundum 11. In aliis igitur casibus potestas exponentis minoris quam <m>p - 1</m> vnitati congrua euadit, in aliis contra vsque ad potestatem <m>p - 1</m> tam ascendere necesse est.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 46 -->
+    <section xml:id="sectio3-art-46">
+        <title/>
+        <p>
+            <!-- "erit ≡ 1": the sign is blotted, with specks above and below; read as three bars. -->
+            <!-- "a^{mt+n}": the t of the exponent is printed small and faint, like an apostrophe. -->
+            Quando progressio vltra terminum qui vnitati est congruus continuatur, eadem quae ab initio habebantur residua prodeunt iterum. Scilicet si <m>a^{t} \equiv 1</m>, erit <m>a^{t+1} \equiv a</m>, <m>a^{t+2} \equiv aa</m> etc. donec ad terminum <m>a^{2t}</m> perueniatur, cuius residuum minimum iterum erit <m>\equiv 1</m>, atque residuorum <em>periodum</em> denuo inchoat. Habetur itaque periodus <m>t</m> residua comprehendens, quae simulac finita est ab initio semper repetitur; neque alia residua quam quae in hac periodo continentur in tota progressione occurrere possunt. Generaliter erit <m>a^{mt} \equiv 1</m>, et <m>a^{mt+n} \equiv a^{n}</m>, id quod per designationem nostram ita exhibetur:
+            <!-- The two lines are set in italics in the original. -->
+            <md>
+                <mrow>\text{Si } r \equiv \rho \text{ (mod. } t\text{) erit}</mrow>
+                <mrow>a^{r} \equiv a^{\rho} \text{ (mod. } p\text{)}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: art. 47 -->
+    <section xml:id="sectio3-art-47">
+        <title/>
+        <p>
+            <!-- "t = 3": the sign is worn and could be counted as three bars; an equality, as the sense requires (conventions). -->
+            <!-- As printed: "1000 ≡ 1 mod. 3.)", with no opening parenthesis. -->
+            Petitur ex hoc theoremate compendium potestatum quantumuis magno exponente affectarum residua expedite inueniendi, simulac potestas vnitati congrua innotescat. Si ex. gr. residuum e diuisione potestatis <m>3^{1000}</m> per 13 oriundum quaeritur, erit propter <m>3^3 \equiv 1</m> (mod. 13), <m>t = 3</m>; quare quum sit <m>1000 \equiv 1</m> mod. 3.), erit <m>3^{1000} \equiv 3</m> (mod. 13).
+        </p>
+    </section>
+
+    <!-- Original: art. 48 -->
+    <section xml:id="sectio3-art-48">
+        <title/>
+        <p>
+            Quando <m>a^{t}</m> est <em>infima</em> potestas vnitati congrua (praeter <m>a^0 = 1</m>, ad quem casum hic
+            <!-- page 43 (PDF 71) -->
+            non respicimus), illi <m>t</m> termini, residuorum periodum constituentes omnes erunt diuersi, vti ex demonstratione <xref ref="sectio3-art-45" text="custom">art. 45</xref> nullo negotio perspicitur. Tum autem propositio <xref ref="sectio3-art-46" text="custom">art. 46</xref> conuerti potest; scilicet si <m>a^{m} \equiv a^{n}</m> (mod. <m>p</m>) erit <m>m \equiv n</m> (mod. <m>t</m>). Si enim <m>m</m>, <m>n</m> secundum modulum <m>t</m> incongrui essent, residua eorum minima, <m>\mu</m>, <m>\nu</m> diuersa forent. At <m>a^{\mu} \equiv a^{m}</m>, <m>a^{\nu} \equiv a^{n}</m>, quare <m>a^{\mu} \equiv a^{\nu}</m> i. e. non omnes potestates infra <m>a^{t}</m> incongrui<!-- The Errata (p. 43, l. 10) correct "incongrui" to "incongruae". --> forent contra hypoth.
+        </p>
+        <p>
+            Si itaque <m>a^{k} \equiv 1</m>, (mod. <m>p</m>), erit <m>k \equiv 0</m> (mod. <m>t</m>) <em>i. e.</em> <m>k</m> per <m>t</m> diuisibilis.
+        </p>
+        <p>
+            Hactenus de modulis quibuscunque si modo ad <m>a</m> sint primi diximus. Iam modulos qui sunt numeri absolute primi seorsim consideremus atque huic fundamento inuestigationem generaliorem postea superstruamus.
+        </p>
+    </section>
+
+    <!-- Original: art. 49 -->
+    <section xml:id="sectio3-art-49">
+        <title/>
+        <!-- Original: Theorema., art. 49 -->
+        <theorem xml:id="sectio3-theorem-exponens-pars-aliquota">
+            <statement>
+                <p>
+                    Si <m>p</m> est numerus primus ipsum <m>a</m> non metiens, atque <m>a^{t}</m> infima ipsius <m>a</m> potestas secundum modulum <m>p</m> vnitati congrua, exponens <m>t</m> aut erit <m>= p - 1</m> aut pars aliquota huius numeri.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            <!-- "art. praec." as printed; the Errata (p. 43, l. 22) correct "praec." to "45", and the link goes to art. 45. -->
+            Conferantur exempla <xref ref="sectio3-art-45" text="custom">art. praec.</xref>
+        </p>
+        <proof>
+            <p>
+                Quum iam ostensum sit, <m>t</m> esse aut <m>= p - 1</m>, aut <m>\lt p - 1</m>, superest, vt in posteriori casu <m>t</m> semper ipsius <m>p - 1</m> partem aliquotam esse euincatur.
+            </p>
+            <p>
+                I. Colligantur residua minima positiua omnium horum terminorum, <m>1, a, aa \ldots\ldots a^{t-1}</m>, quae per <m>\alpha</m>, <m>\alpha'</m>, <m>\alpha''</m> etc. designentur, ita vt sit <m>\alpha = 1</m>, <m>\alpha' \equiv a</m>, <m>\alpha'' \equiv aa</m> etc. Perspicuum est, haec omnia fore diuersa, si enim duo termini <m>a^{m}</m>, <m>a^{n}</m>
+                <!-- page 44 (PDF 72) -->
+                eadem praeberent, foret (supponendo <m>m \gt n</m>), <m>a^{m-n} \equiv 1</m> atque <m>m - n \lt t</m>, <em>Q. E. A.</em> quum nulla inferior potestas quam <m>a^{t}</m> vnitati sit congrua, <em>hyp.</em> Porro omnes <m>\alpha</m>, <m>\alpha'</m>, <m>\alpha''</m> etc. in serie numerorum <m>1, 2, 3 \ldots p - 1</m> continentur, quam tamen non exhaurient, quum <m>t \lt p - 1</m>. Complexum omnium <m>\alpha</m>, <m>\alpha'</m>, <m>\alpha''</m> etc. per <m>(A)</m> designabimus. Comprehendet igitur <m>(A)</m> terminos <m>t</m>.
+            </p>
+            <p>
+                II. Accipiatur numerus quicunque <m>\beta</m> ex his <m>1, 2, 3 \ldots p - 1</m>, qui in <m>(A)</m> desit. Multiplicetur <m>\beta</m> per omnes <m>\alpha</m>, <m>\alpha'</m>, <m>\alpha''</m> etc., sintque residua minima inde oriunda <m>\beta</m>, <m>\beta'</m>, <m>\beta''</m> etc., quorum numerus etiam erit <m>t</m>. At haec residua tum inter se quam ab omnibus <m>\alpha</m>, <m>\alpha'</m>, <m>\alpha''</m> etc. erunt diuersa. Si enim <em>prior</em> assertio falsa esset, haberetur <m>\beta a^{m} \equiv \beta a^{n}</m> adeoque diuidendo per <m>\beta</m>, <m>a^{m} \equiv a^{n}</m>, contra ea quae modo demonstrauimus; si vero <em>posterior</em>, haberetur <m>\beta a^{m} \equiv a^{n}</m>, vnde, quando <m>m \lt n</m>, <m>\beta \equiv a^{n-m}</m> i. e. <m>\beta</m> alicui ex his <m>\alpha</m>, <m>\alpha'</m>, <m>\alpha''</m> etc. congruus contra hyp.; quando vero <m>m \gt n</m>, sequitur multiplicando per <m>a^{t-m}</m>, <m>\beta a^{t} \equiv a^{t+n-m}</m>, siue propter <m>a^{t} \equiv 1</m>, <m>\beta \equiv a^{t+n-m}</m>, quae est eadem absurditas. Designetur complexus omnium <m>\beta</m>, <m>\beta'</m>, <m>\beta''</m> etc. quorum multitudo <m>= t</m>, per <m>(B)</m>, habebunturque iam <m>2t</m> numeri ex his <m>1, 2, 3 \ldots p - 1</m>. Quodsi igitur <m>(A)</m> et <m>(B)</m> omnes hos numeros complectuntur, fit <m>\frac{p-1}{2} = t</m> adeoque theorema demonstratum.
+            </p>
+            <p>
+                III. Si vero aliqui adhuc deficiunt, sit horum aliquis <m>\gamma</m>. Per hunc multiplicentur omnes <m>\alpha</m>, <m>\alpha'</m>, <m>\alpha''</m> etc., productorumque residua minima sint <m>\gamma</m>, <m>\gamma'</m>, <m>\gamma''</m> etc.; omnium complexus per <m>(C)</m> designetur. <m>(C)</m> igitur comprehendet <m>t</m> numeros
+                <!-- page 45 (PDF 73) -->
+                ex his <m>1, 2, 3 \ldots p - 1</m>, quae omnes tum inter se quam a numeris in <m>(A)</m> et <m>(B)</m> contentis erunt diuersi. Assertiones priores eodem modo demonstrantur vt in II, tertia ita. Si esset <m>\gamma a^{m} \equiv \beta a^{n}</m>, fieret <m>\gamma \equiv \beta a^{n-m}</m>, aut <m>\equiv \beta a^{t+n-m}</m> prout <m>m \lt n</m>, aut <m>\gt n</m>, in vtroque casu <m>\gamma</m> alicui ex <m>(B)</m> congrua contra hyp. Habentur igitur <m>3t</m> numeri ex his <m>1, 2, 3 \ldots p - 1</m>, atque si nulli amplius desunt, fiet <m>t = \frac{p-1}{3}</m> adeoque theorema erit demonstratum.
+            </p>
+            <p>
+                IV. Si vero etiamnum aliqui desunt eodem modo ad quartum numerorum complexum, <m>(D)</m>, progrediendum erit etc. Patet vero quoniam numerorum <m>1, 2, 3 \ldots\ldots p - 1</m> multitudo est finita, tandem eam exhaustum iri, adeoque multiplum ipsius <m>t</m> fore: quare <m>t</m> erit pars aliquota numeri <m>p - 1</m>. <em>Q. E. D.</em>
+            </p>
+        </proof>
+    </section>
+
+    <!-- Original: art. 50 -->
+    <section xml:id="sectio3-art-50">
+        <title/>
+        <p>
+            <!-- The italic theorem of Fermat is printed run into the sentence, from "siue" on; kept as italic words, not as a block. -->
+            Quum igitur <m>\frac{p-1}{t}</m> sit integer, sequitur euehendo vtramque partem congruentiae <m>a^{t} \equiv 1</m> ad potestatem exponentis <m>\frac{p-1}{t}</m>, <m>a^{p-1} \equiv 1</m>, <em>siue <m>a^{p-1} - 1</m> semper per <m>p</m> diuisibilis est, quando <m>p</m> est primus ipsum <m>a</m> non metiens.</em>
+        </p>
+        <p>
+            Theorema hoc quod tum propter elegantiam tum propter eximiam vtilitatem omni attentione dignum, ab inuentore <em>theorema Fermatianum</em> appellari solet. Vid. <pubtitle>Fermatii Opera Mathem.</pubtitle> <em>Tolosae</em> 1679 <em>fol. p.</em> 163. Demonstrationem inuentor non adiecit, quam tamen in potestate sua esse professus est. Ill. Euler primus demonstrationem publici iuris fecit, in diss. cui titulus <articletitle>Theorematum quorundam ad numeros primos spectantium demonstratio</articletitle>, <pubtitle>Comm. Acad. Petrop.</pubtitle> <em>T.
+            <!-- page 46 (PDF 74) -->
+            VIII</em><!-- Original: footnote *) --><fn>In comment. anteriore vir summus ad scopum nondum peruenerat. <pubtitle>Com. Petr.</pubtitle> T. VI. p. 106. <mdash/> In controuersia famosa inter Maupertuis et König, a principio actionis minimae orta, sed mox ad res heterogeneas egressa, König in manibus se habere dixit autographum Leibnitianum, in quo demonstratio huius theorematis cum Euleriana prorsus conspirans contineatur. <pubtitle>Appel au public.</pubtitle> p. 106. Licet vero fidem huic testimonio denegare nolimus, certe Leibnitius inuentum suum numquam publicauit. Conf. <pubtitle>Hist. de l'Ac. de Prusse</pubtitle>, <em>A.</em> 1750. <em>p.</em> 530.</fn>. Innititur ista euolutioni potestatis <m>(a + 1)^{p}</m>, vbi ex coefficientium forma facillime deducitur <m>(a + 1)^{p} - a^{p} - 1</m> semper per <m>p</m> fore diuisibilem, adeoque <m>(a + 1)^{p} - (a + 1)</m> per <m>p</m> diuisibilem fore, quando <m>a^{p} - a</m> per <m>p</m> sit diuisibilis. Iam quia <m>1^{p} - 1</m> semper per <m>p</m> diuisibilis est, etiam <m>2^{p} - 2</m> semper erit; hinc etiam <m>3^{p} - 3</m> etc. generaliterque <m>a^{p} - a</m>. Quodsi itaque <m>p</m> ipsum <m>a</m> non metitur, etiam <m>a^{p-1} - 1</m> per <m>p</m> diuisibilis erit. Haec sufficient ad methodi indolem declarandam. Clar. Lambert similem demonstrationem tradidit in <pubtitle>Actis Erudit.</pubtitle> 1769. <em>p.</em> 109. Quia vero euolutio potestatis binomii a theoria numerorum satis aliena esse videbatur, aliam demonstrationem ill. Euler inuestigauit quae exstat <pubtitle>Comment. nou. Petr.</pubtitle> <em>T. VII p.</em> 70, atque cum ea quam nos <xref ref="sectio3-art-49" text="custom">art. praec.</xref> exposuimus prorsus conuenit. In sequentibus adhuc aliae quaedam se nobis offerent. Hoc loco vnam superaddere liceat, quae similibus principiis innititur, vti prima ill. Euleri. Propositio sequens, cuius casus tantum particularis est theorema nostrum, etiam ad alias inuestigationes infra adhibebitur.
+        </p>
+    </section>
+
+    <!-- Original: art. 51.  The number 51 is not printed: the page goes from the paragraph of art. 50 straight to the italic proposition, and the next number printed is 52 (PDF 75).  The text cites "art. 50, 51" and "artt. 51, 55" (PDF 109), so the proposition and its proof are taken as art. 51. -->
+    <section xml:id="sectio3-art-51">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 51, page 46 (PDF 74) -->
+        <proposition xml:id="sectio3-prop-polynomii-potestas">
+            <statement>
+                <p>
+                    <!-- "p ta": the ordinal ending is printed on the line, not raised. -->
+                    Polynomii <m>a + b + c + \text{etc.}</m> potestas <m>p</m> ta secundum modulum <m>p</m> est <m>\equiv a^{p} + b^{p} + c^{p} + \text{etc.}</m>, siquidem <m>p</m> est numerus primus.
+                </p>
+            </statement>
+            <!-- page 47 (PDF 75) -->
+            <proof>
+                <p>
+                    Constat potestatem <m>p^{\text{tam}}</m> polynomii <m>a + b + c + \text{etc.}</m> esse compositam e partibus formae <m>\kappa a^{\alpha} b^{\beta} c^{\gamma}</m> etc. vbi <m>\alpha + \beta + \gamma</m> etc. <m>= p</m>, et <m>\kappa</m> designat, quot modis <m>p</m> res, quarum <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. respectiue sunt <m>= a</m>, <m>b</m>, <m>c</m> etc. permutari possint. At supra art. 41<!-- XREF: sectio2, art. 41 --> ostendimus, hunc numerum semper esse per <m>p</m> diuisibilem, nisi omnes res sint aequales, i. e. nisi aliquis numerorum <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. sit <m>= p</m> reliqui vero <m>= 0</m>. Vnde sequitur omnes ipsius <m>(a + b + c + \text{etc.})^{p}</m> partes, praeter has <m>a^{p}</m>, <m>b^{p}</m>, <m>c^{p}</m> etc., per <m>p</m> diuisibiles esse; quae igitur quando de congruentia secundum modulum <m>p</m> agitur, tuto omitti poterunt, fietque <m>(a + b + c + \text{etc.})^{p} \equiv a^{p} + b^{p} + c^{p} + \text{etc.}</m> <em>Q. E. D.</em>
+                </p>
+            </proof>
+        </proposition>
+        <p>
+            Quodsi iam omnes quantitates <m>a</m>, <m>b</m>, <m>c</m> etc. <m>= 1</m> ponuntur, numerusque earum <m>= k</m>, fiet <m>k^{p} \equiv k</m> vti in <xref ref="sectio3-art-50" text="custom">art praec.</xref>
+        </p>
+    </section>
+
+    <!-- Original: art. 52 -->
+    <section xml:id="sectio3-art-52">
+        <title/>
+        <p>
+            Quoniam igitur alii numeri quam qui sunt diuisores ipsius <m>p - 1</m> nequeunt esse exponentes potestatum infimarum ad quas euecti numeri aliqui vnitati congrui fiunt, quaestio sese offert, num omnes ipsius <m>p - 1</m> diuisores ad hoc sint idonei, atque, quando omnes numeri per <m>p</m> non diuisibiles secundum exponentem infimae suae potestatis vnitati congruae classificentur, quot ad singulos exponentes sint peruenturi. Vbi statim obseruare conuenit, sufficere, si omnes numeri positiui ab 1 vsque ad <m>p - 1</m> considerentur; manifestum enim est, numeros congruos ad eandem potestatem eleuari debere, quo vnitati fiant congruae, adeoque numerum quemcunque ad eundem exponentem esse referendum ad quem residuum suum mi<!-- page 48 (PDF 76) -->nimum positiuum. Quocira<!-- As printed: "Quocira". --> in id nobis erit incumbendum, vt quomodo hoc respectu numari<!-- As printed: "numari". --> <m>1, 2, 3 \ldots\ldots p - 1</m> inter singulos <m>p - 1</m> factores<!-- The Errata (p. 48, l. 3) correct "p - 1 factores" to "factores numeri p - 1". --> distribuendi sint eruamus. Breuitatis gratia, si <m>d</m> est vnus e diuisoribus numeri <m>p - 1</m> (ad quos etiam 1 et <m>p - 1</m> referendi), per <m>\psi d</m> designabimus multitudinem numerorum positiuorum ipso <m>p</m> minorum quorum potestas <m>d^{\text{te}}</m> est infima vnitati congrua.
+        </p>
+    </section>
+
+    <!-- Original: art. 53 -->
+    <section xml:id="sectio3-art-53">
+        <title/>
+        <p>
+            Quo facilius haec disquisitio intelligi possit, exemplum apponimus. Pro <m>p = 19</m> distribuentur numeri <m>1, 2, 3 \ldots\ldots 18</m> inter diuisores numeri 18 hoc modo:
+        </p>
+        <!-- The table is printed with a vertical rule between the divisors and the numbers; each row ends with a full stop. -->
+            <tabular>
+                <col halign="right" right="minor"/>
+                <col halign="left"/>
+                <row><cell>1</cell><cell>1.</cell></row>
+                <row><cell>2</cell><cell>18.</cell></row>
+                <row><cell>3</cell><cell>7, 11.</cell></row>
+                <row><cell>6</cell><cell>8, 12.</cell></row>
+                <row><cell>9</cell><cell>4, 5, 6, 9, 16, 17.</cell></row>
+                <row><cell>18</cell><cell>2, 3, 10, 13, 14, 15.</cell></row>
+            </tabular>
+        <p>
+            In hoc igitur casu fit <m>\psi 1 = 1</m>, <m>\psi 2 = 1</m>, <m>\psi 3 = 2</m>, <m>\psi 6 = 2</m>, <m>\psi 9 = 6</m>, <m>\psi 18 = 6</m>. Vbi exigua attentio docet, totidem ad quemuis exponentem pertinere, quot dentur numeri hoc non maiores ad ipsumque primi, siue esse in hoc certe casu, retento signo art. 40<!-- XREF: sectio2, art. 40 -->, <m>\psi d = \varphi d</m>. Hanc autem obseruationem generaliter veram esse ita demonstramus.
+        </p>
+        <p>
+            I. Si numerus aliquis habetur, <m>a</m>, <em>ad exponentem <m>d</m> pertinens</em> (<em>i. e.</em> cuius potestas <m>d^{\text{ta}}</m> vnitati congrua, omnes inferiores incongruae), omnes huius potestates, <m>aa, a^3, a^4 \ldots\ldots a^{d}</m> siue ipsarum residua minima proprietatem priorem etiam possidebunt (vt potestas ipsarum <m>d^{\text{ta}}</m> vnitati sit congrua) et quum hoc ita etiam expri<!-- page 49 (PDF 77) -->mi possit, residua minima numerorum <m>a, aa, a^3 \ldots\ldots a^{d}</m> (quae omnia sunt diuersa) esse radices congruentiae <m>x^{d} \equiv 1</m>, haec autem plures quam <m>d</m> radices diuersas habere nequeat, manifestum est, praeter numerorum <m>a, aa, a^3 \ldots\ldots a^{d}</m> residua minima alios numeros inter 1 et <m>p - 1</m> incl. non dari quorum potestates exponentis <m>d</m> congruae sint vnitati. Hinc patet omnes numeros ad exponentem <m>d</m> pertinentes inter residua minima numerorum <m>a, aa, a^3 \ldots\ldots a^{d}</m> reperiri. Quales vero sint, quantaque eorum multitudo ita definitur. Si <m>k</m> est numerus ad <m>d</m> primus, omnes potestates ipsius <m>a^{k}</m>, quarum exponentes <m>\lt d</m>, vnitati non erunt congrui: esto enim <m>\frac{1}{k}</m> (mod. <m>d</m>) <m>\equiv m</m> (vid. art. 31<!-- XREF: sectio2, art. 31 -->) eritque <m>a^{km} \equiv a</m>; quare si potestas <m>e^{\text{ta}}</m> ipsius <m>a^{k}</m> vnitati esset congrua atque <m>e \lt d</m>, foret etiam <m>a^{kme} \equiv 1</m> et hinc <m>a^{e} \equiv 1</m> contra hyp. Hinc manifestum est, residuum minimum ipsius <m>a^{k}</m> ad exponentem <m>d</m> pertinere. Si vero <m>k</m> diuisorem aliquem, <m>\delta</m>, cum <m>d</m> communem habet, ipsius <m>a^{k}</m> residuum minimum ad exponentem <m>d</m> non pertinet; quoniam tum potestas <m>\frac{d}{\delta}^{\text{ta}}</m> iam vnitati fit congrua (erit enim <m>\frac{kd}{\delta}</m> per <m>d</m> diuisibilis, siue <m>\equiv 0</m> (mod. <m>d</m>) adeoque <m>a^{\frac{kd}{\delta}} \equiv 1</m>). Hinc colligitur, totidem numeros ad exponentem <m>d</m> pertinere quot numerorum <m>1, 2, 3 \ldots\ldots d</m> ad <m>d</m> sint primi. At memorem esse oportet, hanc conclusionem innixam esse suppositioni, vnum numerum <m>a</m> iam haberi ad exponentem <m>d</m> pertinentem. Quamobrem dubium remanet, fierine possit vt ad aliquem exponentem nullus omnino numerus pertineat; conclusioque eo limitatur vt <m>\psi d</m> sit vel <m>= 0</m> vel <m>= \varphi d</m>.
+        </p>
+    </section>
+
+    <!-- page 50 (PDF 78) -->
+    <!-- Original: art. 54 -->
+    <section xml:id="sectio3-art-54">
+        <title/>
+        <p>
+            II. Iam sint omnes diuisores numeri <m>p - 1</m> hi: <m>d</m>, <m>d'</m>, <m>d''</m>, etc. eritque, quia omnes numeri <m>1, 2, 3 \ldots\ldots p - 1</m> inter hos sunt distributi, <m>\psi d + \psi d' + \psi d'' + \text{etc.} = p - 1</m>. At in art. 40<!-- XREF: sectio2, art. 40 --> demonstrauimus esse <m>\varphi d + \varphi d' + \varphi d'' + \text{etc.} = p - 1</m>, atque ex <xref ref="sectio3-art-53" text="custom">art. praec.</xref> sequitur <m>\psi d</m> ipsi <m>\varphi d</m> aut aequalem aut ipso minorem esse, maiorem esse non posse, similiterque de <m>\psi d'</m> et <m>\varphi d'</m>, etc. Si itaque aliquis terminus ex his <m>\psi d</m>, <m>\psi d'</m>, <m>\psi d''</m> etc. termino respondente ex his <m>\varphi d</m>, <m>\varphi d'</m>, <m>\varphi d''</m>, esset minor (siue etiam plures) illorum summa summae horum aequalis esse non posset. Vnde tandem concludimus <em><m>\psi d</m> ipsi <m>\varphi d</m> semper esse aequalem</em>, adeoque a magnitudine ipsius <m>p - 1</m> non pendere.
+        </p>
+    </section>
+
+    <!-- Original: art. 55 -->
+    <section xml:id="sectio3-art-55">
+        <title/>
+        <p>
+            Maximam autem attentionem meretur casus particularis propositionis praecedentis scilicet <em>semper dari numeros quorum nulla potestas inferior quam <m>p - 1^{\text{te}}</m> vnitati congrua</em>, et quidem totidem inter 1 et <m>p - 1</m> quot infra <m>p - 1</m> sint numeri ad <m>p - 1</m> primi. Cuius theorematis demonstratio quum minime tam obuia sit quam primo aspectu videri possit, propter theorematis dignitatem liceat aliam adhuc adiicere a praecedente aliquantum diuersam, quandoquidem methodorum diuersitas ad res obscuriores illustrandas plurimum conferre solet. Resoluatur <m>p - 1</m> in factores suos primos fiatque <m>p - 1 = a^{\alpha} b^{\beta} c^{\gamma}</m> etc., designantibus <m>a</m>, <m>b</m>, <m>c</m> etc. numeros primos inaequales. Tum theorematis demonstrationem per sequentia absoluemus:
+        </p>
+        <p>
+            I. Semper inueniri posse numerum <m>A</m>, (aut plures), ad exponentem <m>a^{\alpha}</m> pertinentem,
+            <!-- page 51 (PDF 79) -->
+            similiterque numeros <m>B</m>, <m>C</m> etc. ad exponentes <m>b^{\beta}</m>, <m>c^{\gamma}</m> etc. respectiue pertinentes.
+        </p>
+        <p>
+            II. Productum ex omnibus numeris <m>A</m>, <m>B</m>, <m>C</m> etc. (siue huius producti residuum minimum) ad exponentem <m>p - 1</m> pertinere. Haec autem ita demonstramus.
+        </p>
+        <p>
+            I. Sit <m>g</m> numerus aliquis ex his <m>1, 2, 3 \ldots p - 1</m>, congruentiae <m>x^{\frac{p-1}{a}} \equiv 1</m> (mod. <m>p</m>) <em>non</em> satisfaciens, omnes enim hi numeri congruentiae huic, cuius gradus <m>\lt p - 1</m>, satisfacere nequeunt. Tum dico si potestas <m>\frac{p-1}{a^{\alpha}}^{\text{ta}}</m> ipsius <m>g</m> ponatur <m>\equiv h</m>, hunc numerum, siue eius residuum minimum ad exponentem <m>a^{\alpha}</m> pertinere.
+        </p>
+        <p>
+            Namque patet potestatem <m>a^{\alpha}{}^{\text{tam}}</m> ipsius <m>h</m> congruam fore potestati <m>p - 1^{\text{tae}}</m> ipsius <m>g</m> <em>i. e.</em> vnitati, potestas vero <m>a^{\alpha-1}{}^{\text{ta}}</m> ipsius <m>h</m> congrua erit potestati <m>\frac{p-1}{a}^{\text{tae}}</m> ipsius <m>g</m>, <em>i. e.</em> vnitati erit incongrua, multoque minus potestates <m>a^{\alpha-2}</m>, <m>a^{\alpha-3}{}^{\text{tae}}</m> etc. ipsius <m>h</m> vnitati congruae esse possunt. At exponens infimae potestatis ipsius <m>h</m>, vnitati congruae, siue exponens ad quem pertinet <m>h</m>, numerum <m>a^{\alpha}</m> metiri debet (<xref ref="sectio3-art-48" text="custom">art. 48</xref>). Quare quum <m>a^{\alpha}</m> per alios numeros diuisibilis non sit quam per se ipsum, atque per inferiores ipsius <m>a</m> potestates, necessario <m>a^{\alpha}</m> erit exponens ad quem <m>h</m> pertinet. <em>Q. E. D.</em> Per similem methodum demonstratur, dari numeros ad exponentes <m>b^{\beta}</m>, <m>c^{\gamma}</m> etc. pertinentes.
+        </p>
+        <p>
+            II. Si supponimus, productum ex omnibus <m>A</m>, <m>B</m>, <m>C</m> etc. non ad exponentem <m>p - 1</m>, sed ad minorem <m>t</m> pertinere, <m>t</m> ipsum <m>p - 1</m> metietur (<xref ref="sectio3-art-48" text="custom">art. 48</xref>), siue erit <m>\frac{p-1}{t}</m> integer vnitate maior. Facile autem perspicitur, hunc quotientem vel
+            <!-- page 52 (PDF 80) -->
+            esse vnum e numeris primis <m>a</m>, <m>b</m>, <m>c</m> etc. vel saltem per aliquem eorum diuisibilem (art. 17<!-- XREF: sectio2, art. 17 -->), ex. gr. per <m>a</m>, de reliquis enim simile est ratiocinium. Metietur itaque <m>t</m> ipsum <m>\frac{p-1}{a}</m>; quare productum <m>ABC</m> etc. etiam ad potestatem <m>\frac{p-1}{a}^{\text{tam}}</m> eleuatum vnitati erit congruum (<xref ref="sectio3-art-46" text="custom">art. 46</xref>). Sed perspicuum est singulos <m>B</m>, <m>C</m>, etc. (exemto ipso <m>A</m>) ad potestatem <m>\frac{p-1}{a}^{\text{tam}}</m> eleuatos vnitati congruos fieri, quum exponentes <m>b^{\beta}</m>, <m>c^{\gamma}</m>, etc. ad quos singuli pertinent ipsum <m>\frac{p-1}{a}</m> metiantur. Hinc erit <m>A^{\frac{p-1}{a}} B^{\frac{p-1}{a}} C^{\frac{p-1}{a}} \text{ etc.} \equiv A^{\frac{p-1}{a}} \equiv 1</m>. Vnde sequitur exponentem ad quem <m>A</m> pertinet ipsum <m>\frac{p-1}{a}</m> metiri debere (<xref ref="sectio3-art-48" text="custom">art. 48</xref>), i. e. <m>\frac{p-1}{a^{\alpha+1}}</m> esse integrum; at <m>\frac{p-1}{a^{\alpha+1}} \equiv \frac{b^{\beta} c^{\gamma} \text{ etc.}}{a}</m><!-- The Errata (p. 52, l. 14) correct this "≡" to "=". --> integer esse nequit (art. 15<!-- XREF: sectio2, art. 15 -->). Vnde tandem concludere oportet, suppositionem nostram consistere non posse, i. e. productum <m>ABC</m> etc. reuera ad exponentem <m>p - 1</m> pertinere. <em>Q. E. D.</em>
+        </p>
+        <p>
+            Demonstratio posterior priori aliquantulum prolixior esse videtur, prior contra posteriori minus directa.
+        </p>
+    </section>
+
+    <!-- Original: art. 56 -->
+    <section xml:id="sectio3-art-56">
+        <title/>
+        <p>
+            <!-- "art. 37", "art. 31 et sqq.", "art. 34" are articles of Euler's dissertation, outside this book. -->
+            Hoc theorema insigne exemplum suppeditat, quanta circumspectione in theoria numerorum saepenumero opus sit, ne, quae non sunt, pro certis assumamus. Celeb. Lambert in diss. iam supra laudata <pubtitle>Acta Erudit.</pubtitle> 1769 p. 127 huius propositionis mentionem facit sed demonstrationis ne necessitatem quidem attigit. Nemo vero demonstrationem tentauit praeter summum Eulerum <pubtitle>Comment. nou. Ac. Petrop.</pubtitle> <em>T. XVIII</em> ad annum
+            <!-- page 53 (PDF 81) -->
+            1773 <articletitle>Demonstrationes circa residua ex diuisione potestatum per numeros primos resultantia</articletitle> p. 85 seqq. vid. imprimis art. 37 vbi de demonstrationis necessitate fusius locutus est. At demonstratio quam Vir sagacissimus exhibuit duos defectus habet. Alterum quod art. 31 et sqq. tacite supponit, congruentiam <m>x^{n} \equiv 1</m> (translatis ratiociniis illic adhibitis in nostra signa) reuera <m>n</m> radices diuersas habere, quamquam ante nihil aliud fuerit demonstratum quam quod <em>plures</em> habere nequeat; alterum, quod formulam art. 34 per inductionem tantummodo deduxit.
+        </p>
+    </section>
+
+    <!-- Original: art. 57 -->
+    <section xml:id="sectio3-art-57">
+        <title/>
+        <p>
+            Numeros ad exponentem <m>p - 1</m> pertinentes <em>radices primitiuas</em> cum ill. Eulero vocabimus. Si igitur <m>a</m> est radix primitiua, potestatum <m>a, aa, a^3 \ldots a^{p-1}</m> residua minima omnia erunt diuersa; vnde facile deducitur, inter haec omnes numeros <m>1, 2, 3, \ldots p - 1</m>, qui totidem sunt multitudine quot illa residua minima, reperiri debere, <em>i. e.</em> quemuis numerum per <m>p</m> non diuisibilem potestati alicui ipsius <m>a</m> congruum esse. Insignis haec proprietas permagnae est vtilitatis, operationesque arithmeticas, ad congruentias pertinentes, haud parum subleuare potest, simili fere modo, vt logarithmorum introductio operationes arithmeticae vulgaris. Radicem aliquam primitiuam, <m>a</m>, ad lubitum pro <em>basi</em> adoptabimus, ad quam omnes numeros per <m>p</m> non diuisibiles referemus, et si fuerit <m>a^{e} \equiv b</m> (mod. <m>p</m>), <m>e</m> ipsius <m>b</m> <em>indicem</em> vocabimus. Ex. gr. si pro modulo 19, radix primitiua 2 pro basi assumatur respondebunt
+        </p>
+        <!-- The two rows are printed in small type, the numbers separated by points. -->
+            <tabular>
+                <col halign="left"/>
+                <col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/>
+                <col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/>
+                <col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/>
+                <row><cell>numeris</cell><cell>1</cell><cell>2</cell><cell>3</cell><cell>4</cell><cell>5</cell><cell>6</cell><cell>7</cell><cell>8</cell><cell>9</cell><cell>10</cell><cell>11</cell><cell>12</cell><cell>13</cell><cell>14</cell><cell>15</cell><cell>16</cell><cell>17</cell><cell>18</cell></row>
+                <row><cell>indices</cell><cell>0</cell><cell>1</cell><cell>13</cell><cell>2</cell><cell>16</cell><cell>14</cell><cell>6</cell><cell>3</cell><cell>8</cell><cell>17</cell><cell>12</cell><cell>15</cell><cell>5</cell><cell>7</cell><cell>11</cell><cell>4</cell><cell>10</cell><cell>9</cell></row>
+            </tabular>
+        <!-- page 54 (PDF 82) -->
+        <p>
+            Ceterum patet, manente basi, cuique numero plures indices conuenire, sed hos omnes secundum modulum <m>p - 1</m> fore congruos; quamobrem quoties de indicibus sermo erit, qui secundum modulum <m>p - 1</m> sunt congrui pro aequiualentibus habebuntur, simili modo vti numeri ipsi, quando secundum modulum <m>p</m> sunt congrui, tamquam aequiualentes spectantur.
+        </p>
+    </section>
+
+    <!-- Original: art. 58 -->
+    <section xml:id="sectio3-art-58">
+        <title/>
+        <p>
+            Theoremata ad indices pertinentia prorsus analoga sunt iis quae ad logarithmos spectant.
+        </p>
+        <!-- Original: unnumbered italic statement, art. 58, page 54 (PDF 82) -->
+        <proposition xml:id="sectio3-prop-index-producti">
+            <statement>
+                <p>
+                    Index producti e quotcunque factoribus conflati congruus est summae indicum singulorum factorum secundum modulum <m>p - 1</m>.
+                </p>
+            </statement>
+        </proposition>
+        <!-- Original: unnumbered italic statement, art. 58, page 54 (PDF 82) -->
+        <proposition xml:id="sectio3-prop-index-potestatis">
+            <statement>
+                <p>
+                    Index potestatis numeri alicuius congruus est producto ex indice numeri dati in exponentem potestatis, secundum mod. <m>p - 1</m>.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Demonstrationes propter facilitatem omittimus.
+        </p>
+        <p>
+            Hinc perspicitur si tabulam construere velimus ex qua omnium numerorum indices pro modulis diuersis desumi possint, ex hac tum omnes numeros modulo maiores, tum omnes compositos omitti posse. Specimen huius modi tabulae ad calcem operis huius adiectum est, <em>Tab. I</em><!-- XREF: tabulae, Tabula I -->, vbi in prima columna verticali positi sunt numeri primi primorumque potestates a 3 vsque ad 97, qui tamquam moduli sunt spectandi, iuxta hos singulos numeri pro basi as<!-- page 55 (PDF 83) -->sumti; tum sequuntur indices numerorum primorum successiuorum, quorum quini semper per paruulum interuallum sunt disiuncti, eodemque ordine supra dispositi sunt numeri primi; ita vt quis index numero primo dato secundum modulum datum respondeat, facile tutoque inueniri possit.
+        </p>
+        <p>
+            <!-- As printed: "- Ind. 5"; the Errata (p. 55, l. 9) correct this "-" to "+". -->
+            Ita ex. gr. si <m>p = 67</m> index numeri 60, assumto 12 pro basi erit <m>\equiv 2 \text{ Ind. } 2 + \text{Ind. } 3 - \text{Ind. } 5</m> (mod. 66) <m>\equiv 58 + 9 + 39 \equiv 40</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 59 -->
+    <section xml:id="sectio3-art-59">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 59, page 55 (PDF 83) -->
+        <proposition xml:id="sectio3-prop-index-fractionis">
+            <statement>
+                <p>
+                    Index valoris cuiuscunque expressionis <m>\frac{a}{b}</m> (mod. <m>p</m>.), (art. 31<!-- XREF: sectio2, art. 31 -->) congruus est secundum modulum <m>p - 1</m> differentiae indicum numeratoris <m>a</m> et denominatoris <m>b</m>, siquidem numeri <m>a</m>, <m>b</m> per <m>p</m> non sunt diuisibiles.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Sit enim valor quicunque <m>c</m>; eritque <m>bc \equiv a</m> (mod. <m>p</m>); hinc <m>\text{Ind. } b + \text{Ind. } c \equiv \text{Ind. } a</m> (mod. <m>p - 1</m>) adeoque
+            <md>
+                <mrow>\text{Ind. } c \equiv \text{Ind. } a - \text{Ind. } b.</mrow>
+            </md>
+        </p>
+        <p>
+            Si itaque tabula habetur, ex qua index cuique numero respondens pro quouis modulo primo, aliaque ex qua numerus ad indicem datum pertinens deriuari possit, omnes congruentiae primi gradus facillimo negotio solui poterunt, quoniam omnes reduci possunt ad tales, quarum modulus est numerus primus (art. 30<!-- XREF: sectio2, art. 30 -->). <em>E. g.</em> proposita congruentia <m>29x + 7 \equiv 0</m> (mod. 47) erit <m>x \equiv \frac{-7}{29}</m> (mod. 47). Hinc <m>\textit{Ind. } x \equiv \text{Ind. } {-7} - \text{Ind. } 29 \equiv \text{Ind. } 40 - \text{Ind. } 29 \equiv 15 - 43 \equiv 18</m> (mod. 46). At numerus cuius index 18 inuenitur 3. Quare
+            <!-- page 56 (PDF 84) -->
+            <m>x \equiv 3</m> (mod. 47). <mdash/> Tabulam secundam quidem non adiecimus: at huius vice alia defungi poterit vti <xref ref="sectio6" text="custom">Sect. VI</xref> ostendemus.
+        </p>
+    </section>
+
+    <!-- Original: art. 60 -->
+    <section xml:id="sectio3-art-60">
+        <title/>
+        <p>
+            Simili modo vt art. 31<!-- XREF: sectio2, art. 31 --> radices congruentiarum primi gradus designauimus, in sequentibus etiam congruentiarum purarum altiorum graduum radices per signum exhibebimus. Vti scilicet <m>\sqrt[n]{A}</m> nihil aliud significat quam radicem aequationis <m>x^{n} = A</m>; ita apposito modulo per <m>\sqrt[n]{A}</m> (mod. <m>p</m>) denotabitur radix quaecunque congruentiae <m>x^{n} \equiv A</m> (mod. <m>p</m>). Hanc expressionem <m>\sqrt[n]{A}</m> (mod. <m>p</m>) tot valores habere dicemus, quot habet secundum <m>p</m> incongruos, omnes enim qui secundum <m>p</m> sunt congrui tamquam aequiualentes spectandi (art. 26<!-- XREF: sectio2, art. 26 -->). Ceterum patet, si <m>A</m>, <m>B</m> secundum <m>p</m> fuerint congrui, expressiones <m>\sqrt[n]{A}</m>, <m>\sqrt[n]{B}</m> (mod. <m>p</m>) aequiualentes fore.
+        </p>
+        <p>
+            <!-- As printed: "n Ind. x ≡ A (mod. p - 1)" in the fourth sentence, with "A" where "Ind. A" is meant. -->
+            Iam si ponitur <m>\sqrt[n]{A} \equiv x</m> (mod. <m>p</m>), erit <m>n \text{ Ind. } x \equiv \text{Ind. } A</m> (mod. <m>p - 1</m>). Ex hac congruentia deducuntur ad praecepta <xref ref="sectio2" text="custom">sectionis praec.</xref> valores ipsius Ind. <m>x</m> atque ex his valores respondentes ipsius <m>x</m>. Facile vero perspicitur <m>x</m> habere totidem valores, quot radices congruentia <m>n \text{ Ind. } x \equiv A</m> (mod. <m>p - 1</m>). Manifesto igitur <m>\sqrt[n]{A}</m> vnum tantummodo valorem habebit quando <m>n</m> ad <m>p - 1</m> est primus; quando vero numeri <m>n</m>, <m>p - 1</m> diuisorem communem habent <m>\delta</m>, atque hic est maximus, Ind. <m>x</m> habebit <m>\delta</m> valores incongruos secundum <m>p - 1</m>, adeoque <m>\sqrt[n]{A}</m> totidem valores incongruos secundum <m>p</m>, siquidem Ind. <m>A</m> per <m>\delta</m> est diuisibilis. Qua con<!-- page 57 (PDF 85) -->ditione deficiente <m>\sqrt[n]{A}</m> nullum valorem realem habebit.
+        </p>
+        <example xml:id="sectio3-example-art-60">
+            <p>
+                <!-- Ind. 11 ≡ 6 and the values 4, 10, 16 agree with the base 10 for the modulus 19, not with the base 2 of the table in art. 57. -->
+                Quaeruntur valores expressionis <m>\sqrt[15]{11}</m> (mod. 19). Solui itaque debet congruentia <m>15 \text{ Ind. } x \equiv \text{Ind. } 11 \equiv 6</m> (mod. 18), inuenienturque tres valores ipsius <m>\text{Ind. } x \equiv 4</m>, 10, 16 (mod. 18). His vero respondent valores ipsius <m>x</m>, 6, 9, 4.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 61 -->
+    <section xml:id="sectio3-art-61">
+        <title/>
+        <p>
+            Quantumuis expedita sit methodus haec quando tabulae necessariae adsunt, debemus tamen non obliuisci, indirectam eam esse. Operae igitur pretium erit inquirere quantum methodi directae polleant: trademusque hic ea quae ex praecedentibus hauriri possunt: alia, quae considerationes reconditiores postulant, ad sectionem VIII<!-- XREF: Sectio VIII, not in this book (the volume has seven sections) --> reseruantes. Initium facimus a casu simplicissimo, vbi <m>A = 1</m>, siue vbi radices congruentiae <m>x^{n} \equiv 1</m> (mod. <m>p</m>) quaeruntur. Hic itaque, assumta radice quacunque primitiua pro basi, debet esse <m>n \text{ Ind. } x \equiv 0</m> (mod. <m>p - 1</m>). Quae congruentia, quando <m>n</m> ad <m>p - 1</m> est primus, vnam tantummodo radicem habebit, scilicet <m>\text{Ind. } x \equiv 0</m> (mod. <m>p - 1</m>): quare <em>in hocce casu</em> <m>\sqrt[n]{1}</m> (mod <m>p</m>) vnicum valorem habet, scilicet <m>\equiv 1</m>. Quando autem numeri <m>n</m>, <m>p - 1</m> habent diuisorem communem (maximum) <m>\delta</m>, congruentiae <m>n \text{ Ind. } x \equiv 0</m> (mod. <m>p - 1</m>) solutio completa erit <m>\text{Ind. } x \equiv 0</m> (mod. <m>\frac{p-1}{\delta}</m>) V. art. 30.<!-- XREF: sectio2, art. 30 -->, <em>i. e.</em> Ind. <m>x</m> secundum modulum <m>p - 1</m> alicui ex his numeris, <m>0, \frac{p-1}{\delta}, \frac{2(p-1)}{\delta}, \frac{3(p-1)}{\delta} \ldots\ldots \frac{(\delta-1)(p-1)}{\delta}</m> congruus esse debebit, siue <m>\delta</m> valores secundum modu<!-- page 58 (PDF 86) -->lum <m>p - 1</m> incongruos habebit; quare etiam <m>x</m> in hocce casu <m>\delta</m> valores diuersos (secundum modulum <m>p</m> incongruos) habebit. Hinc perspicitur, expressionem <m>\sqrt[\delta]{1}</m> etiam <m>\delta</m> valores diuersos habere, quorum indices cum ante allatis prorsus conueniant. Quocirca expressio <m>\sqrt[\delta]{1}</m> (mod. <m>p</m>) huic <m>\sqrt[n]{1}</m> (mod. <m>p</m>) omnino aequiualet, i. e. congruentia <m>x_{\delta} \equiv 1</m><!-- As printed: the δ stands low, below the line, where the exponent x^δ is meant. --> (mod. <m>p</m>) easdem radices habet quas haec, <m>x^{n} \equiv 1</m> (mod. <m>p</m>). Prior autem inferioris erit gradus siquidem <m>\delta</m> et <m>n</m> sunt inaequales.
+        </p>
+        <example xml:id="sectio3-example-art-61">
+            <p>
+                <m>\sqrt[15]{1}</m> (mod. 19) tres habet valores, quia 3 maxima numerorum 15, 18 mensura communis, hique simul erunt valores expressionis <m>\sqrt[3]{1}</m> (mod. 19). Sunt autem hi, 1, 7, 11.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 62 -->
+    <section xml:id="sectio3-art-62">
+        <title/>
+        <p>
+            Per hanc igitur reductionem id lucramur vt alias congruentias formae <m>x^{n} \equiv 1</m> soluere non sit opus, quam vbi <m>n</m> moduli est diuisor. Infra vero ostendemus, congruentias huius formae semper vlterius adhuc deprimi posse, licet praecedentia ad hoc non sufficiant. Vnum tamen casum iam hic absoluere possumus scilicet vbi <m>n = 2</m>. Manifesto enim valores expressionis <m>\sqrt[2]{1}</m> erunt <m>+1</m> et <m>-1</m> quia plures quam duos habere nequit, hique <m>+1</m> et <m>-1</m> semper sunt incongrui nisi modulus sit <m>= 2</m>, in quo casu <m>\sqrt[2]{1}</m> vnam<!-- As printed: "vnam". --> tantum valorem habere posse, per se clarum. Hinc sequitur, <m>+1</m> et <m>-1</m> etiam fore valores expressionis <m>\sqrt[2m]{1}</m> quando <m>m</m> ad <m>\frac{p-1}{2}</m> sit primus. Hoc semper eueniet, quoties modulus est eius indolis vt <m>\frac{p-1}{2}</m> fiat numerus absolute primus (nisi forte <m>p - 1 = 2m</m> in
+            <!-- page 59 (PDF 87) -->
+            quo casu omnes numeri <m>1, 2, 3 \ldots\ldots p - 1</m> sunt radices) ex. gr. quando <m>p = 3</m>, 5, 7, 11, 23, 47, 59, 83, 107 etc. Tamquam corollarium hic annotetur, indicem ipsius <m>-1</m> semper esse <m>\equiv \frac{p-1}{2}</m> (mod. <m>p - 1</m>), quaecunque radix primitiua pro basi accipiatur. Namque <m>2 \text{ Ind. } (-1) \equiv 0</m> (mod. <m>p - 1</m>). Quare Ind. <m>(-1)</m> erit vel <m>\equiv 0</m>, vel <m>\equiv \frac{p-1}{2}</m> (mod. <m>p - 1</m>): 0 vero semper index ipsius <m>+1</m>, atque <m>+1</m>, et <m>-1</m> semper indices diuersos habere debent (praeter casum <m>p = 2</m> ad quem hic respicere operae non est pretium).
+        </p>
+    </section>
+
+    <!-- Original: art. 63 -->
+    <section xml:id="sectio3-art-63">
+        <title/>
+        <p>
+            Ostendimus <xref ref="sectio3-art-60" text="custom">art. 60</xref> expressionem <m>\sqrt[n]{A}</m> (mod. <m>p</m>) habere <m>\delta</m> valores diuersos, aut omnino nullum, si fuerit <m>\delta</m> diuisor communis maximus numerorum <m>n</m>, <m>p - 1</m>. Iam vti modo docuimus <m>\sqrt[n]{A}</m> et <m>\sqrt{A}</m><!-- As printed: the second radical has no index; the Errata (p. 59, l. 17) correct it to the δ-th root of A. --> aequiualentes esse, si fuerit <m>A \equiv 1</m>, generalius probabimus, expressionem <m>\sqrt[n]{A}</m> semper ad aliam <m>\sqrt[\delta]{B}</m> reduci posse cui aequiualeat. Illius enim valore quocunque denotato per <m>x</m> erit <m>x^{n} \equiv A</m>; iam sit <m>t</m> valor quicunque expressionis <m>\frac{\delta}{n}</m> (mod. <m>p - 1</m>), quam valores reales habere ex art. 31<!-- XREF: sectio2, art. 31 --> perspicuum; eritque <m>x^{tn} \equiv A^{t}</m> at <m>x^{tn} \equiv x^{\delta}</m> propter <m>tn \equiv \delta</m> mod. (<m>p - 1</m>). Quare <m>x \equiv A^{t}</m><!-- As printed: "x ≡ A^t"; the Errata (p. 59, l. 25) correct "x" to "x^δ". --> adeoque quicunque ipsius <m>\sqrt[n]{A}</m> valor erit etiam valor ipsius <m>\sqrt[\delta]{A^{t}}</m>. Quoties igitur <m>\sqrt[n]{A}</m> valores reales habet, expressioni <m>\sqrt[\delta]{A^{t}}</m> prorsus aequiualens erit, quoniam illa neque alios habet quam haec neque pauciores, licet quando <m>\sqrt[n]{A}</m> nullum valorem realem habet, fieri tamen possit vt <m>\sqrt[\delta]{A^{t}}</m> valores reales habeat.
+        </p>
+        <example xml:id="sectio3-example-art-63">
+            <p>
+                Si valores expressionis <m>\sqrt[21]{2}</m> (mod. 31) quaeruntur, erit numerorum 21 et 30 diuisor
+                <!-- page 60 (PDF 88) -->
+                communis maximus 3, expressionisque <m>\frac{3}{21}</m> (mod. 30) valor aliquis 3, quare si <m>\sqrt[21]{2}</m> valores reales habet, huic expressioni <m>\sqrt[3]{2^3}</m> siue <m>\sqrt[3]{8}</m> aequiualebit, inuenieturque reuera, posteriores<!-- The Errata (p. 60, l. 5) correct "posteriores" to "posterioris". --> expressionis valores qui sunt 2, 10, 19 etiam priori satisfacere.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 64 -->
+    <section xml:id="sectio3-art-64">
+        <title/>
+        <p>
+            Ne autem hanc operationem incassum suscepisse periclitemur, regulam inuestigare oportet, per quam statim diiudicari possit vtrum <m>\sqrt[n]{A}</m> valores reales admittat necne. Quodsi tabula indicum habetur, res in promtu est; namque ex <xref ref="sectio3-art-60" text="custom">art. 60</xref> manifestum est, valores reales dari, si ipsius <m>A</m> index, radice quacunque primitiua pro basi accepta, per <m>\delta</m> sit diuisibilis, sin vero minus, non dari. Attamen hoc etiam absque tali tabula inueniri potest. Posito enim indice ipsius <m>A = k</m>, si hic fuerit per <m>\delta</m> diuisibilis, erit <m>\frac{k(p-1)}{\delta}</m> per <m>p - 1</m> diuisibilis et vice versa. Atqui numeri <m>A^{\frac{p-1}{\delta}}</m> index erit <m>\frac{k(p-1)}{\delta}</m><!-- UNREADABLE: PDF page 88, the denominator of this fraction is not printed (only the bar and specks show); δ supplied, as in the same fraction two lines above. -->. Quare si <m>\sqrt[n]{A}</m> (mod. <m>p</m>) habet valores reales, <m>A^{\frac{p-1}{\delta}}</m> vnitati congruus erit, sin minus, incongruus. Ita in exemplo <xref ref="sectio3-art-63" text="custom">art. praec.</xref> habetur <m>2^{10} = 1024 \equiv 1</m> (mod. 31), vnde concluditur <m>\sqrt[21]{2}</m> (mod. 31) valores reales habere. Similiter certiores hinc fimus, <m>\sqrt[2]{-1}</m> (mod. <m>p</m>) semper valores binos reales habere, quando <m>p</m> sit formae <m>4m + 1</m>, nullum vero, quando <m>p</m> sit formae <m>4m + 3</m>; propter <m>(-1)^{2m} = 1</m> et <m>(-1)^{2m+1} = -1</m>. Elegans hoc theorema, quod vulgo ita profertur: <em>Si <m>p</m> est numerus primus formae <m>4m + 1</m>, inueniri potest quadratum <m>aa</m>, ita vt <m>aa + 1</m> per <m>p</m> fiat diuisibilis; si vero <m>p</m> est formae
+            <!-- page 61 (PDF 89) -->
+            <m>4m - 1</m>, tale quadratum non datur,</em> hoc modo demonstratum est ab ill. Eulero, <pubtitle>Comm. nou. Acad. Petrop.</pubtitle> T. XVIII. p. 112 ad annum 1773. Demonstrationem aliam iam multo ante dederat, <pubtitle>Comm. nou.</pubtitle> T. V. p. 5 qui prodiit a. 1760. In dissert. priori, <pubtitle>Comm. nou.</pubtitle> T. IV, p. 25, rem nondum perfecerat. Postea etiam ill. La Grange theorematis demonstrationem tradidit, <pubtitle>Nouveaux Mem. de l'Ac. de Berlin</pubtitle> A. 1775 p. 342. Aliam adhuc demonstrationem in <xref ref="sectio4" text="custom">sectione sequenti</xref> vbi proprie de hoc argumento agendum erit, dabimus.
+        </p>
+    </section>
+
+    <!-- Original: art. 65 -->
+    <section xml:id="sectio3-art-65">
+        <title/>
+        <p>
+            Postquam omnes expressiones <m>\sqrt[n]{A}</m> (mod. <m>p</m>) ad tales reducere docuimus, vbi <m>n</m> diuisor numeri <m>p - 1</m>, criteriumque nacti sumus vtrum valores reales admittat, necne, tales expressiones <m>\sqrt[n]{A}</m> (mod. <m>p</m>) vbi <m>n</m> ipsius <m>p - 1</m> est diuisor accuratius considerabimus. Primo ostendemus, quam relationem valores singuli expressionis inter se habeant, tum artificia quaedam trademus, quorum auxilio vnus valor expressionis saepenumero inueniri possit.
+        </p>
+        <p>
+            <em>Primo</em>, quando <m>A \equiv 1</m>, atque <m>r</m> aliquis ex <m>n</m> valoribus expressionis <m>\sqrt[n]{1}</m> (mod. <m>p</m>), siue <m>r^{n} \equiv 1</m> (mod. <m>p</m>), omnes etiam ipsius <m>r</m> potestates erunt valores istius expressionis; horum autem totidem erunt diuersi quot vnitates habet exponens ad quem <m>r</m> pertinet (<xref ref="sectio3-art-48" text="custom">art. 48</xref>). Quodsi igitur <m>r</m> est valor ad exponentem <m>n</m> pertinens, potestates ipsius <m>r</m> hae <m>r, r^2, r^3 \ldots\ldots r^{n}</m> (vbi loco vltimae <em>vnitas</em> substitui potest) omnes expressionis <m>\sqrt[n]{1}</m> (mod. <m>p</m>) valores inuoluent. Qualia
+            <!-- page 62 (PDF 90) -->
+            autem subsidia exstent ad tales valores inueniendos qui ad exponentem <m>n</m> pertineant, in sect. VIII<!-- XREF: Sectio VIII, not in this book (the volume has seven sections) --> fusius explicabimus.
+        </p>
+        <p>
+            <!-- The Errata (p. 62) correct l. 5 to "vnusque valor", l. 7 to "Sint valores expressionis (n-th root of 1) hi: 1, r, rr ...", and in l. 13 "vnitati" to "ipsi A". -->
+            <em>Secundo</em>. Quando <m>A</m> vnitati est incongruus, vnusque expressionis <m>\sqrt[n]{A}</m> (mod. <m>p</m>) notus, qui sit <m>z</m>, reliqui hoc modo inde deducuntur. Sint valores expressionis <m>\sqrt[n]{1}</m>, <m>r</m>, <m>r^2 \ldots r^{n-1}</m> (vti modo ostendimus), eruntque omnes expr. <m>\sqrt[n]{A}</m> valores hi: <m>z, zr, zr^2 \ldots\ldots zr^{n-1}</m>; namque omnes hos congruentiae <m>x^{n} \equiv A</m> satisfacere inde manifestum quod, posito quocunque eorum <m>\equiv zr^{k}</m> potestas ipsius <m>n^{\text{ta}}</m>, <m>z^{n} r^{nk}</m>, propter <m>r^{n} \equiv 1</m> et <m>z^{n} \equiv A</m>, vnitati fit congrua: omnes diuersos esse ex art. 23<!-- XREF: sectio2, art. 23 --> facile intelligitur; plures autem valores quam hos quorum numerus est <m>n</m>, expressio <m>\sqrt[n]{A}</m> habere nequit. Ita ex. gr. si alter expressionis <m>\sqrt[2]{A}</m> valor est <m>z</m>, alter erit <m>-z</m>. Denique hinc concludendum omnes valores expr. <m>\sqrt[n]{A}</m> inuenire non posse, nisi simul omnes valores expr. <m>\sqrt[n]{1}</m> constent.
+        </p>
+    </section>
+
+    <!-- Original: art. 66 -->
+    <section xml:id="sectio3-art-66">
+        <title/>
+        <p>
+            Secundum quod nobis proposueramus fuit, docere, in quo casu vnus expressionis <m>\sqrt[n]{A}</m> (mod. <m>p</m>) valor (vbi <m>n</m> supponitur esse diuisor ipsius <m>p - 1</m>) directe inueniri possit. Hoc euenit quando aliquis valor potestati alicui ipsius <m>A</m> congruus euadit, qui casus quum haud raro occurrat, aliquantum huic rei immorari non superfluum erit. Sit talis valor, <em>si quis datur</em> <m>z</m>, siue <m>z \equiv A^{k}</m> et <m>A \equiv z^{n}</m> (mod. <m>p</m>). Hinc colligitur <m>A \equiv A^{kn}</m>; quare si numerus <m>k</m> habetur, ita vt sit <m>A \equiv A^{kn}</m>, <m>A^{k}</m> erit valor quaesitus. At huic conditioni aequiualet ista, vt sit <m>1 \equiv kn</m> (mod. <m>t</m>),
+            <!-- page 63 (PDF 91) -->
+            designante <m>t</m> exponentem ad quem pertinet <m>A</m> (<xref ref="sectio3-art-46" text="custom">art. 46</xref>, <xref ref="sectio3-art-48" text="custom">48</xref>). Vt vero haec congruentia possibilis sit, requiritur, vt sit <m>n</m> ad <m>t</m> primus. Hoc in casu erit <m>k \equiv \frac{1}{n}</m> (mod. <m>t</m>); si vero <m>t</m> et <m>n</m> diuisorem communem habent, nullus valor <m>z</m> potestati ipsius <m>A</m> congruus esse potest.
+        </p>
+    </section>
+
+    <!-- Original: art. 67 -->
+    <section xml:id="sectio3-art-67">
+        <title/>
+        <p>
+            Quum autem ad hanc solutionem ipsum <m>t</m> nouisse oporteat, videamus quomodo procedere possimus, si hunc numerum ignoremus. Primo facile intelligitur, <m>t</m> ipsum <m>\frac{p-1}{n}</m> metiri debere, siquidem <m>\sqrt[n]{A}</m> (mod. <m>p</m>) valores reales habeat, vti hic semper supponimus. Sit enim quicunque valor <m>y</m>, eritque tum <m>y^{p-1} \equiv 1</m>, tum <m>y^{n} \equiv A</m> (mod. <m>p</m>); quare eleuando partes posterioris congruentiae ad potestatem <m>\frac{p-1}{n}^{\text{tam}}</m>, fiet <m>A^{\frac{p-1}{n}} \equiv 1</m>; adeoque <m>\frac{p-1}{n}</m> per <m>t</m> diuisibilis (art <xref ref="sectio3-art-48" text="custom">48</xref>). Iam si <m>\frac{p-1}{n}</m> ad <m>n</m> est primus, congruentia <xref ref="sectio3-art-66" text="custom">art. praec.</xref> <m>kn \equiv 1</m> etiam secundum modulum <m>\frac{p-1}{n}</m> solui poterit, manifestoque valor ipsius <m>k</m> congruentiae secundum modulum hunc satisfaciens eidem etiam secundum modulum <m>t</m>, qui ipsum <m>\frac{p-1}{n}</m> metitur, satisfaciet, (art. 5<!-- XREF: sectio1, art. 5 -->). Tum igitur quod quaerebatur inuentum. Si vero <m>\frac{p-1}{n}</m> ad <m>n</m> non est primus, omnes ipsius <m>\frac{p-1}{n}</m> factores primi qui simul ipsum <m>n</m> metiuntur ex <m>\frac{p-1}{n}</m> eiiciantur. Hinc nanciscemur numerum <m>\frac{p-1}{nq}</m>, ad <m>n</m> primum, designante <m>q</m> productum ex omnibus illis factoribus primis, quos eiecimus. Quodsi iam conditio ad quam in <xref ref="sectio3-art-66" text="custom">artic. praec.</xref> peruenimus vt <m>t</m> ad <m>n</m> sit primus locum habet, <m>t</m> etiam ad <m>q</m> erit primus adeoque etiam ipsum <m>\frac{p-1}{nq}</m> metietur. Quare si congru<!-- page 64 (PDF 92) -->entia <m>kn \equiv 1</m> (mod. <m>\frac{p-1}{nq}</m>) soluitur (quod fieri potest quia <m>n</m> ad <m>\frac{p-1}{nq}</m> primus), valor ipsius <m>k</m> etiam secundum modulum <m>t</m> congruentiae satisfaciet, id quod quaerebatur. Totum hoc artificium in eo versatur, vt numerus eruatur qui ipsius <m>t</m>, quem ignoramus, vice fungi possit. Attamen probe meminisse oportet, nos quando <m>\frac{p-1}{n}</m> ad <m>n</m> non est primus, supposuisse conditionem <xref ref="sectio3-art-66" text="custom">art. praec.</xref> locum habere, quae si deficit omnes conclusiones erroneae erunt; atque si regulas datas temere sequendo pro <m>z</m> valor inuenitur, cuius potestas <m>n^{\text{ta}}</m> ipsi <m>A</m> non sit congrua, indicio hoc est, conditionem deficere adeoque methodum hanc omnino adhiberi non posse.
+        </p>
+    </section>
+
+    <!-- Original: art. 67 (the number 67 is printed a second time here; the next article is printed 68) -->
+    <section xml:id="sectio3-art-67b">
+        <title/>
+        <p>
+            Sed in hocce etiam casu saepe prodesse potest, hunc laborem suscepisse; operaeque pretium est, quomodo hic valor falsus ad veros sese habeat inuestigare. Supponamus itaque numeros <m>k</m>, <m>z</m> rite esse determinatos sed <m>z^{n}</m> non esse <m>\equiv A</m> (mod. <m>p</m>). Tum si modo valores expressionis <m>\sqrt[n]{\frac{A}{z^{n}}}</m> (mod. <m>p</m>) determinari possint, hos singulos per <m>z</m> multiplicando valores ipsius <m>\sqrt[n]{A}</m> obtinebimus. Si enim <m>v</m> est valor aliquis ipsius <m>\sqrt[n]{\frac{A}{z^{n}}}</m>: erit <m>(vz)^{n} \equiv A</m>. Sed expressio <m>\sqrt[n]{\frac{A}{z^{n}}}</m> eatenus hac <m>\sqrt[n]{A}</m> simplicior, quod <m>\frac{A}{z^{n}}</m> (mod. <m>p</m>) ad exponentem minorem plerumque pertinet quam <m>A</m>. Scilicet si numerorum <m>t</m>, <m>q</m> diuisor communis maximus est <m>d</m>, <m>\frac{A}{z^{n}}</m> (mod. <m>p</m>) ad exponentem <m>d</m> pertinebit, id quod ita demonstratur. Substituto pro <m>z</m> valore, fit <m>\frac{A}{z^{n}} \equiv \frac{1}{A^{kn-1}}</m> (mod. <m>p</m>). At <m>kn - 1</m> per <m>\frac{p-1}{nq}</m> diuisibilis (<xref ref="sectio3-art-67" text="custom">art. praec.</xref>), <m>\frac{p-1}{n}</m> vero per <m>t</m> (ibid.) siue
+            <!-- page 65 (PDF 93) -->
+            <!-- UNREADABLE: PDF page 93, the 1 of the numerator "p - 1" in the first fraction is broken away; supplied, as the mathematics requires. -->
+            <!-- After "etiam kn - 1 per" the page leaves a blank; the Errata (p. 65, l. 3) supply t/d there. Kept blank as printed. -->
+            <!-- As printed: "siue" ends p. 64 and is printed again at the head of p. 65 (a doubled word across the page break). -->
+            siue <m>\frac{p-1}{nd}</m> per <m>\frac{t}{d}</m>. Atqui <m>\frac{t}{d}</m> ad <m>\frac{q}{d}</m> est primus (hyp.), quare etiam <m>\frac{p-1}{nd}</m> per <m>\frac{tq}{dd}</m> siue <m>\frac{p-1}{nq}</m> per <m>\frac{t}{d}</m>, adeoque etiam <m>kn - 1</m> per et <m>(kn - 1) d</m> per <m>t</m> erit diuisibilis. Hinc <m>A^{(kn-1)d} \equiv 1</m> (mod. <m>p</m>). Vnde facile deducitur, <m>\frac{A}{z^{n}}</m> ad potestatem <m>d^{\text{tam}}</m> euectum vnitati congruum fieri. Quod vero <m>\frac{A}{z^{n}}</m> ad exponentem minorem quam <m>d</m> pertinere non possit facile quidem demonstrari potest, sed quoniam ad finem nostrum non requiritur, huic rei non immoramur. Certi igitur esse possumus, <m>\frac{A}{z^{n}}</m> (mod. <m>p</m>) semper ad minorem exponentem pertinere, quam <m>A</m>, vnico excepto casu, scilicet quando <m>t</m> ipsum <m>q</m> metitur, adeoque <m>d = t</m>.
+        </p>
+        <p>
+            Sed quid iuuat, quod <m>\frac{A}{z^{n}}</m> ad minorem exponentem pertinet, quam <m>A</m>? Plures numeri dantur qui possunt esse <m>A</m> quam qui possunt esse <m>\frac{A}{z^{n}}</m>, et quando secundum eundem modulum plures huiusmodi expressiones <m>\sqrt[n]{A}</m> euoluere occasio est, id lucramur vt plures ex eodem fonte haurire possimus. Ita ex. gr. semper vnicum saltem valorem expressionis <m>\sqrt[2]{A}</m> (mod. 29) determinare in potestate erit, si modo expressionis <m>\sqrt[2]{-1}</m> (mod. 29) valores (qui sunt <m>\pm 12</m>) innotuerint. Facile enim ex <xref ref="sectio3-art-67" text="custom">art. praec.</xref> perspicitur, huiusmodi expressionum vnum valorem semper directe determinari posse, quando <m>t</m> impar, et <m>d</m> fieri <m>= 2</m> quando <m>t</m> par; praeter <m>-1</m> autem nullus numerus ad exponentem 2 pertinet.
+        </p>
+    </section>
+
+    <!-- page 66 (PDF 94) -->
+    <!-- Original: art. 68 -->
+    <section xml:id="sectio3-art-68">
+        <title/>
+        <!-- Original: run-in head "Exempla." (italic), art. 68 -->
+        <example xml:id="sectio3-example-art-68">
+            <p>
+                <!-- "p - 1 = 36": the sign is worn and could be counted as three bars; an equality, as the sense requires (conventions). -->
+                Quaeritur <m>\sqrt[3]{31}</m> (mod. 37). Hic <m>p - 1 = 36</m>, <m>n = 3</m>, <m>\frac{p-1}{3} = 12</m>, adeoque <m>q = 3</m>: debet igitur esse <m>3k \equiv 1</m> (mod. 4) quod obtinetur ponendo <m>k = 3</m>. Hinc <m>z \equiv 31^3</m> (mod. 37) <m>\equiv 6</m>, inueniturque reuera <m>6^3 \equiv 31</m> (mod. 37). Si valores expressionis <m>\sqrt[3]{1}</m> (mod. 37) sunt notae, etiam reliqui expr. <m>\sqrt[3]{6}</m> valores determinari possunt. Sunt vero illi 1, 10, 26, per quos multiplicando ipsum 6, prodeunt reliqui <m>\equiv 23</m> et 8.
+            </p>
+            <p>
+                <!-- "±6. 21": the point between 6 and 21 is a sign of multiplication; written \cdot. -->
+                Si autem quaeritur valor expr. <m>\sqrt[2]{3}</m> (mod. 37), erit <m>n = 2</m>, <m>\frac{p-1}{n} = 18</m>; adeoque <m>q = 2</m>. Hinc debet esse <m>2k \equiv 1</m> (mod. 9), vnde fit <m>k \equiv 5</m> (mod. 9). Quare <m>z \equiv 3^5 \equiv 21</m> (mod. 37); at <m>21^2</m> non <m>\equiv 3</m>, sed <m>\equiv 34</m>; est autem <m>\frac{3}{34}</m> (mod. 37) <m>\equiv -1</m>, atque <m>\sqrt[2]{-1}</m> (mod. 37) <m>\equiv \pm 6</m>; vnde obtinentur valores veri <m>\pm 6 \cdot 21 \equiv \pm 15</m>.
+            </p>
+        </example>
+        <p>
+            Haec fere sunt, quae hic de talium expressionum euolutione tradere licuit. Palam est methodos directas satis prolixas saepe euasuras: at hoc incommodum tantum non omnibus methodis directis in numerorum theoria incumbit: neque ideo negligendum censuimus, quantum hic praestare valeant ostendere. Etiam hic obseruare conuenit, artificia particularia quae exercitato haud raro se offerunt sigillatim explicare, non esse instituti nostri.
+        </p>
+    </section>
+
+    <!-- Original: art. 69 -->
+    <section xml:id="sectio3-art-69">
+        <title/>
+        <p>
+            Reuertimur nunc ad radices quas diximus primitiuas. Ostendimus, radice primitiua quacunque pro basi assumta omnes numeros, quorum indices ad <m>p - 1</m> primi, etiam fo<!-- page 67 (PDF 95) -->re radices primitiuas, nullosque praeter hos; vnde simul radicum primitiuarum multitudo sponte innotescit. V. <xref ref="sectio3-art-53" text="custom">art. 53</xref>. Quamnam autem radicem primitiuam pro basi adoptare velimus, in genere arbitrio nostro relinquitur; vnde intelligitur, etiam hic, vt in calculo logarithmico, plura quasi systemata dari posse<!-- Original: footnote *) --><fn><!-- "autem": the m is broken on the page ("autejn"). -->In eo autem differunt, quod in logarithmis systematum numerus est infinitus, hic vero tantus, quantus numerus radicum primitiuarum. Manifesto enim bases congruae idem systema generant.</fn>, quae quo vinculo connexa sint videamus. Sint <m>a</m>, <m>b</m>, duae radices primitiuae, aliusque numerus <m>m</m>, atque, quando <m>a</m> pro basi assumitur, index numeri <m>b \equiv \beta</m>, numeri <m>m</m> vero index <m>\equiv \mu</m> (mod. <m>p - 1</m>); quando autem <m>b</m> pro basi assumitur, index numeri <m>a \equiv \alpha</m>, numeri <m>m</m> vero <m>\equiv \nu</m><!-- UNREADABLE: PDF page 95, after "vero ≡" the page shows only a mark like a comma, with specks above the sign; ν supplied, as the next sentences ("ν ≡ αμ", "μ ≡ βν") require. -->, (mod. <m>p - 1</m>). Tum erit <m>\alpha\beta \equiv 1</m> (mod. <m>p - 1</m>); namque <m>a^{\beta} \equiv b</m>, quare <m>a^{\alpha\beta} \equiv b^{\alpha} \equiv a</m> (mod. <m>p</m>), (hyp.), hinc <m>\alpha\beta \equiv 1</m> (mod. <m>p - 1</m>). Per simile ratiocinium inuenitur <m>\nu \equiv \alpha\mu</m>, atque <m>\mu \equiv \beta\nu</m> (mod. <m>p - 1</m>). Si igitur tabella indicum pro basi <m>a</m> constructa habetur, facile in aliam conuerti potest, vbi <m>b</m> basis. Si enim pro basi <m>a</m> ipsius <m>b</m> index est <m>\equiv \beta</m>, pro basi <m>b</m> ipsius <m>a</m> index erit <m>\equiv \frac{1}{\beta}</m> (mod. <m>p - 1</m>), multiplicandoque per hunc numerum omnes tabellae indices, habebuntur omnes indices pro basi <m>b</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 70 -->
+    <section xml:id="sectio3-art-70">
+        <title/>
+        <p>
+            Quamuis autem plures indices numero dato contingere possint, aliis aliisque radicibus primitiuis pro basi acceptis, omnes tamen in eo conuenient, quod omnes eundem diuisorem maximum cum <m>p - 1</m> communem ha<!-- page 68 (PDF 96) -->bebunt. Si enim pro basi <m>a</m>, index numeri dati est <m>m</m>, pro basi <m>b</m> vero <m>n</m>, atque diuisores maximi his cum <m>p - 1</m> communes, <m>\mu</m>, <m>\nu</m> supponuntur esse inaequales, alter erit maior, ex. gr. <m>\mu \gt \nu</m>, adeoque <m>\mu</m> ipsum <m>n</m> non metietur. At designato indice ipsius <m>a</m>, quando <m>b</m> pro basi assumitur, per <m>\alpha</m>, erit (<xref ref="sectio3-art-69" text="custom">art. praec.</xref>) <m>n \equiv \alpha m</m> (mod. <m>p - 1</m>) adeoque <m>\mu</m> etiam ipsum <m>n</m> metietur. <em>Q. E. A.</em>
+        </p>
+        <p>
+            Hunc diuisorem maximum indicibus numeri dati, ipsique <m>p - 1</m> communem, a basi non pendere, etiam inde perspicuum, quod aequalis est ipsi <m>\frac{p-1}{t}</m>, designante <m>t</m> exponentem ad quem numerus, de cuius indicibus agitur, pertinet. Si enim index pro basi quacunque est <m>k</m>, erit <m>t</m> minimus numerus per quem <m>k</m> multiplicatus ipsius <m>p - 1</m> multiplum euadit, (excepta cifra) vidd. artt. <xref ref="sectio3-art-48" text="custom">48</xref>, <xref ref="sectio3-art-58" text="custom">58</xref>, siue minimus valor expressionis <m>\frac{0}{k}</m> (mod. <m>p - 1</m>) praeter cifram; hunc autem aequalem esse diuisori maximo communi numerorum <m>k</m> et <m>p - 1</m> ex art. 29<!-- XREF: sectio2, art. 29 --> nullo negotio deriuatur.
+        </p>
+    </section>
+
+    <!-- Original: art. 71 -->
+    <section xml:id="sectio3-art-71">
+        <title/>
+        <p>
+            <!-- The variable ε (a small raised Greek letter) is distinct from the italic e of the same article: "a^ε", "numerus ε" against "valor e", "≡ e" (PDF 97). -->
+            Porro facile demonstratur, basin ita semper accipere licere, vt numerus ad exponentem <m>t</m> pertinens indicem quemlibet datum nanciscatur, cuius quidem maximus diuisor cum <m>p - 1</m> communis <m>= \frac{p-1}{t}</m>. Designemus hunc breuitatis gratia per <m>d</m>, sitque index propositus <m>\equiv dm</m>, numerique propositi, quando quaelibet radix prima <m>a</m> pro basi accipitur, index <m>\equiv dn</m>, eruntque <m>m</m>, <m>n</m> ad <m>\frac{p-1}{d}</m> siue ad <m>t</m> primi. Tum si <m>\varepsilon</m><!-- UNREADABLE: PDF page 96, the letter is a small dot-like mark, broken in the print; ε supplied, as on the next page ("erit a^ε", "numerus ε"). --> est valor expressionis <m>\frac{dn}{dm}</m> (mod. <m>p - 1</m>), simul<!-- page 69 (PDF 97) -->que ad <m>p - 1</m> primus, erit <m>a^{\varepsilon}</m> radix primitiua, qua pro basi accepta numerus propositus indicem <m>dm</m> adipiscetur (erit enim <m>a^{\varepsilon dm} \equiv a^{dn} \equiv</m> numero proposito), id quod desiderabatur. Sed expressionem <m>\frac{dn}{dm}</m> (mod. <m>p - 1</m>) valores ad <m>p - 1</m> primos admittere, ita probatur. Aequiualet illa expressio huic: <m>\frac{n}{m}</m> (mod. <m>\frac{p-1}{d}</m>) siue <m>\frac{n}{m}</m> (mod. <m>t</m>) vid. art. 31, 2<!-- XREF: sectio2, art. 31, part 2 -->; eruntque omnes eius valores ad <m>t</m> primi; si enim aliquis valor <m>e</m> diuisorem cum <m>t</m> communem haberet, hic diuisor etiam ipsum <m>me</m> metiri deberet, adeoque etiam ipsum <m>n</m>, cui <m>me</m> secundum <m>t</m> congruus, contra hypoth., ex qua <m>n</m> ad <m>t</m> primus. Quando igitur omnes diuisores primi ipsius <m>p - 1</m> etiam ipsum <m>t</m> metiuntur, <em>omnes</em> expr. <m>\frac{n}{m}</m> (mod. <m>t</m>) valores ad <m>p - 1</m> primi erunt multitudoque eorum <m>= d</m>; quando autem <m>p - 1</m> alios adhuc diuisores primos, <m>f</m>, <m>g</m>, <m>h</m> etc. implicat, ipsum <m>t</m> non metientes, ponatur valor quicunque expr. <m>\frac{n}{m}</m> (mod. <m>t</m>) <m>\equiv e</m>. Tum autem quia omnes <m>t</m>, <m>f</m>, <m>g</m>, <m>h</m> etc. inter se primi, inueniri potest numerus <m>\varepsilon</m>, qui secundum <m>t</m> ipsi <m>e</m>, secundum <m>f</m>, <m>g</m>, <m>h</m> etc. vero numeris quibuscunque ad hos respectiue primos fiat congruus. (art. 32<!-- XREF: sectio2, art. 32 -->) Talis itaque numerus per nullum factorem primum ipsius <m>p - 1</m> diuisibilis adeoque ad <m>p - 1</m> primus erit, vti desiderabatur. Tandem haud difficile ex combinationum theoria deducitur, talium valorum multitudinem fore <m>= \frac{p.\ f-1.\ g-1.\ h-1.\ \text{etc.}}{t.\ f.\ g.\ h.\ \text{etc.}}</m><!-- As printed, in small upright type, the points separating the factors in the old manner (f-1. g-1 for (f-1)(g-1)); the numerator begins "p." with no "-1", which the Errata (p. 69, l. 4 from the foot) correct to "p - 1". -->; sed ne digressio haec in nimiam molem excrescat, demonstrationem, quum ad institutum nostrum non sit adeo necessaria, omittimus.
+        </p>
+    </section>
+
+    <!-- page 70 (PDF 98) -->
+    <!-- Original: art. 72 -->
+    <section xml:id="sectio3-art-72">
+        <title/>
+        <p>
+            Quamuis in genere prorsus arbitrarium sit, quaenam radix primitiua pro basi adoptetur, interdum tamen bases aliae prae aliis commoda quaedam peculiaria praebere possunt. In tabula I<!-- XREF: tabulae, Tabula I --> semper numerum 10 pro basi assumsimus, quando fuit radix primitiua; alioquin basin ita semper determinauimus vt numeri 10 index euaserit quam minimus, i. e. <m>= \frac{p-1}{t}</m> denotante <m>t</m> exponentem ad quem 10 pertinuit. Quid vero hinc lucremur, in <xref ref="sectio6" text="custom">Sect. VI.</xref> ostendemus vbi eadem tabula ad alios adhuc vsus adhibebitur. Sed quoniam etiam hic aliquid arbitrarii remanere potest, vt ex <xref ref="sectio3-art-71" text="custom">art. praec.</xref> apparet: vt aliquid certi statueremus, ex omnibus radicibus primitiuis quaesitum praestantibus <em>minimam</em> semper pro basi eleximus<!-- The Errata (p. 70, l. 16) correct "eleximus" to "elegimus". -->. Ita pro <m>p = 73</m>, vbi <m>t = 8</m> atque <m>d = 9</m>, <m>\varepsilon</m><!-- UNREADABLE: PDF page 98, the letter is a small dot-like mark, broken in the print; ε supplied, as in art. 71. --> habet <m>\frac{72.2}{8.3}</m> i. e. 6 valores, qui sunt 5, 14, 20, 28, 39, 40. Assumsimus itaque minimum 5 pro basi.
+        </p>
+    </section>
+
+    <!-- Original: art. 73 -->
+    <section xml:id="sectio3-art-73">
+        <title/>
+        <p>
+            Methodi radices primitiuas inueniendi maximam partem tentando innituntur. Si quis ea quae <xref ref="sectio3-art-55" text="custom">art. 55</xref> docuimus cum iis quae infra de solutione congruentiae <m>x^{n} \equiv 1</m> trademus confert omnia fere, quae per methodos directas effici possunt, habebit. Ill. Euler confitetur, <pubtitle>Opusc. Analyt.</pubtitle> <em>T. I. p.</em> 152, maxime difficile videri, hos numeros assignare, eorumque indolem ad profundissima numerorum mysteria esse referendam. At tentando satis expedite sequenti modo determinari possunt. Exercitatus operationis prolixitati per multifaria artificia particularia succurrere sciet: haec vero per vsum multo citius quam per praecepta ediscuntur
+        </p>
+        <!-- page 71 (PDF 99) -->
+        <p>
+            <m>1^{\circ}</m>. Assumatur ad libitum numerus ad <m>p</m> (ita semper modulum designamus) primus, <m>a</m>, (plerumque ad calculi breuitatem conducit, si quam minimum accipimus, ex. gr. numerum 2) determineturque eius periodus (<xref ref="sectio3-art-46" text="custom">art. 46</xref>), i. e. residua minima ipsius potestatum, donec ad potestatem <m>a^{t}</m> perueniatur, cuius residuum minimum sit 1<!-- Original: footnote *) --><fn>Quisquis sponte perspiciet, non opus esse has potestates ipsas nouisse, quum cuiusuis residuum minimum facile ex residuo minimo potestatis praecedentis obtineri possit.</fn>. Iam si fuerit <m>t = p - 1</m>, <m>a</m> est radix primitiua.
+        </p>
+        <p>
+            <m>2^{\circ}</m>. Si vero <m>t \lt p - 1</m>, accipiatur alius numerus <m>b</m> in periodo ipsius <m>a</m> non contentus, inuestigeturque simili modo huius periodus. Designato exponente ad quem <m>b</m> pertinet per <m>u</m>, facile perspicitur <m>u</m> neque ipsi <m>t</m> aequalem neque ipsius partem aliquotam esse posse, in vtroque enim casu fieret <m>b^{t} \equiv 1</m>, quod esse nequit, quum periodus ipsius <m>a</m> omnes numeros amplectatur, quorum potestas exponentis <m>t</m> vnitati congrua (<xref ref="sectio3-art-53" text="custom">art. 53</xref>). Quodsi <m>u</m> fuerit <m>= p - 1</m>, erit <m>b</m> radix primitiua; si vero <m>u</m> non quidem <m>= p - 1</m>, sed tamen multiplum ipsius <m>t</m>, id lucrati sumus, vt numerus constet ad exponentem maiorem pertinens, adeoque scopo nostro, qui est inuenire numerum ad exponentem <em>maximum</em> pertinentem, propiores iam simus. Si vero <m>u</m> neque <m>= p - 1</m>, neque ipsius <m>p</m> multiplum, tamen numerum inuenire possumus ad exponentem ipsis <m>t</m>, <m>u</m> maiorem pertinentem, nempe ad exponentem minimo diuiduo communi numerorum <m>t</m>, <m>u</m>, aequalem. Sit hic <m>= y</m>, resolua<!-- page 72 (PDF 100) -->turque <m>y</m> ita in duos factores inter se primos, <m>m</m>, <m>n</m>, vt alter ipsum <m>t</m>, alter ipsum <m>u</m> metiatur<!-- Original: footnote *) --><fn>Quomodo hoc fieri possit ex art. 18<!-- XREF: sectio2, art. 18 --> haud difficulter deriuatur. Resoluatur <m>y</m> in factores tales, qui sint aut numeri primi diuersi aut numerorum primorum diuersorum potestates. Horum quisque alterutrum numerorum <m>t</m>, <m>u</m> metietur (siue etiam vtrumque). Adscribantur singuli aut numero <m>t</m> aut numero <m>u</m>, prout illum aut hunc metiuntur: quando aliquis vtrumque metitur, arbitrarium est, cui adscribatur: productum ex iis qui ipsi <m>t</m> adscripti sunt, sit <m>= m</m>, productum e reliquis <m>= n</m>, facileque perspicietur <m>m</m> ipsum <m>t</m>, <m>n</m> ipsum <m>u</m> metiri, atque esse <m>mn = y</m>.</fn>. Tum fiat potestas <m>\frac{t}{m}^{\text{ta}}</m> ipsius <m>a</m>, <m>\equiv A</m>, potestas <m>\frac{u}{n}^{\text{ta}}</m> ipsius <m>b</m>, <m>\equiv B</m> (mod. <m>p</m>), eritque productum <m>AB</m> numerus ad exponentem <m>y</m> pertinens; facile enim intelligitur, <m>A</m> ad exponentem <m>m</m>, <m>B</m> ad exponentem <m>n</m> pertinere; adeoque productum <m>AB</m> ad <m>mn</m> pertinebit, quia <m>m</m>, <m>n</m> inter se sunt primi, id quod prorsus eodem modo vti in <xref ref="sectio3-art-55" text="custom">art. 55, II</xref> processimus probari poterit.
+        </p>
+        <p>
+            <m>3^{\circ}</m>. Iam si <m>y = p - 1</m>, <m>AB</m> erit radix primitiua; sin minus, simili modo vt antea alius numerus adhibendus erit, in periodo ipsius <m>AB</m> non occurrens; eritque hic aut radix primitiua, aut pertinebit ad exponentem ipso <m>y</m> maiorem, aut certe ipsius auxilio (vti ante) numerus ad exponentem ipso <m>y</m> maiorem pertinens inueniri poterit. Quum igitur numeri qui per repetitionem huius operationis prodeunt, ad exponentes continuo crescentes pertineant, manifestum est tandem numerum inuentum iri, qui ad exponentem <em>maximum</em> pertineat, i. e. radicem primam, <em>q. e. f.</em>
+        </p>
+    </section>
+
+    <!-- page 73 (PDF 101) -->
+    <!-- Original: art. 74 -->
+    <section xml:id="sectio3-art-74">
+        <title/>
+        <p>
+            Per exemplum praecepta haec clariora fient. Sit <m>p = 73</m>, pro quo radix primitiua quaeratur. Tentemus primo numerum 2, cuius periodus prodit haec:
+        </p>
+        <!-- The period is printed in two rows, the residues above their exponents, the numbers separated by points. -->
+        <tabular>
+            <col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="left"/>
+            <row><cell>1</cell><cell>2</cell><cell>4</cell><cell>8</cell><cell>16</cell><cell>32</cell><cell>64</cell><cell>55</cell><cell>37</cell><cell>1</cell><cell>etc.</cell></row>
+            <row><cell>0</cell><cell>1</cell><cell>2</cell><cell>3</cell><cell>4</cell><cell>5</cell><cell>6</cell><cell>7</cell><cell>8</cell><cell>9</cell><cell>etc.</cell></row>
+        </tabular>
+        <p>
+            Quum igitur iam potestas exponentis 9 vnitati congrua fiat, 2 non est radix primitiua. Tentetur alius numerus in periodo ipsius 2 non occurrens ex. gr. 3, cuius periodus est haec:
+        </p>
+        <tabular>
+            <col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="right"/><col halign="left"/>
+            <row><cell>1</cell><cell>3</cell><cell>9</cell><cell>27</cell><cell>8</cell><cell>24</cell><cell>72</cell><cell>70</cell><cell>64</cell><cell>46</cell><cell>65</cell><cell>49</cell><cell>1</cell><cell>etc.</cell></row>
+            <row><cell>0</cell><cell>1</cell><cell>2</cell><cell>3</cell><cell>4</cell><cell>5</cell><cell>6</cell><cell>7</cell><cell>8</cell><cell>9</cell><cell>10</cell><cell>11</cell><cell>12</cell><cell>etc.</cell></row>
+        </tabular>
+        <p>
+            Quare neque 3 est radix primitiua. Exponentium autem ad quos 2, 3 pertinent, (i. e. numerorum 9, 12) diuiduus communis minimus est 36, qui in factores 9 et 4 ad praecepta <xref ref="sectio3-art-73" text="custom">art. praec.</xref> resoluitur. Euehendus itaque 2 ad potestatem exponentis <m>\frac{9}{9}</m>, i. e. numerus 2 ipse retinendus; 3 autem ad potestatem exponentis 3: productum ex his est 54, quod itaque ad exponentem 36 pertinebit. Si denique ipsius 54 periodus computatur numerusque in hac non contentus ex. gr. 5 denuo tentatur, hunc esse radicem primitiuam, reperietur.
+        </p>
+    </section>
+
+    <!-- Original: art. 75 -->
+    <section xml:id="sectio3-art-75">
+        <title/>
+        <p>
+            Antequam hoc argumentum deseramus, propositiones quasdam trademus, quae ob simplicitatem suam attentione haud indignae videntur.
+        </p>
+        <!-- Original: unnumbered italic statement, art. 75, page 73 (PDF 101) -->
+        <proposition xml:id="sectio3-prop-productum-periodi">
+            <statement>
+                <p>
+                    <!-- "est impar": the t is broken on the page and looks like "esi". -->
+                    Productum ex omnibus terminis periodi numeri cuiusuis est <m>\equiv 1</m>, quando ipsorum multitudo, siue exponens ad quem numerus pertinet, est impar, et <m>\equiv -1</m>, quando ille exponens est par.
+                </p>
+            </statement>
+        </proposition>
+        <!-- page 74 (PDF 102) -->
+        <example xml:id="sectio3-example-art-75">
+            <p>
+                Pro modulo 13, periodus numeri 5 constat ex his terminis, 1, 5, 12, 8 quorum productum <m>480 \equiv -1</m> (mod. 13).
+            </p>
+            <p>
+                Secundum eundem modulum periodus numeri 3 constat e terminis 1, 3, 9 quorum productum <m>27 \equiv 1</m> (mod. 13).
+            </p>
+        </example>
+        <proof>
+            <p>
+                Sit exponens, ad quem numerus pertinet, <m>t</m>, atque index numeri, <m>\frac{p-1}{t}</m>, id quod si basis rite determinatur semper fieri potest (<xref ref="sectio3-art-71" text="custom">art. 71</xref>). Tum index producti ex omnibus periodi terminis erit <m>\equiv</m>
+                <md>
+                    <mrow>(1 + 2 + 3 + \text{etc.} + t - 1) \frac{p-1}{t} = \frac{(t-1)(p-1)}{2}</mrow>
+                </md>
+                i. e. <m>\equiv 0</m> (mod. <m>p - 1</m>) quando <m>t</m> impar, et <m>\equiv \frac{p-1}{2}</m>, quando <m>t</m> par; hinc in priori casu productum illud <m>\equiv 1</m> (mod. <m>p</m>); in posteriori vero <m>\equiv -1</m> (mod. <m>p</m>), (<xref ref="sectio3-art-62" text="custom">art. 62</xref>). <em>Q. E. D.</em>
+            </p>
+        </proof>
+    </section>
+
+    <!-- Original: art. 76 -->
+    <section xml:id="sectio3-art-76">
+        <title/>
+        <p>
+            Si numerus iste in theor. praecedente est radix primitiua, eius periodus omnes numeros <m>1, 2, 3 \ldots\ldots p - 1</m> comprehendet, quorum productum itaque semper <m>\equiv -1</m> (namque <m>p - 1</m> semper par, vnico casu <m>p = 2</m> excepto in quo <m>-1</m> et <m>+1</m> aequiualent). Theorema hoc elegans quod ita enunciari solet: <em>productum ex omnibus numeris numero primo dato minoribus, vnitate auctum per hunc primum est diuisibiles</em>, primum a cel. Waring est prolatum armigeroque Wilson adscriptum, <pubtitle>Meditt. algebr.</pubtitle> <em>Ed.</em> 3, <em>p.</em> 380. Sed neuter demonstrare potuit, et cel. Waring fatetur demonstrationem eo difficiliorem videri, quod nulla <em>notatio</em> fingi possit, quae numerum primum exprimat. <mdash/> At nostro quidem iudi<!-- page 75 (PDF 103) -->cio huiusmodi veritates ex notionibus potius quam ex notationibus hauriri debebant. Postea ill. La Grange demonstrationem dedit, <pubtitle>Nouv. Mem. de l'Ac. de Berlin</pubtitle>, 1771. Innititur ea considerationi coefficientium ex euolutione producti <m>x + 1.\ x + 2.\ x + 3 \ldots\ldots x + p - 1</m> oriundarum. Scilicet posito hoc producto <m>= x^{p-1} + Ax^{p-2} + Bx^{p-3} + \text{etc.} + Mx + N</m>, coefficientes <m>A</m>, <m>B</m>, <em>etc.</em>, <m>M</m> per <m>p</m> erunt diuisibiles, <m>N</m> vero erit <m>= 1.\ 2.\ 3 \ldots\ldots p - 1</m>. Iam pro <m>x = 1</m>, productum per <m>p</m> diuisibile; tunc autem erit <m>\equiv 1 + N</m> (mod. <m>p</m>); quare necessario <m>1 + N</m> per <m>p</m> diuidi poterit.
+        </p>
+        <p>
+            Denique ill. Euler in <pubtitle>Opusc. analyt.</pubtitle> <em>T. I. p.</em> 329 demonstrationem dedit, cum ea quam nos hic exposuimus conspirantem. Quodsi tales viri theorema hoc meditationibus suis non indignum censuerunt, non improbatum iri speramus, si aliam adhuc demonstrationem apponimus.
+        </p>
+    </section>
+
+    <!-- Original: art. 77 -->
+    <section xml:id="sectio3-art-77">
+        <title/>
+        <p>
+            Quando secundum modulum <m>p</m>, productum duorum numerorum <m>a</m>, <m>b</m> vnitati est congruum, numeros <m>a</m>, <m>b</m> cum ill. Euler, <em>socios</em> vocemus. Tum secundum <xref ref="sectio2" text="custom">sect. praec.</xref> quiuis numerus positiuus ipso <m>p</m> minor socium habebit positiuum ipso <m>p</m> minorem et quidem vnicum. Facile autem probari potest ex numeris <m>1, 2, 3 \ldots\ldots p - 1</m>; 1 et <m>p - 1</m> esse vnicos qui sibi ipsis sint socii: numeri enim sibi ipsis socii, radices erunt congruentiae <m>xx \equiv 1</m>; quae quoniam est secundi gradus plures quam duas radices, i. e. alias quam 1 et <m>p - 1</m> habe<!-- page 76 (PDF 104) -->re nequit. Abiectis itaque his numerorum reliquorum <m>2, 3 \ldots p - 2</m> bini semper erunt associati; quare productum ex ipsis erit <m>\equiv 1</m> adeoque productum ex omnibus <m>1, 2, 3 \ldots p - 1</m>, <m>\equiv p - 1</m> siue <m>\equiv -1</m>. <em>Q. E. D.</em>
+        </p>
+        <example xml:id="sectio3-example-art-77">
+            <p>
+                <!-- The points between the factors are printed as points; written \cdot where the factors are numbers. -->
+                Ex. gr. pro <m>p = 13</m> numeri <m>2, 3, 4 \ldots\ldots 11</m> ita associantur: 2 cum 7; 3 cum 9; 4 cum 10; 5 cum 8; 6 cum 11; scilicet <m>2 \cdot 7 \equiv 1</m>; <m>3 \cdot 9 \equiv 1</m> etc. Hinc <m>2 \cdot 3 \cdot 4 \ldots\ldots 11 \equiv 1</m>; adeoque <m>1 \cdot 2 \cdot 3 \ldots\ldots 12 \equiv -1</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 78 -->
+    <section xml:id="sectio3-art-78">
+        <title/>
+        <p>
+            <!-- The italic theorem is printed run into the paragraph; "quocunque" is letterspaced in upright type, kept outside the italics. -->
+            <!-- "cel.* Wilson": a speck like an asterisk after "cel."; the page has no footnote. Not transcribed. -->
+            Potest autem theorema Wilsonianum generalius sic proponi. <em>Productum ex omnibus numeris, numero</em> quocunque <em>dato <m>A</m> minoribus simulque ad ipsum primis, congruum est secundum <m>A</m>, vnitati vel negatiue vel positiue sumtae.</em> Negatiue sumenda est vnitas, quando <m>A</m> est formae <m>p^{m}</m>, aut huiusce, <m>2p^{m}</m>, designante <m>p</m> numerum primum a 2 diuersum, insuperque quando <m>A = 4</m>; positiue autem in omnibus casibus reliquis. Theorema, quale a cel. Wilson est prolatum, sub casu priori continetur. <mdash/> Ex. gr. pro <m>A = 15</m> productum e numeris 1, 2, 4, 7, 8, 11, 13, 14 est <m>\equiv 1</m> (mod. 15). Demonstrationem breuitatis gratia non adiungimus: obseruamus tantum, eam simili modo perfici posse vt in <xref ref="sectio3-art-77" text="custom">art. praec.</xref>, excepto quod congruentia <m>xx \equiv 1</m> plures quam duas radices habere potest, quae considerationes quasdam peculiares postulant. Posset etiam demonstratio ex consideratione indicum peti, similiter vt in <xref ref="sectio3-art-75" text="custom">art. 75</xref>, si ea quae mox de modulis non primis trademus conferantur.
+        </p>
+    </section>
+
+    <!-- page 77 (PDF 105) -->
+    <!-- Original: art. 79 -->
+    <section xml:id="sectio3-art-79">
+        <title/>
+        <p>
+            Reuertimur ad enumerationem aliarum propositionum (<xref ref="sectio3-art-75" text="custom">art. 75</xref>).
+        </p>
+        <!-- Original: unnumbered italic statement, art. 79; the words from "vti in" on are set upright in the original. -->
+        <proposition xml:id="sectio3-prop-summa-periodi">
+            <statement>
+                <p>
+                    <!-- As printed: "vti in ex art. 75". -->
+                    Summa omnium terminorum periodi numeri cuiusuis est <m>\equiv 0</m>, vti in ex <xref ref="sectio3-art-75" text="custom">art. 75</xref>, <m>1 + 5 + 12 + 8 = 26 \equiv 0</m> (mod. 13).
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Numerus de cuius periodo agitur, sit <m>= a</m>, atque exponens ad quem pertinet, <m>= t</m>, eritque summa terminorum omnium periodi, <m>\equiv 1 + a + aa + a^3 + \text{etc.} + a^{t-1} \equiv \frac{a^{t}-1}{a-1}</m> (mod. <m>p</m>). At <m>a^{t} - 1 \equiv 0</m>: quare summa haec semper erit <m>\equiv 0</m> (art. 22<!-- XREF: sectio2, art. 22 -->), nisi forte <m>a - 1</m> per <m>p</m> sit diuisibilis, siue <m>a \equiv 1</m>; hunc igitur casum excipere oportet, si vel vnum terminum, <em>periodum</em> vocare velimus.
+                </p>
+            </proof>
+        </proposition>
+    </section>
+
+    <!-- Original: art. 80 -->
+    <section xml:id="sectio3-art-80">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 80; the words from "excepto" on are set upright in the original. -->
+        <proposition xml:id="sectio3-prop-productum-radicum">
+            <statement>
+                <p>
+                    Productum ex omnibus radicibus primitiuis est <m>\equiv 1</m>, excepto vnico casu, <m>p = 3</m>; tum enim vna tantum datur radix prima, 2.
+                </p>
+            </statement>
+            <proof>
+                <p>
+                    Si radix primitiua quaecunque pro basi assumitur, indices radicum omnium primitiuarum erunt numeri ad <m>p - 1</m> primi simulque ipso minores. At horum numerorum summa, i. e. index producti ex omnibus radicibus primitiuis, est <m>\equiv 0</m> (mod. <m>p - 1</m>) adeoque productum <m>\equiv 1</m> (mod. <m>p</m>); facile enim perspicitur, si <m>k</m> fuerit numerus ad <m>p - 1</m> primus, etiam <m>p - 1 - k</m> ad <m>p - 1</m> primum fore adeoque binos numeros ad <m>p - 1</m> primos summam constituere per <m>p - 1</m> diuisibilem; (<m>k</m> autem ipsi <m>p - 1 - k</m> numquam aequalis esse potest, praeter casum, <m>p - 1 = 2</m>, siue <m>p = 3</m>, quem exce<!-- page 78 (PDF 106) -->pimus; manifesto enim <m>\frac{p-1}{2}</m> in omnibus reliquis casibus ad <m>p - 1</m> non est primus).
+                </p>
+            </proof>
+        </proposition>
+    </section>
+
+    <!-- Original: art. 81 -->
+    <section xml:id="sectio3-art-81">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 81; the parentheses are set upright in the original, with "quadratum" in italics. -->
+        <proposition xml:id="sectio3-prop-summa-radicum">
+            <statement>
+                <p>
+                    Summa omnium radicum primitiuarum est aut <m>\equiv 0</m> (quando <m>p - 1</m> per <em>quadratum</em> aliquod est diuisibilis), aut <m>\equiv \pm 1</m> (mod. <m>p</m>), (quando <m>p - 1</m> est productum e numeris primis inaequalibus; quorum multitudo si est par signum positiuum, si vero impar, negatiuum sumendum).
+                </p>
+            </statement>
+        </proposition>
+        <example xml:id="sectio3-example-art-81">
+            <p>
+                <m>1^{\circ}</m> pro <m>p = 13</m>, habentur radices primitiuae 2, 6, 7, 11, quarum summa <m>26 \equiv 0</m> (mod. 13). <m>2^{\circ}</m> pro <m>p = 11</m>, radices primitiuae sunt 2, 6, 7, 8 quarum summa <m>23 \equiv +1</m> (mod. 11). <m>3^{\circ}</m> pro <m>p = 31</m>, radices primitiuae sunt 3, 11, 12, 13, 17, 21, 22, 24, quarum summa, <m>123 \equiv -1</m> (mod. 31).
+            </p>
+        </example>
+        <proof>
+            <p>
+                <!-- The Errata (p. 78, l. 17) correct "si p fuerit" to "si p - 1 fuerit". -->
+                <!-- "r a", "r b", "r c" in the footnote: the Fraktur letters stand on the line in the small type, where exponents are meant; kept as printed. -->
+                Supra demonstrauimus (<xref ref="sectio3-art-55" text="custom">art. 55, II</xref>), si <m>p</m> fuerit <m>= a^{\alpha} b^{\beta} c^{\gamma}</m> etc. (designantibus <m>a</m>, <m>b</m>, <m>c</m> etc. numeros primos inaequales) atque <m>A</m>, <m>B</m>, <m>C</m> numeri quicunque ad exponentes <m>a^{\alpha}</m>, <m>b^{\beta}</m>, <m>c^{\gamma}</m> etc. respectiue pertinentes, omnia producta <m>ABC</m> etc. exhibere radices primitiuas. Facile vero etiam demonstrari potest, quamuis radicem primitiuam per huiusmodi productum exhiberi posse et quidem vnico tantum modo<!-- Original: footnote *) --><fn>Determinentur scilicet numeri <m>\mathfrak{a}</m>, <m>\mathfrak{b}</m>, <m>\mathfrak{c}</m>, etc. ita, vt sit <m>\mathfrak{a} \equiv 1</m> (mod. <m>a^{\alpha}</m>) et <m>\equiv 0</m> (mod. <m>b^{\beta} c^{\gamma}</m> etc.); <m>\mathfrak{b} \equiv 1</m> (mod. <m>b^{\beta}</m>) et <m>\equiv 0</m> (mod. <m>a^{\alpha} c^{\gamma}</m> etc.) etc. (vid. art. 32<!-- XREF: sectio2, art. 32 -->), vnde fiet <m>\mathfrak{a} + \mathfrak{b} + \mathfrak{c} + \text{etc.} \equiv 1</m> (mod. <m>p - 1</m>), (art. 19<!-- XREF: sectio2, art. 19 -->). Iam si radix primitiua quaecunque, <m>r</m>, per productum <m>ABC</m> etc. exhiberi debet accipiatur <m>A \equiv r\mathfrak{a}</m>, <m>B \equiv r\mathfrak{b}</m>, <m>C \equiv r\mathfrak{c}</m> etc., atque pertinebunt <m>A</m> ad exponentem <m>a^{\alpha}</m>, <m>B</m> ad exponentem <m>b^{\beta}</m> etc.; productumque ex omnibus <m>A</m>, <m>B</m>, <m>C</m> etc. erit <m>\equiv r</m> (mod. <m>p</m>); denique facile perspicitur <m>A</m>, <m>B</m>, <m>C</m> etc. alio modo determinari non posse.</fn>.
+            </p>
+            <!-- page 79 (PDF 107) -->
+            <p>
+                Vnde sequitur haec producta loco ipsarum radicum primitiuarum accipi posse. At quoniam in his productis omnes valores ipsius <m>A</m> cum omnibus ipsius <m>B</m> etc. combinari oportet, omnium horum productorum summa aequalis est producto ex summa omnium valorum ipsius <m>A</m>, in summam omnium valorum ipsius <m>B</m>, in summam omnium valorum ipsius <m>C</m> etc., vti ex doctrina combinationum notum est. Designentur omnes valores ipsorum <m>A</m>; <m>B</m> etc., per <m>A</m>, <m>A'</m>, <m>A''</m> etc.; <m>B</m>, <m>B'</m>, <m>B''</m> etc. etc., eritque summa omnium radicum primitiuarum <m>\equiv (A + A' + \text{etc.})(B + B' + \text{etc.})</m> etc. Iam dico, si exponens <m>\alpha</m> fuerit <m>= 1</m>, summam <m>A + A' + A'' + \text{etc.}</m> fore <m>\equiv -1</m> (mod. <m>p</m>), si vero <m>\alpha</m> fuerit <m>\gt 1</m>, summam hanc fore <m>\equiv 0</m>. similiterque de reliquis <m>\beta</m>, <m>\gamma</m> etc. Simulac haec erunt demonstrata, theorematis nostri veritas manifesta erit. Quando enim <m>p - 1</m> per quadratum aliquod diuisibilis est, aliquis exponentium <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. vnitatem superabit, adeoque aliquis factorum, quorum producto congrua est summa omnium radicum primitiuarum, erit <m>\equiv 0</m>, et proin etiam productum ipsum: quando vero <m>p - 1</m> per nullum quadratum diuidi potest, omnes exponentes <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. erunt <m>= 1</m>, vnde summa omnium radicum primitiuarum congrua erit producto ex tot factoribus, quorum quisque <m>\equiv -1</m>, quot habentur numeri <m>a</m>, <m>b</m>, <m>c</m> etc., adeoque erit <m>\equiv \pm 1</m>, prout horum numerorum multitudo par vel impar. Illa autem ita probantur.
+            </p>
+            <p>
+                <m>1^{\circ}</m>. Quando <m>\alpha = 1</m> atque <m>A</m> numerus ad exponentem <m>a</m> pertinens, reliqui numeri ad hunc
+                <!-- page 80 (PDF 108) -->
+                exponentem pertinentes erunt <m>A^2, A^3 \ldots\ldots A^{a-1}</m>. At <m>1 + A + A^2 + A^3 \ldots\ldots + A^{a-1}</m> est summa periodi completae, adeoque <m>\equiv 0</m> (<xref ref="sectio3-art-79" text="custom">art. 79</xref>); quare <m>A + A^2 + A^3 \ldots\ldots + A^{a-1} \equiv -1</m>.
+            </p>
+            <p>
+                <m>2^{\circ}</m>. Quando autem <m>\alpha \gt 1</m>, atque <m>A</m> numerus ad exponentem <m>a^{\alpha}</m> pertinens, reliqui numeri ad hunc exponentem pertinentes habebuntur, si ex his <m>A^2, A^3, A^4 \ldots\ldots A^{a^{\alpha}-1}</m> reiiciuntur <m>A^{a}</m>, <m>A^{2a}</m>, <m>A^{3a}</m> etc., vid. <xref ref="sectio3-art-53" text="custom">art. 53</xref>; quare summa eorum erit <m>\equiv 1 + A + A^2 \ldots\ldots + A^{a^{\alpha}-1} - (1 + A^{a} + A^{2a} \ldots\ldots + A^{a^{\alpha}-a})</m> i. e. congrua differentiae duarum periodorum, adeoque <m>\equiv 0</m>. <em>Q. E. D.</em>
+            </p>
+        </proof>
+    </section>
+
+    <!-- Original: art. 82 -->
+    <section xml:id="sectio3-art-82">
+        <title/>
+        <p>
+            Omnia quae hactenus exposuimus innituntur suppositioni, modulum esse numerum primum. Superest vt eum quoque casum consideremus, vbi pro modulo assumitur numerus compositus. Attamen quum hic neque proprietates tam elegantes eniteant, quam in casu priori, neque ad eas inueniendas artificiis subtilibus sit opus, sed potius omnia fere per solam principiorum praecedentium applicationem erui possint, omnes minutias hic exhaurire superfluum atque taediosum foret. Breuiter itaque quae huic casui cum priori sint communia quaeque propria exponemus.
+        </p>
+    </section>
+
+    <!-- Original: art. 83 -->
+    <section xml:id="sectio3-art-83">
+        <title/>
+        <p>
+            Propositiones <xref first="sectio3-art-45" last="sectio3-art-48" text="custom">art. 45 <mdash/> 48</xref> generaliter iam sunt demonstratae. At prop. <xref ref="sectio3-art-49" text="custom">art. 49</xref> ita immutari debet:
+        </p>
+        <!-- Original: unnumbered italic statement, art. 83, page 80 (PDF 108) -->
+        <proposition xml:id="sectio3-prop-exponens-modulus-compositus">
+            <statement>
+                <p>
+                    <!-- "simul ipso" is printed run together ("simulipso"). -->
+                    Si <m>f</m> designat, quot numeri dentur ad <m>m</m> primi simul ipso <m>m</m> minores, i. e. si <m>f = \varphi m</m> (art. 38<!-- XREF: sectio2, art. 38 -->): exponens, <m>t</m>, infimae potestatis numeri dati, <m>a</m>, ad <m>m</m> primi, quae secundum modulum <m>m</m> vnitati est congrua, vel erit <m>= f</m> vel pars aliquota huius numeri.
+                </p>
+            </statement>
+        </proposition>
+        <!-- page 81 (PDF 109) -->
+        <p>
+            Demonstratio prop. <xref ref="sectio3-art-49" text="custom">art. 49</xref> etiam pro hoc casu valere potest, si modo vbique loco ipsius <m>p</m>, <m>m</m>, loco ipsius <m>p - 1</m>, <m>f</m>, et loco numerorum <m>1, 2, 3, \ldots\ldots p - 1</m>, numeri ad <m>m</m> primi simulque ipso <m>m</m> minores substituantur. Huc itaque lectorem ablegamus. Ceterum demonstrationes reliquae de quibus illic locuti sumus (art. <xref ref="sectio3-art-50" text="custom">50</xref>, <xref ref="sectio3-art-51" text="custom">51</xref>) non sine multis ambagibus ad hunc casum applicari possunt. <mdash/> At respectu propositionum sequentium, <xref ref="sectio3-art-52" text="custom">art. 52</xref> <em>sqq.</em> magna differentia incipit inter modulos, qui numerorum primorum sunt potestates, eosque, qui per plures numeros primos diuidi possunt. Seorsim itaque modulos prioris generis contemplabimur.
+        </p>
+    </section>
+
+    <!-- Original: art. 84 -->
+    <section xml:id="sectio3-art-84">
+        <title/>
+        <p>
+            Si modulus <m>m = p^{n}</m>, designante <m>p</m> numerum primum, erit <m>f = p^{n-1}(p - 1)</m> (art. 38.<!-- XREF: sectio2, art. 38 -->) Iam si disquisitiones in artt. <xref ref="sectio3-art-51" text="custom">51</xref>, <xref ref="sectio3-art-55" text="custom">55</xref> contentae ad hunc casum applicantur, mutatis mutandis vti in <xref ref="sectio3-art-83" text="custom">art. praec.</xref> praescripsimus, inuenietur, omnia quae ibi demonstrata sunt etiam pro hoc casu locum habere, si modo ante probatum esset, congruentiam, formae <m>x^{t} - 1 \equiv 0</m> (mod. <m>p^{n}</m>) plures quam <m>t</m> radices diuersas habere non posse. Pro modulo primo hanc veritatem ex propositione generaliori art. 43<!-- XREF: sectio2, art. 43 --> deduximus, quae autem in omni sua extensione de modulis primis tantummodo valet, neque adeo ad hunc casum applicanda. Attamen propositionem pro hoc casu particulari veram esse per methodum singularem demonstrabimus. Infra (sect. VIII.<!-- XREF: Sectio VIII, not in this book (the volume has seven sections) -->) idem facilius inuenire docebimus.
+        </p>
+    </section>
+
+    <!-- page 82 (PDF 110) -->
+    <!-- Original: art. 85.  The number 85 is not printed (a faint speck stands where it would be); art. 86 refers to this article as "art. praec." and art. 87 as "art. 85" (PDF 113). -->
+    <section xml:id="sectio3-art-85">
+        <title/>
+        <p>
+            Demonstrandum proponimus nobis hoc theorema: <em>Si numerorum <m>t</m> et <m>p^{n-1}(p - 1)</m> diuisor communis maximus est <m>e</m>, congruentia <m>x^{t} \equiv 1</m> (mod. <m>p^{n}</m>) habebit <m>e</m> radices diuersas.</em>
+        </p>
+        <p>
+            <!-- The Errata (p. 82) correct l. 13 "x ≡ 1" to "x^t ≡ 1", and in l. 20 "(p^{ν-1})" to "(p^ν - 1)". -->
+            Sit <m>e = kp^{\nu}</m> ita vt <m>k</m> factorem <m>p</m> non inuoluat, adeoque numerum <m>p - 1</m> metiatur. Tum congruentia <m>x^{t} \equiv 1</m> secundum modulum <m>p</m> habebit <m>k</m> radices diuersas, quibus per <m>A</m>, <m>B</m>, <m>C</m> etc. designatis, radix quaecunque eiusdem congruentiae secundum modulum <m>p^{n}</m>, congrua esse debet secundum modulum <m>p</m> alicui numerorum <m>A</m>, <m>B</m>, <m>C</m> etc. Iam demonstrabimus, congruentiam <m>x \equiv 1</m> (mod. <m>p^{n}</m>) habere <m>p^{\nu}</m> radices ipsi <m>A</m>, totidem ipsi <m>B</m> etc. congruas secundum modulum <m>p</m>. Quo facto omnium radicum numerus erit <m>kp^{\nu}</m> siue <m>e</m>, vti diximus. Illam vero demonstrationem ita adornabimus, vt <em>primo</em> ostendamus, si <m>\alpha</m> fuerit radix ipsi <m>A</m> secundum modulum <m>p</m> congrua, etiam <m>\alpha + p^{n-\nu}</m>, <m>\alpha + 2p^{n-\nu}</m>, <m>\alpha + 3p^{n-\nu}</m>, <m>\ldots\ldots \alpha + (p^{\nu-1}) p^{n-\nu}</m> fore radices; <em>secundo</em>, numeros ipsi <m>A</m> secundum modulum <m>p</m> congruos alios quam qui in forma <m>\alpha + hp^{n-\nu}</m> sint comprehensi (denotante <m>h</m> integrum quemcunque), radices esse non posse: vnde manifesto <m>p^{\nu}</m> radices diuersae habebuntur, et non plures: atque idem etiam de radicibus, quae singulis <m>B</m>, <m>C</m> etc. sunt congruae, locum habebit: <em>tertio</em> docebimus, quomodo semper radix, ipsi <m>A</m> secundum <m>p</m> congrua, inueniri possit.
+        </p>
+    </section>
+
+    <!-- Original: art. 86 -->
+    <section xml:id="sectio3-art-86">
+        <title/>
+        <!-- Original: Theorema. (letterspaced), art. 86 -->
+        <theorem xml:id="sectio3-theorem-binomii-potestas">
+            <statement>
+                <p>
+                    Si vti in <xref ref="sectio3-art-85" text="custom">art. praec.</xref> <m>t</m> est numerus per <m>p^{\nu}</m>, neque vero per <m>p^{\nu+1}</m> diuisibilis, erit <m>(\alpha + hp^{\mu})^{t} - \alpha^{t} \equiv 0</m> (mod. <m>p^{\mu+\nu}</m>),
+                    <!-- page 83 (PDF 111) -->
+                    at <m>\equiv \alpha^{t-1} hp^{\mu} t</m> (mod. <m>p^{\mu+\nu+1}</m>)
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            Theorematis pars posterior locum non habet, quando <m>p = 2</m> simulque <m>\mu = 1</m>.
+        </p>
+        <p>
+            Demonstratio huius theorematis ex euolutione potestatis binomii peti posset, si ostenderetur omnes terminos post secundum per <m>p^{\mu+\nu+1}</m> diuisibiles esse. Sed quoniam consideratio denominatorum coefficientium in aliquot ambages deducit, methodum sequentem praeferimus.
+        </p>
+        <p>
+            <!-- As printed: "(α + h^μ)^{t-2} α", with no p in the second term listed. -->
+            <!-- As printed: "(mod. p^{μ+})", the exponent unfinished; the Errata (p. 83, l. 20) read "mod. p^{μ+2}". -->
+            Ponamus <em>primo</em> <m>\mu \gt 1</m> atque <m>\nu = 1</m>, eritque, propter <m>x^{t} - y^{t} = (x - y)(x^{t-1} + x^{t-2}y + x^{t-3}y^2 + \text{etc.} + y^{t-1})</m>, <m>(\alpha + hp^{\mu})^{t} - \alpha^{t} = hp^{\mu}((\alpha + hp^{\mu})^{t-1} + (\alpha + hp^{\mu})^{t-2}\alpha \text{ etc.} + \alpha^{t-1})</m>. At est <m>\alpha + hp^{\mu} \equiv \alpha</m> (mod. <m>p^2</m>), quare quisque terminus <m>(\alpha + hp^{\mu})^{t-1}</m>, <m>(\alpha + h^{\mu})^{t-2}\alpha</m> etc. erit <m>\equiv \alpha^{t-1}</m>, (mod. <m>p^2</m>) adeoque omnium summa <m>\equiv t\alpha^{t-1}</m> (mod. <m>p^2</m>) siue formae <m>t\alpha^{t-1} + Vp^2</m> denotante <m>V</m> numerum quemcunque. Hinc <m>(\alpha + hp^{\mu})^{t} - \alpha^{t}</m> erit formae <m>\alpha^{t-1}hp^{\mu}t + Vhp^{\mu+2}</m>, i. e. <m>\equiv \alpha^{t-1}hp^{\mu}t</m> (mod. <m>p^{\mu+}</m>) et <m>\equiv 0</m> (mod. <m>p^{\mu+1}</m>) Pro hoc itaque casu theorema est demonstratum.
+        </p>
+        <p>
+            <!-- The Errata (p. 83, last line) correct "si t per" to "si e per". -->
+            Iam si theorema pro aliis ipsius <m>\nu</m> valoribus verum non esset, manente etiamnum <m>\mu \gt 1</m>, limes aliquis necessario daretur, vsque ad quem theorema semper verum foret, vltra vero falsum. Sit minimus valor ipsius <m>\nu</m>, pro quo falsum est <m>= \varphi</m>, vnde facile perspicitur, si <m>t</m> per <m>p^{\varphi-1}</m> non autem per <m>p^{\varphi}</m> fuerit diuisibi<!-- page 84 (PDF 112) -->lis, theorema adhuc verum esse, at si loco ipsius <m>t</m> substituatur <m>tp</m>, falsum. Habemus itaque
+            <md>
+                <mrow>(\alpha + hp^{\mu})^{t} \equiv \alpha^{t} + \alpha^{t-1}hp^{\mu}t \text{ (mod. } p^{\mu+\varphi}\text{)}</mrow>
+            </md>
+            siue <m>= \alpha^{t} + \alpha^{t-1}hp^{\mu}t + up^{\mu+\varphi}</m> denotante <m>u</m> numerum indeterminatum<!-- The Errata (p. 84, l. 6) correct "indeterminatum" to "integrum". -->. At quia pro <m>\nu = 1</m> theorema iam est demonstratum, erit <m>(\alpha^{t} + \alpha^{t-1}hp^{\mu}t + up^{\mu+\varphi})^{p} \equiv \alpha^{tp} + \alpha^{tp-1}hp^{\mu+1}t + \alpha^{tp-t}up^{\mu+\varphi+1}</m> (mod. <m>p^{\mu+\varphi+1}</m>), adeoque etiam
+            <!-- As printed: the formula has no opening parenthesis before "α + hp^μ". -->
+            <m>\alpha + hp^{\mu})^{tp} \equiv \alpha^{tp} + \alpha^{tp-1}hp^{\mu}tp</m> (mod. <m>p^{\mu+\varphi+1}</m>) i. e. theorema etiam verum, si loco ipsius <m>t</m> substituitur <m>tp</m>, i. e. etiam pro <m>\nu = \varphi + 1</m>, contra hypothesin. Vnde manifestum pro omnibus ipsius <m>\nu</m> valoribus theorema verum esse.
+        </p>
+    </section>
+
+    <!-- Original: art. 87 -->
+    <section xml:id="sectio3-art-87">
+        <title/>
+        <p>
+            Superest casus vbi <m>\mu = 1</m>. Per methodum prorsus similem ei qua in <xref ref="sectio3-art-86" text="custom">art. praec.</xref> vsi sumus, sine adiumento theorematis binomialis demonstrari potest, esse
+            <md>
+                <mrow>(\alpha + hp)^{t-1} \equiv \alpha^{t-1} + \alpha^{t-2}(t - 1)hp \text{ (mod. } p^2\text{)}</mrow>
+                <mrow>\alpha(\alpha + hp)^{t-2} \equiv \alpha^{t-1} + \alpha^{t-2}(t - 2)hp</mrow>
+                <mrow>\alpha\alpha(\alpha + hp)^{t-3} \equiv \alpha^{t-1} + \alpha^{t-2}(t - 3)hp</mrow>
+                <mrow>\text{etc.}</mrow>
+            </md>
+            vnde aggregatum erit (quia partium multitudo <m>= t</m>)
+            <md>
+                <!-- "ta^{t-1}": the letter after t has the full-height shape of the italic a, not the small raised α of the other terms; kept as printed. -->
+                <mrow>\equiv ta^{t-1} + \frac{(t-1)t}{2} \alpha^{t-2} hp \text{ (mod. } p^2\text{)}</mrow>
+            </md>
+            At quoniam <m>t</m> per <m>p</m> diuisibilis, etiam <m>\frac{(t-1)t}{2}</m> per <m>p</m> diuisibilis erit in omnibus casibus excepto eo vbi <m>p = 2</m> de quo iam in <xref ref="sectio3-art-86" text="custom">art. praec.</xref> monuimus. In reliquis autem casibus erit <m>\frac{(t-1)t}{2} \alpha^{t-2} hp \equiv 0</m> (mod. <m>p^2</m>), adeoque etiam illud aggregatum <m>\equiv ta^{t-2}</m><!-- As printed: "ta^{t-2}", with the italic a and the exponent t - 2. --> (mod. <m>p^2</m>) vt in <xref ref="sectio3-art-86" text="custom">art. praec.</xref> In reliquis demonstratio hic eodem modo procedit vt istic.
+        </p>
+        <p>
+            Colligimus igitur generaliter vnico casu <m>p = 2</m> excepto, esse
+            <md>
+                <mrow>(\alpha + hp^{\mu})^{t} \equiv \alpha^{t} \text{ (mod. } p^{\mu+\nu}\text{) et}</mrow>
+            </md>
+            <m>(\alpha + hp^{\mu})^{t}</m> <em>non</em> <m>\equiv \alpha^{t}</m> pro quouis modulo qui sit altior potestas ipsius <m>p</m>, quam haec, <m>p^{\mu+\nu}</m>, quoties quidem <m>h</m> per <m>p</m> non est diuisibilis, atque <m>p^{\nu}</m> potestas suprema ipsius <m>p</m> quae numerum <m>t</m> diuidit.
+        </p>
+        <p>
+            Hinc protinus deriuantur propositiones 1. et 2. quas <xref ref="sectio3-art-85" text="custom">art. 85</xref> demonstrandas nobis proposueramus: scilicet
+        </p>
+        <p>
+            <em>primo</em>, si <m>\alpha^{t} \equiv 1</m>, erit etiam <m>(\alpha + hp^{n-\nu})^{t} \equiv 1</m> (mod. <m>p^{n}</m>);
+        </p>
+        <p>
+            <!-- The Errata (p. 85, ll. 4 and 7 from the foot) correct μ to n in "λ < μ - ν" and in "modulum p^μ". -->
+            <em>secundo</em> si numerus aliquis <m>\alpha'</m> ipsi <m>A</m> adeoque etiam ipsi <m>\alpha</m> secundum modulum <m>p</m> congruus, neque vero huic secundum modulum <m>p^{n-\nu}</m>, congruentiae <m>x^{t} \equiv 1</m> (mod. <m>p^{n}</m>) satisfaceret, ponamus <m>\alpha'</m> esse <m>= \alpha + lp^{\lambda}</m>, ita vt <m>l</m> per <m>p</m> non sit diuisibilis, eritque <m>\lambda \lt \mu - \nu</m>, tunc autem <m>(\alpha + lp^{\lambda})^{t}</m> secundum modulum <m>p^{\lambda+\nu}</m> ipsi <m>\alpha^{t}</m> congruus erit, non autem secundum modulum <m>p^{\mu}</m>, quae est altior potestas, quare <m>\alpha'</m> radix congruentiae <m>x^{t} \equiv 1</m> esse nequit.
+        </p>
+    </section>
+
+    <!-- Original: art. 88 -->
+    <section xml:id="sectio3-art-88">
+        <title/>
+        <p>
+            <!-- As printed: "(mod. p_n)", the n standing low. -->
+            <em>Tertium</em> vero fuit radicem aliquam congruentiae <m>x^{t} \equiv 1</m> (mod. <m>p_{n}</m>), ipsi <m>A</m> con<!-- page 86 (PDF 114) -->gruam, inuenire. Ostendemus hic tantummodo quomodo hoc fieri possit, si iam radix eiusdem congruentiae secundum modulum <m>p^{n-1}</m> innotuerit; manifesto hoc sufficit, quum a modulo <m>p</m> pro quo <m>A</m> est radix, ad modulum <m>p^2</m>, sicque deinceps ad omnes potestates consecutiuas progredi possimus.
+        </p>
+        <p>
+            Esto itaque <m>\alpha</m> radix congruentiae <m>x^{t} \equiv 1</m> (mod <m>p^{n-1}</m>) quaeriturque radix eiusdem congruentiae secundum modulum <m>p^{n}</m>, ponatur haec <m>= \alpha + hp^{n-\nu-1}</m>, quam formam eam habere debere ex <xref ref="sectio3-art-87" text="custom">art. praec.</xref> sequitur (casum vbi <m>\nu = n - 1</m> postea seorsim considerabimus: maior vero quam <m>n - 1</m>, <m>\nu</m> esse nequit). Debet itaque esse <m>(\alpha + hp^{n-\nu-1})^{t} \equiv 1</m> (mod. <m>p^{n}</m>). At <m>(\alpha + hp^{n-\nu-1})^{t} \equiv \alpha^{t} + \alpha^{t-1}htp^{n-\nu-1}</m> (mod. <m>p^{n}</m>) Si itaque <m>h</m> ita demerminatur<!-- As printed: "demerminatur". -->, vt fiat <m>1 \equiv \alpha^{t} + \alpha^{t-1}htp^{n-\nu-1}</m> (mod. <m>p^{n}</m>); siue (quia per hyp. <m>1 \equiv \alpha^{t}</m> (mod. <m>p^{n-1}</m>) atque <m>t</m> per <m>p^{\nu}</m> diuisibilis) ita vt fiat <m>\frac{\alpha^{t} - 1}{p^{n-1}} + \alpha^{t-1} h \frac{t}{p^{\nu}}</m> per <m>p</m> diuisibilis, quaesito satisfactum erit. Hoc autem semper fieri posse ex <xref ref="sectio2" text="custom">Sect. praec.</xref> manifestum, quum <m>t</m> per altiorem ipsius <m>p</m> potestatem quam <m>p^{\nu}</m> diuidi non posse hic supponamus, adeoque <m>\alpha^{t-1} \frac{t}{p^{\nu}}</m> ad <m>p</m> sit primus.
+        </p>
+        <p>
+            Si vero <m>\nu = n - 1</m> i. e. <m>t</m> per <m>p^{n-1}</m> siue etiam per altiorem ipsius <m>p</m> potestatem diuisibilis quiuis valor <m>A</m>, congruentiae <m>x^{t} \equiv 1</m> secundum modulum <m>p</m> satisfaciens eidem etiam secundum modulum <m>p^{n}</m> satisfaciet. Sit enim
+            <!-- page 87 (PDF 115) -->
+            <m>t = p^{n-1}\tau</m>, eritque <m>t \equiv \tau</m> (mod. <m>p - 1</m>): quare quoniam <m>A^{t} \equiv 1</m> (mod. <m>p</m>) erit etiam <m>A^{\tau} \equiv 1</m> (mod. <m>p</m>). Ponatur itaque <m>A^{\tau} = 1 + hp</m> eritque <m>A^{t} = (1 + hp)^{p^{n-1}} \equiv 1</m> (mod. <m>p^{n}</m>) <xref ref="sectio3-art-87" text="custom">art. 87</xref>.
+        </p>
+    </section>
+
+    <!-- Original: art. 89 -->
+    <section xml:id="sectio3-art-89">
+        <title/>
+        <p>
+            <!-- As printed: "therematis", "diuisiuiles", "difficultat", and "ubi" (not "vbi"). -->
+            Omnia quae <xref ref="sectio3-art-57" text="custom">art. 57</xref> sqq. adiumento therematis, congruentiam <m>x^{t} \equiv 1</m> plures quam <m>t</m> radices diuersas non habere eruimus, etiam pro modulo qui est numeri primi potestas locum habent, et si <em>radices primitiuae</em> vocantur numeri, qui ad exponentem <m>p^{n-1}(p - 1)</m> pertinent, siue in quorum periodis omnes numeri per <m>p</m> non diuisiuiles inueniuntur, etiam hic radices primitiuae exstabunt. Omnia autem quae supra de indicibus eorumque vsu tradidimus, nec non de solutione congruentiae <m>x^{t} \equiv 1</m>, ad hunc quoque casum applicari possunt. Quae quum nulli difficultat obnoxia sint omnia ex integro repetere superfluum foret. Praeterea radices congruentiae <m>x^{t} \equiv 1</m> secundum modulum <m>p^{n}</m> e radicibus eiusdem congruentiae secundum <m>p</m> deducere docuimus. Sed de eo casu, ubi potestas aliqua numeri 2 est modulus, quia supra exceptus fuit, aliqua adhuc sunt adiicienda.
+        </p>
+    </section>
+
+    <!-- Original: art. 90 -->
+    <section xml:id="sectio3-art-90">
+        <title/>
+        <!-- Original: unnumbered italic statement, art. 90, page 87 (PDF 115) -->
+        <proposition xml:id="sectio3-prop-modulus-binarii">
+            <statement>
+                <p>
+                    Si potestas aliqua numeri 2, altior quam secunda, puta <m>2^{n}</m> pro modulo accipitur, numeri cuiusuis imparis potestas exponentis <m>2^{n-2}</m>, vnitati est congrua.
+                </p>
+            </statement>
+        </proposition>
+        <example xml:id="sectio3-example-art-90">
+            <p>
+                Ex. gr. <m>3^8 = 6561 \equiv 1</m> (mod. 32).
+            </p>
+        </example>
+        <p>
+            Quiuis enim numerus impar vel sub forma <m>1 + 4h</m>, vel sub hac <m>-1 + 4h</m> compre<!-- page 88 (PDF 116) -->henditur: vnde propositio protinus sequitur (theor. <xref ref="sectio3-art-85" text="custom">art. 85</xref><!-- As printed: "art. 85"; the theorem used is that of art. 86, which rests on art. 85. -->).
+        </p>
+        <p>
+            <!-- As printed: "2^{2n-2}" at the end of the list of divisors. -->
+            <!-- "2^{n-m-2}": the second minus sign is broken in the print and looks like a comma ("2^{n-m,2}"). -->
+            <!-- The Errata (p. 88, l. 17) correct "2^{m+1} k" to "2^{m+2} k". -->
+            Quoniam igitur exponens ad quem quicunque numerus impar secundum modulum <m>2^{n}</m> pertinet, diuisor ipsius <m>2^{n-2}</m> esse debet, quiuis ad aliquem horum numerum pertinebit <m>1, 2, 4, 8 \ldots 2^{2n-2}</m>, ad quemnam vero pertineat ita facile diiudicatur. Sit numerus propositus <m>= 4h \pm 1</m>, atque exponens maximae potestatis numeri 2, quae ipsum <m>h</m> metitur, <m>= m</m> (qui etiam <m>= 0</m> esse potest, quando scilicet <m>h</m> est impar); tum exponens ad quem numerus propositus pertinet, erit <m>= 2^{n-m-2}</m>, siquidem <m>n \gt m + 2</m>; si autem <m>n =</m> vel <m>\lt m + 2</m>, numerus propositus est <m>\equiv \pm 1</m> adeoque vel ad exponentem 1 vel ad exponentem 2 pertinebit. Numerum enim formae <m>\pm 1 + 2^{m+1}k</m>, (quae huic aequiualet, <m>4h \pm 1</m>) ad potestatem exponentis <m>2^{n-m-2}</m> eleuatum vnitati secundum modulum <m>2^{n}</m> congruum fieri, ad potestatem autem exponentis, qui est inferior numeri 2 potestas, incongruum, ex <xref ref="sectio3-art-86" text="custom">art. 86</xref> nullo negotio deducitur. Numerus itaque quicunque formae <m>8k + 3</m> vel <m>8k + 5</m> ad exponentem <m>2^{n-2}</m> pertinebit.
+        </p>
+    </section>
+
+    <!-- Original: art. 91 -->
+    <section xml:id="sectio3-art-91">
+        <title/>
+        <p>
+            <!-- The Errata (p. 89, l. 3) correct "+ 7" in "nulla igitur potestas formae 8k + 7" to "+ 5 aut 8n + 7". -->
+            <!-- As printed: "diuersit" ("diuer-" / "sit"), "imaginarium", "excercitati". -->
+            Hinc patet eo sensu quo supra expressionem accepimus, <em>radices primitiuas</em> hic non dari, nullos scilicet numeros, quorum periodus omnes numeros modulo minores ad ipsumque primos amplectatur. Attamen facile perspicitur, analogon hic haberi. Inuenitur enim, numeri formae <m>8k + 3</m> potestatem exponentis imparis semper esse formae <m>8k + 3</m>,
+            <!-- page 89 (PDF 117) -->
+            potestatem autem exponentis paris, semper formae <m>8k + 1</m>; nulla igitur potestas formae <m>8k + 7</m> esse potest. Quare quum periodus numeri formae <m>8k + 3</m>, ex <m>2^{n-2}</m> terminis diuersit constet, quorum quisque aut formae <m>8k + 3</m> aut huius, <m>8k + 1</m>, neque plures huiusmodi numeri modulo minores dentur quam <m>2^{n-2}</m>, manifesto, quiuis numerus formae <m>8k + 1</m> vel <m>8k + 3</m> congruus est secundum modulum <m>2^{n}</m> potestati alicui numeri cuiuscunque formae <m>8k + 3</m>. Simili modo ostendi potest periodum numeri formae <m>8k + 5</m> comprehendere omnes numeros formarum <m>8k + 1</m> et <m>8k + 5</m>. Si igitur numerus formae <m>8k + 5</m> pro basi assumitur, omnes numeri formae <m>8k + 1</m> et <m>8k + 5</m>, positiue, omnesque formae <m>8k + 3</m> et <m>8k + 7</m>, negatiue sumti, indices reales nanciscentur, et quidem hic indices secundum <m>2^{n-2}</m> congrui pro aequiualentibus sunt habendi. Hoc modo tabula nostra I<!-- XREF: tabulae, Tabula I --> intelligenda, vbi pro modulis 16, 32 et 64 (namque pro modulo 8 nulla tabula necessaria erit) semper numerum 5 pro basi accepimus. Ex. gr. numero 19 qui est formae <m>8n + 3</m> adeoque <em>negatiue</em> sumendus, respondet pro modulo 64 index 7, id quod significat esse <m>5^7 \equiv -19</m> (mod. 64). Numeris autem formarum <m>8n + 1</m>, <m>8n + 5</m> negatiue, atque numeris formarum <m>8n + 3</m>, <m>8n + 7</m> positiue acceptis, indices quasi imaginarii tribuendi forent. Quos introducendo calculus indicum ad algorithmum perquam simplicem reduci potest. Sed quoniam, si haec ad omnem rigorem exponere vellemus, nimis longe euagari oporteret, hoc negotium ad aliam occasionem
+            <!-- page 90 (PDF 118) -->
+            nobis reseruamus, quando forsan fusius quantitatum imaginarium theoriam, quae nostro quidem iudicio a nemine hactenus ad notiones claras est reducta, pertractare suscipiemus. Periti hunc algorithmum facile ipsi eruent: qui minus sunt excercitati, perinde tamen tabula hac vti poterunt, vt ii qui recentiorum commenta de <em>logarithmis</em> imaginariis ignorant, logarithmis vtuntur, si quidem principia supra stabilita probe tenuerint.
+        </p>
+    </section>
+
+    <!-- Original: art. 92 -->
+    <section xml:id="sectio3-art-92">
+        <title/>
+        <p>
+            <!-- As printed: "redigitur", "disignatur", and "(mod. A^b)" where B^b is meant. -->
+            Secundum modulum e pluribus primis compositum tantum non omnia quae ad residua potestatum pertinent ex theoria congruentiarum generali deduci possunt; quia vero infra congruentias quascunque secundum modulum e pluribus primis compositum ad congruentias, quarum modulus est primus aut primi potestas, reducere fusius docebimus, non est quod huic rei multum hic immoremur. Obseruamus tantum, bellissimam proprietatem, quae pro reliquis modulis locum habeat, quod scilicet semper exstent numeri quorum periodus omnes numeros ad modulum primos complectatur, hic deficere, excepto vnico casu, quando scilicet modulus est duplum numeri primi, aut potestatis numeri primi. Si enim modulus <m>m</m> redigitur ad formam <m>A^{a}B^{b}C^{c}</m> etc. designantibus <m>A</m>, <m>B</m>, <m>C</m> etc. numeros primos diuersos, praeterea <m>A^{a-1}(A - 1)</m> disignatur per <m>\alpha</m>, <m>B^{b-1}(B - 1)</m> per <m>\beta</m> etc. denique <m>z</m> est numerus ad <m>m</m> primus; erit <m>z^{\alpha} \equiv 1</m> (mod. <m>A^{a}</m>) <m>z^{\beta} \equiv 1</m> (mod. <m>A^{b}</m>) etc. Quodsi igitur <m>\mu</m> est minimus numerorum <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. diuiduus communis, erit
+            <!-- page 91 (PDF 119) -->
+            <m>z^{\mu} \equiv 1</m> secundum omnes modulos <m>A^{a}</m>, <m>B^{b}</m> etc. adeoque etiam secundum <m>m</m>, cui illorum productum est aequale. At excepto casu vbi <m>m</m> est duplum numeri primi aut potestatis numeri primi, numerorum <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. diuiduus communis minimus, ipsorum producto est minor (quoniam numeri <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. inter se primi esse nequeunt sed certe diuisorem 2 communem habent). Nullius itaque numeri periodus tot terminos comprehendere potest, quot dantur numeri ad modulum primi ipsoque minores, quia horum numerus producto ex <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. est aequalis. Ita ex. gr. pro <m>m = 1001</m> cuiusuis numeri ad <m>m</m> primi potestas exponentis 60 vnitati est congrua, quia 60 est diuiduus communis numerorum 6, 10, 12. <mdash/> Casus autem vbi modulus est duplum numeri primi aut duplum potestatis numeri primi illi vbi est primus aut primi potestas prorsus est similis.
+        </p>
+    </section>
+
+    <!-- Original: art. 93 -->
+    <section xml:id="sectio3-art-93">
+        <title/>
+        <p>
+            Scriptorum in quibus alii geometrae de argumento in hac sectione pertractato egerunt, iam passim mentio est facta. Eos tamen qui quaedam fusius, quam nobis breuitas permisit, explicata desiderant, ablegamus imprimis ad sequentes ill. Euleri commentationes, ob perspicuitatem qua vir summus prae omnibus semper excelluit, maxime commendabiles.
+        </p>
+        <!-- The two titles are printed as separate lines with a hanging indent. -->
+        <p>
+            <articletitle>Theoremata circa residua ex diuisione potestatum relicta</articletitle>. <pubtitle>Com. nou. Petr.</pubtitle> T. VII. p. 49. sqq.
+        </p>
+        <p>
+            <articletitle>Demonstrationes circa residua ex diuisione potestatum per numeros primos resultantia</articletitle>. <em>Ibid.</em> T. XVIII. p. 85 sqq.
+        </p>
+        <p>
+            Adiungi his possunt <pubtitle>Opusculorum analyt.</pubtitle> T. I, <em>dissertt.</em> 5 et 8.
+        </p>
+        <!-- The section ends with a rule; Sectio quarta begins on the next page (PDF 120). -->
+    </section>
 </chapter>
