@@ -76,7 +76,7 @@
         in hac arena elaborata fuerint ignarum, omniumque subsidiorum per quae de
         his quidpiam comperire potuissem expertem fuisse. Scilicet in alio forte
         labore tunc occupatus, casu incidi in eximiam quandam veritatem
-        arithmeticam (fuit autem ni fallor theorema art. 108<!-- XREF: sectio4, art. 108 -->),
+        arithmeticam (fuit autem ni fallor theorema <xref ref="sectio4-art-108" text="custom">art. 108</xref>),
         quam quum et per se pulcherrimam aestimarem et cum maioribus connexam esse
         suspicarer, summa qua potui contentione in id incubui, vt principia quibus
         inniteretur perspicerem, demonstrationemque rigorosam nanciscerer. Quod
@@ -125,12 +125,12 @@
         quarum promulgationem in aliud tempus differre constitueram, ne liber nimis
         magnus euaderet, vlterius continuaui, sed plures etiam alias nouas aggressus
         sum. Plures quoque, quas ex eadem ratione leuiter tantum attigi, quum tractatio
-        vberior minus necessaria videretur (e. g. eae quae in artt.
-        37<!-- XREF: sectio2, art. 37 -->, 82<!-- XREF: sectio3, art. 82 --> sqq.
+        vberior minus necessaria videretur (e. g. eae quae in <xref ref="sectio2-art-37" text="custom">artt.
+        37</xref>, <xref ref="sectio3-art-82" text="custom">82</xref> sqq.
         aliisque locis traduntur), postea resumtae sunt, disquisitionibusque
         generalioribus quae luce perdignae videntur locum dederunt (Conf. etiam quae
         in <xref ref="additamenta" text="custom">Additamentis</xref> de
-        art. 306<!-- XREF: sectio5, art. 306 --> dicuntur). Denique quum liber
+        <xref ref="sectio5-art-306" text="custom">art. 306</xref> dicuntur). Denique quum liber
         praesertim propter amplitudinem Sect. <xref ref="sectio5" text="custom">V</xref>
         in longe maius quam exspectaueram volumen excresceret, plura quae ab initio
         ei destinata erant, interque ea totam Sectionem
