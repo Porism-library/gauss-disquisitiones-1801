@@ -897,6 +897,7 @@
             <em>Methodus secunda.</em> Accipiantur pro <m>b</m> omnes numeri, tum positiui tum negatiui, non maiores quam <m>\frac{1}{2}\sqrt{\frac{4}{3}D}</m>, siue <m>\sqrt{\frac{1}{3}D}</m>; pro singulis <m>b</m> resoluatur <m>bb + D</m> omnibus quibus fieri potest modis in binos factores (etiam signorum diuersitatis ratione habita) ambos ipso <m>2b</m> non minores ponaturque alter factor, et quidem, quando factores sunt inaequales, minor, <m>= a</m>; alter <m>= c</m>. Si quae formae hoc modo prodeunt, in quibus <m>a \gt \sqrt{\frac{4}{3}D}</m>, erunt reiiciendae, reliquae vero omnes manifesto erunt reductae. <mdash/> Denique patet, nullam formam reductam dari posse quae non per vtramque methodum inueniatur.
         </p>
         <p>
+            <!-- As printed: "(10 - 5, 11)", with no comma visible after 10, read as (10, -5, 11). -->
             <em>Ex.</em> Sit <m>D = 85</m>. Hic limes valorum ipsius <m>a</m> est <m>\sqrt{\frac{340}{3}}</m> qui iacet inter 10 et 11. Numeri vero inter 1 et 10 (incl.) quorum residuum <m>-85</m>, sunt 1, 2, 5, 10. Vnde habentur formae duodecim: <m>(1, 0, 85)</m>, <m>(2, 1, 43)</m>, <m>(2, -1, 43)</m>, <m>(5, 0, 17)</m>, <m>(10, 5, 11)</m>; <m>(10, -5, 11)</m>; <m>(-<!-- page 204 (PDF 232) -->1, 0, -85)</m> <m>(-2, 1, -43)</m>, <m>(-2, -1, -43)</m> <m>(-5, 0, -17)</m>, <m>(-10, 5, -11)</m>, <m>(-10, -5, -11)</m>.
         </p>
         <p>
@@ -967,7 +968,8 @@
                 <p>
                     Sint formae <m>(a, b, a') = F</m>; <m>(a', b', a'') = F'</m>; <m>(a'', b'', a''') = F''</m>; <m>(a''', b''', a^{\mathrm{IV}}) = F'''</m>
                     <!-- page 207 (PDF 235) -->
-                    etc. Designentur <m>\frac{b + b'}{a'}</m>, <m>\frac{b' + b''}{a''}</m>, <m>\frac{b'' + b'''}{a'''}</m> etc. respectiue per <m>h'</m>, <m>h''</m>, <m>h'''</m> etc. Sint indeterminatae formarum <m>F</m>, <m>F'</m>, <m>F''</m> etc. <m>x</m>, <m>y</m>; <m>x'</m>, <m>y'</m>; <m>x''</m>, <m>y''</m> etc. Ponatur <m>F</m> transmutari
+                    <!-- As printed: the denominators are a, a', a'' (misprint for a', a'', a''', which the contiguity of the forms requires). -->
+                    etc. Designentur <m>\frac{b + b'}{a}</m>, <m>\frac{b' + b''}{a'}</m>, <m>\frac{b'' + b'''}{a''}</m> etc. respectiue per <m>h'</m>, <m>h''</m>, <m>h'''</m> etc. Sint indeterminatae formarum <m>F</m>, <m>F'</m>, <m>F''</m> etc. <m>x</m>, <m>y</m>; <m>x'</m>, <m>y'</m>; <m>x''</m>, <m>y''</m> etc. Ponatur <m>F</m> transmutari
                     <!-- As printed: "γ'x" without a prime on x in the first line, and "δ''y'''" (two primes on δ) in the third. -->
                     <md>
                         <mrow>\text{in } F' \text{ positis } \amp x = \alpha' x' + \beta' y',\ y = \gamma' x + \delta' y'</mrow>
@@ -1470,6 +1472,7 @@
         <!-- page 237 (PDF 265) -->
         <p>
             <!-- "(art. 161)": so printed (the contiguous forms are treated in art. 160). As printed in the scheme: "'''α = ''h ''α - ''α" and "^{IV}α = '''h '''α - '''α" (the Errata, p. 237 l. 12, 13, read -'α and -''α). -->
+            <!-- The page shows "o,  ı, ı, h": no minus sign is visible before the first 1, only a gap with a faint speck; read as -1, which the inverse substitution h, 1, -1, 0 requires. -->
             Quum <m>{}'f</m> transeat in <m>f</m> per substitutionem propriam <m>0</m>, <m>-1</m>, <m>1</m>, <m>h</m> (<xref ref="sectio5-art-161" text="custom">art. 161</xref>): <m>f</m> transibit in <m>{}'f</m> per subst. propr. <m>h</m>, <m>1</m>, <m>-1</m>, <m>0</m>. Ex simili ratione <m>{}'f</m> transibit in <m>{}''f</m> per subst. propr. <m>{}'h</m>, <m>1</m>, <m>-1</m>, <m>0</m>; <m>{}''f</m> in <m>{}'''f</m> per subst. pr. <m>{}''h</m>, <m>1</m>, <m>-1</m>, <m>0</m> etc. Hinc per <xref ref="sectio5-art-159" text="custom">art. 159</xref> eodem modo vt <xref ref="sectio5-art-177" text="custom">art. 177</xref> colligitur, si numeri <m>{}'\alpha</m>, <m>{}''\alpha</m>, <m>{}'''\alpha</m> etc. <m>{}'\beta</m>, <m>{}''\beta</m>, <m>{}'''\beta</m> etc. etc. formentur secundum algorithmum sequentem
             <md>
                 <mrow>\begin{array}{l|l|l|l} {}'\alpha = h \amp {}'\beta = 1 \amp {}'\gamma = -1 \amp {}'\delta = 0 \\ {}''\alpha = {}'h\,{}'\alpha - 1 \amp {}''\beta = {}'\alpha \amp {}''\gamma = {}'h\,{}'\gamma \amp {}''\delta = {}'\gamma \\ {}'''\alpha = {}''h\,{}''\alpha - {}''\alpha \amp {}'''\beta = {}''\alpha \amp {}'''\gamma = {}''h\,{}''\gamma - {}'\gamma \amp {}'''\delta = {}''\gamma \\ {}^{\mathrm{IV}}\alpha = {}'''h\,{}'''\alpha - {}'''\alpha \amp {}^{\mathrm{IV}}\beta = {}'''\alpha \amp {}^{\mathrm{IV}}\gamma = {}'''h\,{}'''\gamma - {}''\gamma \amp {}^{\mathrm{IV}}\delta = {}'''\gamma \end{array}</mrow>
@@ -3362,7 +3365,7 @@
                 <p>
                     VII. Hinc atque substituendo ex tribus aequatt. primis <m>\Psi</m> valores ipsorum <m>a\mathfrak{A}</m>, <m>a\mathfrak{B}</m>, <m>a\mathfrak{C}</m>,
                     <!-- page 364 (PDF 392) -->
-                    <!-- The Greek letters after 𝔄, 𝔅, ℭ are set small and low, like subscripts; read as factors (𝔄αα etc.). In "= a𝔅'" the a is broken on the page and looks like n'. -->
+                    <!-- The Greek letters after 𝔄, 𝔅, ℭ are set small and low, like subscripts; read as factors (𝔄αα etc.). In "= a𝔅'" the a is broken on the page and looks like n'. In "non sit b = 0" a small prime-like mark follows the b ("b' = o"); read b, which the argument requires. -->
                     et ex tribus aequ. primis <m>\Psi'</m> valores ipsorum <m>a\mathfrak{A}'</m>, <m>a\mathfrak{B}'</m>, <m>a\mathfrak{C}'</m> facile confirmatur fore <m>a(\mathfrak{A}\alpha\alpha + 2\mathfrak{B}\alpha\gamma + \mathfrak{C}\gamma\gamma) = a\mathfrak{A}'</m>, <m>a(\mathfrak{A}\alpha\beta + \mathfrak{B}(\alpha\delta + \beta\gamma) + \mathfrak{C}\gamma\delta) = a\mathfrak{B}'</m>, <m>a(\mathfrak{A}\beta\beta + 2\mathfrak{B}\beta\delta + \mathfrak{C}\delta\delta) = a\mathfrak{C}'</m>, vnde, nisi <m>a = 0</m>, manifesto sequitur, formam <m>\mathfrak{F}</m> transire in <m>\mathfrak{F}'</m> per substitutionem propriam <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m>. <mdash/> Adhibendo autem loco trium aequationum primarum in <m>\Psi</m> et <m>\Psi'</m> tres sequentes, facile confirmabuntur tres aequationes modo traditis omnino similes, in quibus loco factoris <m>a</m> vbique inuenitur <m>b</m>; vnde patet, eandem conclusionem etiamnum valere si modo non sit <m>b = 0</m>. Denique adhibendo tres vltimas aequationes <m>\Psi</m>, <m>\Psi'</m> inuenietur eodem modo, conclusionem veram esse nisi <m>c = 0</m>. Quocirca, quum certo omnes <m>a</m>, <m>b</m>, <m>c</m> simul <m>= 0</m> esse nequeant, necessario forma <m>\mathfrak{F}</m> per subst. <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> transibit in <m>\mathfrak{F}'</m>, adeoque huic formae proprie aequiualebit. <em>Q. E. D.</em>
                 </p>
             </proof>
@@ -5404,7 +5407,7 @@
         <p>
             Octo genera positiua; in singulis ternae classes.
         </p>
-        <!-- "(14, 0, 26)": so printed (the determinant −546 requires (14, 0, 39)). "(19, −9, 33)": the last figure is printed in the same hooked form as the 33 above it; read 33. "A + A' + 3E": the prime of the second A is faint. -->
+        <!-- "(14, 0, 26)": so printed (the determinant −546 requires (14, 0, 39)). "(19, −9, 53)": so printed (the first figure of the last term has the flag top of a 5; the determinant −546 requires 33, as in the row above). "A + A' + 3E": the prime of the second A is faint. -->
         <tabular halign="left">
             <row><cell><m>G</m></cell><cell><m>V</m></cell></row>
             <row><cell>1 <em>et</em> 3, 8; <m>R3</m>; <m>R7</m>; <m>R13</m></cell><cell>5 <em>et</em> 7, 8; <m>N3</m>; <m>N7</m>; <m>N13</m></cell></row>
@@ -5426,7 +5429,7 @@
             <row><cell>1 <em>et</em> 3, 8; <m>R3</m>; <m>N7</m>; <m>N13</m></cell><cell>5 <em>et</em> 7, 8; <m>N3</m>; <m>R7</m>; <m>R13</m></cell></row>
             <row><cell><m>(6, 0, 91) = A + A'</m></cell><cell><m>(23, 11, 29) = A + A' + E</m></cell></row>
             <row><cell><m>(19, 9, 33) = A + A' + 2E</m></cell><cell><m>(14, 0, 26) = A + A' + 3E</m></cell></row>
-            <row><cell><m>(19, -9, 33) = A + A' + 4E</m></cell><cell><m>(23, -11, 29) = A + A' + 5E</m></cell></row>
+            <row><cell><m>(19, -9, 53) = A + A' + 4E</m></cell><cell><m>(23, -11, 29) = A + A' + 5E</m></cell></row>
         </tabular>
         <!-- The page closes with a rule; Sectio sexta follows on PDF 568. -->
     </section>

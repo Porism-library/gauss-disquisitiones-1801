@@ -1,0 +1,87 @@
+entry: sectio5
+decisions:
+  - pdf_page: 231
+    where: "art. 174, Ex., the list of twelve forms for D = 85, sixth form"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page prints \"(10 — 5, 11)\" with no comma after 10; the reading (10, -5, 11) is kept and a comment now says so, as for the other supplied commas in the entry"
+  - pdf_page: 235
+    where: "art. 177, Solutio, definitions of h', h'', h'''"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "the page prints the denominators a, a', a'' (misprint for a', a'', a''', which the contiguity of the forms requires); now kept as printed with a comment"
+  - pdf_page: 265
+    where: "art. 188, first line of p. 237: \"per substitutionem propriam 0, -1, 1, h\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "no minus sign is visible before the first 1 on the zoom, only a gap; the reading -1 is kept (the inverse substitution h, 1, -1, 0 needs it) and a comment now says what the page shows"
+  - pdf_page: 278
+    where: the whole page
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page has no displayed formulas; all mathematics, including the small fractions, is set in the running lines"
+  - pdf_page: 358
+    where: "art. 231, III, first words of p. 330: \"3 et 5, 8\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "at the largest zoom the first figure has a flat bar across its whole top, unlike the clean flag-topped 5 just after it; it is a damaged 3, as the existing comment says, and 3 is what the mathematics needs"
+  - pdf_page: 362
+    where: the word "pront"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the zoom clearly shows \"pront\" (a turned u); the transcription already keeps it with a 'so printed' comment"
+  - pdf_page: 382
+    where: the whole page
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page has no displayed formulas; the run of 𝔓, 𝔔 equations and the fractions d''/d' and d''/D are set in the running text"
+  - pdf_page: 392
+    where: "art. 240, VII, p. 364: \"si modo non sit b = 0\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the zoom shows a small prime-like mark after b (\"b' = o\"), possibly a speck; b is meant, so b = 0 is kept and the page comment now says what the page shows"
+  - pdf_page: 399
+    where: the whole page
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the page has no displayed formulas; the expressions for A, B, C are set in the running lines"
+  - pdf_page: 510
+    where: the word "iusuper"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the zoom clearly shows \"iusuper\" (a turned n); the transcription already keeps it with a 'so printed' comment"
+  - pdf_page: 566
+    where: the whole page
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "the formulas on this page are the class tables for determinants -161 and -546. They are set as tabular, one row per printed line, and are not displays"
+  - pdf_page: 567
+    where: "art. 307, table for determinant -546, genus V^V, last row"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "at the largest zoom the page prints \"(19, −9, 53)\": the first figure has the stem and flag of a 5, unlike the 33 above it. This is a misprint for 33, now kept as printed, and the comment is corrected"
+summary: "Of 12 findings, 5 were real and are fixed. Three misprints or missing marks had been set right without a comment: the denominators in art. 177, the 53 in art. 307, and the missing sign in art. 188. Two places only needed a comment: the missing comma in art. 174 and the stray prime in art. 240. The rest were false alarms: the 'missing display' checks (the pages have none, or have tables), 'pront' and 'iusuper' (really printed so), and the 3 in art. 231 (a damaged 3, not a 5)."
