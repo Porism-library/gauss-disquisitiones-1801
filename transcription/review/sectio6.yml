@@ -1,0 +1,52 @@
+entry: sectio6
+decisions:
+  - pdf_page: 568
+    where: "the whole entry (displays)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "The book sets its formulas in the running text; the lines that look like displays to a text count are tall stacked fractions within paragraphs. The material that does stand on lines of its own (the column of decimals in art. 317, the exclusion table in art. 325, the tables of art. 328 and 332, the schema of art. 331) is already transcribed as md and tabular. Checked on PDF 579 and 612, and against the reviewer who read all 52 pages."
+  - pdf_page: 569
+    where: "first line of the page, end of art. 308"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 'hactemus'; restored as printed with an 'As printed' comment."
+  - pdf_page: 575
+    where: "art. 315, 'Qnoties itaque'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page really prints 'Qnoties' (turned u); the file keeps it with an 'As printed' comment."
+  - pdf_page: 585
+    where: "art. 322, 'adeoque cum ipsis α, β, γ etc. omnino conuenire'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The page prints small raised Greek α, ϐ, γ here, where the sense asks for a, b, c; restored as printed with a comment."
+  - pdf_page: 586
+    where: "art. 322, 'Si post vsum excl. 4 statuitur E = 8, habemus α = 5'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The page prints a small raised Greek α (unlike the italic a two lines above); restored as printed with a comment, the sense asking for a."
+  - pdf_page: 590
+    where: "art. 324, 'V ≡ C + 4 (mod. 8 ; vnde patet'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The page has no closing bracket after 'mod. 8'; the supplied bracket was removed and the comment now says 'As printed'."
+  - pdf_page: 601
+    where: "art. 327 VI, last line of the page, 'ν(M − mnb ='"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The sign at the end of the page has two bars, like the = signs on the page, not the single dash of the minus after M; the next page begins 'nnc)'. Kept as printed ('=') with a comment that the sense asks for −. Read on the 150 dpi page image only: the zoom command could not be run in this session."
+summary: "Five places where a misprint had been put right without comment (hactemus, Greek α ϐ γ and α for a b c in art. 322, a supplied bracket in art. 324, '=' for '−' in art. 327 VI) are now restored as printed, each with a comment. 'Qnoties' was already kept as printed, and the missing-displays check was a false alarm."
