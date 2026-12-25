@@ -2,7 +2,796 @@
 <!-- Original: Sectio sexta. Variae disquisitionum praecedentium applicationes -->
 <chapter xml:id="sectio6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Variae disquisitionum praecedentium applicationes</title>
-    <p>
-        Not yet transcribed (printed pages 540-591).
-    </p>
+    <!-- page 540 (PDF 568) -->
+    <!-- The page prints, below a rule: "SECTIO SEXTA", "VARIAE DISQVISITIONVM PRAECEDENTIVM APPLICATIONES." -->
+
+    <!-- Original: art. 308 -->
+    <section xml:id="sectio6-art-308">
+        <title/>
+        <p>
+            Quam fertilis sit arithmetica sublimior veritatibus, quae in aliis quoque matheseos partibus vsum praestent, pluribus iam passim locis addigitauimus; quasdam vero applicationes, quae expositionem ampliorem merentur, seorsim tractare non inutile duximus, non tam vt hoc argumentum, quo plura volumina facile impleri possent, exhauriatur, quam potius vt per aliqua specimina illustretur. In hacce quidem sectione primo de resolutione fractionum in simpliciores agemus; dein de conuersione fractionum communium in decimales; tum methodum nouam exclusionis explicabimus, solutioni aequationum indeterminatarum secundi gradus inseruientem; tandem methodos nouas expeditas trademus, numeros primos a compositis dignoscendi, horumque factores explorandi. In <xref ref="sectio7" text="custom">sectione sequente</xref> autem theoriam generalem generis peculiaris functionum, per totam analysin latissime patentis, quatenus cum arithmetica sublimiori arctissime connexa est, stabiliemus, imprimisque theoriam sectionis circuli, cuius prima tantum elementa
+            <!-- page 541 (PDF 569) -->
+            hactenus innotuerunt, nouis incrementis amplificare studebimus.
+        </p>
+    </section>
+
+    <!-- Original: art. 309 -->
+    <section xml:id="sectio6-art-309">
+        <title/>
+        <!-- Original: Problema, art. 309 -->
+        <problem xml:id="sectio6-problem-fractio-in-duas">
+            <statement>
+                <p>
+                    Fractionem <m>\frac{m}{n}</m>, cuius denominator <m>n</m> est productum e duobus numeris inter se primis <m>a</m>, <m>b</m>, in duas alias discerpere, quarum denominatores sint <m>a</m>, <m>b</m>.
+                </p>
+            </statement>
+            <!-- Original: Sol. -->
+            <solution>
+                <p>
+                    Sint fractiones quaesitae <m>\frac{x}{a}</m>, <m>\frac{y}{b}</m>; fierique debebit <m>bx + ay = m</m>; hinc <m>x</m> erit radix congruentiae <m>bx \equiv m</m> (mod. <m>a</m>), quae per <xref ref="sectio2" text="custom">sect. II</xref> erui poterit, <m>y</m> vero fiet <m>= \frac{m - bx}{a}</m>.
+                </p>
+            </solution>
+        </problem>
+        <p>
+            Ceterum constat, congruentiam <m>bx \equiv m</m> radices infinite multas, sed secundum <m>a</m> congruas, habere, vnica vero tantum positiua minorque quam <m>a</m> dabitur; fieri autem potest etiam, vt <m>y</m> euadat negatiuus. Vix necesse erit monere, <m>y</m> etiam per congruentiam <m>ay \equiv m</m> (mod. <m>b</m>), atque <m>x</m> per aequationem <m>x = \frac{m - ay}{b}</m> inueniri posse. <mdash/> <em>E. g.</em> proposita fractione <m>\frac{58}{77}</m>, erit 4 valor expr. <m>\frac{58}{11}</m> (mod. 7), vnde <m>\frac{58}{77}</m> resoluitur in <m>\frac{4}{7} + \frac{2}{11}</m>.
+        </p>
+    </section>
+
+    <!-- Original: art. 310 -->
+    <section xml:id="sectio6-art-310">
+        <title/>
+        <p>
+            Si fractio <m>\frac{m}{n}</m> proponitur, cuius denominator <m>n</m> est productum e factoribus quotcunque inter se primis <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> etc.: per <xref ref="sectio6-art-309" text="custom">art. praec.</xref> primo in duas resolui potest, quarum denominatores sint <m>a</m> et <m>bcd</m> etc.; secunda iterum in duas denominatorum <m>b</m> et <m>cd</m> etc.; posterior rursus in duas et sic porro, vnde tandem fractio proposita
+            <!-- page 542 (PDF 570) -->
+            sub hanc formam redigetur <m>\frac{m}{n} = \frac{\alpha}{a} + \frac{\beta}{b} + \frac{\gamma}{c} + \frac{\delta}{d}</m> etc. Numeratores <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> etc. manifesto positiuos ac denominatoribus suis minores accipere licebit, praeter vltimum, qui reliquis determinatis non amplius est arbitrarius, atque etiam negatiuus aut denominatore maior fieri potest (siquidem non supponimus <m>m \lt n</m>). Tum plerumque e re erit, ipsum sub formam <m>\frac{\varepsilon}{e} \mp k</m> redigere, ita vt <m>\varepsilon</m> sit positiuus ac minor quam <m>e</m>, <m>k</m> vero integer. Denique patet, <m>a</m>, <m>b</m>, <m>c</m> etc. ita accipi posse, vt sint vel numeri primi vel numerorum primorum potestates.
+        </p>
+        <!-- Original: Ex., art. 310 -->
+        <example xml:id="sectio6-example-391-924">
+            <p>
+                <!-- "4.3.7.11": the points are raised multiplication points. -->
+                Fractio <m>\frac{391}{924}</m>, cuius denominator <m>= 4 \cdot 3 \cdot 7 \cdot 11</m> hoc modo resoluitur in <m>\frac{1}{4} + \frac{40}{231}</m>; <m>\frac{40}{231}</m> in <m>\frac{2}{3} - \frac{38}{77}</m>; <m>-\frac{38}{77}</m> in <m>\frac{1}{7} - \frac{7}{11}</m>; vnde, scribendo <m>\frac{4}{11} - 1</m> pro <m>-\frac{7}{11}</m> fit <m>\frac{391}{924} = \frac{1}{4} + \frac{2}{3} + \frac{1}{7} + \frac{4}{11} - 1</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 311 -->
+    <section xml:id="sectio6-art-311">
+        <title/>
+        <p>
+            <!-- The sign before k is a plus with a bar above it (minus-plus), here and in "etc. ∓ k =" below; the sign before k′ is a plus with a bar below it (plus-minus). -->
+            Fractio <m>\frac{m}{n}</m> <em>vnico tantum modo</em> sub formam <m>\frac{\alpha}{a} + \frac{\beta}{b} + \text{ etc.} \mp k</m> reduci potest, ita vt <m>\alpha</m>, <m>\beta</m> etc. sint positiui ac minores quam <m>a</m>, <m>b</m> etc. scilicet supponendo <m>\frac{m}{n} = \frac{\alpha}{a} + \frac{\beta}{b} + \frac{\gamma}{c} + \text{ etc.} \mp k = \frac{\alpha'}{a} + \frac{\beta'}{b} + \frac{\gamma'}{c} + \text{ etc.} \pm k'</m>, atque etiam <m>\alpha'</m>, <m>\beta'</m> etc. positiuos ac minores quam <m>a</m>, <m>b</m> etc., necessario erit <m>\alpha = \alpha'</m>, <m>\beta = \beta'</m>, <m>\gamma = \gamma'</m> etc., <m>k = k'</m>. Multiplicando enim per <!-- As printed: "m = abc etc."; the Errata (p. 542, l. pen.) correct "m =" to "n =". -->
+            <m>m = abc</m> etc., patet fieri <m>m \equiv \alpha bcd</m> etc. <m>\equiv \alpha' bcd</m> etc. (mod. <m>a</m>), vnde quoniam <m>bcd</m> etc. ad <m>a</m> primus
+            <!-- page 543 (PDF 571) -->
+            est, necessario <m>\alpha \equiv \alpha'</m> adeoque <m>\alpha = \alpha'</m>, et perinde <m>\beta = \beta'</m> etc., vnde etiam sponte <m>k = k'</m>. Iam quum prorsus arbitrarium sit, cuiusnam denominatoris numerator primus supputetur, manifestum est, <em>omnes</em> numeratores ita inuestigari posse, vt <m>\alpha</m> in <xref ref="sectio6-art-310" text="custom">art. praec.</xref> puta <m>\beta</m> per congruentiam <m>\beta acd</m> etc. <m>\equiv m</m> (mod. <m>b</m>), <m>\gamma</m> per hanc <m>\gamma abd</m> etc. <m>\equiv m</m> (mod. <m>c</m>) etc.; summa omnium fractionum sic inuentarum vel propositae <m>\frac{m}{n}</m> aequalis erit, vel differentia numerus integer <m>= k</m>, qua via simul confirmationem calculi nanciscimur. Ita in ex. <xref ref="sectio6-art-310" text="custom">art. praec.</xref> valores expr. <m>\frac{391}{231}</m> (mod. 4), <m>\frac{391}{308}</m> (mod. 3), <m>\frac{391}{132}</m> (mod. 7), <m>\frac{391}{84}</m> (mod. 11) statim suppeditant numeratores 1, 2, 1, 4 denominatoribus 4, 3, 7, 11 respondentes, summaque harum fractionum propositam vnitate superare inuenitur.
+        </p>
+    </section>
+
+    <!-- Original: art. 312 -->
+    <section xml:id="sectio6-art-312">
+        <title/>
+        <!-- Original: Definitio, art. 312 -->
+        <definition xml:id="sectio6-definition-mantissa">
+            <statement>
+                <p>
+                    Si fractio communis in decimalem conuertitur, seriem figurarum decimalium<!-- Original: footnote *) --><fn>Breuitatis caussa disquisitionem sequentem ad systema vulgare decadicum restringimus, quum facile ad quoduis aliud extendi possit.</fn> (excluso si quis adest numero integro), siue finita sit, siue in infinitum excurrat, fractionis <em>mantissam</em> vocamus, expressionem, alias tantummodo apud logarithmos vsitatam, in significatione latiori accipientes. Ita e. g. fractionis <m>\frac{1}{8}</m> mantissa est 125, mantissa fractionis <m>\frac{35}{16}</m> 1875, fractionis <m>\frac{2}{37}</m> mantissa 054054<ellipsis/> in inf.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Ex hac definitione statim patet, fractiones eiusdem denominatoris <m>\frac{l}{n}</m>, <m>\frac{m}{n}</m> easdem vel diuersas
+            <!-- page 544 (PDF 572) -->
+            <!-- As printed: "secundum m"; the sense asks for n. -->
+            mantissas habere, prout numeratores <m>l</m>, <m>m</m> secundum <m>m</m> congrui sint vel incongrui. Mantissa finita non mutatur, si ad dextram cifrae quotcunque apponantur. Mantissa fractionis <m>\frac{10m}{n}</m> obtinetur, rescindendo a mantissa fractionis <m>\frac{m}{n}</m> figuram primam et generaliter mantissa fractionis <m>\frac{10^{\nu}m}{n}</m> inuenitur rescindendo <m>\nu</m> figuras primas mantissae ipsius <m>\frac{m}{n}</m>. Mantissa fractionis <m>\frac{1}{n}</m> statim figura significatiua (i. e. a cifra diuersa) incipit, si <m>n \lt 10</m>; <!-- As printed: "n = 10 vel < 10"; the sense asks for ">". -->si vero <m>n = 10</m> vel <m>\lt 10</m>, multitudoque figurarum e quibus constat est <m>k</m>, primae <m>k - 1</m> figurae mantissae ipsius <m>\frac{1}{n}</m> erunt cifrae atque demum sequens <m>k^{\text{ta}}</m> erit significatiua. Hinc facile deducitur, si <m>\frac{l}{n}</m>, <m>\frac{m}{n}</m> mantissas diuersas habeant (i. e. si <m>l</m>, <m>m</m> sec. <m>n</m> incongrui), has certo in primis <m>k</m> figuris conuenire non posse, sed saltem in <m>k^{\text{ta}}</m> discrepare debere.
+        </p>
+    </section>
+
+    <!-- Original: art. 313 -->
+    <section xml:id="sectio6-art-313">
+        <title/>
+        <!-- Original: Problema, art. 313 -->
+        <problem xml:id="sectio6-problem-numerator-ex-mantissa">
+            <statement>
+                <p>
+                    Dato denominatore fractionis <m>\frac{m}{n}</m> atque primis <m>k</m> figuris ex ipsius mantissa, inuenire numeratorem <m>m</m>, quem ipso <m>n</m> minorem supponimus.
+                </p>
+            </statement>
+            <!-- Original: Sol. -->
+            <solution>
+                <p>
+                    Considerentur illae <m>k</m> figurae tamquam numerus integer, qui per <m>n</m> multiplicetur, productumque per <m>10^{k}</m> diuidatur (siue <m>k</m> vltimae figurae resecentur). Si quotiens est integer (siue figurae resectae cifrae), ipse manifesto erit numerator quaesitus atque mantissa data completa;
+                    <!-- page 545 (PDF 573) -->
+                    sin minus, numerator quaesitus erit integer proxime maior, siue ille quotiens vnitate auctus, postquam figurae decimales sequentes reiectae sunt. Ratio huius regulae tam facile ex iis quae ad finem <xref ref="sectio6-art-312" text="custom">art. praec.</xref> obseruauimus cognoscitur, vt explicatione vberiori opus non habeat.
+                </p>
+            </solution>
+        </problem>
+        <!-- Original: Ex., art. 313 -->
+        <example xml:id="sectio6-example-denominator-23">
+            <p>
+                <!-- As printed: 59 and 1557; the Errata (p. 545, l. 8 and 9) correct them to 69 and 1587. -->
+                Si constat, duas figuras primas mantissae fractionis, cuius denominator 23, esse 59, habemus productum <m>23 \cdot 59 = 1557</m>, a quo duas vltimas figuras abiiciendo, vnitatemque addendo, numerator quaesitus prodit <m>= 16</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 314 -->
+    <section xml:id="sectio6-art-314">
+        <title/>
+        <p>
+            Inchoamus a consideratione talium fractionum, quarum denominatores sunt numeri primi vel numerorum primorum potestates, posteaque reliquas ad has reducere ostendemus. Et primo statim obseruamus, mantissam fractionis <m>\frac{a}{p^{\mu}}</m> (cuius numeratorem <m>a</m> per numerum primum <m>p</m> non diuisibilem esse semper supponimus) finitam esse, atque ex <m>\mu</m> figuris constare, si <m>p = 2</m> aut <m>= 5</m>; in casu priori haec mantissa, tamquam numerus integer considerata, erit <m>= 5^{\mu}a</m>, in posteriori <m>= 2^{\mu}a</m>. Haec tam obuia sunt, vt expositione non egeant.
+        </p>
+        <p>
+            Si vero <m>p</m> est alius numerus primus, <m>10^{r}a</m> per <m>p^{\mu}</m> numquam diuisibilis erit, quantumuis magnus accipiatur <m>r</m>, vnde sponte sequitur, mantissam fractionis <m>F = \frac{a}{p^{\mu}}</m> <!-- As printed: "nececessario". -->nececessario in infinitum progredi. Supponamus, <m>10^{e}</m> esse potestatem
+            <!-- page 546 (PDF 574) -->
+            infimam numeri 10, quae vnitati secundum modulum <m>p^{\mu}</m> congrua fit (Conf. <xref ref="sectio3" text="custom">sectio III</xref>, vbi ostendimus, <m>e</m> vel numero <m>(p - 1)p^{\mu - 1}</m> aequalem vel ipsius partem aliquotam esse), perspicieturque facile, etiam <m>10^{e}a</m> fore numerum, in serie <m>10a</m>, <m>100a</m>, <m>1000a</m> etc. primum, qui ipsi <m>a</m> secundum eundem modulum sit congruus. Iam quum per <xref ref="sectio6-art-312" text="custom">art. 312</xref> mantissae fractionum <m>\frac{10a}{p^{\mu}}</m>, <m>\frac{100a}{p^{\mu}} \ldots \frac{10^{e}a}{p^{\mu}}</m> oriantur, demendo mantissae fractionis <m>F</m> figuram primam, duas <ellipsis/> <m>e</m> figuras primas resp., manifestum est, in hac mantissa post primas <m>e</m> figuras, neque prius, easdem iterum repeti. <!-- As printed: "primus" (for "primas") and, below, "figurarem". -->Has primus <m>e</m> figuras, e quibus infinities repetitis mantissa formata est, <em>periodum</em> huius mantissae siue fractionis <m>F</m> vocare possumus, patetque magnitudinem periodi, i. e. multitudinem figurarem e quibus constat, quae, est <m>= e</m>, a numeratore <m>a</m> omnino independentem esse, et per solum denominatorem determinari. Ita e. g. periodus fractionis <m>\frac{1}{11}</m> est 09, fractionis <m>\frac{3}{7}</m> periodus 428571<!-- Original: footnote *) --><fn>Cel. Robertson periodi initium et finem duobus punctis figurae primae et vltimae suprascriptis indicat (<articletitle>Theory of circulating fractions</articletitle>, <pubtitle>Philos. Trans.</pubtitle> 1764), quod hic non necessarium putamus.</fn>.
+        </p>
+    </section>
+
+    <!-- Original: art. 315 -->
+    <section xml:id="sectio6-art-315">
+        <title/>
+        <p>
+            Simulac igitur fractionis alicuius periodus habetur, mantissa ad figuras quotcunque produci poterit. Porro patet, si fuerit <m>b \equiv 10^{\lambda}a</m> (mod. <m>p^{\mu}</m>), periodum fractionis <m>\frac{b}{p^{\mu}}</m> oriri, si primae <m>\lambda</m> figurae periodi fractionis <m>F</m> (supponendo
+            <!-- page 547 (PDF 575) -->
+            <m>\lambda \lt e</m> quod licet) reliquis <m>e - \lambda</m> postscribantur, adeoque cum periodo fractionis <m>F</m> simul periodos omnium fractionum haberi, quarum numeratores ipsis <m>10a</m>, <m>100a</m>, <m>1000a</m> etc. secundum denominatorem <m>p^{\mu}</m> sint congrui. Ita <em>e. g.</em> quum <m>6 \equiv 3 \cdot 10^{2}</m> (mod. 7), periodus fractionis <m>\frac{6}{7}</m> statim e periodo fractionis <m>\frac{3}{7}</m> fit 857142.
+        </p>
+        <p>
+            <!-- As printed: "Qnoties", with a turned u. -->
+            Qnoties itaque pro modulo <m>p^{\mu}</m> numerus 10 est radix primitiua (artt. 57, 89<!-- XREF: sectio3, artt. 57, 89 -->), e periodo fractionis <m>\frac{1}{p^{\mu}}</m> protinus deduci poterit periodus cuiusuis alius fractionis <m>\frac{m}{p^{\mu}}</m> (cuius numerator <m>m</m> per <m>p</m> non diuisibilis), tot figuras ab illa a laeua resecando et ad dextram restituendo, quot vnitates habet index ipsius <m>m</m>, numero 10 pro basi accepto. Hinc perspicuum est, quamobrem in hocce casu numerus 10 in tabula I<!-- XREF: tabulae, Tabula I --> semper pro basi acceptus sit (v. art. 72<!-- XREF: sectio3, art. 72 -->).
+        </p>
+        <p>
+            Quando vero 10 non est radix primitiua, e periodo fractionis <m>\frac{1}{p^{\mu}}</m> earum tantummodo fractionum periodi exscindi possunt, quarum numeratores alicui potestati ipsius 10 secundum <m>p^{\mu}</m> sunt congrui. Sit <m>10^{e}</m> potestas infima ipsius 10 vnitati secundum <m>p^{\mu}</m> congrua, <m>(p - 1)p^{\mu - 1} = ef</m>, atque talis radix primitiua <m>r</m> pro basi accepta, vt index numeri 10 fiat <m>f</m> (art. 71<!-- XREF: sectio3, art. 71 -->). In hoc itaque systemate numeratores fractionum, quarum periodi e periodo fractionis <m>\frac{1}{p^{\mu}}</m> <!-- As printed: "exscindo". -->exscindo possunt, habebunt indices <m>f</m>, <m>2f</m>, <m>3f \ldots ef - f</m>; simili modo
+            <!-- page 548 (PDF 576) -->
+            e periodo fractionis <m>\frac{r}{p^{\mu}}</m> deduci possunt periodi fractionum, quarum numeratores <m>10r</m>, <m>100r</m>, <m>1000r</m> etc. indicibus <m>f + 1</m>, <m>2f + 1</m>, <m>3f + 1</m> etc. respondentes; e periodo fractionis cum numeratore <m>rr</m> (cuius index 2) deducentur periodi fractionum cum numeratoribus quorum indices <m>f + 2</m>, <m>2f + 2</m>, <m>3f + 2</m> etc.; generaliterque e periodo fractionis cum numeratore <m>r^{i}</m> deriuari poterunt periodi fractionum cum numeratoribus, quorum indices <m>f + i</m>, <m>2f + i</m>, <m>3f + i</m> etc. Hinc facile colligitur, si tantummodo periodi fractionum cum numeratoribus <m>1, r, rr, r^{3} \ldots r^{f - 1}</m> habeantur, omnes reliquas inde per solam transpositionem deduci posse adiumento regulae sequentis: Sit index numeratoris <m>m</m> fractionis propositae <m>\frac{m}{p^{\mu}}</m>, in systemate vbi <m>r</m> pro basi acceptus est, <m>= i</m> (quem supponimus minorem quam <!-- The closing bracket after "p - 1" is worn on the page. --><m>(p - 1)p^{\mu - 1}</m>); fiat (diuidendo per <m>f</m>) <m>i = \alpha f + \beta</m> ita vt <m>\alpha</m>, <m>\beta</m> sint integri positiui (siue etiam 0) atque <m>\beta \lt f</m>; quo facto orietur periodus fractionis <m>\frac{m}{p^{\mu}}</m> e periodo fractionis cuius numerator <m>r^{\beta}</m> (adeoque 1, quando <m>\beta = 0</m>), collocando huius <m>\alpha</m> primas figuras post reliquas (adeoque hanc ipsam periodum retinendo, quando <m>\alpha = 0</m>). Haec sufficienter declarabunt, cur in condenda tabula I<!-- XREF: tabulae, Tabula I --> normam in art. 72<!-- XREF: sectio3, art. 72 --> explicatam sequuti simus.
+        </p>
+    </section>
+
+    <!-- Original: art. 316 -->
+    <section xml:id="sectio6-art-316">
+        <title/>
+        <p>
+            <!-- As printed: "Secundam". -->
+            Secundam haec principia pro omnibus denominatoribus formae <m>p^{\mu}</m> infra 1000 tabulam periodorum necessariarum construximus, quam integram siue etiam vlterius continuatam
+            <!-- page 549 (PDF 577) -->
+            occasione data publici iuris faciemus. Hoc loco tabula III<!-- XREF: tabulae, Tabula III --> vsque ad 100 tantum producta tamquam specimen sufficiat, quae explicatione vix opus habebit. Pro iis denominatoribus, vbi 10 est radix primitiua, periodos fractionum cum numeratore 1 exhibet (puta pro 7, 17, 19, 23, 29, 47, 59, 61, 97); pro reliquis, <m>f</m> periodos numeratoribus <m>1, r, rr \ldots r^{f - 1}</m> respondentes, quae per numeros adscriptos (0), (1), (2) etc. sunt distinctae; pro basi <m>r</m> semper eadem radix primitiua adoptata est vt in tabula I<!-- XREF: tabulae, Tabula I -->. Hinc igitur periodus fractionis cuiusuis cuius denominator in hac tabula continetur adiumento praeceptorum <xref ref="sectio6-art-315" text="custom">art. praec.</xref> erui poterit, postquam numeratoris index per tabulam I<!-- XREF: tabulae, Tabula I --> est computatus. Ceterum pro denominatoribus tam paruis negotium aeque facile absque tabula I<!-- XREF: tabulae, Tabula I --> absoluere poterimus, si per diuisionem vulgarem tot figuras initiales mantissae quaesitae computamus, quot per <xref ref="sectio6-art-313" text="custom">art. 313</xref>. necessariae sunt, vt ab omnibus aliis eiusdem denominatoris distingui possit (pro tabula III<!-- XREF: tabulae, Tabula III --> non plures quam 2), omnesque periodos denominatori dato respondentes perlustramus, vsquedum ad illas figuras initiales perueniamus, quae periodi initium haud dubie indicabunt; monere tamen oportet, illas figuras etiam separatas esse posse, ita vt prima (vel plures) finem alicuius periodi constituant, reliqua vel reliquae eiusdem initium.
+        </p>
+        <!-- Original: Ex., art. 316 -->
+        <example xml:id="sectio6-example-12-19">
+            <p>
+                Quaeritur periodus fractionis <m>\frac{12}{19}</m>. Hic pro modulo 19 per tab. I<!-- XREF: tabulae, Tabula I --> habetur ind. <m>12 = 2</m> ind. <m>2 +</m> ind. <m>3 = 39 \equiv 3</m> (mod. 18, art. 57<!-- XREF: sectio3, art. 57 -->); quare quum pro hoc casu vnica tantum periodus numeratori 1 respondens habeatur,
+                <!-- page 550 (PDF 578) -->
+                huius tres primas figuras ad finem translocare oportet, vnde fit periodus quaesita 631578947368421052. <mdash/> Aeque facile periodi initium e duabus <!-- As printed: "primus". -->primus figuris 63 inuentum fuisset.
+            </p>
+            <p>
+                Si periodus fractionis <m>\frac{45}{53}</m> desideratur, fit pro modulo 53, ind. <m>45 = 2</m> ind. <m>3 +</m> ind. <m>5 = 49</m>; multitudo periodorum hic est <m>4 = f</m>, atque <m>49 = 12f + 1</m>, quare a periodo cum (1) signata 12 primae figurae postponendae erunt vltimae, periodusque quaesita fit 8490566037735. Figurae initiales 84 in hoc casu separatae sunt in tabula.
+            </p>
+        </example>
+        <p>
+            Obseruabimus adhuc, adiumento tabulae III<!-- XREF: tabulae, Tabula III --> etiam numerum inueniri posse, qui pro modulo dato (in ipsa sub denominatoris titulo contento) indici dato respondeat, vt in art. 59<!-- XREF: sectio3, art. 59 --> polliciti sumus. Patet enim per praecc., inueniri posse periodum fractionis cuius numeratori (licet incognitus sit) index datus respondeat; sufficit autem, tot figuras initiales huius periodi excerpere, quot figuras habet denominator; ex illis per <xref ref="sectio6-art-313" text="custom">art. 313</xref>. eruetur numerator siue numerus quaesitus indici dato respondens.
+        </p>
+    </section>
+
+    <!-- Original: art. 317 -->
+    <section xml:id="sectio6-art-317">
+        <title/>
+        <p>
+            Per praecedentia mantissa fractionis cuiuscunque, cuius denominator est numerus primus aut numeri primi potestas intra limites tabulae, ad figuras quotcunque sine computo erui potest; sed adiumento disquisitionum in initio huius sectionis tabulae ambitus multo latius patet, omnesque fractiones, quarum denominatores sunt producta e numeris primis aut primorum pote<!-- page 551 (PDF 579) --><!-- As printed: "potestates"; the Errata (p. 550) read "potestatibus". -->states intra ipsius limitem, complectitur. Quum enim talis fractio in alias decomponi possit, quarum denominatores sint hi factores, atque has in fractiones decimales ad figuras quotcunque conuertere liceat, restat tantummodo, vt hae in summam vniantur. Ceterum vix opus erit monere, summae sic prodeuntis figuram vltimam iusto minorem euadere posse; manifesto autem defectus ad tot vnitates adscendere nequit, quot fractionis particulares adduntur, vnde hae ad aliquot figuras vlterius computare conueniet, quam fractio proposita iusta desideratur. Exempli caussa considerabimus fractionem <m>\frac{6099380351}{1271808720} = F</m><!-- Original: footnote *) --><fn>Haec fractio est vna ex iis, quae ad radicem quadratam ex 23 quam proxime appropinquant, et quidem excessus est minor quam septem vnitates in loco figurae decimalis vigesimae.</fn>, cuius denominator est productum e numeris 16, 9, 5, 49, 13, 47, 59. Per praecepta supra data inuenitur <m>F = 1 + \frac{11}{16} + \frac{4}{9} + \frac{4}{5} + \frac{22}{49} + \frac{5}{13} + \frac{7}{47} + \frac{52}{59}</m>, quae fractiones particulares ita vt sequitur in decimales conuertuntur:
+            <!-- As printed: "11/16 = 0,625"; the Errata (p. 551, l. 20) correct it to "= 0,6875". A rule is printed across the columns above the last line. -->
+            <md>
+                <mrow>1 \amp = 1</mrow>
+                <mrow>\frac{11}{16} \amp = 0{,}625</mrow>
+                <mrow>\frac{4}{5} \amp = 0{,}8</mrow>
+                <mrow>\frac{4}{9} \amp = 0{,}4444444444 \quad 4444444444 \quad 44</mrow>
+                <mrow>\frac{22}{49} \amp = 0{,}4489795918 \quad 3673469387 \quad 75</mrow>
+                <mrow>\frac{5}{13} \amp = 0{,}3846153846 \quad 1538461538 \quad 46</mrow>
+                <mrow>\frac{7}{47} \amp = 0{,}1489361702 \quad 1276595744 \quad 68</mrow>
+                <mrow>\frac{52}{59} \amp = 0{,}8813559322 \quad 0338983050 \quad 84</mrow>
+                <mrow>F \amp = 4{,}7958315233 \quad 1271954166 \quad 17</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 552 (PDF 580) -->
+            Defectus huius summae a iusto certo minor est quinque vnitatibus in figura vltima vigesima secunda, quare viginti primae inde mutari nequeunt. Calculum ad plures figuras producendo, pro duabus figuris vltimis 17 prodit 1893936<ellipsis/> <mdash/> Ceterum vel nobis non monentibus quisque videbit, hanc methodum, fractiones communes in decimales conuertendi, ei potissimum casui accommodatam esse, vbi multae figurae decimales desiderentur; quando enim paucae sufficiunt, diuisio vulgaris siue logarithmi aeque expedite plerumque adhiberi poterunt.
+        </p>
+    </section>
+
+    <!-- Original: art. 318 -->
+    <section xml:id="sectio6-art-318">
+        <title/>
+        <p>
+            Quum itaque resolutio talium fractionum, quarum denominatores e pluribus numeris primis diuersis compositi sunt, ad eum casum iam reducta sit, vbi denominator est primus aut primi potestas: de illarum mantissis pauca tantum adiiciemus. Si denominator factorem 2 et 5 non continet, mantissa etiam hic e periodis constabit, quoniam pro hoc quoque casu in serie 10, 100, 1000 ad terminum, vnitati secundum denominatorem congruum, tandem peruenitur, simulque huius termini exponens, qui per art. 92<!-- XREF: sectio3, art. 92 --> facile determinari poterit, periodi magnitudinem, a numeratore independentem, indicabit, siquidem hic ad denominatorem primus fuerit. <mdash/> Si vero denominator est formae <m>2^{\alpha}5^{\beta}N</m>, designante <m>N</m> numerum ad 10 primum, <m>\alpha</m> et <m>\beta</m> numeros quorum vnus saltem non est 0, fractionis mantissa post primas <m>\alpha</m> vel <m>\beta</m> figuras (prout <m>\alpha</m> vel <m>\beta</m> maior) e periodis constare incipiet, cum periodis fractionum cum denominatore <m>N</m> respectu longitudinis conuenientibus; hoc
+            <!-- page 553 (PDF 581) -->
+            facillime inde deriuatur, quod illa fractio in duas alias cum denominatoribus <m>2^{\alpha}5^{\beta}</m> et <m>N</m> resolubilis est, quarum prior post primas <m>\alpha</m> vel <m>\beta</m> figuras abrumpetur. <mdash/> Ceterum de hoc argumento multas alias obseruationes adiicere possemus, praesertim circa artificia, talem tabulam vt III<!-- XREF: tabulae, Tabula III --> quam citissime construendi, quas breuitatis caussa eo lubentius hoc loco supprimimus, quum plura huc pertinentia tum a cel. Robertson l. c., tum a cel. Bernoulli (<pubtitle>Nouv. Mem. de l'Ac. de Berlin</pubtitle> 1771) iam sint tradita.
+        </p>
+    </section>
+
+    <!-- Original: art. 319 -->
+    <section xml:id="sectio6-art-319">
+        <title/>
+        <p>
+            Congruentiae <m>xx \equiv A</m> (mod. <m>m</m>), quae conuenit cum aequatione indeterminata <m>xx = A + my</m>, <em>possibilitatem</em> in <xref ref="sectio4" text="custom">sect. IV</xref> (art. 146<!-- XREF: sectio4, art. 146 -->) ita tractauimus, vt nihil amplius desiderari posse videatur; respectu inuestigationis incognitae ipsius autem, iam supra (art. 152<!-- XREF: sectio4, art. 152 -->) obseruauimus, methodos indirectas directis longe esse praeferendas. Si <m>m</m> est numerus primus (ad quem casum reliqui facile reducuntur), tabulam indicum I<!-- XREF: tabulae, Tabula I --> (cum III<!-- XREF: tabulae, Tabula III --> secundum obs. <xref ref="sectio6-art-316" text="custom">art. 316</xref> combinatam) ad hunc finem adhibere possemus, vt in art. 60<!-- XREF: sectio3, art. 60 --> generalius ostendimus: haec vero methodus intra tabulae limites restricta foret. Propter has rationes methodum sequentem generalem ac expeditam arithmeticae amatoribus haud ingratam fore speramus.
+        </p>
+        <p>
+            <!-- As printed: "omnio" and "valore sipsius" (with a point after "valore"), for "omnia" and "valores ipsius". -->
+            Ante omnio obseruamus sufficere, si ii tantummodo valore sipsius <m>x</m> habeantur, qui sint positiui atque non maiores quam <m>\frac{1}{2}m</m>, quum quiuis alius horum alicui vel ipsi vel negatiue sumto secundum modulum <m>m</m> congruus sit; pro tali
+            <!-- page 554 (PDF 582) -->
+            vero valore ipsius <m>x</m> valor ipsius <m>y</m> necessario inter limites <m>-\frac{A}{m}</m> et <m>\frac{1}{4}m - \frac{A}{m}</m> contentus erit. Methodus itaque, quae statim se offert, in eo consisteret, vt pro singulis valoribus ipsius <m>y</m> intra hos limites contentis, quorum complexum exprimemus per <m>\Omega</m>, valor ipsius <m>A + my</m> quem per <m>V</m> denotabimus computetur, iique soli retineantur, pro quibus <m>V</m> fit quadratum. Quando <m>m</m> est numerus paruus (e. g. infra 40), hoc tentamen tam breue est, vt contractione vix opus habeat; quando autem <m>m</m> est magnus, labor per <em>methodum exclusionis</em> sequentem, quantum lubet, abbreuiari poterit.
+        </p>
+    </section>
+
+    <!-- Original: art. 320 -->
+    <section xml:id="sectio6-art-320">
+        <title/>
+        <p>
+            Sit <m>E</m> numerus arbitrarius integer ad <m>m</m> primus ac maior quam 2; omnia eius non residua quadratica diuersa (i. e. secundum <m>E</m> incongrua) haec <m>a</m>, <m>b</m>, <m>c</m> etc.; denique radices congruentiarum <m>A + my \equiv a</m>, <m>A + my \equiv b</m>, <m>A + my \equiv c</m> etc. sec. mod. <m>E</m> hae <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc., quas omnes positiuas ac minores quam <m>E</m> accipere licebit. Si itaque ipsi <m>y</m> valor alicui ex his numeris <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. secundum <m>E</m> congruus tribuitur, valor ipsius <m>V = A + my</m> inde oriundus alicui ex his <m>a</m>, <m>b</m>, <m>c</m> etc. congruus et proin non residuum ipsius <m>E</m> erit, neque adeo quadratum esse poterit. Hinc patet, ex <m>\Omega</m> omnes statim numeros tamquam inutiles excludi posse, qui sub formis <m>Et + \alpha</m>, <m>Et + \beta</m>, <m>Et + \gamma</m> etc. contenti sint, sufficietque, tentamen de reliquis, quorum complexus <!-- As printed: "sit"; the Errata (p. 554, l. 3 from the foot) read "fit". -->sit <m>\Omega'</m>, instituisse. In illa operatione numero <m>E</m> nomen <em>excludentis</em> tribui potest.
+        </p>
+        <p>
+            <!-- page 555 (PDF 583) -->
+            Accipiendo autem pro excludente numerum idoneum alium <m>E'</m>, prorsus simili modo inuenientur tot numeri <m>\alpha'</m>, <m>\beta'</m>, <m>\gamma'</m> etc., quot non residua diuersa quadratica habet, quibus <m>y</m> secundum modulum <m>E'</m> congruus esse nequit. Quare denuo ex <m>\Omega'</m> eiicere licebit omnes numeros sub formis <m>E't + \alpha'</m>, <m>E't + \beta'</m>, <m>E't + \gamma'</m> etc. contentos. Hoc modo continuari poterit, alios aliosque semper excludentes adhibendo, donec multitudo numerorum ex <m>\Omega</m> tantum deminuta fuerit, vt non difficilius videatur, omnes superstites tentamini reuera subiicere, quam exclusiones nouas instituere.
+        </p>
+        <!-- Original: Ex., art. 320 -->
+        <example xml:id="sectio6-example-22-97">
+            <p>
+                <!-- As printed: "vnde x ± 33", with no sign of equality. -->
+                Proposita aequatione <m>xx = 22 + 97y</m>, limites valorum ipsius <m>y</m> erunt <m>-\frac{22}{97}</m> et <m>24\frac{1}{4} - \frac{22}{97}</m>, vnde (quoniam inutilitas valoris 0 per se est obuia) <m>\Omega</m> comprehendet numeros <m>1, 2, 3 \ldots 24</m>. Pro <m>E = 3</m> habetur vnicum non residuum <m>a = 2</m>; vnde fit <m>\alpha = 1</m>; excludendi sunt itaque ex <m>\Omega</m> omnes numeri formae <m>3t + 1</m>; multitudo remanentium <m>\Omega'</m> erit 16. Simili modo pro <m>E = 4</m> habetur <m>a = 2</m>, <m>b = 3</m>, vnde <m>\alpha = 0</m>, <m>\beta = 1</m>; quare reiici debent numeri formae <m>4t</m> et <m>4t + 1</m> restantque hi octo 2, 3, 6, 11, 14, 15, 18, 23. Perinde pro <m>E = 5</m> reiiciendi inueniuntur numeri formarum <m>5t</m> et <m>5t + 3</m>; remanentque hi 2, 6, 11, 14. Excludens 6 remoueret numeros formarum <m>6t + 1</m> et <m>6t + 4</m>, hi vero (qui cum numeris formae <m>3t + 1</m> conueniunt) iam absunt. Excludens 7 eiicit numeros formarum <m>7t + 2</m>, <m>7t + 3</m>, <m>7t + 5</m>, ac relinquit hos 6, 11, 14. Hi pro <m>y</m> substituti producunt resp. <m>V = 604</m>, 1089, 1380, e quibus valor secundus solus est quadratus, vnde <m>x \pm 33</m>.
+            </p>
+        </example>
+    </section>
+
+    <!-- page 556 (PDF 584) -->
+    <!-- Original: art. 321 -->
+    <section xml:id="sectio6-art-321">
+        <title/>
+        <p>
+            <!-- As printed: "instuta" (divided "in-" / "stuta"), for "instituta". -->
+            Quum operatio cum excludente <m>E</m> instuta e valoribus ipsius <m>V</m>, valoribus ipsius <m>y</m> in <m>\Omega</m> respondentibus, omnes eos releget, qui sunt non residua quadratica ipsius <m>E</m>, residua vero eiusdem numeri non attingat; facile intelligitur, vsum excludentium <m>E</m> et <m>2E</m> nihil differre, si <m>E</m> sit impar, quum in hoc casu <m>E</m> et <m>2E</m> eadem residua et non residua habeant. Hinc patet, si successiue numeri 3, 4, 5 etc. tamquam excludentes adhibeantur, numeros impariter pares 6, 10, 14 etc. tamquam superfluos praetereundos esse. Porro perspicuum est, operationem duplicem, cum excludentibus <m>E</m>, <m>E'</m> institutam, omnes eos valores ipsius <m>V</m> remouere, qui vel vtriusque <m>E</m>, <m>E'</m> vel vnius non residua sint, eosque qui sint, <!-- The Errata (p. 556) delete the comma after "sint". -->vtriusque residua remanere. Iam quum in eo casu, vbi <m>E</m> et <m>E'</m> diuisorem communem non habent, illi numeri eiecti omnes sint non residua, atque hi superstites residua producti <m>EE'</m>, manifestum est, vsum excludentis <m>EE'</m> in hoc casu omnino tantundem efficere, ac vsum duorum <m>E</m>, <m>E'</m>, adeoque illum, post hunc, superfluum fieri. Quare eos quoque excludentes omnes praeterire licebit, qui in duos factores inter se primos resolui possunt, sufficietque iis vti, qui sunt vel numeri primi (ipsum <m>m</m> non metientes) vel primorum potestates. Denique manifestum est, post vsum excludentis <m>p^{\mu}</m>, qui sit potestas numeri primi <m>p</m>, excludentem <m>p</m> seu <m>p^{\nu}</m>, quando <m>\nu \lt \mu</m> superfluum fieri; quum enim <m>p^{\mu}</m> inter valores ipsius <m>V</m> sola sui residua reliquerit, a potiori non-residua ipsius <m>p</m> aut potestatis cuiusuis inferioris <m>p^{\nu}</m> non amplius aderunt. Si vero <m>p</m> aut <m>p^{\nu}</m> iam ante <m>p^{\mu}</m> adhibitus est, hic manifesto
+            <!-- page 557 (PDF 585) -->
+            tales tantum valores ipsius <m>V</m> eiicere potest, qui simul sunt residua ipsius <m>p</m> (aut <m>p^{\nu}</m>) atque non residua ipsius <m>p^{\mu}</m>; quare huiusmodi tantum nonresidua ipsius <m>p^{\mu}</m> pro <m>a</m>, <m>b</m>, <m>c</m> etc. accipere sufficiet.
+        </p>
+    </section>
+
+    <!-- Original: art. 322 -->
+    <section xml:id="sectio6-art-322">
+        <title/>
+        <p>
+            Computus numerorum <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. cuiuis excludenti dato <m>E</m> respondentium multum contrahitur per obseruationes sequentes. Sint <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{C}</m> etc. radices congruentiarum <m>my \equiv a</m>, <m>my \equiv b</m>, <m>my \equiv c</m> etc. (mod. <m>E</m>) atque <m>k</m> radix huius <m>my \equiv -A</m>, patetque fieri <m>\alpha \equiv \mathfrak{A} + k</m>, <m>\beta \equiv \mathfrak{B} + k</m>, <m>\gamma \equiv \mathfrak{C} + k</m> etc. Iam si ipsos <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{C}</m> etc. reuera per solutionem illarum congruentiarum eruere oporteret, haec via ipsos <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. inueniendi nihil vtique breuior foret, quam ea quam supra ostendimus: sed illud neutiquam est necessarium. Si enim, primo, <m>E</m> est numerus primus, atque <m>m</m> residuum qu. ipsius <m>E</m>, patet per art. 98<!-- XREF: sectio4, art. 98 -->, ipsos <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{C}</m> etc., qui sunt <!-- As printed: "valeres". -->valeres expr. <m>\frac{a}{m}</m>, <m>\frac{b}{m}</m>, <m>\frac{c}{m}</m> etc. (mod. <m>E</m>), fieri non residua diuersa ipsius <m>E</m>, adeoque cum ipsis <m>a</m>, <m>b</m>, <m>c</m> etc. omnino conuenire, abstrahendo ab ipsorum ordine, cuius nihil hic refert; si vero in eadem suppositione <m>m</m> est non-residuum ipsius <m>E</m>, numeri <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{C}</m> etc. cum omnibus residuis quadraticis, abiecto 0, conuenient. Si <m>E</m> est quadratum numeri primi (imparis), <m>= pp</m>, atque <m>p</m> iam tamquam excludens applicatus, sufficit per <xref ref="sectio6-art-321" text="custom">art. praec.</xref>, pro <m>a</m>, <m>b</m>, <m>c</m> etc. ea non residua ipsius <m>pp</m> assumere qui sunt residua ipsius <m>p</m>, i. e. numeros <m>p, 2p, 3p \ldots pp - p</m> (scilicet omnes numeros infra <m>pp</m> praeter 0 qui per <m>p</m> sunt diuisibi<!-- page 558 (PDF 586) -->les); hinc vero facile perspicitur, pro <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{C}</m> etc. omnino eosdem numeros prouenire debere, aliter tantum dispositos. Similiter si post applicationem excludentium <m>p</m> et <m>pp</m> ponitur <m>E = p^{3}</m>, sufficiet pro <m>a</m>, <m>b</m>, <m>c</m> etc. accipere producta singulorum nonresiduorum ipsius <m>p</m> in <m>pp</m>, vnde pro <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{C}</m> etc. prouenient vel iidem numeri, vel producta ipsius <m>pp</m> in singula residua ipsius <m>p</m> praeter 0, prout <m>m</m> est residuum vel non residuum ipsius <m>p</m>. Generaliter accipiendo pro <m>E</m> potestatem quamcunque numeri primi puta <m>p^{\mu}</m>, omnibus inferioribus iam applicatis, pro <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{C}</m> etc. prodibunt producta ipsius <m>p^{\mu - 1}</m> vel in omnes numeros ipso <m>p</m> minores, 0 semper excepto, quando <m>\mu</m> par, vel in omnia non residua ipsius <m>p</m> minora quam <m>p</m>, quando <m>\mu</m> impar atque <m>mRp</m>, vel in omnia residua, quando <m>mNp</m>. <mdash/> Si <m>E = 4</m>, adeoque <m>a = 2</m>, <m>b = 3</m>, pro <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m> habemus vel 2 et 3 vel 2 et 1, prout <m>m \equiv 1</m> aut <m>\equiv 3</m> (mod. 4). Si post vsum excl. 4 statuitur <m>E = 8</m>, habemus <m>a = 5</m>, vnde <m>\mathfrak{A}</m> fit 5, 7, 1, 3, prout <m>m \equiv 1, 3, 5, 7</m> (mod. 8). Generaliter autem, si <m>E</m> est potestas altior quaecunque binarii puta <m>2^{\mu}</m>, inferioribus iam applicatis, poni debet <m>a = 2^{\mu - 1}</m>, <m>b = 3 \cdot 2^{\mu - 2}</m>, quando <m>\mu</m> est par, vnde fit <!-- As printed: the second letter is the curled Greek beta of the book, not the Fraktur B used for the same quantity elsewhere in this article. --><m>\mathfrak{A} = 2^{\mu - 1}</m>, <m>\beta = 3 \cdot 2^{\mu - 2}</m> vel <m>= 2^{\mu - 2}</m> prout <m>m \equiv 1</m> vel <m>\equiv 3</m>, quando vero <m>\mu</m> est impar, ponendum est <m>a = 5 \cdot 2^{\mu - 3}</m>, vnde <m>\mathfrak{A}</m> aequalis fit producto numeri <m>2^{\mu - 3}</m> in 5, 7, 1, vel 3, prout <m>m \equiv 1, 3, 5</m> vel 7 (mod. 8).
+        </p>
+        <p>
+            Ceterum periti facile comminiscentur apparatum, per quem valores inutiles ipsius <m>y</m> <em>mechanice</em> ex <m>\Omega</m> eiici possint, postquam pro tot exclu<!-- page 559 (PDF 587) -->dentibus quot necessarii videntur numeri <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. sunt computati; sed de hac re sicut de aliis artificiis laborem contrahendi hic agere non licet.
+        </p>
+    </section>
+
+    <!-- Original: art. 323 -->
+    <section xml:id="sectio6-art-323">
+        <title/>
+        <p>
+            <!-- "√ − mn": the radical is printed short; it is read as covering "−mn", the expression of the book's Sect. V. -->
+            Omnes repraesentationes numeri dati <m>A</m> per formam binariam <m>mxx + nyy</m>, siue solutiones aequationis indeterminatae <m>mxx + nyy = A</m>, in <xref ref="sectio5" text="custom">sectione V</xref> methodo generali inuenire docuimus, cuius breuitas quoque nihil desiderandum relinquere videtur, si omnes valores expr. <m>\sqrt{-mn}</m> secundum modulum <m>A</m> ipsum, et per suos factores quadratos diuisum, iam habentur; hic autem pro eo casu, vbi <m>mn</m> est positiuus, solutionem explicabimus, directa multo expeditiorem, si ad hanc illos valores antea computare oportet. Supponemus autem, numeros <m>m</m>, <m>n</m> et <m>A</m> esse positiuos atque inter se primos, quum casus reliqui ad hunc facile possint reduci. Manifesto quoque sufficit, valores positiuos ipsorum <m>x</m>, <m>y</m> eruere, quum reliqui inde per solam signorum mutationem deducantur.
+        </p>
+        <p>
+            <!-- As printed: "designandoqne", with a turned u. -->
+            Perspicuum est, <m>x</m> ita comparatum esse debere, vt <m>\frac{A - mxx}{n}</m>, pro quo scribemus <m>V</m>, positiuus, integer, et quadratus euadat. Conditio prima requirit, vt <m>x</m> non sit maior quam <m>\sqrt{\frac{A}{m}}</m>; secunda iam per se locum habet quando <m>n = 1</m>, alioquin requirit, vt valor expr. <m>\frac{A}{m}</m> (mod. <m>n</m>) sit residuum quadraticum ipsius <m>n</m>, designandoqne omnes valores diuersos expr. <m>\sqrt{\frac{A}{m}}</m> (mod. <m>n</m>) per <m>\pm r</m>, <m>\pm r'</m> etc., <m>x</m> sub aliqua formarum <m>nt</m>
+            <!-- page 560 (PDF 588) -->
+            <m>+ r</m>, <m>nt - r</m>, <m>nt + r'</m> etc. contentus esse debebit. Simplicissimum itaque foret, omnes numeros harum formarum infra limitem <m>\sqrt{\frac{A}{m}}</m>, quorum complexum per <m>\Omega</m> exprimemus, pro <m>x</m> substituere, eosque solos retinere, pro quibus <m>V</m> fit quadratum. Hoc tentamen, quantum lubeat, contrahere, in <xref ref="sectio6-art-324" text="custom">art. sq.</xref> docebimus.
+        </p>
+    </section>
+
+    <!-- Original: art. 324 -->
+    <section xml:id="sectio6-art-324">
+        <title/>
+        <p>
+            Methodus exclusionum, per quam hoc efficiemus, perinde ac in disqu. praec. in eo consistit, vt plures numeros, etiam hic <em>excludentes</em> vocandos, ad lubitum accipiamus, pro quibusnam valoribus ipsius <m>x</m> valor ipsius <m>V</m> fiat non residuum qu. horum excludentium inuestigemus, talesque <m>x</m> ex <m>\Omega</m> eiiciamus. Per ratiocinia iis quae in <xref ref="sectio6-art-321" text="custom">art. 321</xref> exposuimus omnino analoga apparet, tales tantum excludentes adhibendos esse, qui sint numeri primi aut numerorum primorum potestates, et pro excludente posterioris generis ea tantum ipsius non residua a valoribus ipsius <m>V</m> arcenda, quae sint residua omnium potestatum inferiorum eiusdem numeri primi, siquidem exclusio cum his iam est instituta.
+        </p>
+        <p>
+            Sit itaque excludens <m>E = p^{\mu}</m> (includendo etiam eum casum vbi <m>\mu = 1</m>), vbi <m>p</m> est numerus primus ipsum <m>m</m> non metiens, supponamusque<!-- Original: footnote *) --><fn>Breuitatis caussa duos casus, in quibus <m>n</m> per <m>p</m> est diuisibilis ac non diuisibilis, simul complectimur; in posteriori <m>\nu = 0</m> ponere oportet.</fn> <m>p^{\nu}</m> esse summam potestatem eiusdem numeri primi per quam <m>n</m> sit diuisibilis. Sint <m>a</m>, <m>b</m>,
+            <!-- page 561 (PDF 589) -->
+            <m>c</m> etc. non residua quadratica ipsius <m>E</m> (omnia, quando <m>\mu = 1</m>; necessaria siue ea quae sunt residua potestatum inferiorum, quando <m>\mu \gt 1</m>). Computentur radices congruentiarum <m>mz \equiv A - na</m>, <m>mz \equiv A - nb</m>, <m>mz \equiv A - nc</m> etc. (mod. <m>Ep^{\nu} = p^{\mu + \nu}</m>), quae sint <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc., patetque facile, si pro quo valore ipsius <m>x</m> fiat <m>xx \equiv \alpha</m> (mod. <m>Ep^{\nu}</m>), valorem respondentem ipsius <m>V</m> fieri <m>\equiv a</m> (mod. <m>E</m>) siue non residuum ipsius <m>E</m>, similiterque de numeris reliquis <m>\beta</m>, <m>\gamma</m> etc.; aeque facile vice versa perspicitur, si quis valor ipsius <m>x</m> producat <m>V \equiv a</m> (mod. <m>E</m>), pro eodem fieri <m>xx \equiv \alpha</m> (mod. <m>Ep^{\nu}</m>), adeoque omnes valores ipsius <m>x</m>, pro quibus <m>xx</m> nulli numerorum <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. sec. mod. <m>Ep^{\nu}</m> congruus sit, tales valores ipsius <m>V</m> producere, qui nulli numerorum <m>a</m>, <m>b</m>, <m>c</m> etc. sec. mod. <m>E</m> sint congrui. Eligantur iam e numeris <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. omnia residua quadratica ipsius <m>Ep^{\nu}</m>, quae sint <m>g</m>, <m>g'</m>, <m>g''</m> etc., computentur valores expressionum <m>\sqrt{g}</m>, <m>\sqrt{g'}</m>, <m>\sqrt{g''}</m> etc. (mod. <m>Ep^{\nu}</m>), ponamusque hinc prodire <m>\pm h</m>, <m>\pm h'</m>, <m>\pm h''</m> etc. His ita factis manifestum est, omnes numeros formarum <m>Ep^{\nu}t \pm h</m>, <m>Ep^{\nu}t \pm h'</m>, <m>Ep^{\nu}t \pm h''</m> etc. ex <m>\Omega</m> tuto eiici posse, nullique valori ipsius <m>x</m> in <m>\Omega</m> post hanc exclusionem remanenti valorem ipsius <m>V</m> sub formis <m>Eu + a</m>, <m>Eu + b</m>, <m>Eu + c</m> etc. contentum respondere posse. Ceterum manifestum est, tales valores ipsius <m>V</m> iam per se e nullo valore ipsius <m>x</m> prodire posse, quando inter numeros <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. nulla residua qu. ipsius <m>Ep^{\nu}</m> inueniantur, adeoque in hoc casu numerum <m>E</m> tamquam excludentem applicari non posse. <mdash/> Huiusmodi excludentes, quot placet, adhiberi,
+            <!-- page 562 (PDF 590) -->
+            atque sic numeri in <m>\Omega</m> ad lubitum diminui possunt.
+        </p>
+        <p>
+            Videamus iam, annon etiam numeros primos ipsum <m>m</m> metientes, taliumue numerorum potestates tamquam excludentes adhibere liceat. Sit <m>B</m> valor expr. <m>\frac{A}{n}</m> (mod. <m>m</m>), patetque, <m>V</m> semper ipsi <m>B</m> secundum mod. <m>m</m> congruum fieri, quicunque valor pro <m>x</m> accipiatur, adeoque ad possibilitatem aequ. prop. necessario requiri, vt <m>B</m> sit residuum quadraticum ipsius <m>m</m>. Designante itaque <m>p</m> diuisorem quemcunque primum imparem ipsius <m>m</m>, qui per hyp. ipsos <m>n</m> et <m>A</m>, adeoque etiam ipsum <m>B</m> non metietur, pro valore quocunque ipsius <m>x</m> erit <m>V</m> residuum ipsius <m>p</m> adeoque etiam cuiuscunque potestatis ipsius <m>p</m>; quamobrem <m>p</m> ipsiusque potestates nequeunt excludentium loco haberi. <mdash/> Prorsus simili ratione quando <m>m</m> per 8 est diuisibilis ad, aequ. prop. possibilitatem necessario requiritur vt sit <m>B \equiv 1</m> (mod. 8), vnde etiam <m>V</m> pro valore quocunque ipsius <m>x</m> fiet <m>\equiv 1</m> (mod. 8), et proin binarii potestates ad exclusionem non idoneae. <mdash/> Quando autem <m>m</m> per 4 neque vero per 8 est diuisibilis, ex simili ratione esse debebit <m>B \equiv 1</m> (mod. 4), adeoque valor expr. <m>\frac{A}{n}</m> (mod. 8) vel 1 vel 5; designetur per <m>C</m>. Nullo negotio perspicietur, pro valore pari ipsius <m>x</m> hic fieri <m>V \equiv C</m>; pro impari, <m>V \equiv C + 4</m> (mod. 8<!-- The closing bracket after "mod. 8" is not visible on the page; supplied. -->); vnde patet, valores pares reiiciendos esse, quando <m>C = 5</m>; impares, quando <m>C = 1</m>. <mdash/> Denique quando <m>m</m> per 2, neque vero per 4 est diuisibilis, sit vt an<!-- page 563 (PDF 591) -->te <m>C</m> valor expr. <m>\frac{A}{n}</m> (mod. 8), qui erit 1, 3, 5, vel 7; atque <m>D</m> valor huius <m>\frac{\frac{1}{2}m}{n}</m> (mod. 4), qui erit 1 vel 3. Iam quum valor ipsius <m>V</m> manifesto semper fiat <m>\equiv C - 2Dxx</m> (mod. 8), adeoque pro <m>x</m> pari <m>\equiv C</m>, pro impari <m>\equiv C - 2D</m>, facile hinc colligitur, reiiciendos esse omnes valores impares ipsius <m>x</m>, quando <m>C = 1</m>; omnes pares, quando <m>C = 3</m> et <m>D = 1</m>, aut <m>C = 7</m> et <m>D = 3</m>, atque valores remanentes omnes producere <m>V \equiv 1</m> (mod. 8) siue residuum cuiusuis potestatis binarii; in casibus reliquis autem, puta quando <m>C = 5</m>, aut <m>C = 3</m> et <m>D = 3</m>, aut <m>C = 7</m> et <m>D = 1</m>, fiet <m>V \equiv 3</m>, 5 vel 7 (mod. 8), siue <m>x</m> accipiatur par siue impar, vnde liquet, in his casibus aequationem prop. solutionem omnino non admittere.
+        </p>
+        <p>
+            Ceterum quum prorsus simili modo, vt hic valorem ipsius <m>x</m> per exclusiones inuenire docuimus, etiam, mutatis mutandis, valorem ipsius <m>y</m> elicere possimus, methodum exclusionis ad problematis propositi solutionem duobus semper modis applicare licebit (nisi <m>m = n = 1</m>, vbi coincidunt), e quibus <!-- As printed: "si"; the Errata (p. 563, l. 9 from the foot) read "is". -->si plerumque est praeferendus, pro quo <m>\Omega</m> terminorum multitudinem minorem continet, quod facile a priori aestimari poterit. <mdash/> Denique vix necesse erit obseruare, si post aliquot exclusiones <em>omnes</em> numeri ex <m>\Omega</m> abierint, hoc vt certum indicium impossibilitatis aequationis propositae esse considerandum.
+        </p>
+    </section>
+
+    <!-- Original: art. 325 -->
+    <section xml:id="sectio6-art-325">
+        <title/>
+        <!-- Original: Ex., art. 325 -->
+        <example xml:id="sectio6-example-3xx-455yy">
+            <p>
+                Proposita sit aequatio <m>3xx + 455yy = 10857362</m>, quam duplici modo solue<!-- page 564 (PDF 592) -->mus, primo inuestigando valores ipsius <m>x</m>, dein valores ipsius <m>y</m>. Limes illorum in hoc casu est <m>\sqrt{3619120\frac{2}{3}}</m>, qui cadit inter 1902 et 1903; valor expr. <m>\frac{A}{3}</m> (mod. 455) est 354 atque valores expr. <m>\sqrt{354}</m> (mod. 455) hi <m>\pm 82</m>, <m>\pm 152</m>, <m>\pm 173</m>, <m>\pm 212</m>. Hinc <m>\Omega</m> constat e 33 numeris sequentibus: 82, 152, 173, 212, 243, 282, 303, 373, 537, 607, 628, 667, 698, 737, 758, 828, 992, 1062, 1083, 1122, 1153, 1192, 1213, 1283, 1447, 1517, 1538, 1577, 1608, 1647, 1668, 1738, 1902. Numerus 3 in hoc casu ad exclusionem adhiberi nequit, quia ipsum <m>m</m> metitur. Pro excludente 4 habemus <m>a = 2</m>, <m>b = 3</m>, vnde <m>\alpha = 0</m>; <m>\beta = 3</m>; <m>g = 0</m>, atque valores expr. <m>\sqrt{g}</m> (mod. 4) hos 0 et 2; hinc sequitur, omnes numeros formarum <m>4t</m> et <m>4t + 2</m>, i. e. omnes pares ex <m>\Omega</m> eiiciendos esse; designentur (sedecim) reliqui per <m>\Omega'</m>. Pro <m>E = 5</m>, qui etiam ipsum <m>n</m> metitur, habemus radices congruentiarum <m>mz \equiv A - 2n</m> et <m>mz \equiv A - 3n</m> (mod. 25) has 9 et 24, quae ambae sunt residua ipsius 25, valoresque expressionum <m>\sqrt{9}</m> et <m>\sqrt{24}</m> (mod. 25) fiunt <m>\pm 3</m>, <m>\pm 7</m>; eiectis ex <m>\Omega'</m> omnibus numeris formarum <m>25t \pm 3</m>, <m>25t \pm 7</m> restant hi decem (<m>\Omega''</m>): 173, 373, 537, 667, 737, 1083, 1213, 1283, 1517, 1577. Pro <m>E = 7</m>, habemus congruentiarum <m>mz \equiv A - 3n</m>, <m>mz \equiv A - 5n</m>, <m>mz \equiv A - 6n</m> (mod. 49) radices 32, 39, 18, quae omnes sunt residua ipsius 49, atque valores expr. <m>\sqrt{32}</m>, <m>\sqrt{39}</m>, <m>\sqrt{18}</m> (mod. 49) hos <m>\pm 9</m>, <m>\pm 23</m>, <m>\pm 19</m>; eiectis ex <m>\Omega''</m> numeris formarum <m>49t \pm 9</m>, <m>49t \pm 19</m>, <m>49t \pm 23</m> remanent hi quinque (<m>\Omega'''</m>): 537, 737, 1083, 1213,
+                <!-- page 565 (PDF 593) -->
+                1517. Pro <m>E = 8</m> habemus <m>a = 5</m>, vnde <m>\alpha = 5</m>, qui est non residuum ipsius 8; quare excludens 8 non potest adhiberi. Numerus 9 ex eadem ratione praetereundus est vt 3. Pro <m>E = 11</m> numeri <m>a</m>, <m>b</m> etc. fiunt 2, 6, 7, 8, 10; <m>\nu = 0</m>; vnde numeri <m>\alpha</m>, <m>\beta</m> etc. <m>= 8</m>, 10, 5, 0, 1, e quibus tres sunt residua ipsius 11 puta 0, 1, 5; hinc deducitur, ex <m>\Omega'''</m> reiiciendos esse numeros formarum <m>11t</m>, <m>11t \pm 1</m>, <m>11t \pm 4</m>, quo facto remanent 537, 1083, 1213. Quos tentando prodeunt pro <m>V</m> resp. valores 21961, 16129, 14161, e quibus secundus ac tertius soli sunt quadrata. Quare aequ. prop. duas solutiones per valores positiuos ipsorum <m>x</m>, <m>y</m> admittit, <m>x = 1083</m>, <m>y = 127</m>, et <m>x = 1213</m>, <m>y = 119</m>.
+            </p>
+            <p>
+                II. Si alteram eiusdem aequationis incognitam per exclusiones indagare placet, ponatur haec sub formam <m>455xx + 3yy = 10857362</m>, commutando <m>x</m> cum <m>y</m>, vt omnia signa artt. <xref ref="sectio6-art-323" text="custom">323</xref>, <xref ref="sectio6-art-324" text="custom">324</xref> retinere liceat. Limes valorum ipsius <m>x</m> hic cadit inter 154 et 155; valor expr. <m>\frac{A}{m}</m> (mod. <m>n</m>) est 1; valores huius <m>\sqrt{1}</m> (mod. 3) sunt <m>+1</m> et <m>-1</m>. Quare <m>\Omega</m> continet omnes numeros formarum <m>3t + 1</m> et <m>3t - 1</m>, i. e. omnes per 3 non diuisibiles vsque ad 154 incl., quorum multitudo est 103; applicando autem praecepta supra data inuenitur
+            </p>
+            <!-- page 566 (PDF 594) -->
+            <!-- The table is printed with a vertical rule between its columns; its column heads are in small type. -->
+            <tabular>
+                <col halign="right" right="minor"/>
+                <col halign="left"/>
+                <row bottom="minor">
+                    <cell>pro excl.</cell>
+                    <cell>reiiciendos esse numeros formarum</cell>
+                </row>
+                <row>
+                    <cell>3</cell>
+                    <cell><m>9t \pm 4</m></cell>
+                </row>
+                <row>
+                    <cell>4</cell>
+                    <cell><m>4t</m>, <m>4t + 2</m> siue omnes pares</cell>
+                </row>
+                <row>
+                    <cell>9</cell>
+                    <cell><m>27t \pm 1</m>, <m>27t \pm 10</m></cell>
+                </row>
+                <row>
+                    <cell>11</cell>
+                    <cell><m>11t</m>, <m>11t \pm 1</m>, <m>11t \pm 3</m></cell>
+                </row>
+                <row>
+                    <cell>17</cell>
+                    <cell><m>17t \pm 3</m>, <m>17t \pm 4</m>, <m>17t \pm 5</m>, <m>17t \pm 7</m></cell>
+                </row>
+                <row>
+                    <cell>19</cell>
+                    <cell><m>19t \pm 2</m>, <m>19t \pm 3</m>, <m>19t \pm 8</m>, <m>19t \pm 9</m></cell>
+                </row>
+                <row>
+                    <cell>23</cell>
+                    <cell><m>23t</m>, <m>23t \pm 5</m>, <m>23t \pm 7</m>, <m>23t \pm 9</m>, <m>23t \pm 10</m></cell>
+                </row>
+            </tabular>
+            <p>
+                His deletis superstites inueniuntur 119, 127, 137, e quibus duo priores soli ipsi <m>V</m> valorem quadratum conciliant, easdemque solutiones suggerunt, ad quas supra peruenimus.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 326 -->
+    <section xml:id="sectio6-art-326">
+        <title/>
+        <p>
+            Methodus praecedens iam per se tam expedita est, vt vix quidquam optandum relinquat; attamen per multifaria artificia magnopere adhuc contrahi potest, e quibus hic pauca tantum attingere licet. Restringemus itaque disquisitionem ad eum casum, vbi excludens est numerus primus impar ipsum <m>A</m> non metiens, siue talis primi potestas, praesertim quoniam casus reliqui vel ad hunc reduci vel methodo analoga tractari possunt. Supponendo <em>primo</em>, excludentem <m>E = p</m> esse numerum primum ipsos <m>m</m>, <m>n</m> non metientem, atque valores expr. <m>\frac{A}{m}</m>, <m>-\frac{na}{m}</m>, <m>-\frac{nb}{m}</m>, <m>-\frac{nc}{m}</m> etc. (mod. <m>p</m>) resp. <m>k</m>, <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{C}</m> etc.: numeri <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. inueniuntur per congruentias <m>\alpha \equiv k + \mathfrak{A}</m>, <m>\beta \equiv k + \mathfrak{B}</m>, <m>\gamma \equiv k + \mathfrak{C}</m> etc. (mod. <m>p</m>). Numeri <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m>, <m>\mathfrak{C}</m> etc. autem per artificium ei prorsus simile quo in <xref ref="sectio6-art-322" text="custom">art. 322</xref> vsi sumus sine congruentiarum computatio<!-- page 567 (PDF 595) -->ne erui possunt, et vel cum omnibus non-residuis, vel cum omnibus residuis ipsius <m>p</m> (praeter 0) conuenient, prout valor expr. <m>-\frac{m}{n}</m> (mod. <m>p</m>), siue (quod hic eodem redit) numerus <m>-mn</m> est residuum vel non residuum ipsius <m>p</m>. Ita in <em>ex.</em> II <xref ref="sectio6-art-325" text="custom">art. praec.</xref> pro <m>E = 17</m> fit <m>k = 7</m>; <m>-mn = -1365 \equiv 12</m> est non residuum ipsius 17; hinc numeri <m>\mathfrak{A}</m>, <m>\mathfrak{B}</m> etc. erunt 1, 2, 4, 8, 9, 13, 15, 16 adeoque numeri <m>\alpha</m>, <m>\beta</m> etc. 8, 9, 11, 15, 16, 3, 5, 6; ex his residua sunt 8, 9, 15, 16, vnde <m>\pm h</m>, <m>h'</m> etc. fiunt <m>\pm 5</m>, 3, 7, 4. <mdash/> Quibus saepius occasio est huiusmodi problemata soluendi, commoditati suae eximie consulent, si pro pluribus numeris primis <m>p</m>, valores ipsorum <m>h</m>, <m>h'</m> etc. singulis valoribus ipsorum <m>k</m>, <m>(1, 2, 3 \ldots p - 1)</m> respondentes, in duplici suppositione (puta vbi <m>-mn</m> est residuum et vbi non-residuum ipsius <m>p</m>) computent. Ceterum obseruamus adhuc, multitudinem numerorum <m>h</m>, <m>-h</m>, <m>h'</m> etc. semper esse <m>\frac{1}{2}(p - 1)</m>, quando vterque numerus <m>k</m> et <m>-mn</m> sit residuum vel vterque non residuum ipsius <m>p</m>; <!-- The figure in "p - 3" is worn; its flat top is that of a 3, not the flag of a 5. --><m>\frac{1}{2}(p - 3)</m>, quando prior <em>R.</em>, posterior <em>N.R.</em>; <m>\frac{1}{2}(p + 1)</m>, quando prior <em>NR.</em>, posterior <em>R.</em>; sed demonstrationem huius theorematis ne nimis prolixi fiamus supprimere debemus.
+        </p>
+        <p>
+            <!-- As printed: "omnibusqus". -->
+            Quod autem, <em>secundo</em>, eos casus attinet, vbi <m>E</m> est numerus primus ipsum <m>n</m> metiens, aut potestas numeri primi (imparis) ipsum <m>n</m> metientis seu non metientis, hi adhuc expeditius tractari possunt. Omnes hos casus simul complectemur, omnibusqus <xref ref="sectio6-art-324" text="custom">art. 324</xref> signis retentis ponemus <m>n = n'p^{\nu}</m>, ita vt <m>n'</m> per <m>p</m> non sit di<!-- page 568 (PDF 596) -->uisibilis. Numeri <m>a</m>, <m>b</m>, <m>c</m> etc. erunt producta numeri <m>p^{\mu - 1}</m> vel in omnes numeros ipso <m>p</m> minores (praeter 0), vel in omnia non residua ipsius <m>p</m> infra <m>p</m>, prout <m>\mu</m> est par vel impar; exprimantur indefinite per <m>up^{\mu - 1}</m>. Sit <m>k</m> valor expr. <m>\frac{A}{m}</m> (mod. <m>p^{\mu + \nu}</m>), eritque per <m>p</m> non diuisibilis, quia eadem proprietas in <m>A</m> supponitur; porro patet, omnes <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m> etc. ipsi <m>k</m> sec. mod. <m>p</m> congruos fieri, adeoque <m>p^{\mu}</m> nihil ex <m>\Omega</m> excludere, si <m>kNp</m>; si vero <m>kRp</m> adeoque etiam <m>kRp^{\mu + \nu}</m>, sit <m>r</m> valor expr. <m>\sqrt{k}</m> (mod. <m>p^{\mu + \nu}</m>), qui per <m>p</m> non erit diuisibilis, atque <m>e</m> valor huius <m>-\frac{n'}{2mr}</m> (mod. <m>p</m>), eritque <!-- As printed: "2erap" and, below, "eap^μ" and "ep^{μ+ν−1}"; the Errata (p. 568, l. 13, 16 and 18) correct these three expressions (to 2erap^ν, eap^ν, and a reading of the third that the scan of the Errata does not show clearly). --><m>\alpha \equiv rr + 2erap</m> (mod. <m>p^{\mu + \nu}</m>), vnde facile colligitur, <m>\alpha</m> esse residuum ipsius <m>p^{\mu + \nu}</m>, atque valores expr. <m>\sqrt{\alpha}</m> (mod. <m>p^{\mu + \nu}</m>) fieri <m>\pm (r + eap^{\mu})</m>; hinc omnes <m>h</m>, <m>h'</m>, <m>h''</m> etc. exprimentur per <m>r + ep^{\mu + \nu - 1}</m>. Denique nullo negotio hinc concluditur, numeros <m>h</m>, <m>h'</m>, <m>h''</m> etc. oriri ex additione numeri <m>r</m> cum productis numeri <m>p^{\mu + \nu - 1}</m> <em>vel</em> in omnes numeros infra <m>p</m> (praeter 0), puta quando <m>\mu</m> par; <em>vel</em> in omnia non residua ipsius <m>p</m> infra hunc limitem, quando <m>\mu</m> impar atque <m>eRp</m> siue quod hic eodem redit quando <m>-2mrn'Rp</m>; <em>vel</em> in omnia residua (praeter 0), quando <m>\mu</m> impar atque <m>-2mrn'Np</m>.
+        </p>
+        <p>
+            Ceterum simulac pro singulis excludentibus, quos applicare placet, numeri <m>h</m>, <m>h'</m> etc. sunt eruti, exclusionem ipsam etiam per operationes mechanicas perficere licebit, quales quisque harum rerum peritus facile proprio marte excogitare poterit, si operae pretium esse videbitur.
+        </p>
+        <p>
+            <!-- page 569 (PDF 597) -->
+            Tandem obseruare debemus, quamuis aequationem <m>axx + 2bxy + cyy = M</m>, in qua <m>bb - ac</m> negatiuus <m>= -D</m>, facile ad eam formam quam in praecc. considerauimus reduci posse. Designando enim diuisorem communem maximum numerorum <m>a</m>, <m>b</m> per <m>m</m>, et ponendo <m>a = ma'</m>, <m>b = mb'</m>, <m>\frac{D}{m} = a'c - mb'b' = n</m>, <m>a'x + b'y = x'</m>, aequ. illa manifesto aequiualet huic <m>mx'x' + nyy = a'M</m>, quae per praecepta supra tradita solui poterit. Ex huius autem solutionibus eae tantum erunt retinendae, in quibus <m>x' - b'y</m> per <m>a'</m> fit diuisibilis, siue vnde <m>x</m> valores integros nanciscitur.
+        </p>
+    </section>
+
+    <!-- Original: art. 327 -->
+    <section xml:id="sectio6-art-327">
+        <title/>
+        <p>
+            Quemadmodum solutio directa aequationis <m>axx + 2bxy + cyy = M</m> in <xref ref="sectio5" text="custom">sect. V</xref> contenta valores expr. <m>\sqrt{(bb - ac)}</m> (mod. <m>M</m>) notos supponit: ita vice versa pro eo casu, vbi <m>bb - ac</m> est negatiuus, solutio indirecta in praecc. exposita methodum expeditissimam subministrat, illos valores eruendi, quae, praesertim pro valore permagno ipsius <m>M</m>, methodo art. <xref ref="sectio6-art-322" text="custom">322</xref> sqq. longe est praeferenda. Supponemus autem, <m>M</m> esse numerum primum, aut saltem ipsius factores, si compositus esset, adhuc incognitos; si enim constaret, numerum primum <m>p</m> ipsum <m>M</m> metiri, atque esse <m>M = p^{\mu}M'</m>, ita vt <m>M'</m> factorem <m>p</m> non amplius implicet, longe commodius foret, valores expr. <m>\sqrt{(bb - ac)}</m> pro modulis <m>p^{\mu}</m> et <m>M'</m> sigillatim explorare (priores ex valoribus secundum modulum <m>p</m>, art. 101<!-- XREF: sectio4, art. 101 -->), valoresque sec. mod. <m>M</m> ex horum combinatione deducere (art. 105<!-- XREF: sectio4, art. 105 -->).
+        </p>
+        <p>
+            <!-- page 570 (PDF 598) -->
+            <!-- As printed: the forms with r′ and r″ have h, not h′ and h″, as their last coefficient. -->
+            Quaerendi sint itaque omnes valores expr. <m>\sqrt{-D}</m> (mod. <m>M</m>), vbi <m>D</m> et <m>M</m> positiui supponuntur, atque <m>M</m> sub forma diuisorum ipsius <m>xx + D</m> contentus (art. 147 sqq.<!-- XREF: sectio4, art. 147 -->), alioquin enim a priori constaret, nullos numeros expressioni propositae satisfacere posse. Sint valores quaesiti, e quibus bini semper oppositi erunt, <m>\pm r</m>, <m>\pm r'</m>, <m>\pm r''</m> etc., atque <m>D + rr = Mh</m>, <m>D + r'r' = Mh'</m>, <m>D + r''r'' = Mh''</m> etc.; porro designentur classes ad quas formae <m>(M, r, h)</m>, <m>(M, -r, h)</m>, <m>(M, r', h)</m>, <m>(M, -r', h)</m>, <m>(M, r'', h)</m>, <m>(M, -r'', h)</m> etc. pertinent, resp. per <m>\mathfrak{C}</m>, <m>-\mathfrak{C}</m>, <m>\mathfrak{C}'</m>, <m>-\mathfrak{C}'</m>, <m>\mathfrak{C}''</m>, <m>-\mathfrak{C}''</m> etc., ipsarumque complexus per <m>\mathfrak{G}</m>. Hae classes quidem, generaliter loquendo, tamquam incognitae sunt spectandae; attamen perspicuum est, <em>primo</em>, omnes esse positiuas atque proprie primitiuas, <em>secundo</em> omnes ad idem genus pertinere, cuius <em>character</em> ex indole numeri <m>M</m>, i. e. ex ipsius relationibus ad singulos diuisores primos ipsius <m>D</m> (insuperque ad 4 aut 8 quando hae sunt necessariae) facile cognosci possit (art. 230<!-- XREF: sectio5, art. 230 -->). Quum suppositum sit, <m>M</m> contineri sub forma diuisorum ipsius <m>xx + D</m>, a priori certi esse possumus, huic characteri necessario genus pos. pr. pr. formarum determ. <m>-D</m> respondere, etiamsi forsan expressioni <m>\sqrt{-D}</m> (mod. <m>M</m>) satisfieri nequeat; quum itaque hoc genus sit notum, omnes classes in ipso contentae erui poterunt, quae sint <m>C</m>, <m>C'</m>, <m>C''</m> etc., atque ipsarum complexus <m>G</m>. Patet igitur, singulas classes <m>\mathfrak{C}</m>, <m>-\mathfrak{C}</m> etc. cum aliqua classe in <m>G</m> identicas esse debere; fieri potest quoque, vt plures classes in <m>\mathfrak{G}</m> inter se, adeoque cum eadem in <m>G</m> identicae sint, et quando <m>G</m> vnicam
+            <!-- page 571 (PDF 599) -->
+            classem continet, certo omnes in <m>\mathfrak{G}</m> cum hac conuenient. Quare si e classibus <m>C</m>, <m>C'</m>, <m>C''</m> etc. formae (simplissimae) <m>f</m>, <m>f'</m>, <m>f''</m> etc. eliguntur, (vna e singulis): e singulis classibus in <m>\mathfrak{G}</m> vna forma inter has reperietur. Iam si <m>axx + 2bxy + cyy</m> est forma in classe <m>\mathfrak{C}</m> contenta, dabuntur duae repraesentationes numeri <m>M</m> per ipsam ad valorem <m>r</m> pertinentes, et si vna est <m>x = m</m>, <m>y = n</m>, altera erit <m>x = -m</m>, <m>y = -n</m>; vnicus casus excipi debet, vbi <m>D = 1</m>, in quo quatuor repraesentationes dabuntur (v. art. 180<!-- XREF: sectio5, art. 180 -->).
+        </p>
+        <p>
+            Ex his colligitur, si omnes repraesentationes numeri <m>M</m> per singulas formas <m>f</m>, <m>f'</m>, <m>f''</m> etc. inuestigentur (per methodum indirectam in praecc. traditam), atque hinc valores expr. <m>\sqrt{-D}</m> (mod. <m>M</m>) ad quos singulae pertinent deducantur (art. 154 sqq<!-- XREF: sectio5, art. 154 -->), <em>omnes</em> valores huius expressionis inde obtineri, et quidem singulos bis, aut, si <m>D = 1</m>, quater. <em>Q. E. F.</em> Si quae formae inter <m>f</m>, <m>f'</m> etc. reperiuntur, per quas <m>M</m> repraesentari nequit, hoc est indicium, ipsas, ad nullam classem in <m>\mathfrak{G}</m> pertinere, adeoque negligendas esse: si vero <m>M</m> per nullam illarum formarum repraesentari potest, necessario <m>-D</m> debebit esse non residuum quadraticum ipsius <m>M</m>. <mdash/> Circa has operationes teneantur adhuc obseruationes sequentes.
+        </p>
+        <p>
+            I. Repraesentationes numeri <m>M</m> per formas <m>f</m>, <m>f'</m> etc., quas hic adhibemus, subintelliguntur esse tales, in quibus indeterminatarum valores inter se primi sunt; si quae aliae se offerunt, in quibus hi valores diuisorem communem <m>\mu</m> ha<!-- page 572 (PDF 600) -->bent (quod tunc tantummodo accidere potest, vbi <m>\mu\mu</m> metitur ipsum <m>M</m>, certoque accidet, quando <!-- "−DR M/μμ": the R is upright here, and no bar is visible between M and μμ. --><m>-DR\frac{M}{\mu\mu}</m>) hae: ad institutum praesens omnino negligi debent, etsi alio respectu vtiles esse possint.
+        </p>
+        <p>
+            II. Ceteris paribus labor manifesto eo facilior erit, quo minor est multitudo classium <m>f</m>, <m>f'</m>, <m>f''</m> etc., adeoque breuissimus, quando <m>D</m> est vnus e 65 numeris in art. 303<!-- XREF: sectio5, art. 303 -->. traditis, pro quibus in singulis generibus vnica tantum classis datur.
+        </p>
+        <p>
+            III. Quum binae semper huiusmodi repraesentationes <m>x = m</m>, <m>y = n</m>; <m>x = -m</m>, <m>y = -n</m> ad eundem valorem pertineant, perspicuum est, sufficere, si eae tantummodo repraesentationes considerentur, in quibus <m>y</m> positiuus. <em>Tales</em> itaque repraesentationes diuersae semper valoribus diuersis expr. <m>\sqrt{-D}</m> (mod. <m>M</m>) respondent, vnde multitudo omnium valorum diuersum multitudini omnium talium repraesentationum prodeuntium aequalis erit (semper excipiendo casum <m>D = 1</m>, vbi illa huius semissis erit).
+        </p>
+        <p>
+            IV. Quoniam, simulac alter duorum valorum oppositorum <m>+r</m>, <m>-r</m>, cognitus est, alter sponte innotescit, operationes adhuc aliquantum abbreuiari possunt. Si valor <m>r</m> obtinetur e repraesentatione numeri <m>M</m> per formam in classe <m>C</m> contentam, i. e. si <m>\mathfrak{C} = C</m>; valor oppositus <m>-r</m> manifesto emerget e repraesentatione per formam, in classe ipsi <m>C</m> opposita contentam,
+            <!-- page 573 (PDF 601) -->
+            quae differens erit a classe <m>C</m>, nisi haec est anceps. Hinc sequitur, quando non omnes classes in <m>G</m> ancipites sint, e reliquis semissem tantum considerare oportere, puta e binis oppositis quibusque vnam, alteram negligendo, e qua valores iis, quos prior suppeditauit, oppositos resultare iam absque calculo praeuidere licet. Quando autem <m>C</m> est anceps, ambo valores <m>r</m> et <m>-r</m> simul inde emergent; puta, si ex <m>C</m> classis anceps <m>axx + 2bxy + cyy</m> electa est, atque valor <m>r</m> prodiit e repr. <m>x = m</m>, <m>y = n</m>, valor <m>-r</m> prodibit ex hac <m>x = -m - \frac{2bn}{a}</m>, <m>y = n</m>.
+        </p>
+        <p>
+            <!-- "x − m; y = n": as printed; the line break falls after x, and the next line begins with a minus sign, with no sign of equality. -->
+            V. Pro eo casu vbi <m>D = 1</m>, vna tantum classis omnino datur, e qua formam <m>xx + yy</m> electam esse supponere licebit. Quodsi valor <m>r</m> ex repraesentatione <m>x = m</m>, <m>y = n</m> prouenit, idem ex his prodibit <m>x = -m</m>, <m>y = -n</m>; <m>x = n</m>, <m>y = -m</m>; <m>x = -n</m>, <m>y = m</m>, oppositusque <m>-r</m> ex his <m>x = m</m>, <m>y = -n</m>; <m>x - m</m>, <m>y = n</m>; <m>x = n</m>, <m>y = m</m>; <m>x = -n</m>, <m>y = -m</m>; quare ex his octo reprr., quae vnicam discerptionem constituunt, vna sufficit, si modo valori inde resultanti oppositum associemus.
+        </p>
+        <p>
+            <!-- "μm + νn": the second Greek letter is set larger than the ν of "ν(ma + nb)" just before and could be read as an italic v; read as ν, which the sense requires. The value is denoted by a Fraktur lower-case v. -->
+            VI. Valor expr. <m>\sqrt{-D}</m> (mod. <m>M</m>), ad quem repr. haec <m>M = amm + 2bmn + cnn</m> pertinet, per art. 155<!-- XREF: sectio5, art. 155 --> est <m>\mu(mb + nc) - \nu(ma + nb)</m> siue numerus quicunque huic secundum <m>M</m> congruus, ipsis <m>\mu</m>, <m>\nu</m> ita acceptis vt fiat <m>\mu m + \nu n = 1</m>. Designando itaque talem valorem per <m>\mathfrak{v}</m>, erit <m>m\mathfrak{v} \equiv \mu m(mb + nc) - \nu(M - mnb - <!-- page 574 (PDF 602) -->nnc) \equiv (\mu m + \nu n)(mb + nc) \equiv mb + nc</m> (mod. <m>M</m>). Hinc patet, <m>\mathfrak{v}</m> esse valorem expr. <m>\frac{mb + nc}{m}</m> (mod. <m>M</m>); similique modo inuenitur, <m>\mathfrak{v}</m> esse valorem expr. <m>-\frac{ma + nb}{n}</m> (mod. <m>M</m>). Hae formulae saepenumero ei ex qua deductae fuerunt praeferendae sunt.
+        </p>
+    </section>
+
+    <!-- Original: art. 328 -->
+    <section xml:id="sectio6-art-328">
+        <title/>
+        <!-- Original: Exempla, art. 328 -->
+        <example xml:id="sectio6-example-art-328">
+            <p>
+                I. Quaeruntur omnes valores expr. <m>\sqrt{-1365}</m> (mod. <m>5428681 = M</m>); numerus <m>M</m> hic est <m>\equiv 1, 1, 1, 6, 11</m> (mod. 4, 3, 5, 7, 13) adeoque sub forma diuisorum ipsorum <m>xx + 1</m>, <m>xx + 3</m>, <m>xx - 5</m>, et sub forma non diuisorum ipsorum <m>xx + 7</m>, <m>xx - 13</m>, et proin sub forma diuisorum ipsius <m>xx + 1365</m> contentus; characterque generis in quo classes <m>\mathfrak{G}</m> reperientur erit 1, 4; <m>R3</m>; <m>R5</m>; <m>N7</m>; <m>N13</m>. In hoc genere vnica classis continetur, e qua eligimus formam <m>6xx + 6xy + 229yy</m>; vt omnes repraesentationes numeri <m>M</m> per hanc inueniantur, ponemus <m>2x + y = x'</m>, vnde fieri debebit <m>3x'x' + 455yy = 2M</m>. Haec aequatio quatuor solutiones admittit in quibus <m>y</m> est positiuus, puta <m>y = 127</m>, <m>x' = \pm 1083</m>, <m>y = 119</m>, <m>x' = \pm 1213</m>. Hinc prodeunt quatuor solutiones aequ. <m>6xx + 6xy + 229yy = M</m>, in quibus <m>y</m> positiuus,
+            </p>
+            <!-- The table is printed with vertical rules between its columns. -->
+            <tabular>
+                <col halign="center" right="minor"/>
+                <col halign="right" right="minor"/>
+                <col halign="right" right="minor"/>
+                <col halign="right" right="minor"/>
+                <col halign="right"/>
+                <row>
+                    <cell><m>x</m></cell>
+                    <cell>478</cell>
+                    <cell><m>-605</m></cell>
+                    <cell>547</cell>
+                    <cell><m>-666</m></cell>
+                </row>
+                <row>
+                    <cell><m>y</m></cell>
+                    <cell>127</cell>
+                    <cell>127</cell>
+                    <cell>119</cell>
+                    <cell>119</cell>
+                </row>
+            </tabular>
+            <p>
+                Solutio prima dat pro <m>\mathfrak{v}</m> valorem expr. <m>\frac{30517}{478}</m> si<!-- page 575 (PDF 603) -->ue <m>-\frac{3249}{127}</m> (mod. <m>M</m>), vnde inuenitur 2350978; secunda producit valorem oppositum <m>-2350978</m>; tertia hunc 2600262, quarta oppositum <m>-2600262</m>.
+            </p>
+            <p>
+                <!-- As printed: "qnaerendi", with a turned u. -->
+                II. Si qnaerendi sunt valores expr. <m>\sqrt{-286}</m> (mod. <m>4272943 = M</m>), character generis in quo classes <m>\mathfrak{G}</m> contentae sunt, inuenitur 1 <em>et</em> 7, 8; <m>R11</m>; <m>R13</m>; quare erit genus principale, in quo tres classes continentur, per formas <m>(1, 0, 286)</m>, <m>(14, 6, 23)</m>, <m>(14, -6, 23)</m> exhibitae; ex his tertiam, vtpote secundae oppositam negligere licet. Per formam <m>xx + 286yy</m> duae repraesentationes numeri <m>M</m> inueniuntur, in quibus <m>y</m> positiuus, puta <m>y = 103</m>, <m>x = \pm 1113</m>, vnde prodeunt valores expr. propositae hi 1493445, <m>-1493445</m>. Per formam <m>(14, 6, 23)</m> autem <m>M</m> non repraesentabilis inuenitur, vnde concluditur, praeter duos valores inuentos alios non dari.
+            </p>
+            <p>
+                III. Proposita expr. <m>\sqrt{-70}</m> (mod. 997331), classes <m>\mathfrak{G}</m> contentae esse debebunt in genere cuius character 3 <em>et</em> 5, 8; <m>R5</m>; <m>N7</m>; in hoc vnica classis reperitur cuius forma repraesentans haec <m>(5, 0, 14)</m>. At calculo instituto inuenitur, numerum 997331 per formam <m>(5, 0, 14)</m> non esse repraesentabilem, quamobrem <m>-70</m> necessario erit non residuum qu. illius numeri.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: art. 329 -->
+    <section xml:id="sectio6-art-329">
+        <title/>
+        <p>
+            Problema, numeros primos a compositis dignoscendi, hosque in factores suos primos resoluendi, ad grauissima ac vtilissima toti<!-- page 576 (PDF 604) -->us arithmeticae pertinere, et geometrarum tum veterum tum recentiorum industriam ac sagacitatem occupauisse, tam notum est, vt de hac re copiose loqui superfluum foret. Nihilominus fateri oportet, omnes methodos hucusque prolatas vel ad casus valde speciales restrictas esse, vel tam operosas et prolixas, vt iam pro numeris talibus, qui tabularum a viris meritis constructarum limites non excedunt, i. e. pro quibus methodi artificiales superuacuae sunt, calculatoris etiam exercitati patientiam fatigent, ad maiores autem plerumque vix applicari possint. Etsi vero illae tabulae, quae in omnium manibus versantur, et quas subinde adhuc vlterius continuatum iri sperare licet, in plerisque casibus vulgo occurrentibus vtique sufficiant: tamen calculatori perito occasio haud raro se offert, e numerorum magnorum resolutione in factores magna emolumenta capiendi, quae temporis dispendium mediocre largiter compensent; praetereaque scientiae dignitas requirere videtur, vt omnia subsidia ad solutionem problematis tam elegantis ac celebris sedulo excolantur. Propter has rationes non dubitamus, quin duae methodi sequentes, quarum efficaciam ac breuitatem longa experientia confirmare possumus, arithmeticae amatoribus haud ingratae sint futurae. Ceterum in problematis natura fundatum est, vt methodi <em>quaecunque</em> continuo prolixiores euadant, quo maiores sunt numeri ad quos applicantur; attamen pro methodis sequentibus difficultates perlente increscunt, numerique e septem, octo vel adeo adhuc pluribus figuris constantes praesertim per secundam felici semper successu tra<!-- page 577 (PDF 605) -->ctati fuerunt, omnique celeritate, quam pro tantis numeris exspectare aequum est, qui secundum omnes methodos hactenus notas laborem, etiam calculatori indefatigabili intolerabilem, requirerent.
+        </p>
+        <p>
+            Antequam methodi sequentes in vsum vocentur, semper vtilissimum est, diuisionem numeri cuiusque propositi per aliquot numeros primos minimos tentare, puta per 2, 3, 5, 7 etc. vsque ad 19 aut adhuc vlterius, non solum, ne poeniteat, talem numerum quando diuisor est per methodos subtiles ac artificiosas eruisse, qui multo facilius per solam diuisionem inueniri potuisset<!-- Original: footnote *) --><fn>Eo magis, quod inter sex numeros, generaliter loquendo, vix <em>vnus</em> per omnes <m>2, 3, 5 \ldots 19</m> non diuisibilis reperitur.</fn>, sed etiam, quod tunc, vbi nulla diuisio successit, applicatio methodi secundae <em>residuis</em> ex illis diuisionibus ortis magno cum fructu vtitur. Ita e. g. si numerus 314159265 in factores suos resoluendus est, diuisio per 3 bis succedit, posteaque etiam diuisiones per 5 et 7, vnde habetur <m>314159265 = 9 \cdot 5 \cdot 7 \cdot 997331</m>, sufficitque numerum 997331, qui per 11, 13, 17, 19 non diuisibilis inuenitur, examini subtiliori subiicere. Similiter proposito numero 43429448, factorem 8 auferemus, methodosque magis artificiales ad quotientem 5428681 applicabimus.
+        </p>
+    </section>
+
+    <!-- Original: art. 330 -->
+    <section xml:id="sectio6-art-330">
+        <title/>
+        <p>
+            <!-- "methodi primae" is set in small capitals. The theorem that follows is set in italics within the sentence. -->
+            Fundamentum methodi primae est theorema, <em>quemuis numerum positiuum seu negatiuum, qui alius numeri <m>M</m> residuum quadraticum sit, etiam residuum cuiusuis diuisoris <!-- page 578 (PDF 606) -->ipsius <m>M</m> esse.</em> Vulgo notum est, si <m>M</m> per nullum numerum primum infra <m>\sqrt{M}</m> diuisibilis sit, certo <m>M</m> esse primum; si vero omnes numeri primi infra hunc limitem, ipsum <m>M</m> metientes sint <m>p</m>, <m>q</m> etc., numerum <m>M</m> vel ex his <em>solis</em> (ipsorumue potestatibus) compositum esse, vel <em>vnum</em> tantum alium factorem primum maiorem quam <m>\sqrt{M}</m> implicare posse, qui inuenitur, diuidendo ipsum <m>M</m> per <m>p</m>, <m>q</m> etc. quoties licet. Designando itaque complexum omnium numerorum primorum infra <m>\sqrt{M}</m> (exclusis iis, per quos diuisio frustra iam tentata est) per <m>\Omega</m>, manifesto sufficit, si omnes diuisores primi ipsius <m>M</m>, in <m>\Omega</m> contenti, habeantur. Iam si alicunde constat, numerum aliquem <m>r</m> (non-quadratum) esse residuum quadraticum ipsius <m>M</m>, nullus certo numerus primus cuius <m>NR</m> est <m>r</m> diuisor ipsius <m>M</m> esse poterit; quare ex <m>\Omega</m> omnes huiusmodi numeros primos (qui plerumque omnium semissem fere efficient) eiicere licebit. Si insuper de alio numero non quadrato, <m>r'</m>, constat, ipsum esse residuum ipsius <m>M</m>, e numeris primis in <m>\Omega</m> post primam exclusionem relictis iterum eos excludere poterimus, quorum <m>N.R</m> est <m>r'</m>, qui rursus illorum semissem fere conficient, siquidem residua <m>r</m> et <!-- The mark after the second r sits low, like a comma; read as the prime of r′, which the sense requires. --><m>r'</m> sunt independentia, (<em>i. e.</em> nisi alterum necessario per se est residuum omnium numerorum, quorum residuum est alterum, quod eueniret quando <m>rr'</m> esset quadratum). Si adhuc alia residua ipsius <m>M</m> noti sunt, <m>r''</m>, <m>r'''</m> etc., quae omnia a reliquis sunt independentia<!-- Original: footnote *) --><fn>Si productum e numeris quotcunque <m>r</m>, <m>r'</m>, <m>r''</m> etc. quadratum est; quisque ipsorum e. g. <m>r</m> erit residuum cuiusuis <!-- The footnote continues at the foot of page 579 (PDF 607). -->numeri primi (nullum ex ipsis metientis), qui reliquorum <m>r'</m>, <m>r''</m> etc. residuum est. Vt igitur residua quotcunque tamquam independentia considerari possint, nullum productum nec e binis, nec e ternis etc. quadratum esse oportet.</fn>, cum singulis ex<!-- page 579 (PDF 607) -->clusiones similes institui possunt, per quas multitudo numerorum in <m>\Omega</m> rapidissime diminuetur, ita vt mox vel omnes deleti sint, in quo casu <m>M</m> certo erit numerus primus, vel tam pauci restent (inter quos, omnes diuisores primi ipsius <m>M</m>, si quos habet, manifesto reperientur), vt diuisio per ipsos nullo negotio tentari possit. Pro numero millionem non multum superante plerumque sex aut septem; pro numero ex octo aut nouem figuris constante, nouem aut decem exclusiones abunde sufficient. Duo iam sunt de quibus agere oportebit, <em>primo</em> quomodo residua ipsius <m>M</m> idonea et satis multa inueniri possint, <em>deinde</em> quo pacto exclusionem ipsam commodissime perficere liceat. Sed ordinem harum quaestionum inuertemus, praesertim quoniam secunda docebit, qualia potissimum residua ad hunc finem sint commoda.
+        </p>
+    </section>
+
+    <!-- Original: art. 331 -->
+    <section xml:id="sectio6-art-331">
+        <title/>
+        <p>
+            Numeros primos quorum residuum est numerus datus <m>r</m> (quem per nullum quadratum diuisibilem supponere licet), ab iis quorum non residuum est, siue diuisores expr. <m>xx - r</m> a non diuisoribus distinguere, in <xref ref="sectio4" text="custom">sect. IV</xref> copiose docuimus, <!-- The Errata (p. 579, l. 24) read "scilicet omnes" for "omnes". -->omnes priores sub certis huiusmodi formulis <m>rz + a</m>, <m>rz + b</m> etc., aut talibus <m>4rz + a</m>, <m>4rz + b</m> etc. contentos esse, posterioresque sub aliis similibus. Quoties <m>r</m> est numerus valde paruus, exclusiones adiumento harum formularum percommode perfici possunt; e. g. excludendi erunt
+            <!-- page 580 (PDF 608) -->
+            omnes numeri formae <m>4z + 3</m>, quando <m>r = -1</m>; omnes numeri formarum <m>8z + 3</m> et <m>8z + 5</m>, quando <!-- As printed: "z = 2"; the sense asks for r. --><m>z = 2</m> etc. Sed quum non semper in potestate sit, huiusmodi residua numeri propositi <m>M</m> inuenire, neque formularum applicatio pro valore magno ipsius <m>r</m> satis commoda sit, ingens lucrum est, laboremque exclusionis mirifice subleuat, si pro multitudine satis magna numerorum (<m>r</m>) per quadratum non diuisibilium tum positiuorum tum negatiuorum <em>tabula</em> iam constructa habetur, in qua numeri primi quorum residua sunt illi singuli (<m>r</m>) ab iis quorum non residua sunt distinguuntur. Talis tabula perinde adornari poterit ac specimen ad calcem huius operis adiectum<!-- XREF: tabulae, Tabula II --> supraque iam descriptum<!-- XREF: sectio4, art. 99, probably -->; sed vt ad institutum praesens vtilitatem satis amplam praestet, numeri primi in margine positi (moduli) longe vlterius puta saltem vsque ad 1000 aut ad 10000 continuati esse debent, praetereaque commoditas multum augetur, si in facie etiam numeri compositi et negatiui recipiuntur, etsi hoc non sit absolute necessarium, vt e <xref ref="sectio4" text="custom">sect. IV</xref> perspicuum est. Ad summum autem commoditatis fastigium vsus talis tabulae euehetur, si singulae columellae verticales e quibus constat exsecantur lamellisque aut baculis (Neperianis similibus) agglutinantur, ita vt eae quae in quouis casu sunt necessariae i. e. quae numeris <m>r</m>, <m>r'</m>, <m>r''</m> etc., residuis numeri propositi in factores resoluendi, respondent, separate examinari possint. Quibus iuxta tabulae columnam primam (quae modulos exhibet) <em>rite</em> positis, i. e. ita, vt loca singulorum baculorum eidem numero primo columnae primae respondentium
+            <!-- page 581 (PDF 609) -->
+            cum hoc in directum iaceant, siue in eadem linea horizontali siti sint: manifesto ei numeri primi, qui post exclusiones cum residuis <m>r</m>, <m>r'</m>, <m>r''</m> ex <m>\Omega</m> remanent, per solam inspectionem immediate cognosci poterunt; nimirum hi conuenient cum iis in columna prima, quibus in <em>omnibus</em> baculis adiacentibus lineolae respondent, reiicique debent omnes, quibus in <em>vllo</em> bacillo spatium vacuum adiacet. Per exemplum haec sufficienter illustrabuntur. Si alicunde constat, numeros <m>-6</m>, <m>+13</m>, <m>-14</m>, <m>+17</m>, <m>+37</m>, <m>-53</m> esse residua ipsius 997331, consociandae erunt columna prima (quae in hoc casu vsque ad 997 continuata esse debet, i. e. vsque ad numerum primum proxime minorem quam <m>\sqrt{997331}</m>) atque lamellae, in quarum facie numeri <m>-6</m>, <m>+13</m> etc. sunt suprascripti. Ecce partem schematis hoc modo prodeuntis:
+        </p>
+        <!-- The schema is set in type, with vertical rules between the columns and a heavy rule at the left of the column of primes; the sign of each number stands above it, and a short rule below it. The letters "e t c." are printed spread across the columns, in the row after 23 and in the last row. -->
+        <tabular left="major">
+            <col halign="right" right="major"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="minor"/>
+            <col halign="center" right="major"/>
+            <row>
+                <cell/>
+                <cell><m>-</m></cell>
+                <cell><m>+</m></cell>
+                <cell><m>-</m></cell>
+                <cell><m>+</m></cell>
+                <cell><m>+</m></cell>
+                <cell><m>-</m></cell>
+            </row>
+            <row bottom="minor">
+                <cell/>
+                <cell>6</cell>
+                <cell>13</cell>
+                <cell>14</cell>
+                <cell>17</cell>
+                <cell>37</cell>
+                <cell>53</cell>
+            </row>
+            <row>
+                <cell>3</cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell/>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell>5</cell>
+                <cell><mdash/></cell>
+                <cell/>
+                <cell><mdash/></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell>7</cell>
+                <cell><mdash/></cell>
+                <cell/>
+                <cell><mdash/></cell>
+                <cell/>
+                <cell><mdash/></cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>11</cell>
+                <cell><mdash/></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+                <cell><mdash/></cell>
+                <cell/>
+            </row>
+            <row>
+                <cell>13</cell>
+                <cell/>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell/>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell>17</cell>
+                <cell/>
+                <cell><mdash/></cell>
+                <cell/>
+                <cell><mdash/></cell>
+                <cell/>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell>19</cell>
+                <cell/>
+                <cell/>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell/>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell>23</cell>
+                <cell/>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell/>
+                <cell/>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell>e</cell>
+                <cell>t</cell>
+                <cell>c.</cell>
+                <cell/>
+                <cell>e</cell>
+                <cell>t</cell>
+                <cell>c.</cell>
+            </row>
+            <row>
+                <cell>113</cell>
+                <cell/>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell/>
+                <cell/>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell>127</cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+            </row>
+            <row>
+                <cell>131</cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell><mdash/></cell>
+                <cell/>
+                <cell/>
+                <cell/>
+            </row>
+            <row>
+                <cell>e</cell>
+                <cell>t</cell>
+                <cell>c.</cell>
+                <cell/>
+                <cell>e</cell>
+                <cell>t</cell>
+                <cell>c.</cell>
+            </row>
+        </tabular>
+        <p>
+            <!-- page 582 (PDF 610) -->
+            Quemadmodum hic ex sola inspectione cognoscitur, ex iis numeris primis <em>qui in hac schematis parte continentur</em> solum 127 post exclusiones cum residuis <m>-6</m>, 13 etc. in <m>\Omega</m> relinqui, ita schema integrum vsque ad 997 extensum ostendit, <em>omnino</em> nullum alium ex <m>\Omega</m> remanere; diuisione autem tentata, 997331 per 127 reuera diuisibilis inuenitur. Hoc itaque modo ille numerus in factores primos <m>127 \times 7853</m> resolutus habetur<!-- Original: footnote *) --><fn>Auctor apparatum satis amplum tabulae hic descriptae, quem ad vsum suum construendum curauit, publici iuris lubenter faceret, si paucitas eorum, quibus vsui esse potest, sumtibus talis incepti sustentandis sufficeret. Si quis interea arithmeticae amator, principiis probe penetratis, proprio marte talem tabulam sibi condere optat, auctor magnae voluptati sibi ducet, omnia cum eo emolumenta ac artificia per literas communicare.</fn>.
+        </p>
+        <p>
+            <!-- As printed: "expositone". -->
+            Ceterum ex hac expositone abunde colligitur, praesertim vtilia esse residua non nimis magna, aut saltem in factores primos non nimis magnos resolubilia, quum tabulae auxiliaris vsus immediatus non vltra numeros in facie positos pateat, vsusque mediatus tales tantum complectatur, qui in factores in tabula contentos resolui possunt.
+        </p>
+    </section>
+
+    <!-- Original: art. 332 -->
+    <section xml:id="sectio6-art-332">
+        <title/>
+        <p>
+            Ad inuenienda residua numeri dati <m>M</m> tres methodos diuersas trademus, quarum expositioni duas obseruationes praemittimus, quarum adiumento e residuis minus idoneis simpliciora deriuari possunt. <em>Primo</em>, si numerus <m>akk</m> per quadratum <m>kk</m> diuisibilis (quod ad <m>M</m> primum esse supponitur) est residuum ipsius <m>M</m>, etiam <m>a</m> erit residuum; propter hanc rationem residua
+            <!-- page 583 (PDF 611) -->
+            per magna quadrata diuisibilia aeque vtilia sunt ac parua; omniaque residua per methodos sequentes suppeditata a factoribus suis quadratis statim liberata supponemus. <em>Secundo</em> si duo pluresue numeri sunt residua, etiam productum ex ipsis residuum erit. Combinando hanc obseruationem cum praec., persaepe e pluribus residuis quae non omnia sunt satis simplicia aliud admodum simplex deduci potest, si modo illa multos factores communes implicant. Hanc ob caussam talia quoque residua valde sunt opportuna, quae e multis factoribus non nimis magnis composita sunt, conuenietque omnia statim in factores suos resoluere. Vis harum obseruationum melius per exempla vsumque frequentem quam per praecepta percipietur.
+        </p>
+        <p>
+            I. Methodus simplicissima, iisque, qui per frequentem exercitationem iam aliquam dexteritatem sibi conciliauerunt, commodissima, consistit in eo, vt <m>M</m> aut generalius multiplum quodcunque ipsius <m>M</m> quomodocunque in duas partes decomponatur <m>kM = a + b</m> (siue vtraque sit positiua siue altera positiua altera negatiua) quarum productum signo mutato erit residuum ipsius <m>M</m>; erit enim <m>-ab \equiv aa \equiv bb</m> (mod. <m>M</m>), adeoque <m>-abRM</m>. Numeri <m>a</m>, <m>b</m> ita accipiendi sunt, vt productum per quadratum magnum diuisibile quotiensque vel paruus vel saltem in factores non nimis magnos resolubilis euadat, quod semper non difficile effici poterit. Imprimis commendandum est, vt pro <m>a</m> accipiatur vel quadratum, vel quadratum duplex, vel triplex etc. a numero <m>M</m> numero vel paruo
+            <!-- page 584 (PDF 612) -->
+            vel in factores commodos resolubili discrepans. Ita e. g. inuenitur <!-- As printed: "11.301² + 5.11²"; the value of the other decompositions asks for 5.12². --><m>997331 = 999^{2} - 2 \cdot 5 \cdot 67 = 994^{2} + 5 \cdot 11 \cdot 13^{2} = 2 \cdot 706^{2} + 3 \cdot 17 \cdot 3^{2} = 3 \cdot 575^{2} + 11 \cdot 31 \cdot 4^{2} = 3 \cdot 577^{2} - 7 \cdot 13 \cdot 4^{2} = 3 \cdot 578^{2} - 7 \cdot 19 \cdot 37 = 11 \cdot 299^{2} + 2 \cdot 3 \cdot 5 \cdot 29 \cdot 4^{2} = 11 \cdot 301^{2} + 5 \cdot 11^{2}</m> etc. Hinc habentur residua sequentia <m>2 \cdot 5 \cdot 67</m>, <m>-5 \cdot 11</m>, <m>-2 \cdot 3 \cdot 17</m>, <m>-3 \cdot 11 \cdot 31</m>, <m>3 \cdot 7 \cdot 13</m>, <m>3 \cdot 7 \cdot 19 \cdot 37</m>, <m>-2 \cdot 3 \cdot 5 \cdot 11 \cdot 29</m>; discerptio vltima suppeditat residuum <m>-5 \cdot 11</m> quod iam habemus. Pro residuis <m>-3 \cdot 11 \cdot 31</m>, <!-- As printed: "2.3.5.11.29" without its sign; the Errata (p. 584, l. 10) read "−2.3.5.11.29". --><m>2 \cdot 3 \cdot 5 \cdot 11 \cdot 29</m> haec adoptare possumus <m>3 \cdot 5 \cdot 31</m>, <m>2 \cdot 3 \cdot 29</m>, ex illorum combinatione cum <m>-5 \cdot 11</m> oriunda.
+        </p>
+        <p>
+            <!-- As printed: "residua ipsius hM", for kM. -->
+            II. Methodus secunda et tertia inde petuntur, quod, si duae formae binariae <m>(A, B, C)</m>, <m>(A', B', C')</m> eiusdem determinantis <m>M</m>, aut <m>-M</m>, aut generalius <m>\pm kM</m>, ad idem genus pertinent, numeri <m>AA'</m>, <m>AC'</m>, <m>A'C</m> sunt residua ipsius <m>kM</m>; hoc nullo negotio inde perspicitur, quod numerus quiuis characteristicus vnius formae, puta <m>m</m>, etiam est numerus char. alterius, adeoque <m>mA</m>, <m>mC</m>, <m>mA'</m>, <m>mC'</m> omnes residua ipsius <m>hM</m>. Si itaque <m>(a, b, a')</m> est forma reducta determinantis positiui <m>M</m> aut generalius <m>kM</m>, atque <m>(a', b', a'')</m>, <m>(a'', b'', a''')</m> etc. formae ex ipsius periodo, adeoque ipsi aequiualentes et a potiori sub eodem genere contentae: numeri <m>aa'</m>, <m>aa''</m>, <m>aa'''</m> etc. omnes erunt residua ipsius <m>M</m>. Computus multitudinis magnae formarum talis periodi facillime adiumento algorithmi art. 187<!-- XREF: sectio5, art. 187 -->. instituitur; residua simplicissima plerumque prodeunt statuendo <m>a = 1</m>; ea quae factores nimis magnos implicant, erunt reiicienda. Ecce initia periodorum formarum <m>(1, 998, -1327)</m> et <m>(1, 1412,</m>
+            <!-- page 585 (PDF 613) -->
+            <m>-918)</m>, quarum determinantes sunt 997331, 1994662:
+        </p>
+        <!-- The two periods are printed in two columns divided by a vertical rule. -->
+        <tabular>
+            <col halign="left" right="minor"/>
+            <col halign="left"/>
+            <row>
+                <cell><m>(1, 998, -1327)</m></cell>
+                <cell><m>(1, 1412, -918)</m></cell>
+            </row>
+            <row>
+                <cell><m>(-1327, 329, 670)</m></cell>
+                <cell><m>(-918, 1342, 211)</m></cell>
+            </row>
+            <row>
+                <cell><m>(670, 341, -1315)</m></cell>
+                <cell><m>(211, 1401, -151)</m></cell>
+            </row>
+            <row>
+                <cell><m>(-1315, 974, 37)</m></cell>
+                <cell><m>(-151, 1317, 1723)</m></cell>
+            </row>
+            <row>
+                <cell><m>(37, 987, -626)</m></cell>
+                <cell><m>(1723, 406, -1062)</m></cell>
+            </row>
+            <row>
+                <cell><m>(-626, 891, 325)</m></cell>
+                <cell><m>(-1062, 656, 1473)</m></cell>
+            </row>
+            <row>
+                <cell><m>(325, 734, -1411)</m></cell>
+                <cell><m>(1473, 817, -901)</m></cell>
+            </row>
+            <row>
+                <cell><m>(-1411, 677, 382)</m></cell>
+                <cell><m>(-901, 985, 1137)</m></cell>
+            </row>
+            <row>
+                <cell><m>(382, 851, -715)</m></cell>
+                <cell>etc.</cell>
+            </row>
+        </tabular>
+        <p>
+            Sunt itaque residua numeri 997331 omnes numeri <m>-1327</m>, 670 etc.; negligendo autem ea, quae factores nimis magnos implicant, haecce habemus: <m>2 \cdot 5 \cdot 67</m>, 37, 13, <m>-17 \cdot 83</m>, <m>-5 \cdot 11 \cdot 13</m>, <m>-2 \cdot 3 \cdot 17</m>, <m>-2 \cdot 59</m>, <m>-17 \cdot 53</m>; residuum <m>2 \cdot 5 \cdot 67</m>, nec non hoc <m>-5 \cdot 11</m>, quod e combinatione tertii cum quinto euoluitur, iam supra erueramus.
+        </p>
+        <p>
+            III. Si <m>C</m> est classis quaecunque formarum det. neg. <m>-M</m> siue generalius <m>-kM</m>, a principali diuersa, ipsiusque periodus haec <m>2C</m>, <m>3C</m> etc. (art. 307<!-- XREF: sectio5, art. 307 -->.): classes <m>2C</m>, <m>4C</m> etc. ad genus principale pertinebunt; hae vero <m>3C</m>, <m>5C</m> etc. ad idem genus vt <m>C</m>. Si itaque <m>(a, b, c)</m> est forma (simplicissima) ex <m>C</m> atque <m>(a', b', c')</m> forma ex aliqua classe illius periodi puta ex <m>nC</m>, erit vel <m>a'</m>, vel <m>aa'</m> residuum ipsius <m>M</m>, prout <m>n</m> par vel impar (in casu priori manifesto etiam <m>c'</m>, in posteriori <m>ac'</m>, <m>ca'</m> et <m>cc'</m>). Euolutio periodi, i. e. formarum simplicissimarum in ipsius classibus, mira facilitate perficitur, quando <m>a</m> est valde paruus,
+            <!-- page 586 (PDF 614) -->
+            praesertim quando est <m>= 3</m>, quod semper efficere licet, quando <m>kM \equiv 2</m> (mod. 3). Ecce initium periodi classis, in qua est forma <m>(3, 1, 332444)</m>
+        </p>
+        <!-- Printed in two columns divided by a vertical rule. The C of "3C" is broken in the print. -->
+        <tabular>
+            <col halign="left" right="minor"/>
+            <col halign="left"/>
+            <row>
+                <cell><m>C\ (3, 1, 332444)</m></cell>
+                <cell><m>6C\ (729, -209, 1428)</m></cell>
+            </row>
+            <row>
+                <cell><m>2C\ (9, -2, 110815)</m></cell>
+                <cell><m>7C\ (476, 209, 2187)</m></cell>
+            </row>
+            <row>
+                <cell><m>3C\ (27, 7, 36940)</m></cell>
+                <cell><m>8C\ (1027, 342, 1085)</m></cell>
+            </row>
+            <row>
+                <cell><m>4C\ (81, 34, 12327)</m></cell>
+                <cell><m>9C\ (932, -437, 1275)</m></cell>
+            </row>
+            <row>
+                <cell><m>5C\ (243, 34, 4109)</m></cell>
+                <cell><m>10C\ (425, 12, 2347)</m></cell>
+            </row>
+        </tabular>
+        <p>
+            <!-- "−2.5 31": the point between 5 and 31 is not printed. The Errata (p. 586, l. 16) read "priora sunt eadem" for "priores sunt iidem". -->
+            Hinc promanant residua (inutilibus reiectis) <m>3 \cdot 476</m>, 1027, 1085, 425 siue (tollendo factores quadratos) <m>3 \cdot 7 \cdot 17</m>, <m>13 \cdot 79</m>, <m>5 \cdot 7 \cdot 31</m>, 17, e quorum combinatione apta cum octo residuis in II inuentis facile eruuntur duodecim sequentia <m>-2 \cdot 3</m>, 13, <m>-2 \cdot 7</m>, 17, 37, <m>-53</m>, <m>-5 \cdot 11</m>, 79, <m>-83</m>, <m>-2 \cdot 59</m>, <m>-2 \cdot 5 \cdot 31</m>, <m>2 \cdot 5 \cdot 67</m>; sex priores sunt iidem quibus in <xref ref="sectio6-art-331" text="custom">art. 331</xref> vsi sumus. Adiici potuissent residua 19 et <m>-29</m>, si ea quoque in vsum vocare voluissemus, quae in I reperta sunt; reliqua illic eruta ab iis quae hic euoluimus iam sunt dependentia.
+        </p>
+    </section>
+
+    <!-- Original: art. 333 -->
+    <section xml:id="sectio6-art-333">
+        <title/>
+        <p>
+            <!-- "Methodus secunda" is set in small capitals. -->
+            Methodus secunda, numerum datum <m>M</m> in factores resoluendi, petitur e consideratione valorum talis expr. <m>\sqrt{-D}</m> (mod. <m>M</m>), obseruationibusque sequentibus innititur.
+        </p>
+        <p>
+            I. Quando <m>M</m> est numerus primus aut potestas numeri primi (imparis ipsumque <m>D</m> non metientis), erit <m>-D</m> residuum vel non residuum ipsius <m>M</m>, prout <m>M</m> vel in forma diuisorum vel in forma non diuisorum ipsius <m>xx + D</m> continetur, et in casu priori expressio <m>\sqrt{-D}</m> (mod.
+            <!-- page 587 (PDF 615) -->
+            <m>M</m>) duos tantummodo valores diuersos habebit, qui oppositi erunt.
+        </p>
+        <p>
+            II. Quando vero <m>M</m> est compositus, puta <m>= pp'p''</m> etc., designantibus <m>p</m>, <m>p'</m>, <m>p''</m> etc. numeros primos (diuersos impares ipsumque <m>D</m> non metientes) aut talium numerorum potestates: <m>-D</m> tunc tantummodo residuum ipsius <m>M</m> erit, quando est residuum singulorum <m>p</m>, <m>p'</m>, <m>p''</m> etc., i. e. quando hi numeri omnes in formis diuisorum ipsius <m>xx + D</m> continentur. Designando autem valores expr. <m>\sqrt{-D}</m> sec. modulos <m>p</m>, <m>p'</m>, <m>p''</m> etc. resp. per <m>\pm r</m>, <m>\pm r'</m>, <m>\pm r''</m> etc., omnes valores eiusdem expressionis sec. mod. <m>M</m> orientur, eruendo numeros qui secundum <m>p</m> sint <m>\equiv r</m> aut <m>\equiv -r</m>, secundum <m>p'</m> aut <m>\equiv r'</m> aut <m>\equiv -r'</m> etc., quocirca ipsorum multitudo fiet <m>= 2^{\mu}</m>, designante <m>\mu</m> multitudinem numerorum <m>p</m>, <m>p'</m>, <m>p''</m> etc. <!-- As printed: "R ≡ R", "R ≡ −R′", "R − R" and "R + R′" in this sentence. -->Quodsi itaque hi valores sunt <m>R</m>, <m>-R</m>, <m>R'</m>, <m>-R'</m>, <m>R''</m> etc., sponte erit <m>R \equiv R</m> secundum omnes <m>p</m>, <m>p'</m>, <m>p''</m> etc., sed secundum nullos <m>R \equiv -R'</m>, vnde diuisor communis maximus numeri <m>M</m> cum <m>R - R</m> erit <m>M</m>, et 1 diu. comm. max. ipsius <m>M</m> cum <m>R + R'</m>; sed valores duo nec identici nec oppositi vt <m>R</m> et <m>R'</m> necessario secundum vnum pluresue numerorum <m>p</m>, <m>p'</m>, <m>p''</m> etc., neque vero secundum omnes, congrui erunt, et secundum reliquos <m>R \equiv -R'</m>; hinc illorum productum erit diuisor communis maximus numerorum <m>M</m> et <m>R - R'</m>, productumque horum d. c. m. ipsorum <m>M</m> et <m>R + R'</m>. Hinc facile sequitur, si omnes diuisores communes maximi ipsius <m>M</m> cum differentiis inter singulos valores expr. <m>\sqrt{-D}</m> (mod. <m>M</m>) atque aliquem valorem datum
+            <!-- page 588 (PDF 616) -->
+            computentur, horum complexum continere numeros <m>1</m>, <m>p</m>, <m>p'</m>, <m>p''</m> etc. atque omnia producta e binis, ternis etc. horum numerorum. <em>Hoc itaque modo e valoribus illius expressionis numeros <m>p</m>, <m>p'</m>, <m>p''</m> etc. eruere licebit.</em>
+        </p>
+        <p>
+            Ceterum quum methodus <xref ref="sectio6-art-327" text="custom">art. 327</xref> singulos hosce valores ad valores expressionum huius formae <m>\frac{m}{n}</m> (mod. <m>M</m>) reducat, ita vt denominator <m>n</m> ad <m>M</m> primus sit: ad institutum praesens ne necessarium quidem est, has ipsas computare. Nam diu. comm. max. numeri <m>M</m> cum differentia inter <m>R</m> et <m>R'</m> qui cum <m>\frac{m}{n}</m>, <m>\frac{m'}{n'}</m> conueniunt manifesto etiam erit diu. comm. max. ipsorum <m>M</m> et <m>nn'(R - R')</m>, siue ipsorum <m>M</m> et <m>mn' - m'n</m>, quippe cui <m>nn'(R - R')</m> secundum modulum <m>M</m> est congruus.
+        </p>
+    </section>
+
+    <!-- Original: art. 334 -->
+    <section xml:id="sectio6-art-334">
+        <title/>
+        <p>
+            Applicatio obseruationum praecc. ad problema de quo agimus duplici modo institui potest; prior non solum decidet, vtrum numerus propositus <m>M</m> primus sit an compositus, sed in hoc casu etiam factores ipsos suppeditat; posterior autem eatenus praestat, quod plerumque calculum expeditiorem permittit, sed factores ipsos numerorum compositorum, quos quoque a primis protinus distinguit, interdum non profert, nisi pluries repetatur.
+        </p>
+        <p>
+            I. Inuestigetur numerus negatiuus <m>-D</m>, qui sit residuum quadraticum ipsius <m>M</m>, ad quem finem methodi in <xref ref="sectio6-art-332" text="custom">art. 332</xref> sub I et II traditae adhiberi poterunt. Per se quidem arbitrarium
+            <!-- page 589 (PDF 617) -->
+            est, quidnam residuum eligatur, neque hic vt in methodo praec. opus est, vt <m>D</m> sit numerus paruus; sed calculus eo breuior erit, quo minor est multitudo classium formarum binariarum in singulis generibus pr. pr. det. <m>-D</m> contentarum; quamobrem imprimis talia residua qui inter 65 numeros art. 303<!-- XREF: sectio5, art. 303 --> continentur, si qui se offerunt, opportuna erunt. Ita pro <m>M = 997331</m> ex omnibus residuis negatiuis supra erutis hoc <m>-102</m> maxime idoneum esset. Eruantur omnes valores diuersi expr. <m>\sqrt{-D}</m> (mod. <m>M</m>); quodsi duo tantum proueniunt (oppositi), <m>M</m> certo erit vel numerus primus vel numeri primi potestas; si plures, puta <m>2^{\mu}</m>, <m>M</m> compositus erit ex <m>\mu</m> numeris primis, aut primorum potestatibus, diuersis, qui factores per methodum <xref ref="sectio6-art-333" text="custom">art. praec.</xref> erui poterunt. Vtrum vero hi factores numeri primi sint an primorum potestates, tum per se facillimum erit dignoscere; tum etiam via ipsa per quam valores expr. <m>\sqrt{-D}</m> inueniuntur, omnes numeros primos, quorum potestas aliqua ipsum <m>M</m> metitur, sponte indicat; scilicet si <m>M</m> diuisibilis est per quadratum numeri primi <m>\pi</m>, ille calculus certo etiam vnam pluresue <!-- The first r of "repraesentationes" is a raised, displaced letter in the print. -->repraesentationes tales numeri <m>M</m>, <m>M = amm + 2bmn + cnn</m>, produxerit, in quibus diuisor comm. max. numerorum <m>m</m>, <m>n</m> est <m>\pi</m> (et quidem ideo, quod in hoc casu <m>-D</m> etiam est residuum ipsius <m>\frac{M}{\pi\pi}</m>). Quando vero nulla repraesentatio prodiit, in qua <m>m</m> et <m>n</m> diuisorem communem habent, hoc certum indicium est, <m>M</m> per nullum quadratum diuisibilem esse adeoque omnes <m>p</m>, <m>p'</m>, <m>p''</m> etc. numeros primos.
+        </p>
+        <!-- page 590 (PDF 618) -->
+        <!-- Original: Ex., art. 334 -->
+        <example xml:id="sectio6-example-997331">
+            <p>
+                <!-- As printed: "√ − 102"; the Errata (p. 590, l. 2) read 408 for 102. -->
+                Per methodum supra traditam inueniuntur quatuor valores expr. <m>\sqrt{-102}</m> (mod. 997331) cum valoribus harum <m>\pm\frac{1664}{113}</m>, <m>\pm\frac{2824}{3}</m> conuenientes; diuisores communes maximi 997331 cum his <m>3 \cdot 1664 - 113 \cdot 2824</m> et <m>3 \cdot 1664 + 113 \cdot 2824</m> siue cum 314120 et 324104 eruuntur hi 7853 et 127, vnde <m>997331 = 127 \cdot 7853</m>, vt supra.
+            </p>
+        </example>
+        <p>
+            II. Accipiatur aliquis numerus negatiuus <m>-D</m> talis, vt <m>M</m> contentus sit in forma diuisorum ipsius <m>xx + D</m>; per se arbitrarium est, quis huiusmodi numerus eligatur, sed commoditatis caussa imprimis videndum est, vt multitudo classium in generibus det. <m>-D</m> sit quam maxime parua. Ceterum inuentio talis numeri nulli difficultati obnoxia est, si tentando adeatur; nam plerumque inter multitudinem considerabilem numerorum tentatorum pro totidem fere <m>M</m> in forma diuisorum continetur, ac in forma non diuisorum. Quare maxime e re erit, tentamen a 65 numeris art. 303<!-- XREF: sectio5, art. 303 --> inchoare (et quidem a maximis), et si eueniret, vt nullus idoneus esset (quod tamen generaliter loquendo inter 16384 casus semel tantum accidit), ad alios progredi, vbi classes binae in singulis generibus continentur. <mdash/> Tunc inuestigentur valores expr. <m>\sqrt{-D}</m> (mod. <m>M</m>), et si qui inueniuntur, factores ipsius <m>M</m> prorsus eodem modo inde deducantur vt supra; si vero nulli valores prodeunt, adeoque <m>-D</m> est non residuum ipsius <m>M</m>, certo <m>M</m> neque numerus primus neque numeri primi potestas esse poterit. Quodsi in hoc casu factores ipsi desiderantur, vel eandem operationem repetere oportet, alios valores pro <m>D</m> accipiendo, vel ad methodum aliam confugere.
+        </p>
+        <p>
+            <!-- page 591 (PDF 619) -->
+            Ita e. g. tentamine facto 997331 contentus inuenitur in forma non diuisorum ipsorum <m>xx + 1848</m>, <m>xx + 1365</m>, <m>xx + 1320</m>, sed in forma diuisorum ipsius <m>xx + 840</m>; pro valoribus expr. <m>\sqrt{-840}</m> (mod. 997331) prodeunt expr. <m>\pm\frac{1272}{163}</m>, <m>\pm\frac{3288}{125}</m>, vnde iidem factores deducuntur vt ante. <mdash/> Si quis plura exempla desiderat, <xref ref="sectio6-art-328" text="custom">art. 328</xref> consulat, vbi primum docet esse <m>5428681 = 307 \cdot 17683</m>; secundum, 4272943 esse numerum primum; tertium, 997331 certe e pluribus primis compositum esse.
+        </p>
+        <!-- The page prints a row of three asterisks here. -->
+        <p>
+            <!-- As printed: "aliae"; the Errata (p. 591, l. vlt.) read "alii". -->
+            Ceterum limites huius operis praecipua tantum momenta vtriusque methodi factores inuestigandi hic exsequi permiserunt; disquisitionem vberiorem vna cum pluribus tabulis auxiliaribus aliisque subsidiis aliae occasioni reseruamus.
+        </p>
+        <!-- The section ends with a short rule; Sectio septima begins on the next page (PDF 620). -->
+    </section>
 </chapter>
