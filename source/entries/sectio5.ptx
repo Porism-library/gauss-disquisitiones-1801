@@ -1075,7 +1075,7 @@
                         <mrow>x = \pm\left(\tfrac{1}{2}\alpha - \frac{\alpha B + \gamma C}{m}\right)x' \pm \left(\tfrac{1}{2}\beta - \frac{\beta B + \delta C}{m}\right)y',</mrow>
                         <mrow>y = \pm\left(\tfrac{1}{2}\gamma + \frac{\alpha A + \gamma B}{m}\right)x' \pm \left(\tfrac{1}{2}\delta + \frac{\beta A + \delta B}{m}\right)y';</mrow>
                         <mrow>x = \pm\left(\tfrac{1}{2}\alpha + \frac{\alpha B + \gamma C}{m}\right)x' \pm \left(\tfrac{1}{2}\beta + \frac{\beta B + \delta C}{m}\right)y'</mrow>
-                        <mrow>y = \pm\left(\tfrac{1}{2}\gamma - \frac{\alpha A + \gamma B}{m}x' \pm \left(\tfrac{1}{2}\delta - \frac{\beta A + \delta B}{m}\right)y'</mrow>
+                        <mrow>y = \pm\biggl(\tfrac{1}{2}\gamma - \frac{\alpha A + \gamma B}{m}x' \pm \left(\tfrac{1}{2}\delta - \frac{\beta A + \delta B}{m}\right)y'</mrow>
                     </md>
                     <!-- page 213 (PDF 241) -->
                     et sex posteriori similes, quae ex his nascuntur ponendo pro <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> hos <m>\alpha'</m>, <m>\beta'</m>, <m>\gamma'</m>, <m>\delta'</m>.
