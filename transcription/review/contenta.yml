@@ -7,4 +7,14 @@ decisions:
     verdict: fixed
     cause: reference
     note: "sectio1.ptx is transcribed (no placeholder) and has the targets sectio1-art-1, -4, -5, -12. The XREF comments are now custom-text xrefs that keep the printed words. The references into Sectiones II-VII stay as XREF comments because those entries are still placeholders."
+  - pdf_page: 27
+    where: 'p. xvii'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'in <em>tres</em> periodos 338.'
+    corrected: 'in <em>tres</em> periodos 358.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was right: the four references into the already transcribed Sectio prima are now xrefs. The rest of the file was left unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

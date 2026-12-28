@@ -7,4 +7,410 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints 'siue' as the last word of p. 64 (in the running line, not a separate catchword) and again as the first word of p. 65. The transcription had dropped the second; it is now kept as printed, with a comment marking the doubled word."
+  - pdf_page: 70
+    where: 'p. 42'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>1000 \equiv 1</m> mod. 3.)'
+    corrected: '<m>1000 \equiv 1</m> (mod. 3.)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 71
+    where: 'p. 43'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: '</m> incongrui forent'
+    corrected: '</m> incongruae forent'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 71
+    where: 'p. 43'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<xref ref="sectio3-art-45" text="custom">art. praec.</xref>'
+    corrected: '<xref ref="sectio3-art-45" text="custom">art. 45</xref>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 76
+    where: 'p. 48'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Quocira'
+    corrected: 'Quocirca'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 76
+    where: 'p. 48'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'numari'
+    corrected: 'numeri'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 76
+    where: 'p. 48'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'singulos <m>p - 1</m> factores'
+    corrected: 'singulos factores numeri <m>p - 1</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 80
+    where: 'p. 52'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{p-1}{a^{\alpha+1}} \equiv \frac{b^'
+    corrected: '\frac{p-1}{a^{\alpha+1}} = \frac{b^'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 83
+    where: 'p. 55'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\text{Ind. } 3 - \text{Ind. } 5'
+    corrected: '\text{Ind. } 3 + \text{Ind. } 5'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 84
+    where: 'p. 56'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\text{ Ind. } x \equiv A</m>'
+    corrected: '\text{ Ind. } x \equiv \text{Ind. } A</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 86
+    where: 'p. 58'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>x_{\delta} \equiv 1'
+    corrected: '<m>x^{\delta} \equiv 1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 86
+    where: 'p. 58'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'vnam tantum valorem'
+    corrected: 'vnum tantum valorem'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 87
+    where: 'p. 59'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'et <m>\sqrt{A}</m> aequiualentes'
+    corrected: 'et <m>\sqrt[\delta]{A}</m> aequiualentes'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 87
+    where: 'p. 59'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'Quare <m>x \equiv A^{t}'
+    corrected: 'Quare <m>x^{\delta} \equiv A^{t}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 88
+    where: 'p. 60'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'reuera, posteriores'
+    corrected: 'reuera, posterioris'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 90
+    where: 'p. 62'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'vnusque expressionis'
+    corrected: 'vnusque valor expressionis'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 90
+    where: 'p. 62'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'expressionis <m>\sqrt[n]{1}</m>, <m>r</m>, <m>r^2 \ldots r^{n-1}'
+    corrected: 'expressionis <m>\sqrt[n]{1}</m> hi: <m>1, r</m>, <m>rr \ldots r^{n-1}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 90
+    where: 'p. 62'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: '<m>z^{n} \equiv A</m>, vnitati fit congrua'
+    corrected: '<m>z^{n} \equiv A\text{, ipsi } A</m> fit congrua'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 93
+    where: 'p. 65'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>kn - 1</m> per et'
+    corrected: '<m>kn - 1 \text{ per } \frac{t}{d}</m> et'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 97
+    where: 'p. 69, the first factor of the numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{p.\ f-1.'
+    corrected: '\frac{p-1.\ f-1.'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 98
+    where: 'p. 70'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'eleximus'
+    corrected: 'elegimus'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 106
+    where: 'p. 78'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'si <m>p</m> fuerit'
+    corrected: 'si <m>p - 1</m> fuerit'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 110
+    where: 'p. 82'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'congruentiam <m>x \equiv 1'
+    corrected: 'congruentiam <m>x^{t} \equiv 1'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 110
+    where: 'p. 82'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '(p^{\nu-1}) p^{n-\nu}'
+    corrected: '(p^{\nu} - 1) p^{n-\nu}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 111
+    where: 'p. 83'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\alpha + h^{\mu})^{t-2}'
+    corrected: '(\alpha + hp^{\mu})^{t-2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 111
+    where: 'p. 83'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 't</m> (mod. <m>p^{\mu+}</m>)'
+    corrected: 't</m> (mod. <m>p^{\mu+2}</m>)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 111
+    where: 'p. 83'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'si <m>t</m> per <m>p^{\varphi-1}'
+    corrected: 'si <m>e</m> per <m>p^{\varphi-1}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 112
+    where: 'p. 84'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'adeoque etiam <m>\alpha + hp^{\mu})^{tp}'
+    corrected: 'adeoque etiam <m>(\alpha + hp^{\mu})^{tp}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 112
+    where: 'p. 84'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'indeterminatum'
+    corrected: 'integrum'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 112
+    where: 'p. 84'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\equiv ta^{t-1} +'
+    corrected: '\equiv t\alpha^{t-1} +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 112
+    where: 'p. 84'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\equiv ta^{t-2}</m>'
+    corrected: '\equiv t\alpha^{t-1}</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 113
+    where: 'PDF 113'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\lambda \lt \mu - \nu</m>'
+    corrected: '\lambda \lt n - \nu</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 113
+    where: 'PDF 113'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'modulum <m>p^{\mu}</m>, quae'
+    corrected: 'modulum <m>p^{n}</m>, quae'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 113
+    where: 'PDF 113'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'p_{n}</m>)'
+    corrected: 'p^{n}</m>)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 114
+    where: 'p. 86'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'demerminatur'
+    corrected: 'determinatur'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 115
+    where: 'p. 87'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'therematis'
+    corrected: 'theorematis'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 115
+    where: 'p. 87'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'diuisiuiles'
+    corrected: 'diuisibiles'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 115
+    where: 'p. 87'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'difficultat'
+    corrected: 'difficultati'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 116
+    where: 'p. 88'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2^{2n-2}'
+    corrected: '2^{n-2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 116
+    where: 'p. 88'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '2^{m+1}k'
+    corrected: '2^{m+2}k'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 117
+    where: 'p. 89'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'potestas formae <m>8k + 7</m>'
+    corrected: 'potestas formae <m>8k + 5 \text{ aut } 8n + 7</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 117
+    where: 'p. 89'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'terminis diuersit'
+    corrected: 'terminis diuersis'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 118
+    where: 'p. 90'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'imaginarium'
+    corrected: 'imaginariarum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 118
+    where: 'p. 90'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'excercitati'
+    corrected: 'exercitati'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 118
+    where: 'p. 90'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'disignatur'
+    corrected: 'designatur'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 118
+    where: 'p. 90'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'A^{b}'
+    corrected: 'B^{b}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one finding, a 'siue' printed twice across the p. 64/65 page break (PDF 92/93), is confirmed on the scan; the doubled word is now kept as printed with a comment. No other changes."
+corrections: "2026-12-28: 45 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

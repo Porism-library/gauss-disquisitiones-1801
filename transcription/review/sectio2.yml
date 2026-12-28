@@ -41,4 +41,239 @@ decisions:
     verdict: fixed
     cause: mended
     note: "no closing parenthesis is printed after Σ(aξ; now kept as printed with a comment"
+  - pdf_page: 43
+    where: 'p. 15'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>x + v</m>'
+    corrected: '<m>x \equiv v</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 44
+    where: 'p. 16'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>A = \alpha \; B = \beta A + 1</m>'
+    corrected: '<m>A = \alpha, B = \beta A + 1</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 45
+    where: 'PDF 45'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>y = [\nu, \ldots \gamma, \beta, \alpha]'
+    corrected: '<m>y = [\mu, \ldots \gamma, \beta, \alpha]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 47
+    where: 'p. 19'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{m}{}x'
+    corrected: '\frac{m}{\delta}x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 47
+    where: 'p. 19'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{b - an}{m}'
+    corrected: '\frac{b - av}{m}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 48
+    where: 'p. 20'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'si <m>m</m> iterum'
+    corrected: 'si <m>n</m> iterum'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 48
+    where: 'p. 20'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>39x'' \equiv'
+    corrected: '<m>38x'' \equiv'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 50
+    where: 'p. 22'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'Hinc formula <m>Av +'
+    corrected: 'Hinc formula <m>a + Av +'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 50
+    where: 'p. 22'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>z \equiv Av</m>'
+    corrected: '<m>z \equiv a + Av</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 50
+    where: 'p. 22'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{AB}{\delta}x + Av \equiv c'
+    corrected: '\frac{AB}{\delta}x + a + Av \equiv c'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 50
+    where: 'p. 22'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{ABw}{\delta} + Av</m>'
+    corrected: '\frac{ABw}{\delta} + a + Av</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 50
+    where: 'p. 22'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\equiv w</m> (mod. <m>\frac{C}{\delta}</m>)'
+    corrected: '\equiv w</m> (mod. <m>\frac{C}{\varepsilon}</m>)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 50
+    where: 'p. 22'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{ABC}{\varepsilon}'
+    corrected: '\frac{ABC}{\delta\varepsilon}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 53
+    where: 'p. 25'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>z \equiv 4</m> (mod. 7)'
+    corrected: '<m>z \equiv -4</m> (mod. 7)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 54
+    where: 'p. 26'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'secundum modulus'
+    corrected: 'secundum modulos'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 56
+    where: 'p. 28'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\Sigma(a\nu)</m>'
+    corrected: '<m>\Sigma(b\nu)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 57
+    where: 'p. 29'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<m>\Sigma(a\xi</m>'
+    corrected: '<m>\Sigma(a\xi)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 59
+    where: 'p. 31'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\varphi N \; \varphi P'
+    corrected: '\varphi N, \varphi P'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 60
+    where: 'p. 32'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>n''''</m> cum singulis'
+    corrected: '<m>m''''</m> cum singulis'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 61
+    where: 'p. 33'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '3\varphi + \varphi 5'
+    corrected: '\varphi 3 + \varphi 5'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 61
+    where: 'p. 33'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\mu N \;\; \nu M'
+    corrected: '\mu N = \nu M'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 66
+    where: 'p. 38'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'dominatore'
+    corrected: 'denominatore'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 66
+    where: 'p. 38'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'posiuus'
+    corrected: 'positiuus'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 66
+    where: 'p. 38'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'incongruos'
+    corrected: 'incongruas'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 67
+    where: 'p. 39'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'satisfieri deberi, si'
+    corrected: 'satisfieri, si'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 68
+    where: 'p. 40'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'absoluerat, <pubtitle>Comm. Ac. Petr.'
+    corrected: 'absoluerat, <pubtitle>Comm. nou. Ac. Petr.'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
 summary: "Three silent repairs were put back to what the page prints, each with an as-printed comment: ν for μ in art. 27, the missing δ in art. 30, and the missing parenthesis in art. 37. A comment now records the broken b in art. 31 (3). The comma in art. 18 and the δ in art. 31 (2) were rejected after checking the scan."
+corrections: "2026-12-28: 26 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
