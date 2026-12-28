@@ -7,4 +7,41 @@ decisions:
     severity: minor
     verdict: question
     note: "The footnotes keep long s in some words (manifeſto, abſolutê, ſine, eſt, ſumendus, cauſsam) but print round s in others (semper, signo, signum, saepius, ipsum), and the body text uses round s throughout. At 150 dpi it is unclear whether the footnote type uses ſ in those other words too. Zoom was unavailable in this session (shell commands were denied). A person must decide the book-wide rule: either keep ſ as printed everywhere (and check every footnote word) or normalise ſ to s. Then add the rule to conventions.md. The text is left unchanged."
+  - pdf_page: 30
+    where: 'p. 2'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{A - a}{m}</m> integer'
+    corrected: '\frac{a - A}{m}</m> integer'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 31
+    where: 'p. 3'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'repectu'
+    corrected: 'respectu'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 32
+    where: 'p. 4'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'artic. praec.</xref> <m>Ab \equiv ab'
+    corrected: 'artic. praec.</xref> <m>AB \equiv ab'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 35
+    where: 'p. 7'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'substiuuntur'
+    corrected: 'substituuntur'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only reviewer (claude) reported no findings; findings-codex.yml and findings-checks.yml do not exist. A read-through of PDF 29–35 found no errors in the text or mathematics. One book-wide question is left open: how to handle long s (ſ), which is used inconsistently in the footnotes. The transcription is unchanged."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

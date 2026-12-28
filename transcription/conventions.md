@@ -20,3 +20,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 - **Fraktur lowercase / italic lowercase (𝔞 a, 𝔟 b, 𝔠 c, 𝔡 d, 𝔣 f)**: Fraktur lowercase letters are upright and angular (𝔟 and 𝔡 with straight stems and broken bowls, 𝔣 with no descender); italic a, b, c, d, f slope, and italic f has a long descender. On PDF 320 the Fraktur letters follow italic capitals: M𝔞 + K𝔠. Write: `\mathfrak{a}, \mathfrak{b}, \mathfrak{c}, \mathfrak{d}, \mathfrak{f}`. (see PDF 320, 414)
 - **Ω / O**: Ω (the roots of X = 0, Sect. VII) is a Greek capital cast at x-height with two feet. The 'ordo' O in Sect. V ('ordinis O') is a full-height upright roman O, not Fraktur 𝔒 and not Ω. Zero is the smaller x-height circle. Write: `\Omega, \mathrm{O}`. (see PDF 680, 414)
 - **ſ (long s) / s**: The small type of the footnotes prints a long s before another letter in some words ("manifeſto", "eſt", "cauſsam"); the main text does not. It is only a form of the letter: write a plain s everywhere, keeping the spelling ("caussam"). Decided by Zach, 2026-12-22. Write: `s`. (see PDF 29, 30)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

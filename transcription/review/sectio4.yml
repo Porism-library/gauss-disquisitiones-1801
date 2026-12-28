@@ -83,4 +83,635 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "Both places show a blank gap where the minus failed to print; the parallel expressions require it, and the transcription's comment says it was supplied."
+  - pdf_page: 120
+    where: 'p. 92'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'quadratorum <m>\frac{1}{2}(m - 1)^2'
+    corrected: 'quadratorum <m>(\frac{1}{2}m - 1)^2'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 121
+    where: 'p. 93'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{2}n + \frac{1}{2}'
+    corrected: '\frac{1}{2}m + \frac{1}{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 122
+    where: 'p. 94'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\ldots \frac{1}{2}(p - 1)^2</m> esse'
+    corrected: '\ldots \left(\frac{1}{2}(p - 1)\right)^2</m> esse'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 124
+    where: 'p. 96'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'multiudo'
+    corrected: 'multitudo'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 125
+    where: 'p. 97'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'contra <xref ref="sectio4-art-96" text="custom">art. 95</xref>'
+    corrected: 'contra <xref ref="sectio4-art-96" text="custom">art. 96</xref>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 126
+    where: 'p. 98'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'tautummodo'
+    corrected: 'tantummodo'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 127
+    where: 'p. 99'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'per <m>p^{n - \mu}</m>'
+    corrected: 'per <m>p^{n - m}</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 127
+    where: 'p. 99'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{1}{2}(p - 1)p^n</m> residua'
+    corrected: '\frac{1}{2}(p - 1)p^{n - 1}</m> residua'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 128
+    where: 'p. 100'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ispi'
+    corrected: 'ipsi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 129
+    where: 'p. 101'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>s</m> per <m>p^{2\kappa + 1}'
+    corrected: '<m>s</m> per <m>p^{\kappa + 1}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 133
+    where: 'p. 105'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: '">Sect.</xref> petitum'
+    corrected: '">Sect. praec.</xref> petitum'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 134
+    where: 'p. 106'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'denique <m>A^n</m>'
+    corrected: 'denique <m>A^m</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 135
+    where: 'p. 107'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'Omnium numerorum formae'
+    corrected: 'Omnium numerorum primorum formae'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 135
+    where: 'p. 107'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'respetiue'
+    corrected: 'respectiue'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 136
+    where: 'p. 108'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'residuae'
+    corrected: 'residua'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 136
+    where: 'p. 108'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '</m> numeros par'
+    corrected: '</m> numerus par'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 137
+    where: 'p. 109'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'non-residunm'
+    corrected: 'non-residuum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 137
+    where: 'p. 109'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'praecadentibus'
+    corrected: 'praecedentibus'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 137
+    where: 'p. 109'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'formarnm'
+    corrected: 'formarum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 138
+    where: 'p. 110'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'inducto nostra'
+    corrected: 'inductio nostra'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 138
+    where: 'p. 110'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'repirirentur'
+    corrected: 'reperirentur'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 138
+    where: 'p. 110'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'mimimum'
+    corrected: 'minimum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 138
+    where: 'p. 110'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2 \equiv a</m> (mod. <m>u'
+    corrected: '2 \equiv aa</m> (mod. <m>u'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 139
+    where: 'p. 111'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Numerornm'
+    corrected: 'Numerorum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 139
+    where: 'p. 111'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '19, 41, 59'
+    corrected: '19, 41, 43, 59'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 140
+    where: 'p. 112'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'primorumm'
+    corrected: 'primorum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 143
+    where: 'p. 115'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>6u + 5</m>'
+    corrected: '<m>6n + 5</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 146
+    where: 'p. 118'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'demonstrationen'
+    corrected: 'demonstrationes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 147
+    where: 'p. 119'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'datur non-residuum numeri 5'
+    corrected: 'datur non-residuum impar numeri 5'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 148
+    where: 'p. 120'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>20 + 9</m>'
+    corrected: '<m>20n + 9</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 148
+    where: 'p. 120'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'residuuum'
+    corrected: 'residuum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 148
+    where: 'p. 120'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'vero omnium numerorum qui'
+    corrected: 'vero omnium numerorum imparium qui'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 151
+    where: 'p. 123, the first time'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '7(a^2 - a)^2</m> per'
+    corrected: '7(a^2 + a)^2</m> per'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 151
+    where: 'p. 123'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>-7(a^2 - a)^2</m>'
+    corrected: '<m>-7(a^2 + a)^2</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 151
+    where: 'p. 123'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'At <m>(a^2 - a)^2</m>'
+    corrected: 'At <m>(a^2 + a)^2</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 151
+    where: 'p. 123'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'neque <m>\equiv 1</m>'
+    corrected: 'neque <m>\equiv -1</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 152
+    where: 'p. 124'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'neque <m>a - 1</m> per'
+    corrected: 'neque <m>a + 1</m> per'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 152
+    where: 'p. 124'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'quadratum <m>(a - 1)^2a^2'
+    corrected: 'quadratum <m>(a + 1)^2a^2'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 154
+    where: 'p. 126'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'Praetermittus'
+    corrected: 'Praemittimus'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 154
+    where: 'p. 126'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'vtraque idem sit'
+    corrected: 'vtraque eadem sit'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 155
+    where: 'p. 127'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>n = h + f</m>'
+    corrected: '<m>n \equiv he + f</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 156
+    where: 'p. 128'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'a, a + 1, a + 1, \ldots'
+    corrected: 'a, a + 1, a + 2, \ldots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 156
+    where: 'p. 128'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'cum (I) et (II)'
+    corrected: 'cum (II)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 158
+    where: 'p. 130'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{1}{2}(a - rr)</m> per'
+    corrected: '\frac{1}{2}(b - rr)</m> per'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 158
+    where: 'p. 130'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>2(a - rr)</m>. Quare'
+    corrected: '<m>2(b - rr)</m>. Quare'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 159
+    where: 'p. 131, the first factor'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{1}{(m + 1)^2} \cdot'
+    corrected: '\frac{1}{m + 1} \cdot'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 161
+    where: 'p. 133'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '- b''Na'
+    corrected: '- b''Nb'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 162
+    where: 'p. 134'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '- bRB</m></cell> <cell><m>\left[\begin{array}{l} - BRb \\ + BNb'
+    corrected: '- bRB</m></cell> <cell><m>\left[\begin{array}{l} + BRb \\ - BNb'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 166
+    where: 'p. 138'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'indenticas'
+    corrected: 'identicas'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 167
+    where: 'p. 139'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'numerus quoscunque'
+    corrected: 'numeros quoscunque'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 168
+    where: 'p. 140'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'si <m>P</m> est formae <m>+A</m>, <m>Q</m> formae <m>-A</m>'
+    corrected: 'si <m>P</m> est formae <m>-A</m>, <m>Q</m> formae <m>+A</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 171
+    where: 'p. 143'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'atque <m>e^2 \equiv p + aph</m>'
+    corrected: 'atque <m>e^2 = p + aph</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 173
+    where: 'p. 145'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'art. 153</xref>'
+    corrected: 'art. 133</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 174
+    where: 'p. 146'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'pro numeris <m>p''</m>, <m>a''</m> ipso'
+    corrected: 'pro numeris <m>p</m>, <m>a''</m> ipso'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 174
+    where: 'p. 146'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'esse <m>aNa''</m> iam in hypothesi <m>aNp</m>'
+    corrected: 'esse <m>aNp</m> iam in hypothesi <m>aNa''</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 176
+    where: 'p. 148'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Demontrationem'
+    corrected: 'Demonstrationem'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 176
+    where: 'p. 148'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'erit <m>pRh</m>'
+    corrected: 'erit <m>-pRh</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 176
+    where: 'p. 148'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: '</m> equitur <m>'
+    corrected: '</m> sequitur <m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 177
+    where: 'p. 149'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'per methodus supra traditas'
+    corrected: 'per methodos supra traditas'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 181
+    where: 'p. 153'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '(tractando numerus'
+    corrected: '(tractando numeros'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 183
+    where: 'p. 155'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'formarum primorum'
+    corrected: 'formarum priorum'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 185
+    where: 'p. 157'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'vero <m>Ak - n</m>'
+    corrected: 'vero <m>Ak + n</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 185
+    where: 'p. 157'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>Ak - n''</m>'
+    corrected: '<m>Ak + n''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 186
+    where: 'p. 158'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Scilicet posterior'
+    corrected: 'Scilicet prior'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 186
+    where: 'p. 158'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ungendo'
+    corrected: 'iungendo'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 187
+    where: 'p. 159'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'tertinm'
+    corrected: 'tertium'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 187
+    where: 'p. 159'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'in forme'
+    corrected: 'in forma'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 190
+    where: 'p. 162'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'csus'
+    corrected: 'casus'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 190
+    where: 'p. 162'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Couf.'
+    corrected: 'Conf.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 192
+    where: 'p. 164'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'mothodos'
+    corrected: 'methodos'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four misprints that had been silently corrected (\"ispi\", \"formarnm\", \"residuuum\", and \"artt.\" for the printed \"art.\") are restored as printed with comments, and a comment now notes the broken t in \"fundamen-lalis\". The other findings were already right: the OCR-like words are printed that way, the supplied minus signs are commented gaps, and the tall fractions are inline on the page."
+corrections: "2026-12-28: 70 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -49,4 +49,383 @@ decisions:
     verdict: fixed
     cause: mended
     note: "the page prints a clean three-bar ≡, the same as in the congruences just before it; the transcription had silently written =. Now ≡ as printed, with a comment that = is meant"
+  - pdf_page: 627
+    where: 'p. 599'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'qnando'
+    corrected: 'quando'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 627
+    where: 'p. 599'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'aequationis <m>\mathfrak{P} = 0'
+    corrected: 'aequationis <m>P = 0'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 627
+    where: 'p. 599'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'aequationis <m>\mathfrak{Q} = 0'
+    corrected: 'aequationis <m>Q = 0'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 635
+    where: 'p. 607'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '(f, \lambda g) = (f, \lambda hh)'
+    corrected: '(f, \lambda h) = (f, \lambda hh)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 635
+    where: 'p. 607'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '(f, k(\lambda'''' + \mu) + \text'
+    corrected: '(f, k(\lambda'''' + \mu)) + \text'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 636
+    where: 'p. 608'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'productnm'
+    corrected: 'productum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 636
+    where: 'p. 608'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'af + b(f, k) + b(f, k)'
+    corrected: 'af + b(f, k)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 636
+    where: 'p. 608'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'cf + d(f, g)'
+    corrected: 'cf + d(f, 1)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 644
+    where: 'p. 616'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'in <xref ref="sectio7-art-347" text="custom">art. praec.</xref>,'
+    corrected: 'in <xref ref="sectio7-art-347" text="custom">art. 347</xref>,'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 644
+    where: 'p. 616'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'praecepta <xref ref="sectio7-art-347" text="custom">art. praec.</xref> reduci'
+    corrected: 'praecepta <xref ref="sectio7-art-347" text="custom">art. 347</xref> reduci'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 644
+    where: 'p. 616'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\lambda, g^{\alpha\beta - 1})'
+    corrected: '(\gamma, g^{\alpha\beta - 1})'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 645
+    where: 'p. 617'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '(\beta\gamma, k\mu</m>'
+    corrected: '(\beta\gamma, k\mu)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 647
+    where: 'p. 619'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'aequatio <m>a^{\mathrm{ti}}'
+    corrected: 'aequatio <m>\alpha^{\mathrm{ti}}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 648
+    where: 'p. 620'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'quemtitates'
+    corrected: 'quantitates'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 648
+    where: 'p. 620'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'innenta'
+    corrected: 'inuenta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 650
+    where: 'p. 622'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'praetereaquae'
+    corrected: 'praetereaque'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 652
+    where: 'p. 624'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'eruitur <m>= 1{,}2218761623'
+    corrected: 'eruitur <m>= -1{,}2218761623'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 653
+    where: 'p. 625'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '7q^5\ 14q^3'
+    corrected: '7q^5 + 14q^3'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 657
+    where: 'p. 629'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'et <m>\frac{1}{2}\sqrt{(8, 3)}'
+    corrected: 'et <m>\frac{1}{2}(8, 3)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 657
+    where: 'p. 629'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'aggragatis'
+    corrected: 'aggregatis'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 658
+    where: 'p. 630'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'disignatis'
+    corrected: 'designatis'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 658
+    where: 'p. 630'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\sqrt{(4 + (4, 13))}'
+    corrected: '\sqrt{(4 + (4, 13) - 2(4, 3))}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 659
+    where: 'p. 631'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'potius <m>\frac{1}{2}\sqrt{(2, 1)}'
+    corrected: 'potius <m>\frac{1}{2}(2, 1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 660
+    where: 'p. 632'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\pm 0{,}3612516662i'
+    corrected: '\pm 0{,}3612416662i'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 661
+    where: 'p. 633'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(n - 1)}] \equiv [-\lambda]'
+    corrected: '(n - 1)}] = [-\lambda]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 663
+    where: 'p. 635'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(m + 1) + (m, g)'
+    corrected: '(m, 1) + (m, g)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 666
+    where: 'p. 638'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'octo adices'
+    corrected: 'octo radices'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 666
+    where: 'p. 638'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'x^5 - 4x^4 - x^3</m></line><line><m>- 4xx'
+    corrected: 'x^5 + 4x^4 - x^3</m></line><line><m>+ 4xx'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 668
+    where: 'p. 640'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>n - 1''</m>'
+    corrected: '<m>n - h''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 669
+    where: 'p. 641'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>(mg^3)'
+    corrected: '<m>(m, g^3)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 675
+    where: 'p. 647'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'R''''d'
+    corrected: 'R^2d'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 676
+    where: 'p. 648'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'prorsus rbitrarium'
+    corrected: 'prorsus arbitrarium'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 677
+    where: 'p. 649'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'perin'
+    corrected: 'perinde'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 681
+    where: 'p. 653'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>=,\ [1]</m>'
+    corrected: '<m>= [\lambda]</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 682
+    where: 'p. 654'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'signo signo superiori'
+    corrected: 'signo superiori'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 682
+    where: 'p. 654, the numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{i(RR - 1)}{RR - 1}'
+    corrected: '\frac{i(RR + 1)}{RR - 1}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 684
+    where: 'p. 656'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'aegulorum'
+    corrected: 'angulorum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 688
+    where: 'p. 660'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{15}{16}x +'
+    corrected: '\frac{15}{16}x^4 +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 688
+    where: 'p. 660'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(x - \varphi 3)(x\,\omega - \varphi 5\omega)'
+    corrected: '(x - \varphi 3\omega)(x - \varphi 5\omega)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 689
+    where: 'p. 661'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'radicum <m>\varphi\omega</m>, <m>9\omega'
+    corrected: 'radicum <m>\varphi\omega</m>, <m>\varphi 9\omega'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 689
+    where: 'p. 661'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{9}{64}\ 8, 1)'
+    corrected: '\frac{9}{64}(8, 1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 690
+    where: 'p. 662, before the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '- \tfrac{1}{8}\sqrt{(17}'
+    corrected: '+ \tfrac{1}{8}\sqrt{(17}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Of seven findings, three were real: two missing brackets (PDF 637, 645) and a ≡ (PDF 661) that the transcription had silently corrected. All three are now kept as printed with comments. The three suspect words from the checks really are on the page (two turned-u misprints already marked, and the correct \"quinis\"), and the asterisk row stays a comment, as in the rest of the book."
+corrections: "2026-12-28: 42 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

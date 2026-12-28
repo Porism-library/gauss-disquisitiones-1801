@@ -84,4 +84,2588 @@ decisions:
     verdict: fixed
     cause: mended
     note: "at the largest zoom the page prints \"(19, −9, 53)\": the first figure has the stem and flag of a 5, unlike the 33 above it. This is a misprint for 33, now kept as printed, and the comment is corrected"
+  - pdf_page: 194
+    where: 'p. 166'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'comperti'
+    corrected: 'experti'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 195
+    where: 'p. 167'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'expressioris'
+    corrected: 'expressionis'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 195
+    where: 'p. 167'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'etaim'
+    corrected: 'etiam'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 196
+    where: 'p. 168'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mu\nu'' - \mu\nu'')(amm'
+    corrected: '\mu''\nu - \mu\nu'')(amm'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 196
+    where: 'p. 168'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>\nu(bb - ac)</m> (mod.'
+    corrected: '<m>\sqrt{(bb - ac)}</m> (mod.'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 196
+    where: 'p. 168'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'repraesentiones'
+    corrected: 'repraesentationes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 198
+    where: 'p. 170'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'b(\alpha\beta + \beta\gamma)'
+    corrected: 'b(\alpha\delta + \beta\gamma)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 198
+    where: 'p. 170'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>x = \gamma x'' + \delta y''</m> transmutari'
+    corrected: '<m>y = \gamma x'' + \delta y''</m> transmutari'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 201
+    where: 'p. 173'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>= \gamma'' x'''' + \delta'' y''''</m> patetque'
+    corrected: '<m>y'' = \gamma'' x'''' + \delta'' y''''</m> patetque'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 201
+    where: 'p. 173'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>y = \gamma(\alpha'' x'''' + \beta'' y'''') + \beta('
+    corrected: '<m>y = \gamma(\alpha'' x'''' + \beta'' y'''') + \delta('
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 202
+    where: 'p. 174'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '+ 0y''</m>, <m>y = 0x'' + y''</m>'
+    corrected: '+ 0y''</m>, <m>y = 0x'' - y''</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 202
+    where: 'p. 174'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>y = x'' + 0 \cdot y</m>'
+    corrected: '<m>y = x'' + 0 \cdot y''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 203
+    where: 'p. 175'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'difinitiones'
+    corrected: 'definitiones'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 205
+    where: 'p. 177'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '4b''b'' - (\alpha\delta'' + \beta\gamma'' - \gamma\beta'' - \delta\alpha'')^2 = 4bb'
+    corrected: '4b''b'' - D(\alpha\delta'' + \beta\gamma'' - \gamma\beta'' - \delta\alpha'')^2 = 4bb'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 209
+    where: 'p. 181, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\beta A + \delta B)u)x) \tag'
+    corrected: '(\beta A + \delta B)u)y \tag'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 211
+    where: 'p. 183'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '2x'' + 7y'' \\ -2x'' + 7y'' \\ 2x'' + 9y'' \\ -2x'' + 9y'' \end{array}\right. \qquad y = \left\{\begin{array}{r} x'' + 5y'' \\ -x'' + 5y'' \\ x'' + 3y'' \\ -x'' + 3y'''
+    corrected: '2x'' + 7y'' \\ -2x'' - 7y'' \\ 2x'' + 9y'' \\ -2x'' - 9y'' \end{array}\right. \qquad y = \left\{\begin{array}{r} x'' + 5y'' \\ -x'' - 5y'' \\ x'' + 3y'' \\ -x'' - 3y'''
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 212
+    where: 'p. 184'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'inuenire potest'
+    corrected: 'inueniri potest'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 212
+    where: 'p. 184'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'contenta ipsam <m>F</m> vero'
+    corrected: 'contenta ipsam <m>F''</m> vero'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 213
+    where: 'p. 185'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'C''x''y'' \ldots'
+    corrected: 'C''y''y'' \ldots'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 213
+    where: 'p. 185'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'substitionem'
+    corrected: 'substitutionem'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 213
+    where: 'p. 185'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\beta'' x''</m>'
+    corrected: '\beta'' y''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 214
+    where: 'p. 186'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'ad + bc) = (-Ab'
+    corrected: 'ad - bc) = (-Ab'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 214
+    where: 'p. 186'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\alpha\beta - \beta\gamma + \alpha'''
+    corrected: '\alpha\delta - \beta\gamma + \alpha'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 214
+    where: 'p. 186'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'substitutionem <m>= mt +'
+    corrected: 'substitutionem <m>x = mt +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 215
+    where: 'p. 187'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'Cm\mu)e'
+    corrected: 'Cn\mu)e'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 216
+    where: 'p. 188'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'ex <xref ref="sectio5-eq-164-7" text="custom">[8]</xref>,'
+    corrected: 'ex <xref ref="sectio5-eq-164-7" text="custom">[7]</xref>,'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 217
+    where: 'p. 189'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '-m(\beta e'' + \beta a)'
+    corrected: '-m(-\beta'' e + \beta a)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 217
+    where: 'p. 189'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(n\alpha - n\gamma)</m>, <m>'
+    corrected: '(n\alpha - m\gamma)</m>, <m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 217
+    where: 'p. 189'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'y = -x'' - 2y</m>'
+    corrected: 'y = -x'' - 2y''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 220
+    where: 'p. 192'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'pro <m>\mu</m>, <m>\nu</m>, <m>m</m>, <m>n</m> valores'
+    corrected: 'pro <m>\mu''</m>, <m>\nu''</m>, <m>m''</m>, <m>n''</m> valores'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 220
+    where: 'p. 192'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>\mu m'' + \nu'' n'' = 1'
+    corrected: '<m>\mu'' m'' + \nu'' n'' = 1'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 220
+    where: 'p. 192'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'valores expr. <m>\sqrt{M}</m> (mod. <m>D</m>)'
+    corrected: 'valores expr. <m>\sqrt{D}</m> (mod. <m>M</m>)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 220
+    where: 'p. 192'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'valorem expr. <m>\sqrt{M}</m> (mod. <m>D</m>)'
+    corrected: 'valorem expr. <m>\sqrt{D}</m> (mod. <m>M</m>)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 221
+    where: 'p. 193'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'aequationibus <m>m + n\nu = 1'
+    corrected: 'aequationibus <m>m\mu + n\nu = 1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 222
+    where: 'p. 194'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{m''N - n''b - n''c}{M}'
+    corrected: '\frac{m''N - m''b - n''c}{M}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 222
+    where: 'p. 194'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{n''N + m''a + m''b}{M}'
+    corrected: '\frac{n''N + m''a + n''b}{M}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 222
+    where: 'p. 194'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>y = nx'' + \nu y''</m>, <m>M'
+    corrected: '<m>y = nx'' + \mu y''</m>, <m>M'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 222
+    where: 'p. 194'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>y = nx'' + \mu'' x''</m>'
+    corrected: '<m>y = nx'' + \mu'' y''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 222
+    where: 'p. 194'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\nu(ma + mb)'
+    corrected: '\nu(ma + nb)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 222
+    where: 'p. 194'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\nu''(ma + nc)'
+    corrected: '\nu''(ma + nb)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 224
+    where: 'p. 196'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'conditones'
+    corrected: 'conditiones'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 228
+    where: 'p. 200'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '2b\gamma ='
+    corrected: '2b\beta\gamma ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 228
+    where: 'p. 200'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'poprie'
+    corrected: 'proprie'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 229
+    where: 'p. 201'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'aequalentes'
+    corrected: 'aequiualentes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 232
+    where: 'p. 204'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>(1, 0, 75)'
+    corrected: '<m>(1, 0, 85)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 232
+    where: 'p. 204'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'non <m>\gt 4</m>'
+    corrected: 'non <m>\lt 4</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 232
+    where: 'p. 204'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>(-1, 0, -84)'
+    corrected: '<m>(-1, 0, -85)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 233
+    where: 'p. 205'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(a\alpha + b\beta)^2'
+    corrected: '(a\alpha + b\gamma)^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 235
+    where: 'p. 207'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{b + b''}{a}</m>, <m>\frac{b'' + b''''}{a''}</m>, <m>\frac{b'''' + b''''''}{a''''}</m>'
+    corrected: '\frac{b + b''}{a''}</m>, <m>\frac{b'' + b''''}{a''''}</m>, <m>\frac{b'''' + b''''''}{a''''''}</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 235
+    where: 'p. 207'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\gamma'' x + \delta'' y''</mrow>'
+    corrected: '\gamma'' x'' + \delta'' y''</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 235
+    where: 'p. 207'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\delta'''' y'''''''
+    corrected: '\delta'''''' y'''''''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 238
+    where: 'p. 210'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\alpha t - \beta q</m>, <m>y = \gamma t - \delta q</m>'
+    corrected: '\alpha t - \beta u</m>, <m>y = \gamma t - \delta u</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 239
+    where: 'p. 211'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>= \gamma x'' + \delta y''</m>, impropriaque <m>x = \alpha'' x'' + \beta y'''
+    corrected: '<m>y = \gamma x'' + \delta y''</m>, impropriaque <m>x = \alpha'' x'' + \beta'' y'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 239
+    where: 'p. 211'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'praeter <m>x = \alpha'' x'' + \delta'' y'''
+    corrected: 'praeter <m>x = \alpha'' x'' + \beta'' y'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 239
+    where: 'p. 211'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>x = -\alpha'' x'' - \beta'' y''</m>, <m>y = -\gamma'' x'' - \delta y''</m>'
+    corrected: '<m>x = -\alpha x'' - \beta y''</m>, <m>y = -\gamma x'' - \delta y''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 239
+    where: 'p. 211'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x = \pm\alpha x'' + \beta y'''
+    corrected: 'x = \pm\alpha x'' \pm \beta y'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 241
+    where: 'p. 213'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '= -3</m>, adeoque ('
+    corrected: '= -3</m>, adeoque haec forma ('
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 241
+    where: 'p. 213'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'huic <m>(2, 1, 2)'
+    corrected: 'huic <m>(\pm 2, \pm 1, \pm 2)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 241
+    where: 'p. 213'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '4) Si supponitur <m>\frac{4D}{mm} = 1</m>'
+    corrected: '4) Si supponitur <m>\frac{4D}{mm} = 2</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 241
+    where: 'p. 213'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\left(\frac{2B}{mm}\right)^2 = 4\frac{AC}{mm} - 2'
+    corrected: '\left(\frac{2B}{m}\right)^2 = 4\frac{AC}{mm} - 2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 242
+    where: 'p. 214'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>-N</m>. <m>N''</m> <m>N''</m>'
+    corrected: '<m>-N</m>, <m>N''</m>, <m>-N''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 243
+    where: 'p. 215'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'repraesensentationes'
+    corrected: 'repraesentationes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 243
+    where: 'p. 215'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Si vero <m>A</m> diuisores'
+    corrected: 'Si vero <m>M</m> diuisores'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 233
+    where: 'p. 205'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'quarum termini exteri sint positiui'
+    corrected: 'quarum termini externi sint positiui'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 233
+    where: 'p. 205'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'termini exteri sint negatiui'
+    corrected: 'termini externi sint negatiui'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 249
+    where: 'p. 221'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: ', <m>73 = 1 + 72</m> etc.'
+    corrected: ', <m>73 = 25 + 48</m> etc.'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 250
+    where: 'p. 222'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'inter <m>\sqrt{D}</m> et <m>\sqrt{D} - B'
+    corrected: 'inter <m>\sqrt{D} + B</m> et <m>\sqrt{D} - B'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 250
+    where: 'p. 222'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>\sqrt{D} \mp a</m> situs'
+    corrected: '<m>\sqrt{D} \mp a''</m> situs'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 251
+    where: 'p. 223'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'non <m>\lt C</m>)'
+    corrected: 'non <m>\gt C</m>)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 253
+    where: 'p. 225'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'et <m>D + b</m>. </p>'
+    corrected: 'et <m>\sqrt{D} + b</m>. </p>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 253
+    where: 'p. 225'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\lt \sqrt{D} + B</m>, adeoque'
+    corrected: '\lt \sqrt{D} + b</m>, adeoque'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 254
+    where: 'p. 226'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '(\sqrt{\;} - b'')'
+    corrected: '(\sqrt{D} - b'')'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 255
+    where: 'p. 227'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>(-c, b, a)</m>'
+    corrected: '<m>(-c, b, -a)</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 256
+    where: 'p. 228'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '13, 10, 15.'
+    corrected: '13, 14, 15.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 256
+    where: 'p. 228'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(-1, 8, 25)'
+    corrected: '(-1, 8, 15)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 256
+    where: 'p. 228'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '(\pm 14, 3, \pm 5)</m>, <m>(\mp 15, 2, \pm 5)'
+    corrected: '(\pm 14, 3, \mp 5)</m>, <m>(\pm 15, 2, \mp 5)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 257
+    where: 'p. 229'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'dem forma prodeunt'
+    corrected: 'dem formae prodeunt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 257
+    where: 'p. 229'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ab vltimo parte'
+    corrected: 'ab vltima parte'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 259
+    where: 'p. 231'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ita exhibetur'
+    corrected: 'ita exhibentur'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 260
+    where: 'p. 232, the numerator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{b + b''''}{a''''''}'
+    corrected: '\frac{b'''' + b''''''}{a''''''}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 261
+    where: 'p. 233'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>(1, 7, -15)'
+    corrected: '<m>(1, 8, -15)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 265
+    where: 'p. 237'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(<xref ref="sectio5-art-160" text="custom">art. 161</xref>):'
+    corrected: '(<xref ref="sectio5-art-160" text="custom">art. 160</xref>):'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 265
+    where: 'p. 237'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '{}''''h\,{}''''\alpha - {}''''\alpha \amp'
+    corrected: '{}''''h\,{}''''\alpha - {}''\alpha \amp'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 265
+    where: 'p. 237'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '{}''''''h\,{}''''''\alpha - {}''''''\alpha \amp'
+    corrected: '{}''''''h\,{}''''''\alpha - {}''''\alpha \amp'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 266
+    where: 'p. 238'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>{}''''f</m></cell><cell><m>(-9, 4, 7)</m>'
+    corrected: '<m>{}''''''f</m></cell><cell><m>(-9, 4, 7)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 268
+    where: 'p. 240'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: '\delta^{m}</m> contra; <m>'
+    corrected: '\delta^{m}</m> ; contra <m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 269
+    where: 'p. 241'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\nu mn'' - \nu nm'
+    corrected: '\nu mn'' - \nu nm'''
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 270
+    where: 'p. 242'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'aA''}{\alpha\alpha}'
+    corrected: 'a''A}{\alpha\alpha}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 270
+    where: 'p. 242'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '+ \frac{a''A}{\beta\beta}\right)} \mp'
+    corrected: '+ \frac{a''A''}{\beta\beta}\right)} \mp'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 272
+    where: 'p. 244'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'adeoque <m>\frac{\sqrt{D} - b}{a''}</m> inter'
+    corrected: 'adeoque <m>\frac{\sqrt{D} - b}{a}</m> inter'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 273
+    where: 'p. 245'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'aA}{\alpha\alpha}\right)} \gt'
+    corrected: 'aA}{\gamma\gamma}\right)} \gt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 274
+    where: 'p. 246'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\pm\sqrt{D} + b}{a}</m> a fractione'
+    corrected: '\frac{\pm\sqrt{D} + b}{a''}</m> a fractione'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 275
+    where: 'p. 247, the denominator'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\alpha^{\mathrm{IV}}}{\alpha^{\mathrm{IV}}}'
+    corrected: '\frac{\alpha^{\mathrm{IV}}}{\gamma^{\mathrm{IV}}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 276
+    where: 'p. 248'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: ', quam per <m>L</m>'
+    corrected: ', quam per <m>L''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 276
+    where: 'p. 248'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '</m> et <m>L</m> minor'
+    corrected: '</m> et <m>L''</m> minor'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 278
+    where: 'p. 250'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<xref ref="sectio5-art-184" text="custom">art. 185</xref>'
+    corrected: '<xref ref="sectio5-art-184" text="custom">art. 184</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 279
+    where: 'p. 251'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\mathfrak{A}}{\mathfrak{B}}</m> aequalem'
+    corrected: '\frac{\mathfrak{A}}{\mathfrak{C}}</m> aequalem'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 282
+    where: 'p. 254'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>-\mathfrak{D} = -\delta^{m}</m>, quando'
+    corrected: '<m>-\mathfrak{D} = \delta^{m}</m>, quando'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 281
+    where: 'p. 253'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '= \mp a^{m} \tag*{[5]}'
+    corrected: '= \pm a^{m} \tag*{[5]}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 288
+    where: 'p. 260'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\gamma''</m>, <m>\delta</m>'
+    corrected: '<m>\gamma''</m>, <m>\delta''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 288
+    where: 'p. 260'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>\alpha^{m}</m>, <m>\beta^{m}</m>, <m>\gamma^{m}</m>, <m>\delta^{m}</m>; <m>a'
+    corrected: '<m>\alpha^{n}</m>, <m>\beta^{n}</m>, <m>\gamma^{n}</m>, <m>\delta^{n}</m>; <m>a'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 289
+    where: 'p. 261'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\delta^{m}</m>. Sed quum'
+    corrected: '\delta^{\mu}</m>. Sed quum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 289
+    where: 'p. 261'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'a''\mathfrak{u}\mathfrak{u} + mm</m>, erit'
+    corrected: 'aa''\mathfrak{u}\mathfrak{u} + mm</m>, erit'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 290
+    where: 'p. 262'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'vt si hac vteris'
+    corrected: 'vt si his vteris'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 290
+    where: 'p. 262'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'si illa vti'
+    corrected: 'si illis vti'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 290
+    where: 'p. 262'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'U = \frac{m}{a''}[k'','
+    corrected: 'U = \frac{m}{a}[k'','
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 290
+    where: 'p. 262'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'U = \frac{m}{a}[k'''','
+    corrected: 'U = \frac{m}{a''}[k'''','
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 291
+    where: 'p. 263'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>= \frac{1}{3}[2, 2, 7, 2, 2] = [2, 7, 2, 2, 7]'
+    corrected: '<m>= [2, 2, 7, 2, 2] = \frac{1}{3}[2, 7, 2, 2, 7]'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 291
+    where: 'p. 263'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'T - \frac{U}{m}\sqrt{D}\right)^e</mrow>'
+    corrected: '\frac{T}{m} - \frac{U}{m}\sqrt{D}\right)^e</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 292
+    where: 'p. 264'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'pro <m>t = 3</m>'
+    corrected: 'pro <m>e = 3</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 295
+    where: 'p. 267'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '3532618098'
+    corrected: '3532638098'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 300
+    where: 'p. 272'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'metitit'
+    corrected: 'metit'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 300
+    where: 'p. 272'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'u^{2\lambda+1} = u^{\lambda} +'
+    corrected: 'u^{2\lambda+1} = u'' +'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 306
+    where: 'p. 278'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: '<m>y</m> primus, ex illis'
+    corrected: '<m>y</m> non primus, ex illis'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 306
+    where: 'p. 278'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'valorem <m>+12</m> pertinens'
+    corrected: 'valorem <m>-12</m> pertinens'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 306
+    where: 'p. 278'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'valorem <m>-12</m> pertinentes'
+    corrected: 'valorem <m>+12</m> pertinentes'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 306
+    where: 'p. 278'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'valorem <m>+157</m>'
+    corrected: 'valorem <m>-157</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 307
+    where: 'p. 279'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'ad <m>-157</m>'
+    corrected: 'ad <m>+157</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 308
+    where: 'p. 280'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>h = r</m>'
+    corrected: '<m>h = 3</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 310
+    where: 'p. 282'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'formam <m>F</m> esse <m>(a'', b'', c)'
+    corrected: 'formam <m>F</m> esse <m>(a, b, c)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 310
+    where: 'p. 282'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '2b\alpha\beta\delta'
+    corrected: '2b\alpha\gamma\delta'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 310
+    where: 'p. 282'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'b(2\alpha\delta -'
+    corrected: 'b(2\gamma\delta -'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 312
+    where: 'p. 284'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{4hhUU}{mm} = 4'
+    corrected: '\frac{4hhUU}{mm} + 4'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 313
+    where: 'p. 285'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>(A, h, a)</m>'
+    corrected: '<m>(A, h, 0)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 314
+    where: 'p. 286'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'principiis <xref ref="sectio5-art-168" text="custom">art. 165</xref> prorsus'
+    corrected: 'principiis <xref ref="sectio5-art-168" text="custom">art. 168</xref> prorsus'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 315
+    where: 'p. 287'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x = \frac{\beta M - \delta dd}'
+    corrected: 'x = \frac{\beta M - gdd}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 315
+    where: 'p. 287'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'y = \frac{\delta M - \beta dd}'
+    corrected: 'y = \frac{\delta M - fdd}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 316
+    where: 'p. 288'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>y = \frac{hz}{m}'
+    corrected: '<m>y = \frac{fz}{m}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 320
+    where: 'p. 292'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'transibit in <m>\Phi</m>'
+    corrected: 'transibit in <m>F</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 320
+    where: 'p. 292'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\gamma}{n} \cdot \frac{\alpha\gamma + \beta h - k}{m} + h'
+    corrected: '\frac{\gamma}{n} \cdot \frac{\alpha g + \beta h - k}{m} + h'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 320
+    where: 'p. 292'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\delta}{n} \cdot \frac{\alpha\gamma + \beta h - k}{m} - g'
+    corrected: '\frac{\delta}{n} \cdot \frac{\alpha g + \beta h - k}{m} - g'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 323
+    where: 'p. 295'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '65t - 1100n'
+    corrected: '65t - 1100u'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 324
+    where: 'p. 296'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\frac{b}{m} = hh</m>'
+    corrected: '<m>\frac{c}{m} = hh</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 325
+    where: 'p. 297'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>\mathfrak{h} = \pm eG'
+    corrected: '<m>\gamma = \pm eG'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 325
+    where: 'p. 297'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'valores quas'
+    corrected: 'valores quos'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 327
+    where: 'p. 299'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\mathfrak{g}e + \mathfrak{h}z</m>, <m>y = \mathfrak{h}e - \mathfrak{g}z</m>; posteriori'
+    corrected: '\mathfrak{g}e + hz</m>, <m>y = \mathfrak{h}e - gz</m>; posteriori'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 327
+    where: 'p. 299'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '-\mathfrak{g}e + \mathfrak{h}z</m>, <m>y = -\mathfrak{h}e - \mathfrak{g}z</m>, denotante'
+    corrected: '-\mathfrak{g}e + hz</m>, <m>y = -\mathfrak{h}e - gz</m>, denotante'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 330
+    where: 'p. 302'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathfrak{D}n)'
+    corrected: '\mathfrak{D}u)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 333
+    where: 'p. 305'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\mathfrak{A}\,bd - ae)'
+    corrected: '\mathfrak{A}(bd - ae)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 333
+    where: 'p. 305'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\alpha x + y = z'
+    corrected: '<m>\alpha x + \beta y = z'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 335
+    where: 'p. 307'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '- hh + f = 0'
+    corrected: '- hh + mf = 0'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 335
+    where: 'p. 307'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'nisi <m>hh - f</m>'
+    corrected: 'nisi <m>hh - mf</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 335
+    where: 'p. 307'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'Sit <m>hh - f = kk'
+    corrected: 'Sit <m>hh - mf = kk'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 347
+    where: 'p. 319'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'eundem vt <m>a''</m>, <m>b''</m>, <m>c''</m>'
+    corrected: 'eundem vt <m>a''</m>, <m>2b''</m>, <m>c''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 347
+    where: 'p. 319'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: '<em>tum</em> si numeri'
+    corrected: 'si <em>tum</em> numeri'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 348
+    where: 'p. 320'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>6, 3, -6)'
+    corrected: '<m>(6, 3, -6)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 349
+    where: 'p. 321'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'classses'
+    corrected: 'classes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 352
+    where: 'p. 324'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'proprositum'
+    corrected: 'propositum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 356
+    where: 'p. 328'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'N27</m>'
+    corrected: 'N23</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 359
+    where: 'p. 331'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>R5</m>, <m>R26</m>'
+    corrected: '<m>R5</m>, <m>R29</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 359
+    where: 'p. 331'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>N5</m>, <m>N26</m>'
+    corrected: '<m>N5</m>, <m>N29</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 359
+    where: 'p. 331'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(3, -1, 48)'
+    corrected: '(3, -1, -48)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 360
+    where: 'p. 332'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'quatuor ordines discedunt'
+    corrected: 'quatuor genera discedunt'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 360
+    where: 'p. 332'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(-5, 1, -16)'
+    corrected: '(-5, 1, -26)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 360
+    where: 'p. 332'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>N4</m>'
+    corrected: '<m>N3</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 361
+    where: 'p. 333'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'valor expressiones'
+    corrected: 'valor expressionis'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 362
+    where: 'p. 334'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'pront'
+    corrected: 'prout'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 363
+    where: 'p. 335'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'omnes character particulares'
+    corrected: 'omnes characteres particulares'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 363
+    where: 'p. 335'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '(150, 9)'
+    corrected: '(150, -9)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 373
+    where: 'p. 345'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>dm''m</m>, et vice'
+    corrected: '<m>d''mm</m>, et vice'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 374
+    where: 'p. 346'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'patet, <m>4bb + 4\Delta'
+    corrected: 'patet, <m>4bb'' + 4\Delta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 375
+    where: 'p. 347'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '(bb'' + \Delta)qq'''' +'
+    corrected: '(bb'' + \Delta)qq'''''' +'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 376
+    where: 'p. 348'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '(p''q'''''' + q''p'''''') - cc''q''q'''
+    corrected: '(p''q'''''' + q''p'''''') - cc''p''q'''
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 376
+    where: 'p. 348'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '(p''''q'''''' + q''''p'''''') - cc''q''''q'''''
+    corrected: '(p''''q'''''' + q''''p'''''') - cc''p''''q'''''
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 376
+    where: 'p. 348'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'siue <m>k = 0</m>'
+    corrected: 'siue <m>k = 1</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 378
+    where: 'p. 350'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'n</m> ex ratione qua <m>f'''
+    corrected: 'n''</m> ex ratione qua <m>f'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 379
+    where: 'p. 351'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathfrak{P}''p'' + \mathfrak{P}''''q'''''
+    corrected: '\mathfrak{P}''q'' + \mathfrak{P}''''q'''''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 379
+    where: 'p. 351'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '- \mathfrak{P}(bn'' + b''n \amp = p'''''''
+    corrected: '- \mathfrak{P}(bn'' + b''n) \amp = p'''''''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 380
+    where: 'p. 352'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '- \mathfrak{q}''''(bn'' - b''n \amp = q'''
+    corrected: '- \mathfrak{q}''''(bn'' - b''n) \amp = q'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 383
+    where: 'p. 355'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'vero sub forma <m>F''</m> contenta'
+    corrected: 'vero sub forma <m>G</m> contenta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 385
+    where: 'p. 357'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\alpha\delta - \beta\delta = k'
+    corrected: '\alpha\delta - \beta\gamma = k'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 388
+    where: 'p. 360'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>= \mathfrak{n}\mathfrak{N}</m>, <m>\mathfrak{n}''\mathfrak{N}</m>'
+    corrected: '<m>= n\mathfrak{N}</m>, <m>n''\mathfrak{N}</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 388
+    where: 'p. 360, the second sign'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '(5, 8) = b''c\mathfrak{n}'''' - b''''c'
+    corrected: '(5, 8) = b''c\mathfrak{n}'''' + b''''c'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 389
+    where: 'p. 361'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(10\,(15)'
+    corrected: '(10)(15)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 389
+    where: 'p. 361'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '(\mathfrak{p}\mathfrak{q}'' - \mathfrak{q}\mathfrak{p}'') = a'''''
+    corrected: '(pq'' - qp'') = a'''''
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 391
+    where: 'p. 363'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'formaeque <m>\mathfrak{F}</m> in <m>F''f'''
+    corrected: 'formaeque <m>\mathfrak{F}''</m> in <m>F''f'''
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 390
+    where: 'p. 362'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'ad transformationem formae <m>f</m> in'
+    corrected: 'ad transformationem formae <m>\mathfrak{F}</m> in'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 394
+    where: 'p. 366'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'p''''''(bb'' + D)'
+    corrected: '\mathfrak{P}''''''(bb'' + D)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 394
+    where: 'p. 366'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(b + b)\mathfrak{d}'''''''
+    corrected: '(b + b'')\mathfrak{d}'''''''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 398
+    where: 'p. 370'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(3, 1, 234)'
+    corrected: '(3, 1, 134)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 399
+    where: 'p. 371'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'h^{\lambda} + \mathfrak{P}''(b'
+    corrected: 'h^{\lambda} - \mathfrak{P}''(b'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 401
+    where: 'p. 373'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'praect.'
+    corrected: 'praec.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 405
+    where: 'p. 377'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'formorum'
+    corrected: 'formarum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 405
+    where: 'p. 377'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'formae <m>D</m> tribui'
+    corrected: 'formae <m>F</m> tribui'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 406
+    where: 'p. 378'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>4d</m>, <m>4d</m>, siue'
+    corrected: '<m>4d</m>, <m>4d''</m>, siue'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 408
+    where: 'p. 380'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\left(\frac{A}{2mm''}, \frac{B}{2mm''}, \frac{C}{2mm''}\right)'
+    corrected: '\left(\frac{A}{2\mathfrak{m}\mathfrak{m}''}, \frac{B}{2\mathfrak{m}\mathfrak{m}''}, \frac{C}{2\mathfrak{m}\mathfrak{m}''}\right)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 411
+    where: 'p. 383'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'vndo'
+    corrected: 'vnde'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 411
+    where: 'p. 383'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(a + b + c) + (a'' + b'' + c'')</m> designaret formam ex <m>(a + b + c)</m>, <m>(a'' + b'' + c'')</m>'
+    corrected: '(a, b, c) + (a'', b'', c'')</m> designaret formam ex <m>(a, b, c)</m>, <m>(a'', b'', c'')</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 415
+    where: 'p. 387'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'est genus quatuor classes'
+    corrected: 'est genus tres classes'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 416
+    where: 'p. 388'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'ex <m>W</m> compositam'
+    corrected: 'ex <m>W''</m> compositam'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 417
+    where: 'p. 389'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<em>supponitur</em>, <m>A</m> per'
+    corrected: '<em>supponitur</em>, <m>AA</m> per'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 418
+    where: 'p. 390'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'simplicissimae, <m>A</m> est vel 0 vel <m>\frac{1}{2}B</m>'
+    corrected: 'simplicissimae, <m>B</m> est vel 0 vel <m>\frac{1}{2}A</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 418
+    where: 'p. 390'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{A}{ee}'
+    corrected: '\frac{AA}{ee}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 418
+    where: 'p. 390'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{2pqB}{A} = a</m>, <m>p''''p'''' + \frac{2p''''q''''B}{A} = c</m>; quamobrem si <m>B = 0</m>, fit <m>pp = a</m>, <m>p''''p'''' = c</m>, et proin'
+    corrected: '\frac{2pqB}{A} = a - \frac{qqC}{A}</m>, <m>p''''p'''' + \frac{2p''''q''''B}{A} = c - \frac{q''''q''''C}{A}</m>; quamobrem si <m>B = 0</m>, fit <m>pp = a - \frac{qqC}{A}</m>, <m>p''''p'''' = c - \frac{q''''q''''C}{A}</m>, et proin'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 418
+    where: 'p. 390'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'fit <m>pp + pq = a</m>, <m>p''''p'''' + p''''q'''' = c</m>'
+    corrected: 'fit <m>pp + pq = a - \frac{qqC}{A}</m>, <m>p''''p'''' + p''''q'''' = c - \frac{q''''q''''C}{A}</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 427
+    where: 'p. 399'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'classium diuersarum quas'
+    corrected: 'classium proprie primitiuarum diuersarum quas'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 427
+    where: 'p. 399'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '869'
+    corrected: '867'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 434
+    where: 'p. 406'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'scilicit'
+    corrected: 'scilicet'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 434
+    where: 'p. 406'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'valores expressos illa'
+    corrected: 'valores expressio illa'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 436
+    where: 'p. 408'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'semissis omnium characterem assignabilium'
+    corrected: 'semissis multitudinis omnium characterum assignabilium'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 438
+    where: 'p. 410'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\mathfrak{K}\,H'''
+    corrected: '\mathfrak{K} + H'''
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 440
+    where: 'p. 412'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(2, 1, 18)'
+    corrected: '(2, 1, 81)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 443
+    where: 'p. 415'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'necessario erit <m>+2Rp'
+    corrected: 'necessario erit <m>-2Rp'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 444
+    where: 'p. 416'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'determinantis <m>p</m> (prout'
+    corrected: 'determinantis <m>-p</m> (prout'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 447
+    where: 'p. 419'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'omnes determinantes assignabiles'
+    corrected: 'omnes characteres assignabiles'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 448
+    where: 'p. 420'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'vel 3, 4 vel 7, 8 in hoc'
+    corrected: 'vel 3, 4, vel 3, 8, vel 7, 8 in hoc'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 454
+    where: 'p. 426'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'quintnm'
+    corrected: 'quintum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 457
+    where: 'p. 429'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'substitioni'
+    corrected: 'substitutioni'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 461
+    where: 'p. 433'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<xref ref="sectio5-art-267" text="custom">art. 268</xref>'
+    corrected: '<xref ref="sectio5-art-267" text="custom">art. 267</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 462
+    where: 'p. 434'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'arbitarium'
+    corrected: 'arbitrarium'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 463
+    where: 'p. 435'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'et quidam <em>negat'
+    corrected: 'et quidem <em>negat'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 465
+    where: 'p. 437'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'certe vel'
+    corrected: 'certe vel infra vel'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 465
+    where: 'p. 437'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\beta''''\gamma'' = +1</m>'
+    corrected: '\beta''''\gamma'' = \pm 1</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 467
+    where: 'p. 439'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'respetu'
+    corrected: 'respectu'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 469
+    where: 'p. 441'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'ad formam <m>f</m> substitutio <md> <mrow>\begin{matrix} 13'
+    corrected: 'ad formam <m>f''</m> substitutio <md> <mrow>\begin{matrix} 13'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 470
+    where: 'p. 442, in the first form'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '{-1}{0}{4} = f'''
+    corrected: '{-1}{0}{-4} = f'''
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 472
+    where: 'p. 444'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'D = -a''b''b'' = -m''n''n'''
+    corrected: 'D = a''b''b'' = m''n''n'''
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 481
+    where: 'p. 453'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '= \alpha h</m>, et'
+    corrected: '= h</m>, et'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 483
+    where: 'p. 455'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'aequiualere inuenitur inuenitur'
+    corrected: 'aequiualere inuenitur'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 484
+    where: 'p. 456'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x'''' = g''''p + h''''p'
+    corrected: 'x'''' = g''''p + h''''q'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 484
+    where: 'p. 456'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'g''M'' + g''''M ='
+    corrected: 'g''M'' + g''''M'''' ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 486
+    where: 'p. 458'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'cui formae adiuncta erit ea, quae'
+    corrected: 'quae forma adiuncta erit ei, quae'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 487
+    where: 'p. 459'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'B''B'' \equiv \Delta q'
+    corrected: 'B''B'' \equiv \Delta r'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 487
+    where: 'p. 459'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\alpha\beta'''' - \alpha''''\beta)\gamma'''
+    corrected: '(\alpha''''\beta - \alpha\beta'''')\gamma'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 488
+    where: 'p. 460'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'fiat vel vel'
+    corrected: 'fiat vel'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 491
+    where: 'p. 463'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>(44, 237)'
+    corrected: '<m>(39, 237)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 491
+    where: 'p. 463'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>(-44, -237)'
+    corrected: '<m>(-39, -237)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 492
+    where: 'p. 464'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'coëfficientium <m>b</m>, <m>b''</m>, <m>b''''</m>'
+    corrected: 'coëfficientium <m>b</m>, <m>b''</m>, <m>a''''</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 499
+    where: 'p. 471'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'formas binarias in duas'
+    corrected: 'formas ternarias in duas'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 501
+    where: 'p. 473'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'indafinita'
+    corrected: 'indefinita'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 503
+    where: 'p. 475'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'quasdem'
+    corrected: 'quasdam'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 505
+    where: 'p. 477'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<m>c</m> pares sint'
+    corrected: '<m>c</m> impares sint'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 505
+    where: 'p. 477, in the upper row'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'forma <m>\tform{1}{1}{-1}{0}{0}{0}</m>'
+    corrected: 'forma <m>\tform{1}{1}{1}{0}{0}{0}</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 506
+    where: 'p. 478'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'b = -17</m>'
+    corrected: 'b = 17</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 506
+    where: 'p. 478'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'formae <m>(11, -17, 40)</m>'
+    corrected: 'formae <m>(11, 17, 40)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 506
+    where: 'p. 478'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>-7</m>, <m>-9</m>; 2, 3, 3, 1.'
+    corrected: '<m>-7</m>, <m>-18</m>; 2, 3, 3, 2.'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 507
+    where: 'p. 479'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'formae <m>(11, 5, 16)'
+    corrected: 'formae <m>(11, -5, 16)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 507
+    where: 'p. 479'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'ipsi <m>(11, -17, 40)</m>'
+    corrected: 'ipsi <m>(11, 17, 40)</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 507
+    where: 'p. 479'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'classe <m>(11, 5, 16)'
+    corrected: 'classe <m>(11, -5, 16)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 507
+    where: 'p. 479'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '(-11, 5, -16)'
+    corrected: '(-11, -5, -16)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 506
+    where: 'p. 478'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '(p'''' - p)in'
+    corrected: '(p'''' - p'')in'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 508
+    where: 'p. 480'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<em>sali</em>'
+    corrected: '<em>soli</em>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 508
+    where: 'p. 480'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<xref ref="sectio5-art-264" text="custom">art. 274</xref>'
+    corrected: '<xref ref="sectio5-art-264" text="custom">art. 264</xref>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 510
+    where: 'p. 482'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'iusuper'
+    corrected: 'insuper'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 511
+    where: 'p. 483'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'sit sit forma'
+    corrected: 'sit forma'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 519
+    where: 'p. 491'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '6, <em>aut</em> 8, <em>aut</em> 12'
+    corrected: '6, <em>aut</em> 12, <em>aut</em> 8'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 520
+    where: 'p. 492'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'vberirem'
+    corrected: 'vberiorem'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 523
+    where: 'p. 495'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '(202, -61)'
+    corrected: '(202, 61)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 523
+    where: 'p. 495'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'producere discerptionum'
+    corrected: 'producere discerptionem'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 524
+    where: 'p. 496'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'thepraecedentium'
+    corrected: 'theoremata quae praecedentium'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 524
+    where: 'p. 496'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'quinuis'
+    corrected: 'quemuis'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 524
+    where: 'p. 496'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'quadrata resolubilis erit, adeoque'
+    corrected: 'quadrata resolubile erit, adeoque'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 527
+    where: 'p. 499'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>n'' \equiv bcA''A'''''
+    corrected: '<m>n \equiv bcA''A'''''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 528
+    where: 'p. 500'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'combinatione substitutionem'
+    corrected: 'combinatione substitutionum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 533
+    where: 'p. 505'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'qNq</m>, foret'
+    corrected: 'qNp</m>, foret'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 533
+    where: 'p. 505'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'casusse quenti'
+    corrected: 'casus sequenti'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 537
+    where: 'p. 509'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '(\alpha'''' t + \beta'''' u)'
+    corrected: '(\alpha'''' t + \beta'''' u)^2'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 538
+    where: 'p. 510'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'Quam <m>'
+    corrected: 'Quum <m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 538
+    where: 'p. 510'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '-2x b''x'''' +'
+    corrected: '-2x (b''x'''' +'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 539
+    where: 'p. 511'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>A''(ax + b''''x'' + b''x'''')</m>'
+    corrected: '<m>A''''(ax + b''''x'' + b''x'''')^2</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 540
+    where: 'p. 512'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'scilicet si <m>A''</m>'
+    corrected: 'scilicet si <m>A''''</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 540
+    where: 'p. 512'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'vero <m>A''</m>'
+    corrected: 'vero <m>A''''</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 540
+    where: 'p. 512'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>A''tt'
+    corrected: '<m>A''''tt'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 540
+    where: 'p. 512'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(kb'''' - B)x'''''
+    corrected: '(kb'' - B)x'''''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 541
+    where: 'p. 513'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '2z(d''''dq'
+    corrected: '2z(d''''pq'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 544
+    where: 'p. 516'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'est 4,01;'
+    corrected: 'est 4,03;'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 544
+    where: 'p. 516'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\beta = 2g +'
+    corrected: '\beta = 2\alpha g +'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 544
+    where: 'p. 516'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\log 1 + \frac{1}{2})'
+    corrected: '\log (1 + \frac{1}{2})'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 544
+    where: 'p. 516'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\log 1 + \frac{1}{3})'
+    corrected: '\log (1 + \frac{1}{3})'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 545
+    where: 'p. 517'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\log D + m)'
+    corrected: '\log (D + m)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 545
+    where: 'p. 517'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'sit 7108'
+    corrected: 'sit 7112'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 547
+    where: 'p. 519'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'suggerit 37112'
+    corrected: 'suggerit 37092'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 547
+    where: 'p. 519'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'dat 57074,3'
+    corrected: 'dat 37074,3'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 547
+    where: 'p. 519'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\sqrt{(D + m - 1)}) + \delta m'
+    corrected: '\sqrt{(D + m - 1)}) - \delta m'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 547
+    where: 'p. 519'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(D - \frac{1}{2})^{\frac{3}{2}}) + \delta m'
+    corrected: '(D - \frac{1}{2})^{\frac{3}{2}}) - \delta m'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 547
+    where: 'p. 519'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '28603 secundam'
+    corrected: '28603 secundum'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 549
+    where: 'p. 521'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'classifiicationes'
+    corrected: 'classificationes'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 552
+    where: 'p. 524'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '</m> differe videtur.'
+    corrected: '</m> differre videtur.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 553
+    where: 'p. 525'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'C'' + (m - 1)C''</m>'
+    corrected: 'C'' + (m - 1)C</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 554
+    where: 'p. 526'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'simplissimas'
+    corrected: 'simplicissimas'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 558
+    where: 'p. 530'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'nacessario'
+    corrected: 'necessario'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 561
+    where: 'p. 533'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'generis principales'
+    corrected: 'generis principalis'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 565
+    where: 'p. 537'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'omnia exhaustae'
+    corrected: 'omnia exhausta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 566
+    where: 'p. 538'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(2, 1, 54)'
+    corrected: '(2, 1, 81)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 567
+    where: 'p. 539'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(14, 0, 26)'
+    corrected: '(14, 0, 39)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 567
+    where: 'p. 539'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(19, -9, 53)'
+    corrected: '(19, -9, 33)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 359
+    where: 'p. 331'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(7, 3, 23)'
+    corrected: '(6, 3, 23)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Of 12 findings, 5 were real and are fixed. Three misprints or missing marks had been set right without a comment: the denominators in art. 177, the 53 in art. 307, and the missing sign in art. 188. Two places only needed a comment: the missing comma in art. 174 and the stray prime in art. 240. The rest were false alarms: the 'missing display' checks (the pages have none, or have tables), 'pront' and 'iusuper' (really printed so), and the 3 in art. 231 (a damaged 3, not a 5)."
+corrections: "2026-12-28: 287 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
