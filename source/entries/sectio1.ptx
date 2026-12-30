@@ -42,7 +42,7 @@
             </statement>
         </theorem>
         <p>
-            Si enim <m>\frac{a - A}{m}</m> integer<fn xml:id="sectio1-corrected-1">The original prints <m>A - a</m>. The author's own list of errata corrects it.</fn>, erit <m>a \equiv A</m>, sin fractus, sit integer proxime maior, (aut quando est negatiuus, proxime <em>minor</em>, si ad signum non respiciatur) <m>= k</m>, cadetque <m>A + km</m> inter <m>a</m> et
+            Si enim <m>\frac{a - A}{m}</m> integer<fn xml:id="sectio1-corrected-1">The original prints <m>A - a</m>. The author's own list of errata corrects it to <m>a - A</m>.</fn>, erit <m>a \equiv A</m>, sin fractus, sit integer proxime maior, (aut quando est negatiuus, proxime <em>minor</em>, si ad signum non respiciatur) <m>= k</m>, cadetque <m>A + km</m> inter <m>a</m> et
             <!-- page 3 (PDF 31) -->
             <m>a + m</m>, quare erit numerus quaesitus. Et manifestum est omnes quotientes <m>\frac{a - A}{m}</m>, <m>\frac{a + 1 - A}{m}</m>, <m>\frac{a + 2 - A}{m}</m> etc. inter <m>k - 1</m> et <m>k + 1</m> sitos esse; quare plures quam vnus integri esse nequeunt.
         </p>
@@ -52,7 +52,7 @@
     <section xml:id="sectio1-art-4">
         <title/>
         <p>
-            Quisque igitur numerus residuum habebit tum in hac serie, <m>0, 1, 2, \ldots m - 1</m>, tum in hac, <m>0, -1, -2, \ldots -(m - 1)</m>, quae <em>residua minima</em> dicemus, patetque, nisi 0 fuerit residuum, bina semper dari, <em>positiuum</em> alterum, alterum <em>negatiuum</em>. Quae si magnitudine sunt inaequalia, alterum erit <m>\lt \frac{m}{2}</m>, sin secus vtrumque <m>= \frac{m}{2}</m>, signi respectu<fn xml:id="sectio1-corrected-2">The original prints <q>repectu</q>, an apparent typo.</fn> non habito. Vnde patet, quemuis numerum residuum habere moduli semissem non superans quod <em>absolute minimum</em> vocabitur.
+            Quisque igitur numerus residuum habebit tum in hac serie, <m>0, 1, 2, \ldots m - 1</m>, tum in hac, <m>0, -1, -2, \ldots -(m - 1)</m>, quae <em>residua minima</em> dicemus, patetque, nisi 0 fuerit residuum, bina semper dari, <em>positiuum</em> alterum, alterum <em>negatiuum</em>. Quae si magnitudine sunt inaequalia, alterum erit <m>\lt \frac{m}{2}</m>, sin secus vtrumque <m>= \frac{m}{2}</m>, signi respectu<fn xml:id="sectio1-corrected-2">The original prints <q>repectu</q>, an apparent typo for <q>respectu</q>.</fn> non habito. Vnde patet, quemuis numerum residuum habere moduli semissem non superans quod <em>absolute minimum</em> vocabitur.
         </p>
         <p>
             <em>E. g.</em> <m>-13</m> secundum modulum 5, habet residuum minimum positiuum 2, quod simul est absolute minimum, <m>-3</m> vero residuum minimum negatiuum; <m>+5</m> secundum modulum 7 sui ipsius est residuum minimum positiuum, <m>-2</m> negatiuum, simulque absolute minimum.
@@ -156,7 +156,7 @@
             </statement>
         </proposition>
         <p>
-            Ex <xref ref="sectio1-art-7" text="custom">artic. praec.</xref> <m>AB \equiv ab</m><fn xml:id="sectio1-corrected-3">The original prints <m>Ab</m>. The author's own list of errata corrects it.</fn>, et ob eandem rationem <m>ABC \equiv abc</m>; eodemque modo quotcunque alii factores accedere possunt.
+            Ex <xref ref="sectio1-art-7" text="custom">artic. praec.</xref> <m>AB \equiv ab</m><fn xml:id="sectio1-corrected-3">The original prints <m>Ab</m>. The author's own list of errata corrects it to <m>AB</m>.</fn>, et ob eandem rationem <m>ABC \equiv abc</m>; eodemque modo quotcunque alii factores accedere possunt.
         </p>
         <p>
             Si omnes numeri <m>A</m>, <m>B</m>, <m>C</m>, etc. aequales assumuntur, nec non respondentes <m>a</m>, <m>b</m>, <m>c</m>, etc. habetur hoc theorema: <em>Si <m>A \equiv a</m> et <m>k</m> integer positiuus, erit <m>A^{k} \equiv a^{k}</m>.</em>
@@ -209,7 +209,7 @@
             Theorematibus in hoc capite traditis complura quae in arithmeticis doceri solent innituntur, e. g. regulae ad explorandam diuisibilitatem numeri propositi per 9, 11 aut alios numeros. <em>Secundum modulum</em> 9 omnes numeri 10 potestates vnitati sunt congruae: quare si numerus propositus habet formam <m>a + 10b + 100c + \text{ etc.}</m>, idem residuum minimum secundum modulum 9 dabit, quod <m>a + b + c + \text{ etc.}</m> Hinc manifestum est, si figurae singulae numeri decadice expressi sine respectu loci quem occupant addantur, summam hanc numerumque propositum eadem residua minima praebere, adeoque hunc per 9 diuidi posse, si illa per 9 sit diuisibilis, et contra. Idem etiam de diuisore 3 tenendum. Quoniam <em>secundum modulum</em> 11, <m>100 \equiv 1</m> erit generaliter <m>10^{2k} \equiv 1</m>, <m>10^{2k+1} \equiv 10 \equiv -1</m>, et numerus formae <m>a + 10b + 100c + \text{ etc.}</m> secundum modulum 11 idem residuum minimum dabit quod <m>a - b + c</m> etc.; vnde regula nota protinus deriuatur. Ex eo<!-- page 7 (PDF 35) -->dem principio omnia similia praecepta facile deducuntur.
         </p>
         <p>
-            Nec minus ex praecedentibus petenda est ratio regularum, quae ad verificationem operationum arithmeticarum vulgo commendantur. Scilicet si ex numeris datis alii per additionem, subtractionem, multiplicationem aut eleuationem ad potestates sunt deducendi: substituuntur<fn xml:id="sectio1-corrected-4">The original prints <q>substiuuntur</q>, an apparent typo.</fn> datorum loco residua ipsorum minima secundum modulum arbitrarium (vulgo 9 aut 11, quoniam in nostro systemate decadico secundum hos, vti modo ostendimus, residua tam facile possunt inueniri). Numeri hinc oriundi illis, qui ex numeris propositis deducti fuerunt, congrui esse debent; quod nisi eueniat, vitium in calculum irrepsisse concluditur.
+            Nec minus ex praecedentibus petenda est ratio regularum, quae ad verificationem operationum arithmeticarum vulgo commendantur. Scilicet si ex numeris datis alii per additionem, subtractionem, multiplicationem aut eleuationem ad potestates sunt deducendi: substituuntur<fn xml:id="sectio1-corrected-4">The original prints <q>substiuuntur</q>, an apparent typo for <q>substituuntur</q>.</fn> datorum loco residua ipsorum minima secundum modulum arbitrarium (vulgo 9 aut 11, quoniam in nostro systemate decadico secundum hos, vti modo ostendimus, residua tam facile possunt inueniri). Numeri hinc oriundi illis, qui ex numeris propositis deducti fuerunt, congrui esse debent; quod nisi eueniat, vitium in calculum irrepsisse concluditur.
         </p>
         <p>
             Sed quum haec hisque similia abunde sint nota, diutius iis immorari superfluum foret.
